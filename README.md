@@ -13,6 +13,38 @@ python -m http.server 8099
 # 浏览器打开 http://127.0.0.1:8099/
 ```
 
+## 部署到 GitHub Pages（跨设备使用）
+
+线上地址：`https://jjjjming08.github.io/selftestcet/`
+
+仓库里只提交运行所需的文件（约 87 MB，其中听力音频 83 MB），`data_src/`（题库原始 docx 与解析 PDF，48 MB）和 `tests/`（自测页）已在 `.gitignore` 里排除。
+
+首次部署（已在本机初始化仓库并完成两次提交，只差推送）：
+
+```bash
+# 1. 在 GitHub 上新建空仓库 selftestcet（Public，不要勾选 README/.gitignore）
+# 2. 关联并推送
+git remote add origin https://github.com/JJJJming08/selftestcet.git
+git push -u origin main
+```
+
+推送时会弹出浏览器让你登录 GitHub（凭据由 Git Credential Manager 保存，只需一次）。首次要上传 87 MB，耗时取决于上行带宽。
+
+然后到仓库 **Settings → Pages → Source** 选择 `Deploy from a branch`，分支 `main`、目录 `/ (root)`，保存。约 1 分钟后可访问。
+
+之后每次改完内容，双击 `deploy.bat` 即可（自动 add / commit / push），或手动：
+
+```bash
+git add -A && git commit -m "update" && git push
+```
+
+已知注意点：
+
+- 仓库是公开的，任何人拿到地址都能访问题库和听力音频。
+- 作答记录、错题本、API 配置都存在浏览器 `localStorage`，**不跨设备同步**；换设备需重新填一次 API 配置。
+- `proxy.py` 只解决本机 `file://` 或本地服务的跨域，线上用不了。GitHub Pages 是 HTTPS，接口服务商若不允许浏览器直连（CORS），需要自建 Cloudflare Worker 之类的转发。
+- 手机浏览器打开后可用「添加到主屏幕」，`manifest.json` 与图标已配好，会以独立窗口运行。
+
 ## 功能
 
 | 模块 | 说明 |
@@ -108,12 +140,15 @@ js/app.js             界面与判分逻辑
 js/drill.js           专项练习：拆题、抽题、判分、错题本
 js/api.js             接口配置、调用、评分提示词
 data/papers.js        12 套题库（生成物，四六级各 6 套）
-data_src/             原始 docx、解析文本（重建用）
 build_data.py         题库构建脚本
 validate.py           答案校验脚本
-proxy.py              本地 CORS 代理
-audio/                内置听力音频（8 份 m4a，AAC 原码流，约 86 MB）
-tests/                自测页面（界面 31 项 / 专项练习 68 项 / 音频 29 项 / 内置音频 12 项 / 四级 20 项 / 批改 11 项）与 mock 接口
+proxy.py              本地 CORS 代理（仅本机用）
+manifest.json         PWA 清单（手机「添加到主屏幕」）
+img/                  应用图标 192 / 512 / apple-touch
+deploy.bat            一键提交并推送（Windows）
+audio/                内置听力音频（8 份 m4a，AAC 原码流，约 83 MB）
+data_src/             原始 docx、解析文本（重建用，不提交）
+tests/                自测页面（界面 31 项 / 专项练习 68 项 / 音频 29 项 / 内置音频 12 项 / 四级 20 项 / 批改 11 项）与 mock 接口（不提交）
 ```
 
 ## 已知限制
