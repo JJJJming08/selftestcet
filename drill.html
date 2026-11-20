@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>专项练习 · selftestCET</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html" title="返回试卷列表">selftestCET<small>专项练习</small></a>
+  <div class="spacer"></div>
+  <div class="top-title" id="topTitle"></div>
+  <div class="spacer"></div>
+  <div id="drillTools" class="hidden" style="display:flex;align-items:center;gap:10px;">
+    <div class="timer" id="clock">00:00</div>
+    <button class="btn" id="btnQuit">退出</button>
+    <button class="btn primary" id="btnFinish">交卷</button>
+  </div>
+  <button class="btn ghost keep-mobile" id="btnWrongTop">错题本</button>
+  <a class="btn ghost keep-mobile" id="btnHomeTop" href="index.html">试卷列表</a>
+</header>
+
+<!-- ================= 选择题型 ================= -->
+<section id="view-pick">
+  <div class="wrap">
+    <div class="drill-hero">
+      <div>
+        <h1>专项练习</h1>
+        <p>把 12 套真题按题型拆开，短时集中突破。做完立即出解析，错题自动收进错题本，可随时重练。</p>
+      </div>
+      <div class="pc-meta" id="drillStat"></div>
+    </div>
+
+    <div class="drill-level" id="levelTabs"></div>
+    <div class="drill-kinds" id="kindGrid"></div>
+    <div id="cfgPanel"></div>
+    <div id="recentBox"></div>
+  </div>
+</section>
+
+<!-- ================= 答题 ================= -->
+<section id="view-quiz" class="hidden">
+  <div class="drill-wrap">
+    <div class="drill-bar">
+      <span class="db-part" id="dbPart">专项</span>
+      <span class="db-count" id="dbProgress"></span>
+      <span class="db-spacer"></span>
+      <span class="db-count" id="dbCount"></span>
+    </div>
+    <div id="drillAudio"></div>
+    <div id="groupBody"></div>
+    <div class="drill-nav">
+      <button class="btn" id="btnGPrev">← 上一组</button>
+      <span class="mid" id="gMid"></span>
+      <button class="btn primary" id="btnGNext">下一组 →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 结果 ================= -->
+<section id="view-result" class="hidden">
+  <div class="wrap" style="max-width:1000px;">
+    <div class="result-head" id="resultHead"></div>
+    <div id="resultList"></div>
+    <div class="drill-acts">
+      <button class="btn" id="btnResultHome">← 返回专项列表</button>
+      <button class="btn" id="btnRetryWrong">只练本次错题</button>
+      <button class="btn primary" id="btnAgain">再练一组</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 错题本 ================= -->
+<section id="view-wrong" class="hidden">
+  <div class="wrap" style="max-width:1000px;">
+    <div class="drill-hero">
+      <div>
+        <h1>错题本</h1>
+        <p>做专项练习时答错或未答的题目会自动收进来，按题型分类。可勾选重练，也可单题移除。</p>
+      </div>
+      <div class="pc-meta" id="wrongStat"></div>
+    </div>
+    <div class="drill-level" id="wrongTabs"></div>
+    <div id="wrongList"></div>
+    <div class="drill-acts">
+      <button class="btn" id="btnWrongHome">← 返回专项列表</button>
+      <button class="btn" id="btnWrongPractice">练习全部错题</button>
+      <button class="btn" id="btnWrongClear">清空错题本</button>
+    </div>
+  </div>
+</section>
+
+<div class="toast" id="toast"></div>
+
+<div class="modal-mask" id="confirmMask">
+  <div class="modal">
+    <h3 id="confirmTitle">确认交卷？</h3>
+    <p id="confirmText"></p>
+    <div class="acts">
+      <button class="btn" id="confirmCancel">继续作答</button>
+      <button class="btn primary" id="confirmOk">确认交卷</button>
+    </div>
+  </div>
+</div>
+
+<script src="data/papers.js"></script>
+<script src="js/audio-manifest.js"></script>
+<script src="js/api.js"></script>
+<script src="js/drill.js"></script>
+</body>
+</html>

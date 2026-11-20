@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>selftestCET · 四六级机考模拟</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html" title="返回试卷列表">selftestCET<small>四六级机考模拟</small></a>
+  <div class="spacer"></div>
+  <div class="top-title" id="topTitle"></div>
+  <div class="spacer"></div>
+  <div id="examTools" class="hidden" style="display:flex;align-items:center;gap:10px;">
+    <div class="timer" id="timer">130:00</div>
+    <button class="btn" id="btnSheet">答题卡</button>
+    <button class="btn primary" id="btnSubmit">交卷</button>
+  </div>
+  <a class="btn ghost" href="drill.html">专项练习</a>
+  <a class="btn ghost" href="api.html" target="_blank" rel="noopener">API 设置</a>
+</header>
+
+<!-- ================= 首页 ================= -->
+<section id="view-home">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>大学英语四六级 · 机考模拟</h1>
+        <p>12 套最新真题（四级 / 六级各 6 套，2026年6月与 2025年12月各 3 套），交卷后逐题解析，作文与翻译可接入大模型批改。</p>
+      </div>
+      <div class="pc-meta" id="homeStat"></div>
+    </div>
+    <div class="drill-banner">
+      <div class="db-cta">
+        <div>
+          <h2>专项练习</h2>
+          <p>按题型拆开练，短时集中突破。做完立即出解析，错题自动归档，可随时重练。</p>
+        </div>
+        <a class="btn primary small" href="drill.html">进入专项练习 →</a>
+      </div>
+      <div class="db-kinds">
+        <a href="drill.html?part=listening">听力理解</a>
+        <a href="drill.html?part=cloze">选词填空</a>
+        <a href="drill.html?part=long">长篇阅读</a>
+        <a href="drill.html?part=reading">仔细阅读</a>
+        <a href="drill.html?part=writing">写作</a>
+        <a href="drill.html?part=translation">翻译</a>
+      </div>
+    </div>
+    <div class="paper-groups" id="paperGrid"></div>
+    <p class="pc-meta" style="margin-top:22px;">
+      数据来源：懒笔记（english-exam.lazynote.cn）真题卷、解析与听力录音；12 套听力音频已内置，进入听力部分即可播放，也可「更换音频」导入本机的 mp3 / m4a / wav。
+    </p>
+  </div>
+</section>
+
+<!-- ================= 考试 ================= -->
+<section id="view-exam" class="hidden">
+  <div class="exam-layout">
+    <aside class="sheet" id="sheet"></aside>
+    <div class="paper-pane">
+      <div class="paper-head" id="paperHead"></div>
+      <div class="audio-host hidden" id="audioHost"></div>
+      <div class="paper-body" id="unitBody"></div>
+      <div class="pager">
+        <button class="btn" id="btnPrev">← 上一部分</button>
+        <div class="mid" id="pagerMid"></div>
+        <div style="display:flex;gap:8px;">
+          <button class="btn" id="btnMark">标记本题</button>
+          <button class="btn primary" id="btnNext">下一部分 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 结果 ================= -->
+<section id="view-result" class="hidden">
+  <div class="wrap" style="max-width:1000px;">
+    <div class="result-head" id="resultHead"></div>
+    <div class="review-toolbar" id="reviewBar"></div>
+    <div id="reviewList"></div>
+    <div style="display:flex;justify-content:space-between;margin-top:18px;">
+      <button class="btn" id="btnBackHome">← 返回试卷列表</button>
+      <button class="btn" id="btnRetake">重做本套</button>
+    </div>
+  </div>
+</section>
+
+<div class="toast" id="toast"></div>
+
+<div class="modal-mask" id="confirmMask">
+  <div class="modal">
+    <h3 id="confirmTitle">确认交卷？</h3>
+    <p id="confirmText"></p>
+    <div class="acts">
+      <button class="btn" id="confirmCancel">继续作答</button>
+      <button class="btn primary" id="confirmOk">确认交卷</button>
+    </div>
+  </div>
+</div>
+
+<script src="data/papers.js"></script>
+<script src="js/audio-manifest.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
