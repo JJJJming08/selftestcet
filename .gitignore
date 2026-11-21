@@ -9,3 +9,6 @@ tests/
 Thumbs.db
 *.log
 __pycache__/
+
+# 本地一次性助手（首次推送用，仓库里有 deploy.bat 就够了）
+push-first.bat

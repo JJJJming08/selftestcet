@@ -1,16 +1,16 @@
 @echo off
-chcp 65001 >nul
+chcp 936 >nul
 cd /d "%~dp0"
 
 git add -A
 git diff --cached --quiet
 if %errorlevel%==0 (
-  echo æ²¡æœ‰æ”¹åŠ¨ï¼Œè·³è¿‡æäº¤ã€‚
+  echo Ã»ÓĞ¸Ä¶¯£¬Ìø¹ıÌá½»¡£
 ) else (
   git commit -m "update: %date% %time%"
 )
 
 git push
 echo.
-echo å·²æ¨é€ã€‚ç­‰ 1 åˆ†é’Ÿå·¦å³ GitHub Pages è‡ªåŠ¨æ›´æ–°ã€‚
+echo ÒÑÍÆËÍ¡£µÈ 1 ·ÖÖÓ×óÓÒ GitHub Pages ×Ô¶¯¸üĞÂ¡£
 pause
