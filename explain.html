@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>答案解析 · selftestCET</title>
+<meta name="theme-color" content="#1f5fb0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="selftestCET">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html" title="返回试卷列表">selftestCET<small>答案解析</small></a>
+  <div class="spacer"></div>
+  <div class="top-title" id="topTitle">答案解析</div>
+  <div class="spacer"></div>
+  <a class="btn ghost keep-mobile" href="index.html">试卷列表</a>
+  <a class="btn ghost keep-mobile" href="drill.html">专项练习</a>
+  <a class="btn ghost" href="api.html" target="_blank" rel="noopener">API 设置</a>
+</header>
+
+<main class="wrap ex-wrap">
+  <div class="ex-hero">
+    <div>
+      <h1>答案解析</h1>
+      <p>12 套卷、660 道客观题。逐题给出定位句、同义替换与干扰项排除，不用先做题，直接翻看。</p>
+    </div>
+    <div class="ex-stat" id="exStat"></div>
+  </div>
+
+  <div class="ex-bar" id="exBar">
+    <div class="ex-row">
+      <span class="k">级别</span>
+      <div class="chips" id="lvChips"></div>
+    </div>
+    <div class="ex-row">
+      <span class="k">套卷</span>
+      <div class="chips" id="paperChips"></div>
+    </div>
+    <div class="ex-row">
+      <span class="k">题型</span>
+      <div class="chips" id="partChips"></div>
+    </div>
+    <div class="ex-row">
+      <span class="k">搜索</span>
+      <input type="search" id="exSearch" placeholder="搜题干、选项或解析里的词，跨全部 12 套卷">
+      <button class="btn small" id="exClear">清除</button>
+    </div>
+  </div>
+
+  <div class="ex-layout">
+    <aside class="ex-rail" id="exRail"></aside>
+    <div id="exMain"></div>
+  </div>
+</main>
+
+<script src="data/papers.js"></script>
+<script src="js/explain.js"></script>
+</body>
+</html>

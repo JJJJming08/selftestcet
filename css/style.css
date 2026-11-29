@@ -1055,3 +1055,102 @@ details.adv summary { cursor: pointer; font-size: 13px; color: var(--blue); marg
   body.in-quiz .topbar > .keep-mobile { display: none !important; }
   body.in-quiz .brand small { display: none; }
 }
+
+/* ================= 答案解析浏览 ================= */
+.ex-wrap { max-width: 1120px; }
+.ex-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin-bottom: 4px; }
+.ex-hero h1 { font-size: 25px; margin: 0 0 6px; letter-spacing: .5px; }
+.ex-hero p { margin: 0; color: var(--muted); font-size: 14px; max-width: 640px; line-height: 1.7; }
+.ex-hero .ex-stat { font-size: 12.5px; color: #2c4f7c; background: var(--blue-light); border-radius: 999px; padding: 5px 14px; white-space: nowrap; }
+
+.ex-bar {
+  position: sticky; top: 58px; z-index: 35;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 12px 16px 10px; margin: 18px 0 16px;
+}
+.ex-row { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin-bottom: 9px; }
+.ex-row:last-child { margin-bottom: 0; }
+.ex-row .k { font-size: 12.5px; color: var(--muted); flex: 0 0 40px; }
+.chips { display: flex; gap: 7px; flex-wrap: wrap; }
+.ex-row input[type="search"], .ex-row input[type="text"] {
+  flex: 1 1 240px; min-width: 0; border: 1px solid var(--line-strong); border-radius: 8px;
+  padding: 7px 11px; font-size: 13.5px; font-family: inherit; color: var(--text); background: #fff;
+}
+.ex-row input:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px #e3eefb; }
+
+.ex-layout { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 18px; align-items: start; }
+.ex-rail { position: sticky; top: 232px; display: flex; flex-direction: column; gap: 5px; max-height: calc(100vh - 260px); overflow: auto; padding-right: 2px; }
+.ex-rail button {
+  border: 1px solid var(--line); background: #fff; border-radius: 7px; padding: 5px 0;
+  font-size: 12.5px; color: #3b4757; font-variant-numeric: tabular-nums; transition: .12s; flex: 0 0 auto;
+}
+.ex-rail button:hover { border-color: var(--blue-2); color: var(--blue); }
+.ex-rail button.on { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 700; }
+.ex-rail .rail-sep { height: 12px; }
+
+.ex-sec { margin-bottom: 22px; }
+.ex-sec-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 0 0 8px; padding-bottom: 8px; border-bottom: 2px solid #e8eef7; }
+.ex-sec-head h2 { font-size: 17px; margin: 0; }
+.ex-sec-head .n { font-size: 12.5px; color: var(--muted); }
+.ex-intro { font-size: 13.5px; color: var(--muted); line-height: 1.75; margin: 0 0 12px; }
+
+.ex-card {
+  background: #fff; border: 1px solid var(--line); border-left: 3px solid #c8d8ec;
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 16px 20px 18px; margin-bottom: 12px; scroll-margin-top: 250px;
+}
+.ex-card.flash { border-left-color: var(--blue); box-shadow: 0 0 0 3px #e3eefb, var(--shadow); }
+.ex-card-head { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin-bottom: 8px; }
+.ex-no {
+  flex: 0 0 auto; min-width: 26px; height: 24px; padding: 0 7px; border-radius: 6px;
+  background: var(--blue-light); color: var(--blue); font-weight: 800; font-size: 12.5px;
+  display: inline-flex; align-items: center; justify-content: center; font-variant-numeric: tabular-nums;
+}
+.ex-ans { font-size: 12.5px; font-weight: 700; color: var(--ok); background: var(--ok-bg); border-radius: 5px; padding: 2px 9px; }
+.ex-ans b { font-size: 13.5px; }
+.ex-card-head .sp { flex: 1 1 auto; }
+.ex-stem { font-size: 15px; line-height: 1.8; margin: 4px 0 10px; color: #22303f; }
+.ex-bank { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.ex-bank span { font-size: 12.5px; border: 1px solid var(--line); border-radius: 5px; padding: 2px 7px; color: #3b4757; background: #fafcff; }
+.ex-bank span.on { border-color: #9ed4b6; background: var(--ok-bg); color: var(--ok); font-weight: 700; }
+
+.ex-hit-list { display: flex; flex-direction: column; gap: 3px; }
+.ex-hit {
+  text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 8px;
+  padding: 10px 13px; transition: .14s; display: flex; flex-direction: column; gap: 4px;
+}
+.ex-hit:hover { border-color: #b9d1ee; background: #fbfdff; }
+.ex-hit .h-top { display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); flex-wrap: wrap; }
+.ex-hit .h-txt { font-size: 13.5px; line-height: 1.65; color: #22303f; }
+.ex-hit mark { background: #fff2c2; color: inherit; padding: 0 2px; border-radius: 2px; }
+
+.ex-empty { text-align: center; color: var(--muted); font-size: 14px; padding: 60px 0; }
+
+@media (max-width: 860px) {
+  .ex-layout { grid-template-columns: minmax(0, 1fr); }
+  .ex-rail { display: none; }
+}
+@media (max-width: 720px) {
+  .ex-wrap { padding: 14px 10px 60px; }
+  .ex-hero h1 { font-size: 21px; }
+  .ex-hero p { font-size: 13px; }
+  .ex-bar { position: static; padding: 10px 11px 8px; margin: 12px 0 12px; }
+  .ex-row { gap: 7px; margin-bottom: 8px; }
+  .ex-row .k { flex-basis: 34px; font-size: 12px; }
+  .ex-row input[type="search"], .ex-row input[type="text"] { flex: 1 1 140px; }
+  .chips { gap: 5px; }
+  .ex-card { padding: 13px 14px 15px; scroll-margin-top: 70px; }
+  .ex-stem { font-size: 14.5px; }
+  .ex-sec-head h2 { font-size: 15.5px; }
+}
+
+/* 解析页：范文 / 译文 */
+.ex-sample {
+  white-space: pre-wrap; font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px; line-height: 1.95; color: #22303f;
+  background: #fbfcfe; border: 1px solid var(--line); border-left: 3px solid #c8d8ec;
+  border-radius: 8px; padding: 14px 16px; margin: 8px 0 0;
+}
+
+/* 选项右侧「正确答案」标记不折行 */
+.opt .mark { white-space: nowrap; }
