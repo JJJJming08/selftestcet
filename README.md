@@ -42,7 +42,7 @@ git add -A && git commit -m "update" && git push
 
 - 仓库是公开的，任何人拿到地址都能访问题库和听力音频。
 - 作答记录、错题本、API 配置都存在浏览器 `localStorage`，**不跨设备同步**；换设备需重新填一次 API 配置。
-- `proxy.py` 只解决本机 `file://` 或本地服务的跨域，线上用不了。GitHub Pages 是 HTTPS，接口服务商若不允许浏览器直连（CORS），需要自建 Cloudflare Worker 之类的转发。
+- `proxy.py` 只解决本机 `file://` 或本地服务的跨域，线上用不了。GitHub Pages 是 HTTPS，把接口地址填成 `http://127.0.0.1:8787/v1` 会被浏览器按混合内容拦掉（自检的「协议一致」会直接报出来），需改用 Cloudflare Worker 之类的 https 转发。
 - 手机浏览器打开后可用「添加到主屏幕」，`manifest.json` 与图标已配好，会以独立窗口运行。
 
 ## 功能
@@ -127,17 +127,32 @@ git add -A && git commit -m "update" && git push
 ## 接入 API 批改
 
 1. 打开 `api.html`（顶栏「API 设置」）。
-2. 选服务商预设（DeepSeek / OpenAI / 通义 / 智谱 / Kimi / Ollama），填 API Key 和模型名。
+2. 选服务商预设（DeepSeek / OpenAI / 通义 / 智谱 / Kimi / Ollama），填 API Key 和模型名。输入框下方会实时显示**实际会请求的完整地址**，地址和所选服务商对不上时会给出提示与「用默认地址」链接。
 3. 点「测试连接」，成功即可回考试页批改；也可在 API 页直接「试批一篇」。
 4. 评分提示词可改（默认内置四六级 15 分制与输出 JSON 约定，调用时会自动注明是四级还是六级）。
 
-兼容任何 OpenAI Chat Completions 协议的服务。若浏览器报 `Failed to fetch`（对方没开 CORS），用自带代理：
+兼容任何 OpenAI Chat Completions 协议的服务。地址里的全角冒号/斜杠、多余空格、漏写 `https://` 都会被自动纠正。
 
-```bash
-python proxy.py --target https://api.deepseek.com/v1 --port 8787
-```
+### 连不上时先跑「环境自检」
 
-然后把接口地址改成 `http://127.0.0.1:8787/v1`。代理只转发，不存密钥。
+点配置区的「环境自检」，它会按四层顺序检查并给出结论：
+
+| 检查项 | 判定内容 |
+|---|---|
+| 地址格式 | 能否拼出合法端点，是否多写了路径 |
+| 协议一致 | HTTPS 页面配了 HTTP 接口 → 混合内容，浏览器必然拦截 |
+| 网络可达 | 用 `no-cors` 探针验证 DNS / TLS / 防火墙，区分「网络不通」与「跨域被拒」 |
+| 跨域放行 | 发一次不带 Key 的请求，能读到 401 就说明跨域没问题 |
+
+自检故意不带 Key，所以返回 `401` 是**正常结果**，说明链路通、只差有效密钥。
+
+三家实测结果（2026-11）：DeepSeek、阿里云百炼允许浏览器直连；**智谱 GLM 的预检响应不带任何 CORS 头，网页端必然 `Failed to fetch`**，只能走中转。
+
+### 三种连接方式
+
+- **直连**：DeepSeek、通义直接填地址和 Key，最省事。
+- **本机代理**（只适合双击本地文件打开）：`python proxy.py --target https://api.deepseek.com/v1 --port 8787`，地址填 `http://127.0.0.1:8787/v1`。
+- **线上中转**：GitHub Pages 是 HTTPS，**不能**请求 `http://` 的本机代理（混合内容拦截）。需要 Cloudflare Worker 这类 HTTPS 中转，`api.html` 底部折叠区有可直接粘贴的代码，顺带把 Key 从浏览器端挪走。
 
 > 密钥保存在本机 localStorage。公用电脑请勿填写；页面只会把密钥发给你配置的接口地址。
 
@@ -181,7 +196,7 @@ img/                  应用图标 192 / 512 / apple-touch
 deploy.bat            一键提交并推送（Windows）
 audio/                内置听力音频（8 份 m4a，AAC 原码流，约 83 MB）
 data_src/             原始 docx、解析文本（重建用，不提交）
-tests/                自测页面（界面 31 项 / 专项练习 68 项 / 解析页 45 项 / 单词拼写 75 项 / 音频 29 项 / 内置音频 12 项 / 四级 20 项 / 批改 11 项）与 mock 接口（不提交）
+tests/                自测页面（界面 31 项 / 专项练习 68 项 / 解析页 45 项 / 单词拼写 75 项 / 音频 29 项 / 内置音频 12 项 / 四级 20 项 / 批改 11 项 / API 自检 17 项）与 mock 接口（不提交）
 ```
 
 ## 已知限制

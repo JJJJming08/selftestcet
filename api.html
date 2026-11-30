@@ -29,14 +29,17 @@
 
     <div class="two-col">
       <div class="field">
-        <label>接口地址 Base URL <span class="tip">末尾不带 /chat/completions 也可以</span></label>
-        <input id="baseUrl" placeholder="https://api.deepseek.com/v1">
+        <label>接口地址 Base URL <span class="tip">只填到 /v1 这一级</span></label>
+        <input id="baseUrl" placeholder="https://api.deepseek.com/v1" spellcheck="false" autocapitalize="off">
+        <div class="url-warn hidden" id="urlWarn"></div>
       </div>
       <div class="field">
         <label>模型名 Model</label>
-        <input id="model" placeholder="deepseek-chat">
+        <input id="model" placeholder="deepseek-chat" spellcheck="false" autocapitalize="off">
       </div>
     </div>
+
+    <div class="req-preview" id="reqPreview">实际会请求：—</div>
 
     <div class="field">
       <label>API Key <span class="tip">本地模型可留空</span></label>
@@ -57,8 +60,12 @@
     <div class="row-actions">
       <button class="btn primary" id="btnSave">保存配置</button>
       <button class="btn" id="btnTest">测试连接</button>
+      <button class="btn" id="btnDiag">环境自检</button>
       <span id="testStatus" class="pc-meta"><span class="status-dot"></span>未测试</span>
     </div>
+
+    <div class="api-msg hidden" id="msgOut"></div>
+    <div class="diag-out hidden" id="diagOut"></div>
   </div>
 
   <div class="api-card">
@@ -109,14 +116,58 @@ Therefore, city governments and individuals should work together to make nature 
   </div>
 
   <div class="api-card">
-    <h2>关于跨域（CORS）与本地代理</h2>
+    <h2>连不上时怎么办</h2>
     <div class="note">
-      浏览器直接请求第三方接口时，如果对方没有返回 <code>Access-Control-Allow-Origin</code>，会报「Failed to fetch」。
-      这时在项目目录运行本地代理（需要 Python 3，无第三方依赖）：<br><br>
-      <code>python proxy.py --target https://api.deepseek.com/v1 --port 8787</code><br><br>
-      然后把上面的「接口地址」改成 <code>http://127.0.0.1:8787/v1</code>，服务商选「自定义 / 本地代理」即可。
-      代理只是转发请求，不保存你的密钥。<br><br>
-      安全提示：API Key 存在本机浏览器 localStorage 中，请勿在公用电脑上填写；页面不会把密钥发往除你配置的接口地址以外的任何地方。
+      <b>先点上面的「环境自检」</b>，它会把「地址格式 → 协议 → 网络可达 → 跨域放行」逐个查一遍，直接告诉你是哪一环断的，不用猜。
+    </div>
+    <div class="note" style="margin-top:10px">
+      <b>1 · 直连（最省事）</b><br>
+      DeepSeek、阿里云百炼（通义）都允许浏览器直接调用，填好地址和 Key 即可。
+      智谱 GLM、OpenAI 等从网页端调用会被跨域拦下，需要用下面的中转。
+    </div>
+    <div class="note" style="margin-top:10px">
+      <b>2 · 本机代理（只适合双击本地文件打开时用）</b><br>
+      <code>python proxy.py --target https://api.deepseek.com/v1 --port 8787</code><br>
+      然后把地址填成 <code>http://127.0.0.1:8787/v1</code>。<br>
+      ⚠️ 线上 <code>https://</code> 页面不能请求 <code>http://</code> 代理，浏览器会以「混合内容」拦掉——这就是很多人在线上配了代理却一直 Failed to fetch 的原因。
+    </div>
+    <details class="adv" style="margin-top:10px">
+      <summary>3 · 线上部署时用免费中转（Cloudflare Worker，5 分钟）</summary>
+      <div class="note">
+        在 Cloudflare Workers 新建一个服务，粘入下面代码，把 <code>TARGET</code> 改成你的接口地址，保存后得到一个
+        <code>https://xxx.workers.dev</code> 地址，填到上面的 Base URL 即可（末尾仍带 <code>/v1</code> 这类路径时随意）。
+        <pre style="white-space:pre-wrap;font-size:12px;line-height:1.7;margin:10px 0 0">export default {
+  async fetch(request) {
+    const TARGET = 'https://api.deepseek.com';
+    const url = new URL(request.url);
+    const upstream = TARGET + url.pathname + url.search;
+    if (request.method === 'OPTIONS') {
+      return new Response(null, { status: 204, headers: cors() });
+    }
+    const resp = await fetch(upstream, {
+      method: request.method,
+      headers: request.headers,
+      body: request.method === 'GET' ? null : request.body
+    });
+    const out = new Response(resp.body, resp);
+    Object.entries(cors()).forEach(([k, v]) => out.headers.set(k, v));
+    return out;
+  }
+};
+function cors() {
+  return {
+    'Access-Control-Allow-Origin': '*',
+    'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+    'Access-Control-Allow-Methods': 'POST, GET, OPTIONS'
+  };
+}</pre>
+        这样浏览器请求的是 Worker，Worker 转发给接口，跨域和「Key 暴露在前端」两个问题一起解决。
+      </div>
+    </details>
+    <div class="note" style="margin-top:10px">
+      安全提示：API Key 存在本机浏览器 localStorage 中，不会上传到本站；但直连模式下它出现在浏览器请求里，
+      公用电脑请用完清空。<code>Access-Control-Allow-Origin: *</code> 的接口更容易被第三方页面盗用 Key，
+      长期使用建议走第 3 种中转。
     </div>
   </div>
 
@@ -128,7 +179,19 @@ Therefore, city governments and individuals should work together to make nature 
 <script>
 (function () {
   const $ = (s) => document.querySelector(s);
-  const { PRESETS, DEFAULT_PROMPT, getConfig, saveConfig, chat, gradeEssay } = window.API;
+  const { PRESETS, DEFAULT_PROMPT, getConfig, saveConfig, chat, gradeEssay, normalizeBase, endpoint, diagnose } = window.API;
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function showMsg(html, kind) {
+    const el = $('#msgOut');
+    if (!html) { el.classList.add('hidden'); el.innerHTML = ''; return; }
+    el.className = 'api-msg' + (kind ? ' ' + kind : '');
+    el.innerHTML = html;
+    el.classList.remove('hidden');
+  }
 
   function toast(msg, ms) {
     const t = $('#toast');
@@ -165,12 +228,57 @@ Therefore, city governments and individuals should work together to make nature 
 
   fill(getConfig());
 
+  function updateUrlHint() {
+    const raw = $('#baseUrl').value;
+    const norm = normalizeBase(raw);
+    const pk = provSel.value;
+    const preset = PRESETS[pk];
+    const presetBase = preset ? normalizeBase(preset.baseUrl) : '';
+    const prev = $('#reqPreview');
+    let ep = '';
+    try { ep = endpoint(raw); } catch (e) { ep = ''; }
+    prev.textContent = ep ? '实际会请求：' + ep : '实际会请求：—（还没填地址）';
+
+    const msgs = [];
+    const isLocal = /^http:\/\/(127\.0\.0\.1|localhost|\[::1\])/i.test(norm);
+    if (location.protocol === 'https:' && /^http:\/\//i.test(norm) && !isLocal) {
+      msgs.push('页面是 HTTPS，这个 HTTP 地址会被浏览器当作混合内容拦掉');
+    }
+    if (!norm) msgs.push('还没填接口地址');
+    if (pk !== 'custom' && presetBase && norm && norm !== presetBase) {
+      msgs.push('地址与所选「' + preset.label + '」不一致，可能是上次留下的旧值');
+    }
+    if (/\/chat\/completions$/i.test(norm)) msgs.push('地址已带 /chat/completions，填到 /v1 这一级就行');
+
+    const warn = $('#urlWarn');
+    if (!msgs.length) {
+      warn.classList.add('hidden');
+      warn.innerHTML = '';
+      return;
+    }
+    const canReset = pk !== 'custom' && presetBase && norm && norm !== presetBase;
+    warn.innerHTML = esc(msgs[0]) + (canReset ? ' · <a href="#" data-use-preset="1">用默认地址</a>' : '');
+    warn.classList.remove('hidden');
+  }
+
+  updateUrlHint();
+  $('#baseUrl').addEventListener('input', updateUrlHint);
+  $('#urlWarn').addEventListener('click', (e) => {
+    const a = e.target.closest('[data-use-preset]');
+    if (!a) return;
+    e.preventDefault();
+    const p = PRESETS[provSel.value];
+    if (p) $('#baseUrl').value = p.baseUrl;
+    updateUrlHint();
+  });
+
   provSel.addEventListener('change', () => {
     const p = PRESETS[provSel.value];
     if (p) {
       $('#baseUrl').value = p.baseUrl;
       if (p.model) $('#model').value = p.model;
     }
+    updateUrlHint();
   });
 
   $('#btnSave').addEventListener('click', () => {
@@ -186,6 +294,7 @@ Therefore, city governments and individuals should work together to make nature 
   $('#btnTest').addEventListener('click', async () => {
     const cfg = read();
     saveConfig(cfg);
+    showMsg('');
     const st = $('#testStatus');
     st.innerHTML = '<span class="status-dot"></span>连接中…';
     try {
@@ -193,12 +302,34 @@ Therefore, city governments and individuals should work together to make nature 
         { role: 'system', content: '你是接口连通性检测助手，只回复四个字。' },
         { role: 'user', content: '请回复：连接成功' }
       ], cfg);
-      st.innerHTML = '<span class="status-dot ok"></span>连接成功：' + (r.text || '').slice(0, 40).replace(/</g, '&lt;');
+      st.innerHTML = '<span class="status-dot ok"></span>连接成功';
+      showMsg('<b>连接成功</b>，模型回复：' + esc((r.text || '').slice(0, 80)), 'ok');
       toast('接口可用');
     } catch (e) {
       st.innerHTML = '<span class="status-dot err"></span>失败';
-      alert('连接失败：\n' + e.message);
+      showMsg('<b>连接失败</b><pre>' + esc(e.message) + '</pre>', 'err');
     }
+  });
+
+  $('#btnDiag').addEventListener('click', async () => {
+    const cfg = read();
+    saveConfig(cfg);
+    const out = $('#diagOut');
+    out.classList.remove('hidden');
+    out.innerHTML = '<div class="diag-head">正在逐层检查…</div>';
+    let r;
+    try {
+      r = await diagnose(cfg);
+    } catch (e) {
+      out.innerHTML = '<div class="diag-head">自检本身出错：' + esc(e.message) + '</div>';
+      return;
+    }
+    const rows = r.checks.map(c => `<div class="diag-row ${c.ok ? 'ok' : 'bad'}">`
+      + '<span class="diag-dot"></span><div class="diag-txt">'
+      + '<div class="diag-t">' + esc(c.title) + '</div>'
+      + '<div class="diag-d">' + esc(c.detail) + '</div></div></div>').join('');
+    const fails = r.checks.filter(c => !c.ok).length;
+    out.innerHTML = '<div class="diag-head">' + (fails ? '发现 ' + fails + ' 个环节有问题' : '各环节正常') + '</div>' + rows;
   });
 
   $('#btnGrade').addEventListener('click', async () => {
@@ -224,15 +355,11 @@ Therefore, city governments and individuals should work together to make nature 
       $('#gradeStatus').textContent = '完成 · 用时若干秒，可修改后重试';
     } catch (e) {
       $('#gradeStatus').textContent = '失败';
-      alert('批改失败：\n' + e.message);
+      showMsg('<b>批改失败</b><pre>' + esc(e.message) + '</pre>', 'err');
     } finally {
       btn.disabled = false;
     }
   });
-
-  function esc(s) {
-    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  }
 
   function render(ai) {
     const dims = (ai.dimensions || []).map(d => `
