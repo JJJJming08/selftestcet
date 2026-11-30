@@ -1154,3 +1154,147 @@ details.adv summary { cursor: pointer; font-size: 13px; color: var(--blue); marg
 
 /* 选项右侧「正确答案」标记不折行 */
 .opt .mark { white-space: nowrap; }
+
+/* ================= 单词拼写 ================= */
+.sp-wrap { max-width: 880px; }
+.sp-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin-bottom: 4px; }
+.sp-hero h1 { font-size: 25px; margin: 0 0 6px; letter-spacing: .5px; }
+.sp-hero p { margin: 0; color: var(--muted); font-size: 14px; max-width: 620px; line-height: 1.7; }
+.sp-hero .sp-stat { font-size: 12.5px; color: #2c4f7c; background: var(--blue-light); border-radius: 999px; padding: 5px 14px; white-space: nowrap; }
+.sp-pool { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+.sp-pool b { color: var(--blue); }
+
+/* 答题卡 */
+.sp-card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 30px 28px 26px; text-align: center;
+}
+.sp-mode { font-size: 12px; letter-spacing: .8px; color: var(--blue); background: var(--blue-light); border-radius: 999px; padding: 3px 12px; display: inline-block; }
+.sp-cn { font-size: 32px; font-weight: 800; line-height: 1.45; margin: 16px 0 4px; color: #1d2b3a; letter-spacing: .5px; word-break: break-word; }
+.sp-pos { font-size: 13px; color: var(--muted); }
+.sp-hide { font-size: 15px; color: var(--muted); margin: 12px 0 0; }
+.sp-mask {
+  display: flex; justify-content: center; gap: 10px; margin: 22px 0 0;
+  min-height: 28px; user-select: none; flex-wrap: wrap;
+}
+.sp-mask .cell {
+  width: 18px; padding-bottom: 4px; border-bottom: 2px solid #b5c6d9;
+  font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  font-size: 17px; font-weight: 700; color: var(--blue); text-align: center; line-height: 1.1;
+}
+
+.sp-input {
+  display: block; width: 100%; max-width: 420px; margin: 22px auto 0;
+  font-size: 24px; font-family: inherit; text-align: center; letter-spacing: 1.5px;
+  padding: 11px 14px; border: 2px solid var(--line-strong); border-radius: 10px;
+  background: #fff; color: var(--text); transition: border-color .15s, box-shadow .15s;
+}
+.sp-input::placeholder { font-size: 14px; letter-spacing: 0; color: #b6c2d0; }
+.sp-input:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 4px #e6f0fb; }
+.sp-input.ok { border-color: var(--ok); background: #f5fdf8; color: var(--ok); }
+.sp-input.bad { border-color: var(--bad); background: #fff8f8; color: var(--bad); }
+.sp-input:disabled { opacity: 1; }
+@keyframes spShake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-5px)} 75%{transform:translateX(5px)} }
+.sp-input.shake { animation: spShake .22s; }
+
+.sp-acts { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+.sp-fb { min-height: 34px; margin-top: 16px; font-size: 15px; line-height: 1.7; }
+.sp-fb .yes { color: var(--ok); font-weight: 700; }
+.sp-fb .no { color: var(--bad); font-weight: 700; }
+.sp-fb .ans {
+  display: inline-block; font-family: ui-monospace, Consolas, monospace;
+  font-size: 22px; font-weight: 700; color: var(--ok); letter-spacing: 1.5px; margin: 0 4px;
+}
+.sp-fb .ans em { font-style: normal; color: var(--bad); background: #fdeceb; border-radius: 3px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.sp-fb .mine { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.sp-fb .mine s { color: var(--bad); text-decoration-thickness: 1px; }
+.sp-hintline { font-size: 12.5px; color: var(--muted); margin: 14px 0 0; }
+
+/* 配置页区块 */
+.sp-sec { margin-top: 22px; }
+.sp-sec-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 0 0 10px; }
+.sp-sec-head h2 { font-size: 16px; margin: 0; }
+.sp-sec-head .n { font-size: 12.5px; color: var(--muted); }
+.sp-sec-head .sp-spacer { flex: 1; }
+
+.sp-wlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+.sp-witem {
+  display: flex; align-items: center; gap: 8px; background: #fff;
+  border: 1px solid var(--line); border-radius: 9px; padding: 8px 11px;
+}
+.sp-witem .wt { min-width: 0; flex: 1; }
+.sp-witem .w { font-family: ui-monospace, Consolas, monospace; font-size: 15px; font-weight: 700; color: #1d2b3a; letter-spacing: .4px; }
+.sp-witem .c { font-size: 12px; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sp-witem .t { font-size: 11px; color: var(--bad); background: var(--bad-bg); border-radius: 4px; padding: 1px 6px; white-space: nowrap; }
+.sp-witem .spk {
+  flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--line);
+  background: #fff; color: var(--blue); font-size: 13px; display: grid; place-items: center;
+}
+.sp-witem .spk:hover { background: var(--blue-light); border-color: #bcd4ef; }
+
+.sp-hist { font-size: 13px; }
+.sp-hist .hrow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 7px 0; border-top: 1px dashed #edf1f6; color: #3b4757; }
+.sp-hist .hrow:first-child { border-top: none; }
+.sp-hist .hrow .r { margin-left: auto; font-weight: 700; font-variant-numeric: tabular-nums; }
+.sp-hist .hrow .r.good { color: var(--ok); }
+.sp-hist .hrow .r.bad { color: var(--bad); }
+
+.sp-empty { font-size: 13.5px; color: var(--muted); background: #fafcff; border: 1px dashed var(--line-strong); border-radius: 9px; padding: 16px 18px; }
+
+/* 结果页 */
+@media (max-width: 720px) {
+  .sp-bar { gap: 7px; padding: 8px 10px; }
+  .sp-bar .db-part { font-size: 11.5px; padding: 2px 7px; }
+  .sp-bar .db-ok { display: none; }
+  .sp-bar .btn.small { padding: 5px 10px; }
+}
+
+.sp-rev { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 6px 20px 16px; margin-top: 16px; }
+.sp-rev h3 { font-size: 15px; margin: 14px 0 8px; }
+.sp-rev .rw { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px dashed #edf1f6; font-size: 14px; flex-wrap: wrap; }
+.sp-rev .rw:first-of-type { border-top: none; }
+.sp-rev .rw .w { font-family: ui-monospace, Consolas, monospace; font-weight: 700; letter-spacing: .4px; color: var(--bad); }
+.sp-rev .rw .c { color: var(--muted); font-size: 13px; }
+.sp-rev .rw .mine { font-size: 12.5px; color: #9aa7b6; margin-left: auto; }
+
+@media (max-width: 720px) {
+  .sp-wrap { padding: 12px 10px 60px; }
+  .sp-hero { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .sp-hero h1 { font-size: 21px; }
+  .sp-hero p { font-size: 13px; }
+  .sp-card { padding: 22px 14px 20px; }
+  .sp-cn { font-size: 24px; margin: 14px 0 3px; }
+  .sp-mask { font-size: 16px; letter-spacing: 5px; }
+  .sp-input { font-size: 21px; padding: 10px 12px; }
+  .sp-fb .ans { font-size: 19px; }
+  .sp-acts { gap: 8px; }
+  .sp-wlist { grid-template-columns: 1fr; }
+}
+
+/* 首页单词拼写入口条 */
+.sp-entry {
+  display: flex; align-items: center; gap: 14px;
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  box-shadow: var(--shadow); padding: 15px 20px; margin: 14px 0 0;
+  color: var(--text); transition: .16s;
+}
+.sp-entry:hover { border-color: #c7d8ee; transform: translateY(-1px); text-decoration: none; }
+.sp-entry .se-ic {
+  flex: 0 0 40px; width: 40px; height: 40px; border-radius: 10px;
+  background: var(--blue-light); color: var(--blue);
+  display: grid; place-items: center; font-weight: 800; font-size: 15px; letter-spacing: .5px;
+  font-family: Georgia, "Times New Roman", serif;
+}
+.sp-entry .se-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.sp-entry .se-t { font-size: 16px; font-weight: 700; }
+.sp-entry .se-p { font-size: 13px; color: var(--muted); line-height: 1.65; }
+.sp-entry .btn.small { flex: 0 0 auto; }
+
+@media (max-width: 720px) {
+  .sp-entry { padding: 13px 14px; gap: 10px 11px; align-items: flex-start; flex-wrap: wrap; }
+  .sp-entry .se-ic { flex-basis: 34px; width: 34px; height: 34px; font-size: 13px; }
+  .sp-entry .se-main { flex: 1 1 calc(100% - 45px); }
+  .sp-entry .se-t { font-size: 15px; }
+  .sp-entry .se-p { font-size: 12.5px; }
+  .sp-entry .btn.small { margin-left: 45px; }
+}

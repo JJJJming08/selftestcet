@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>单词拼写 · selftestCET</title>
+<meta name="theme-color" content="#1f5fb0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="selftestCET">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html" title="返回试卷列表">selftestCET<small>单词拼写</small></a>
+  <div class="spacer"></div>
+  <div class="top-title" id="topTitle">单词拼写</div>
+  <div class="spacer"></div>
+  <a class="btn ghost keep-mobile" href="index.html">试卷列表</a>
+  <a class="btn ghost keep-mobile" href="drill.html">专项练习</a>
+  <a class="btn ghost" href="explain.html">答案解析</a>
+  <a class="btn ghost" href="api.html" target="_blank" rel="noopener">API 设置</a>
+</header>
+
+<main class="wrap sp-wrap">
+
+  <!-- ============ 选题 ============ -->
+  <section id="view-pick">
+    <div class="sp-hero">
+      <div>
+        <h1>单词拼写</h1>
+        <p>四六级高频词，看中文拼英文或听音拼写。手写一遍比看十遍记得牢，答错的词自动进错词本。</p>
+      </div>
+      <div class="sp-stat" id="spStat"></div>
+    </div>
+
+    <div class="cfg" id="spCfg">
+      <h3>开始一组</h3>
+      <p class="cfg-sub">按级别抽词，每次顺序都不一样。</p>
+      <div class="cfg-row"><span class="k">级别</span><div class="chips" id="lvChips"></div></div>
+      <div class="cfg-row"><span class="k">方式</span><div class="chips" id="modeChips"></div></div>
+      <div class="cfg-row"><span class="k">题量</span><div class="chips" id="numChips"></div></div>
+      <div class="cfg-row"><span class="k">提示</span><div class="chips" id="hintChips"></div></div>
+      <div class="cfg-acts">
+        <button class="btn primary" id="btnStart">开始拼写</button>
+        <span class="tip" id="cfgTip"></span>
+      </div>
+    </div>
+
+    <div class="sp-sec">
+      <div class="sp-sec-head">
+        <h2>错词本</h2><span class="n" id="wrongN"></span>
+        <span class="sp-spacer"></span>
+        <button class="btn small hidden" id="btnPracticeWrong">重练错词</button>
+        <button class="btn small ghost hidden" id="btnClearWrong">清空</button>
+      </div>
+      <div id="wrongBox"></div>
+    </div>
+
+    <div class="sp-sec">
+      <div class="sp-sec-head"><h2>练习记录</h2><span class="n">最近 8 组</span></div>
+      <div class="sp-hist" id="histBox"></div>
+    </div>
+  </section>
+
+  <!-- ============ 答题 ============ -->
+  <section id="view-quiz" class="hidden">
+    <div class="drill-bar sp-bar">
+      <span class="db-part" id="spTag">四级 · 看中文拼</span>
+      <span class="db-count"><b id="spIdx">1</b>/<span id="spTotal">20</span></span>
+      <div class="db-spacer"></div>
+      <span class="db-count db-ok">答对 <b id="spOk">0</b></span>
+      <span class="db-count" id="spClock">00:00</span>
+      <button class="btn small" id="spQuit">结束</button>
+    </div>
+
+    <div class="sp-card" id="spCard">
+      <div class="sp-mode" id="spMode">看中文拼英文</div>
+      <div class="sp-cn" id="spCn">—</div>
+      <div class="sp-pos" id="spPos"></div>
+      <div class="sp-hide hidden" id="spHide">点击下方播放，听清后再拼写</div>
+      <div class="sp-mask" id="spMask"></div>
+      <input class="sp-input" id="spInput" type="text" autocomplete="off" autocorrect="off"
+             autocapitalize="off" spellcheck="false" placeholder="输入单词后回车">
+      <div class="sp-acts">
+        <button class="btn primary" id="spCheck">检查</button>
+        <button class="btn" id="spSpeak">🔊 发音</button>
+        <button class="btn ghost" id="spReveal">不会，看答案</button>
+      </div>
+      <div class="sp-fb" id="spFb"></div>
+      <p class="sp-hintline">回车提交；答对自动进入下一词，答错按回车继续。</p>
+    </div>
+  </section>
+
+  <!-- ============ 结果 ============ -->
+  <section id="view-result" class="hidden">
+    <div class="result-head" id="spResultHead"></div>
+    <div class="sp-rev" id="spReview"></div>
+    <div class="drill-acts">
+      <button class="btn primary" id="btnAgain">再练一组</button>
+      <button class="btn" id="btnRetryWrong">只练这组的错词</button>
+      <button class="btn ghost" id="btnBack">返回设置</button>
+    </div>
+  </section>
+
+</main>
+
+<script src="data/words.js"></script>
+<script src="js/spell.js"></script>
+</body>
+</html>
