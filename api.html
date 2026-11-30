@@ -42,8 +42,10 @@
     <div class="req-preview" id="reqPreview">实际会请求：—</div>
 
     <div class="field">
-      <label>API Key <span class="tip">本地模型可留空</span></label>
-      <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off">
+      <label>API Key <span class="tip">云端服务必填，本地模型可留空</span>
+        <a href="#" id="toggleKey" style="float:right;font-size:12px;color:var(--blue)">显示</a></label>
+      <input id="apiKey" type="password" placeholder="sk-..." autocomplete="off" spellcheck="false">
+      <div class="key-hint" id="keyHint">还没填 Key</div>
     </div>
 
     <div class="two-col">
@@ -228,6 +230,33 @@ function cors() {
 
   fill(getConfig());
 
+  function updateKeyHint() {
+    const info = window.API.keyInfo($('#apiKey').value);
+    const el = $('#keyHint');
+    if (!info.key) {
+      el.className = 'key-hint';
+      el.textContent = '还没填 Key。云端服务不填会返回 401，本机 Ollama 可留空。';
+      return;
+    }
+    if (info.notes.length) {
+      el.className = 'key-hint warn';
+      el.textContent = '读到 ' + info.len + ' 个字符 · ' + info.notes.join('；');
+      return;
+    }
+    el.className = 'key-hint ok';
+    el.textContent = '已填 · ' + info.len + ' 个字符 · 形态正常';
+  }
+
+  updateKeyHint();
+  $('#apiKey').addEventListener('input', updateKeyHint);
+  $('#toggleKey').addEventListener('click', (e) => {
+    e.preventDefault();
+    const k = $('#apiKey');
+    const show = k.type === 'password';
+    k.type = show ? 'text' : 'password';
+    e.target.textContent = show ? '隐藏' : '显示';
+  });
+
   function updateUrlHint() {
     const raw = $('#baseUrl').value;
     const norm = normalizeBase(raw);
@@ -282,8 +311,23 @@ function cors() {
   });
 
   $('#btnSave').addEventListener('click', () => {
-    saveConfig(read());
-    toast('已保存到本机浏览器');
+    const cfg = read();
+    try {
+      saveConfig(cfg);
+    } catch (e) {
+      showMsg('<b>保存失败</b><pre>' + esc(e.message) + '</pre>', 'err');
+      return;
+    }
+    const got = window.API.normalizeKey(getConfig().apiKey);
+    const want = window.API.normalizeKey(cfg.apiKey);
+    if (got !== want) {
+      showMsg('<b>配置没写进浏览器</b><pre>本地存储被禁用了（无痕模式、隐私设置或企业策略），刷新后会丢失。\n回读结果：'
+        + (got ? got.length + ' 个字符' : '空') + '</pre>', 'err');
+      return;
+    }
+    showMsg('');
+    toast(want ? '已保存 · Key ' + want.length + ' 字符' : '已保存，但 Key 是空的——云端服务会返回 401');
+    updateKeyHint();
   });
 
   $('#btnResetPrompt').addEventListener('click', () => {

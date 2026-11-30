@@ -1306,6 +1306,14 @@ details.adv summary { cursor: pointer; font-size: 13px; color: var(--blue); marg
   border-radius: 7px; padding: 6px 10px;
 }
 .url-warn a { color: var(--blue); text-decoration: underline; }
+.key-hint {
+  margin-top: 7px; font-size: 12.5px; line-height: 1.6; color: var(--muted);
+}
+.key-hint.ok { color: #1c6b45; }
+.key-hint.warn {
+  color: #8a5a00; background: #fff8e6; border: 1px solid #f0dcae;
+  border-radius: 7px; padding: 6px 10px;
+}
 .req-preview {
   font-size: 12px; color: var(--muted); font-family: Consolas, monospace;
   background: #f7f9fc; border: 1px solid var(--line); border-radius: 7px;

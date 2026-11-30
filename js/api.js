@@ -62,6 +62,39 @@
     return /^http:\/\/(127\.0\.0\.1|localhost|\[::1\])(:|\/|$)/i.test(u);
   }
 
+  /* 清洗 Key：去零宽字符、引号、反引号、内部空白，以及误带的 Bearer 前缀。
+     复制 Key 时最常见的三种污染都能在这里消掉，避免发出 Bearer Bearer sk-xxx。 */
+  function normalizeKey(raw) {
+    let k = String(raw == null ? '' : raw)
+      .replace(/[\u200b-\u200f\ufeff]/g, '')
+      .replace(/^[\s"'`]+/, '')
+      .replace(/[\s"'`]+$/, '')
+      .replace(/\s+/g, '');
+    k = k.replace(/^Bearer/i, '').replace(/^[:：]+/, '');
+    return k;
+  }
+
+  /* 给页面用的 Key 体检：只描述形态，不返回值本身 */
+  function keyInfo(raw) {
+    const s = String(raw == null ? '' : raw);
+    const key = normalizeKey(raw);
+    const notes = [];
+    if (!key) return { key: '', len: 0, notes: ['还没填 Key'] };
+
+    const quoted = /^[\s]*["'`]/.test(s) || /["'`][\s]*$/.test(s);
+    if (quoted) notes.push('带了引号或反引号，已清掉');
+    else if (/^\s|\s$/.test(s)) notes.push('首尾有空格或换行，已自动清除');
+
+    const core = s.trim().replace(/^["'`]+|["'`]+$/g, '');
+    if (/^Bearer/i.test(core)) notes.push('多写了 Bearer 前缀，已自动去掉');
+    else if (/\s/.test(core)) notes.push('中间夹了空格或换行，已自动清除');
+
+    if (/[\u200b-\u200f\ufeff]/.test(s)) notes.push('夹了不可见字符，已清除');
+    if (/[^\x21-\x7e]/.test(key)) notes.push('含有中文标点或全角字符，Key 只会是英文数字和 -');
+    if (!/^sk-/i.test(key) && !/^[A-Za-z0-9_-]{24,}$/.test(key)) notes.push('格式不像常见 Key（多数以 sk- 开头）');
+    return { key: key, len: key.length, notes: notes };
+  }
+
   function endpoint(baseUrl) {
     const b = normalizeBase(baseUrl);
     if (!b) throw new Error('请先填写接口地址（Base URL），例如 https://api.deepseek.com/v1');
@@ -88,6 +121,24 @@
     return lines.join('\n');
   }
 
+  /* 401/403 精准归因：DeepSeek 等服务的鉴权层会回显 Key 末四位（****abcd）。
+     有回显 = Key 确实发到了服务端，只是无效；无回显 = 请求里压根没带 Key。 */
+  function authHint(raw, key) {
+    const echo = /api key:\s*(\*+[A-Za-z0-9_\-]+)/i.exec(String(raw));
+    if (!key) {
+      return '\n→ 这次请求没有带上 API Key（Authorization 头是空的），服务端按匿名请求拒绝，和 Key 本身无关。'
+        + '\n  ① 看「API Key」输入框里是不是真的有内容；'
+        + '\n  ② 填完必须点一次「保存配置」——考试页读的是已保存的配置，没点保存就还是旧值。';
+    }
+    if (echo) {
+      return '\n→ Key 已发到服务端（服务端看到的是 ' + echo[1] + '），但判定无效。'
+        + '\n  常见于：复制时抄漏字符、Key 已被删除或过期、Key 不属于当前平台。'
+        + '\n  到服务商控制台重新生成一个再试。';
+    }
+    return '\n→ Key 已随请求发出，但被网关拒绝且没有回显。'
+      + '\n  先确认这个 Key 属于当前接口地址的服务商，再确认账户状态（欠费、被冻结）。';
+  }
+
   async function chat(messages, opts) {
     const cfg = Object.assign({}, getConfig(), opts || {});
     const url = endpoint(cfg.baseUrl);
@@ -96,8 +147,9 @@
     }
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), Math.max(10, cfg.timeout || 90) * 1000);
+    const key = normalizeKey(cfg.apiKey);
     const headers = { 'Content-Type': 'application/json' };
-    if (cfg.apiKey) headers['Authorization'] = 'Bearer ' + cfg.apiKey;
+    if (key) headers['Authorization'] = 'Bearer ' + key;
     let resp;
     try {
       resp = await fetch(url, {
@@ -124,7 +176,7 @@
       let detail = raw.slice(0, 400);
       try { const j = JSON.parse(raw); detail = (j.error && (j.error.message || j.error.code)) || detail; } catch (e) {}
       const hint = resp.status === 401 || resp.status === 403
-        ? '\n→ Key 无效、没填、欠费或没有该模型权限，请到服务商控制台核对。'
+        ? authHint(raw, key)
         : resp.status === 404
           ? '\n→ 地址路径不对：Base URL 只填到 /v1，不要带 /chat/completions 之外的路径。'
           : resp.status === 429
@@ -142,7 +194,8 @@
     return { text: content, usage: data.usage || null };
   }
 
-  /* 逐层自检：地址格式 → 协议 → 网络可达 → 跨域放行。不发真实批改请求，也不带 Key。 */
+  /* 逐层自检：地址格式 → 协议 → 网络可达 → 跨域放行 → 鉴权有效性。
+     前四层不带 Key（验证链路本身），最后一层带 Key（验证 Key 到底能不能用）。 */
   async function diagnose(cfg) {
     const out = { url: '', checks: [] };
     const add = (ok, title, detail) => out.checks.push({ ok: !!ok, title: title, detail: detail });
@@ -197,10 +250,46 @@
     }
     const st = cors.resp.status;
     add(true, '跨域放行', '浏览器能读到响应（HTTP ' + st + '）');
-    if (st === 401 || st === 403) {
-      add(true, '结论', '链路完全正常。401/403 是预期的——自检故意不带 Key，接下来只差一个有效的 API Key');
+
+    const key = normalizeKey(cfg && cfg.apiKey);
+    if (!key) {
+      add(false, '鉴权', '没有可用的 API Key，请求会以匿名身份发出，服务端必然返回 401');
+      add(false, '结论', '把 Key 填进「API Key」并点一次「保存配置」——不点保存，考试页读到的仍是空值');
+      return out;
+    }
+
+    const auth = await probe({
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key },
+      body: JSON.stringify({
+        model: (cfg && cfg.model) || 'ping',
+        messages: [{ role: 'user', content: 'hi' }],
+        stream: false,
+        max_tokens: 8
+      })
+    }, 30000);
+    if (!auth.ok) {
+      const msg = auth.err && auth.err.name === 'AbortError' ? '超时 30 秒' : ((auth.err && auth.err.message) || '未知错误');
+      add(false, '鉴权', '带 Key 的请求没拿到响应：' + msg);
+      add(false, '结论', '这一步失败多半是跨域被拦，回看上一行');
+      return out;
+    }
+
+    const ast = auth.resp.status;
+    const araw = await auth.resp.text().catch(() => '');
+    const echo = /api key:\s*(\*+[A-Za-z0-9_\-]+)/i.exec(araw);
+    if (ast === 200) {
+      add(true, '鉴权', 'Key 有效，模型已正常返回内容');
+      add(true, '结论', '配置完全可用，可以开始批改了');
+    } else if (echo) {
+      add(false, '鉴权', 'Key 已发到服务端（末四位 ' + echo[1] + '），但被判定无效');
+      add(false, '结论', 'Key 抄错了、已被删除或不属于该平台，到控制台重新生成一个');
+    } else if (ast === 401 || ast === 403) {
+      add(false, '鉴权', '被拒绝且服务端没有回显 Key，说明 Authorization 头没真正发出去');
+      add(false, '结论', '重新粘贴一次 Key，注意别带引号、空格或 Bearer 前缀');
     } else {
-      add(true, '结论', cfg && cfg.apiKey ? '链路正常，若批改仍失败请核对模型名：' + (cfg.model || '未填') : '链路正常，但还没填 API Key');
+      add(false, '鉴权', 'HTTP ' + ast + '：' + araw.slice(0, 120));
+      add(false, '结论', '鉴权已通过但调用出错，多半是模型名不对：' + ((cfg && cfg.model) || '未填'));
     }
     return out;
   }
@@ -247,6 +336,6 @@
 
   window.API = {
     STORE_KEY, DEFAULT_PROMPT, PRESETS,
-    getConfig, saveConfig, normalizeBase, endpoint, chat, diagnose, gradeEssay, parseJsonLoose
+    getConfig, saveConfig, normalizeBase, normalizeKey, keyInfo, endpoint, chat, diagnose, gradeEssay, parseJsonLoose
   };
 })();
