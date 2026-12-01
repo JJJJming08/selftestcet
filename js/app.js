@@ -189,7 +189,9 @@
   }
 
   function audioCardHtml(u, a) {
-    const srcLink = `<a class="btn small ghost" href="https://english-exam.lazynote.cn/cet6/paper/${S.paper.id}/?f=p" target="_blank" rel="noopener">来源页在线播放 ↗</a>`;
+    const srcLv = S.paper.level === 'cet4' ? 'cet4' : 'cet6';
+    const srcId = String(S.paper.id).replace(/^c4-/, '');
+    const srcLink = `<a class="btn small ghost" href="https://english-exam.lazynote.cn/${srcLv}/paper/${srcId}/?f=p" target="_blank" rel="noopener">来源页在线播放 ↗</a>`;
     const builtin = !!(a && a.builtin);
     const head = `<div class="ac-head">
         <span class="ac-label">听力音频</span>
@@ -430,6 +432,7 @@
   /* ---------------- 首页 ---------------- */
   function renderHome() {
     S.view = 'home';
+    document.body.classList.remove('in-quiz');
     $('#view-home').classList.remove('hidden');
     $('#view-exam').classList.add('hidden');
     $('#view-result').classList.add('hidden');
@@ -448,7 +451,12 @@
       return `<div class="paper-card">
         <div class="pc-top">
           <span class="pc-tag">${p.level === 'cet4' ? 'CET-4' : 'CET-6'}</span>
-          <span class="pc-meta">${p.listening ? (p.listening_shared ? '听力·共用第1套音频' : '含听力音频') : '缺少听力'}</span>
+          <span class="pc-meta">${(() => {
+            const a = (window.CET_AUDIO || {})[p.id];
+            if (!p.listening || !p.listening.length) return '缺少听力';
+            if (a && a.sharedWith) return '听力·共用录音';
+            return a ? '含听力音频' : '听力需导入音频';
+          })()}</span>
         </div>
         <div class="pc-title">${esc(p.label)}</div>
         <div class="pc-meta"><span>55 题客观题</span><span>作文 + 翻译</span><span>${p.level === 'cet4' ? 125 : 130} 分钟</span></div>
@@ -502,6 +510,7 @@
 
   function showExam() {
     S.view = 'exam';
+    document.body.classList.add('in-quiz');
     $('#view-home').classList.add('hidden');
     $('#view-result').classList.add('hidden');
     $('#view-exam').classList.remove('hidden');
@@ -839,6 +848,7 @@
   /* ---------------- 结果页 ---------------- */
   function showResult() {
     S.view = 'result';
+    document.body.classList.remove('in-quiz');
     $('#view-home').classList.add('hidden');
     $('#view-exam').classList.add('hidden');
     $('#view-result').classList.remove('hidden');

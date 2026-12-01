@@ -15,6 +15,12 @@ PAPERS = [
     ('2025-12-1', 'cet6', '2025-12-1', '2025年12月六级真题第1套', '2025年12月 · 第1套', '2025-12-1'),
     ('2025-12-2', 'cet6', '2025-12-2', '2025年12月六级真题第2套', '2025年12月 · 第2套', '2025-12-2'),
     ('2025-12-3', 'cet6', '2025-12-3', '2025年12月六级真题第3套', '2025年12月 · 第3套', '2025-12-3'),
+    ('2025-06-1', 'cet6', 'cet6-2025-06-1', '2025年6月六级真题第1套', '2025年6月 · 第1套', '2025-06-1'),
+    ('2025-06-2', 'cet6', 'cet6-2025-06-2', '2025年6月六级真题第2套', '2025年6月 · 第2套', '2025-06-2'),
+    ('2025-06-3', 'cet6', 'cet6-2025-06-3', '2025年6月六级真题第3套', '2025年6月 · 第3套', '2025-06-3'),
+    ('2024-12-1', 'cet6', 'cet6-2024-12-1', '2024年12月六级真题第1套', '2024年12月 · 第1套', '2024-12-1'),
+    ('2024-12-2', 'cet6', 'cet6-2024-12-2', '2024年12月六级真题第2套', '2024年12月 · 第2套', '2024-12-2'),
+    ('2024-12-3', 'cet6', 'cet6-2024-12-3', '2024年12月六级真题第3套', '2024年12月 · 第3套', '2024-12-3'),
     ('c4-2026-06-1', 'cet4', 'cet4-2026-06-1', 'cet4-2026年6月四级真题第1套', '2026年6月 · 第1套', '2026-06-1'),
     ('c4-2026-06-2', 'cet4', 'cet4-2026-06-2', 'cet4-2026年6月四级真题第2套', '2026年6月 · 第2套', '2026-06-2'),
     ('c4-2026-06-3', 'cet4', 'cet4-2026-06-3', 'cet4-2026年6月四级真题第3套', '2026年6月 · 第3套', '2026-06-3'),
@@ -64,6 +70,7 @@ def docx_paras(path):
 
 NUM_Q = re.compile(r'^(\d{1,2})\.\s*(.*)$')
 OPT = re.compile(r'^([A-O])\)\s*(.+)$')
+BANK2 = re.compile(r"^([A-O])\s+([A-Za-z][A-Za-z\-']{1,18})$")
 GROUP = re.compile(r'^Questions?\s+(\d{1,2})\s*(?:to|-|–|~|and|&)\s*(\d{1,2})\s+are based on', re.I)
 
 
@@ -124,7 +131,7 @@ def parse_paper(text_name, pid=None):
         if line.startswith('Directions:'):
             if state == 'writing':
                 paper['writing']['directions'] = line
-                m = re.search(r'begins with the sentence\s*"([^"]+)"', line, re.I)
+                m = re.search(r'begins with the sentence\s*["\u201c]([^"\u201d]+)["\u201d]', line, re.I)
                 if m:
                     paper['writing']['opening'] = m.group(1)
                 m2 = re.search(r'least\s+(\d+)\s+words', line, re.I)
@@ -185,11 +192,12 @@ def parse_paper(text_name, pid=None):
             continue
 
         # ---------- 选词填空词库 ----------
-        if state == 'cloze' and OPT.match(line) and not cur_q:
-            flush_passage()
-            m = OPT.match(line)
-            paper['cloze']['bank'].append({'letter': m.group(1), 'word': m.group(2)})
-            continue
+        if state == 'cloze' and not cur_q and len(paper['cloze']['bank']) < 15:
+            bm = OPT.match(line) or BANK2.match(line)
+            if bm:
+                flush_passage()
+                paper['cloze']['bank'].append({'letter': bm.group(1), 'word': bm.group(2)})
+                continue
 
         # ---------- 长篇阅读段落 ----------
         if state == 'long':

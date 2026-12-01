@@ -9190,6 +9190,9251 @@ window.__PAPERS = [
   "listening_shared": "本套听力与2025年12月 · 第1套共用同一音频，题目与解析一致"
  },
  {
+  "id": "2025-06-1",
+  "title": "",
+  "writing": {
+   "title": "Part I  Writing (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future career.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay.",
+   "opening": "As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future career.",
+   "minWords": 150,
+   "maxWords": 200,
+   "sample": "写作无唯一标准答案，以下为达标示范\nAs requirements for job applications are getting increasingly higher, college students ought to be better\nprepared for their future career. In an era when employers demand not only a diploma but also practical\ncompetence, waiting until graduation to think about work is simply too late.\nThere are concrete steps every student can take. To begin with, obtaining relevant certificates and mastering\nprofessional skills builds a solid foundation. Last summer, for instance, I taught myself data analysis and\nearned a certificate, which later helped me stand out in an internship interview. What is more, internships offer\nirreplaceable experience: by working in a real company, students learn how a workplace actually operates and\ndiscover which career truly suits them. Such preparation turns abstract knowledge into employable ability.\nIn conclusion, the fiercer competition becomes, the more valuable early preparation is. Therefore, college\nstudents should seize every chance to enrich their skills and experience, so that when opportunity knocks, they\nare ready to open the door.\n【参考译文】\n随着求职要求越来越高，大学生理应为未来的职业生涯做更充分的准备。在一个雇主不仅看重文凭、更看\n重实际能力的时代，等到毕业才去考虑工作的事，实在太晚了。\n每个学生都能采取一些具体的行动。首先，考取相关证书、掌握专业技能，能打下坚实的基础。比如去年\n夏天，我自学了数据分析并考取了证书，这后来帮助我在一次实习面试中脱颖而出。此外，实习能提供无"
+  },
+  "listening": [
+   {
+    "from": 1,
+    "to": 4,
+    "intro": "Questions 1 to 4 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 1,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Met the computer technician."
+       },
+       {
+        "letter": "B",
+        "text": "Told the man about her trouble."
+       },
+       {
+        "letter": "C",
+        "text": "Called the man's company."
+       },
+       {
+        "letter": "D",
+        "text": "Visited Alpha Maintenance."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What did the woman do last Tuesday?",
+       "翻译": "这位女士上周二做了什么?",
+       "定位": "I spoke to a lady there last Tuesday, which is now 10 days ago. I made it clear it was an\nurgent matter and please send someone as soon as possible.\n我上周二跟你们那边一位女士通过话，到现在已经十天了。我讲得很清楚这是急事，请尽快\n派人来。",
+       "信号": "时间锚 last Tuesday 后的应答。女士主动说 I spoke to a lady there last Tuesday，这里\n的 last Tuesday 正对上题干的时间锚，紧跟的动作 spoke to a lady there（there 指上文\n男士提到的 central office）就是她那天做的事，这就是答案句。",
+       "替换": "I spoke to a lady there last Tuesday ↔ Called the man's company\n通话沟通改写成打电话给公司",
+       "排除": "A) 原词陷阱\n选项盗用了对话开头出现的 computer technician 一词，但她见到这位技术员是今天上门\n这一刻，并非上周二；上周二她做的是打电话，时间对不上，属答非所问。\n借⽤原⽂：I'm the computer technician\nB) 张冠李戴\n上周二她是给公司打电话，电话那头是 a lady，而男士本人这周才接到任务上门，上周二两\n人根本没接触，把通话对象说成 the man 是张冠李戴。\n借⽤原⽂：I spoke to a lady there last Tuesday\nD) 原词陷阱\n选项盗用男士自报的 Alpha Maintenance，但那是他工作的公司名，女士只是打电话过\n去，并没有亲自上门拜访，visited 这个动作无中生有。\n借⽤原⽂：I work for Alpha Maintenance"
+      }
+     },
+     {
+      "no": 2,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Consulted someone in charge."
+       },
+       {
+        "letter": "B",
+        "text": "Came as soon as possible."
+       },
+       {
+        "letter": "C",
+        "text": "Informed the central office at once."
+       },
+       {
+        "letter": "D",
+        "text": "Designated an engineer to the case."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the man say he did when he got the call?",
+       "翻译": "这位男士说他接到电话后做了什么?",
+       "定位": "I'm sorry, but I'm not in charge of scheduling all logistics. I simply do not know. All I can tell\nyou is I got the call this week and came as soon as I could.\n抱歉，调度安排不归我管，我确实不清楚。我能告诉你的就是，我这周接到电话，已经尽快\n赶过来了。",
+       "信号": "被问者的直接应答句 All I can tell you is。女士追问他能不能早点来，男士的应答里 All I\ncan tell you is I got the call this week and came as soon as I could 用 All I can tell\nyou is 把重点框出来，这句他亲口交代自己接电话后的动作，是答案句。",
+       "替换": "came as soon as I could ↔ Came as soon as possible\n尽我所能快换成尽可能快",
+       "排除": "A) 与原文相反\n选项的 in charge 直接盗用原文 I'm not in charge of scheduling all logistics，但原文是\n否定，他强调调度不归他负责、自己也不清楚，根本没说去请示负责人，正好与原文相反。\n借⽤原⽂：I'm not in charge of scheduling all logistics\nC) 张冠李戴\ncentral office 来自男士早先的推测 someone from your office called our central\noffice，那是女方办公室的人打给总部，不是他接电话后做的；把别人的动作安到他头上，\n是张冠李戴。\n借⽤原⽂：someone from your office called our central office\nD) 原词陷阱\ndesignated an engineer 盗用 I'm the engineer designated to your case，那是他猜测\n自己被指派的过程、动作发出方是公司，不是他本人接电话后所为，属答非所问。\n借⽤原⽂：I'm the engineer designated to your case"
+      }
+     },
+     {
+      "no": 3,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Frustration."
+       },
+       {
+        "letter": "B",
+        "text": "Intimidation."
+       },
+       {
+        "letter": "C",
+        "text": "Desperation."
+       },
+       {
+        "letter": "D",
+        "text": "Indignation."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What is the feeling about the problem around the woman's workplace?",
+       "翻译": "这位女士的工作场所周围对这个问题的感受是什么?",
+       "定位": "Well, I'll have you know, my manager is rather indignant that it's taken you this long to come.\n这么说吧，我得让你知道，我的经理对你们拖这么久才来相当愤慨。",
+       "信号": "评价性形容词 indignant。女士说 my manager is rather indignant that it's taken you\nthis long to come，indignant 是直接的情绪形容词，又被 rather 加重，正是描述工作场\n所对这件事感受的答案句。",
+       "替换": "my manager is rather indignant ↔ Indignation\n形容词 indignant 转成名词 Indignation",
+       "排除": "A) 未提及\nFrustration 是常见情绪词的合理猜测，但原文用的明确是 indignant（愤慨），二者程度\n和指向不同：indignant 是对怠慢的气愤，不是单纯的受挫，原文并未表达 frustration。\nB) 未提及\nIntimidation 指被威胁、被吓住，对话里女方是在抱怨对方来得慢，没有任何被恐吓的内\n容，与原文情绪不符，属未提及。\nC) 过度推断\nDesperation 表示绝望、走投无路，程度远超原文。女方只是不满拖延、表达气愤，并未到\n绝望地步，属过度推断。"
+      }
+     },
+     {
+      "no": 4,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Whether the contents have been backed up."
+       },
+       {
+        "letter": "B",
+        "text": "Whether they can find help somewhere else."
+       },
+       {
+        "letter": "C",
+        "text": "Whether all data stored on the hard drive has got lost."
+       },
+       {
+        "letter": "D",
+        "text": "Whether they need to wipe the system directories clean."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the woman say her manager would know?",
+       "翻译": "这位女士说她的经理会知道什么?",
+       "定位": "M: Okay. Do you know if it's backed up?\n男：好的。你知道它有没有做备份吗？",
+       "信号": "一问一答的指代承接。男士先问 Do you know if it's backed up?，他随后解释 it 指 its\ncontents have been copied and saved somewhere else；女士最后说 My manager\nwould know，这句 would know 承接的正是前面备份这个问题，所以经理会知道的就是有\n没有备份。",
+       "替换": "Do you know if it's backed up? ↔ Whether the contents have been backed up\nif it's backed up 改写成 whether…backed up\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 未提及\n对话里没有任何关于到别处找帮助的内容，女士只说叫经理来确认备份情况，find help\nsomewhere else 是无中生有，属未提及。\nC) 原词陷阱\n选项盗用男士那句 all data that was stored on its hard drive will be forever lost，但那\n是他对不备份后果的假设性说明，并不是女士说经理会知道的内容；经理会知道的是有没有\n备份，不是数据是否已全丢，属答非所问。\n借⽤原⽂：all data that was stored on its hard drive will be forever lost\nD) 原词陷阱\nwipe the system directories clean 直接取自 if I need to wipe the system directories\nclean，那是男士对自己后续可能操作的描述，是他要不要做的事，不是女士说经理会知道\n的内容，属答非所问。\n借⽤原⽂：if I need to wipe the system directories clean in order to reconfigure default protocols\n1 M: Have you given more thought to studying law?\nM: 你有没有进一步考虑过学法律？\n2 W: I've been thinking about it a lot, yes. In fact, this is why I wished to speak to you. I wanted to\nhear more about what it's like.\nW: 我确实认真考虑过很多次。事实上，这就是我想和你谈谈的原因。我想多了解一下这个职业到底是什\n么样的。\n3 M: A career in law is a beautiful thing in my opinion. Many people will say it's a boring field, but I\ndisagree. The thing is there are many different branches of law and many different jobs.\nM: 在我看来，从事法律工作是一件很美好的事。很多人会说这是个无聊的领域，但我不这么认为。问题\n在于，法律有许多不同的分支，也有许多不同的工作。\n4 W: You are involved with buildings and construction, right?\nW: 你是从事建筑和施工方面工作的，对吧？\n5 M: Correct. I'm a solicitor, specializing in real estate. Most of my work involves mediating\nland disputes.\nM: 没错。我是一名事务律师，专门从事房地产法律事务。我的大部分工作都涉及调解土地纠纷。\n6 W: Do you mind giving me an example?\nW: 你介意举个例子吗？\n7 M: Sure. So in many cases I am employed to arbitrate between two clashing parties. Let's say for\nexample, there are two landowners who are in a thorny disagreement about something like the borders of\nQuestions 5 to 8 are based on the conversation you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\ntheir adjacent plots. Someone may employ me to break the deadlock and resolve the dispute. Often my\nwork involves negotiating agreements, plain and simple.\nM: 当然可以。很多时候，我会受雇在两个发生冲突的当事人之间进行仲裁。比如说，有两位土地所有\n者，因为相邻地块的边界之类的问题而陷入棘手的争执。有人可能会聘请我来打破僵局，解决这场纠纷。\n很多时候，我的工作就是协商达成协议，仅此而已。\n8 W: So you are saying that a lot of what you do is fix people's legal issues, like you try to find a\nsolution that benefits everyone and that prevents a problem from escalating.\nW: 所以你的意思是，你所做的很多事情都是在解决人们的法律问题，比如努力找到一个对大家都有利的\n解决方案，防止问题进一步恶化。\n9 M: Exactly, well put. You need to remember that courts, like all bureaucracies really, can be very\nmessy, frustrating, and expensive. For this reason, it's usually better to resolve problems outside of court\nwhenever possible.\nM: 没错，你说得很准确。你要记住，法院和所有官僚机构一样，往往会非常混乱、令人沮丧，而且费用\n高昂。因此，只要有可能，通常最好在法院之外解决问题。\n10 W: I see. So besides knowing the law inside out, you need good people skills, right?\nW: 我明白了。所以除了要对法律了如指掌之外，还需要有很好的人际交往能力，对吧？\n11 M: Of course. Any job that involves people requires good interpersonal skills, and any law\nprofessional needs to be very eloquent at articulating that argument.\nM: 当然。任何涉及与人打交道的工作都需要良好的人际交往能力，而任何法律从业者都需要非常善于清\n晰、有说服力地表达自己的观点。\n12 W: Right. So I've been thinking about studying criminal law. I think it sounds very interesting.\nW: 对。所以我一直在考虑学习刑法。我觉得这听起来很有意思。\n13 M: Mm-hmm, yes. I'd say there's more money in property law, but the stakes are higher in criminal\nlaw. I can see how you would find it more interesting.\nM: 嗯，是的。我想房地产法能赚更多钱，但刑法涉及的利害关系更大。我能理解你为什么会觉得它更\n有趣。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 8,
+    "intro": "Questions 5 to 8 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 5,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It's boring."
+       },
+       {
+        "letter": "B",
+        "text": "It's challenging."
+       },
+       {
+        "letter": "C",
+        "text": "It's a beautiful thing."
+       },
+       {
+        "letter": "D",
+        "text": "It's unlike most jobs."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What will many people say about a career in law?",
+       "翻译": "许多人会如何评价法律职业?",
+       "定位": "A career in law is a beautiful thing in my opinion. Many people will say it's a boring field, but\nI disagree.\n在我看来，从事法律是件美好的事。许多人会说这是个枯燥的领域，但我不同意。",
+       "信号": "归属信号 Many people will say。答案落点不在 a beautiful thing in my opinion，而在\nMany people will say it's a boring field 这句——题干问的是 many people，必须抓住\nMany people will say 这个明确的归属信号，它后面跟的才是『许多人』的说法。",
+       "替换": "a boring field ↔ It's boring.\n同义浓缩",
+       "排除": "C) 张冠李戴\nIt's a beautiful thing. 盗用了录音原话 a beautiful thing in my opinion，但那是男士『我\n个人』的看法，题干问的是 many people 怎么说——把说话人的观点安到『许多人』头\n上，归属错位。\n借⽤原⽂：a beautiful thing in my opinion\nB) 未提及\nIt's challenging. 听上去合理，但录音里无论是 many people 还是说话人，都没说过从事\n法律『有挑战性』，属凭常识脑补、原文无据。\nD) 未提及\nIt's unlike most jobs. 在录音中找不到对应，男士只说了 many people 觉得 boring、自己\n觉得 beautiful，从未拿它和『多数工作』作比较。"
+      }
+     },
+     {
+      "no": 6,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Arbitrating between disagreeing solicitors."
+       },
+       {
+        "letter": "B",
+        "text": "Preventing disputes from escalating."
+       },
+       {
+        "letter": "C",
+        "text": "Buying and selling property."
+       },
+       {
+        "letter": "D",
+        "text": "Mediating land disputes."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the man say most of his work involves?",
+       "翻译": "这位男士说他的大部分工作涉及什么?",
+       "定位": "I'm a solicitor, specializing in real estate. Most of my work involves mediating land disputes.\n我是一名事务律师，专攻房地产。我的工作大部分涉及调解土地纠纷。",
+       "信号": "限定信号 Most of my work。录音 Most of my work involves mediating land disputes\n与题干的 most of his work 用词几乎一致，Most of my work 就是定位信号，它后面跟的\n动作即答案。",
+       "替换": "mediating land disputes ↔ Mediating land disputes.\n近乎原词对应\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "C) 原词陷阱\nBuying and selling property. 蹭了录音 specializing in real estate 的房地产话题，听到\n『房产』就想选；但男士说的主要工作是 mediating land disputes，不是买卖房产，属答\n非所问的原词陷阱。\n借⽤原⽂：specializing in real estate\nA) 偷换概念\nArbitrating between disagreeing solicitors. 借用了后文 arbitrate between two\nclashing parties 的 arbitrate，但把对象偷换成 disagreeing solicitors(意见不合的律师)；\n录音里仲裁的对象是两个地主/当事人，不是律师，对象错位。\n借⽤原⽂：arbitrate between two clashing parties\nB) 答非所问\nPreventing disputes from escalating. 对应后文 prevents a problem from escalating，\n但那是女士事后归纳男士工作意义的话，且题干问的是 most of his work 的具体内容；用\n『防止问题升级』这个意义层面的概括来答『主要做什么』，答非所问。\n借⽤原⽂：prevents a problem from escalating"
+      }
+     },
+     {
+      "no": 7,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Courts are intended for fixing major legal disputes."
+       },
+       {
+        "letter": "B",
+        "text": "Courts are getting too bureaucratic to function."
+       },
+       {
+        "letter": "C",
+        "text": "Courts can be frustrating and expensive."
+       },
+       {
+        "letter": "D",
+        "text": "Courts can be frightening and arbitrary."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "Why does the man say it's usually better to resolve problems outside of court\nwhenever possible?",
+       "翻译": "为什么这位男士说在可能的情况下最好在法庭外解决问题?",
+       "定位": "You need to remember that courts, like all bureaucracies really, can be very messy,\nfrustrating, and expensive. For this reason, it's usually better to resolve problems outside of\ncourt whenever possible.\n你要记住，法庭和所有官僚机构一样，可能非常混乱、令人沮丧而且昂贵。正因如此，能在\n庭外解决问题通常更好。",
+       "信号": "因果信号 For this reason。For this reason 是明确的因果连接词，它前面那句\ncourts...can be very messy, frustrating, and expensive 就是『为什么庭外解决更好』的\n原因，顺着 For this reason 往前一句即定位到答案。",
+       "替换": "frustrating, and expensive ↔ Courts can be frustrating and expensive.\n原词提取，去掉多余特征\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "D) 偷换概念\nCourts can be frightening and arbitrary. 与正确项仅差两个形容词，但录音说的是\nfrustrating(沮丧)和 expensive(昂贵)，不是 frightening(可怕)和 arbitrary(武断)；这两个\n词录音根本没念，是替换掉真实形容词的近形陷阱。\nA) 答非所问\nCourts are intended for fixing major legal disputes. 说的是法庭的用途，录音里男士并\n没有用『法庭是用来解决重大纠纷的』来解释为何庭外更好，方向不符。\nB) 过度推断\nCourts are getting too bureaucratic to function. 蹭了录音 like all bureaucracies 的\nbureaucracy，但录音只是把法庭比作官僚机构、说它混乱昂贵，从没说法庭『过于官僚以\n致无法运转』，属由原词过度推断。\n借⽤原⽂：like all bureaucracies"
+      }
+     },
+     {
+      "no": 8,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The ability to make arguments in a unique way."
+       },
+       {
+        "letter": "B",
+        "text": "The skill of preventing conflicts between parties concerned."
+       },
+       {
+        "letter": "C",
+        "text": "The skill of foreseeing any potential stakes in their work."
+       },
+       {
+        "letter": "D",
+        "text": "The ability to express themselves clearly and forcefully."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the man think is required of any law professional?",
+       "翻译": "这位男士认为任何法律专业人士需要具备什么?",
+       "定位": "Any job that involves people requires good interpersonal skills, and any law professional\nneeds to be very eloquent at articulating that argument.\n任何与人打交道的工作都需要良好的人际交往能力，而任何法律从业者都需要非常善于清楚\n地表达论点。",
+       "信号": "要求信号 needs to be。题干问 required of any law professional，录音 any law\nprofessional needs to be very eloquent at articulating that argument 用 needs to 直\n接回应，needs to be 就是要求信号，其后描述的能力即答案。",
+       "替换": "eloquent at articulating that argument ↔\nThe ability to express themselves clearly and forcefully.\n同义替换\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear two passages. At the end of each passage, you will hear three\nor four questions. Both the passage and the questions will be spoken only once. After you hear a\nquestion, you must choose the best answer from the four choices marked A), B), C) and D). Then mark\nthe corresponding letter on Answer Sheet 1 with a single line through the centre.",
+       "排除": "B) 原词陷阱\nThe skill of preventing conflicts between parties concerned. 蹭了前文 prevents a\nproblem from escalating 与调解纠纷的整段话题，听上去和这职业最贴；但题干问 any\nlaw professional 被要求的能力，录音对此的回答是 eloquent at articulating，不是预防\n冲突，属答非所问的原词陷阱。\n借⽤原⽂：prevents a problem from escalating\nA) 偷换概念\nThe ability to make arguments in a unique way. 借了录音 articulating that argument\n的 argument，但录音只说要 eloquent(善于表达)，从未说要『以独特的方式』论辩，\nunique 是凭空加上的限定。\n借⽤原⽂：articulating that argument\nC) 张冠李戴\nThe skill of foreseeing any potential stakes in their work. 盗用了结尾 the stakes are\nhigher in criminal law 的 stakes，但那是男士比较两类法律时说的话，与『法律从业者被\n要求的能力』无关，且录音从没说要『预见潜在利害』。\n借⽤原⽂：the stakes are higher in criminal law\nSection B\n1 When a person tries to access a memory, their brains quickly examine everything stored in it to find\nthe relevant information. But as we age, many of us have difficulty retrieving memories.\n当一个人试图提取一段记忆时，其大脑会迅速检查其中储存的所有内容，以找出相关信息。但随着年龄增\n长，我们中的许多人会难以回忆起记忆。\n2 In a review published in the journal *Trends in Cognitive Sciences* on February 11th, researchers\npropose an explanation for why this might be happening: the brains of older adults allocate more space\nto accumulated knowledge and have more material to navigate when attempting to access memories.\nWhile this wealth of prior knowledge can make memory retrieval challenging, the researchers say it has\nits upsides—this life experience can aid with creativity and decision-making.\n研究人员在2月11日发表于《认知科学趋势》杂志的一篇综述中提出了这一现象可能发生的原因：老年人\n的大脑会为积累的知识分配更多空间，因此在尝试提取记忆时需要在更多内容中进行搜索。研究人员表\n示，尽管这些丰富的既有知识会使记忆提取变得更具挑战性，但它也有积极的一面——这些人生经历能够\n帮助人们进行创造和决策。\n3 Researchers Tarek Amer, Jordana Wynn and Lynn Hasher looked at several behavioral and brain\nimaging studies, which show that older adults have difficulty suppressing information that is no longer\nQuestions 9 to 11 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nrelevant and that when searching for a specific memory, they often retrieve other, irrelevant memories\nalong with it. The studies also showed that when given a cognitive task, older adults rely more heavily\non previous knowledge than younger adults do.\n研究人员塔雷克·阿梅尔、乔丹娜·温和林恩·哈舍尔考察了多项行为研究和脑成像研究。这些研究显示，老\n年人难以抑制已经不再相关的信息；在寻找某一特定记忆时，他们常常会连同其他无关记忆一起提取出\n来。研究还显示，在面对认知任务时，老年人比年轻人更加依赖既有知识。\n4 While the researchers focus primarily on the difficulties that these disorderly, crowded memories may\npose, they also highlight a few situations in which these same memory patterns may be useful.\n\"Evidence suggests that older adults show preserved, and at times enhanced, creativity as a function\nof enriched memories,\" the researchers write. They further hypothesize that older adults may be well\nserved by their prior knowledge when it comes to decision-making, where they can pull on their\naccumulated wisdom.\n尽管研究人员主要关注这些杂乱、拥挤的记忆可能造成的困难，但他们也指出了几种相同记忆模式可能发\n挥作用的情形。研究人员写道：“证据表明，老年人的创造力得益于记忆内容的丰富，不仅得以保持，有\n时还会有所增强。”他们进一步推测，在进行决策时，老年人可能会受益于自己的既有知识，因为他们能\n够运用积累的智慧。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "intro": "Questions 9 to 11 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 9,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They looked into the relationship between one's prior knowledge and creativity."
+       },
+       {
+        "letter": "B",
+        "text": "They offered novel ways to help older adults to keep their memories from aging."
+       },
+       {
+        "letter": "C",
+        "text": "They proposed an explanation for old people's difficulty in retrieving memories."
+       },
+       {
+        "letter": "D",
+        "text": "They advanced a new model concerning human information storage and retrieval."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What did the researchers do in their review in the journal Trends in Cognitive Sciences?",
+       "翻译": "研究人员在《认知科学趋势》杂志上的综述中做了什么?",
+       "定位": "researchers propose an explanation for why this might be happening: the brains of older\nadults allocate more space to accumulated knowledge and have more material to navigate\nwhen attempting to access memories.\n研究人员提出了一个解释，说明为什么会发生这种情况：老年人的大脑把更多空间分配给积\n累的知识，因而在试图提取记忆时要导航的材料更多。",
+       "信号": "研究行为动词 propose。定位信号是描述研究者行为的那个动词 propose an explanation\nfor why this might be happening——题干问 do（做了什么），原文里紧跟 researchers\n的那个动作动词 propose 就是答案句标志。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "propose an explanation for why this might be happening ↔ proposed an explanation\n近乎同词的动作\nwhy this might be happening ↔ old people's difficulty in retrieving memories\n指代还原为具体所指",
+       "排除": "A) 原词陷阱\nA 项 looked into the relationship between one's prior knowledge and creativity 盗用\n了原文确实出现过的 prior knowledge 与 creativity（见第四段 enhanced, creativity），\n但那是后文讲记忆模式的好处时顺带提到的，研究综述本身做的核心动作是 propose an\nexplanation，不是去研究知识与创造力的关系，属听到原词就想选的陷阱。\n借⽤原⽂：older adults may be well served by their prior knowledge\nB) 未提及\nB 项 offered novel ways to help older adults to keep their memories from aging 借用\n了 older adults、memories 等话题词，但原文从头到尾只是提出解释、分析现象，没有任\n何研究者提供新方法去防止记忆衰老的内容，属未提及。\nD) 偷换概念\nD 项 advanced a new model concerning human information storage and retrieval 用\nretrieval 这个原文反复出现的词制造熟悉感，但原文研究者做的是 propose an\nexplanation（提出一个解释），不是 advance a new model（提出一个新模型）；一个解\n释和一个新模型不是同一层级的成果，属偷换概念。\n借⽤原⽂：propose an explanation for why this might be happening"
+      }
+     },
+     {
+      "no": 10,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Young adults rely on memory while older adults keep notes as a reminder."
+       },
+       {
+        "letter": "B",
+        "text": "Older adults often retrieve irrelevant memories along with what they want."
+       },
+       {
+        "letter": "C",
+        "text": "Young adults accumulate knowledge much more quickly than older adults."
+       },
+       {
+        "letter": "D",
+        "text": "Older adults generally perform cognitive tasks much slower than young adults."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do several behavioral and brain imaging studies show?",
+       "翻译": "几项行为和脑成像研究显示了什么?",
+       "定位": "studies, which show that older adults have difficulty suppressing information that is no longer\nrelevant and that when searching for a specific memory, they often retrieve other, irrelevant\nmemories along with it.\n这些研究显示，老年人难以抑制不再相关的信息，并且在搜寻某一具体记忆时，常常连带提\n取出其他无关的记忆。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "show that 引出研究结论。信号是 which show that——题干问 studies show，原文里\nstudies which show that 之后的内容就是答案句，紧跟其后列出的 retrieve other,\nirrelevant memories 正是落点。",
+       "替换": "they often retrieve other, irrelevant memories along with it ↔\nOlder adults often retrieve irrelevant memories along with what they want\n代词还原后近乎同句",
+       "排除": "A) 未提及\nA 项 Young adults rely on memory while older adults keep notes as a reminder 听着\n像在讲两类人记忆方式，但原文只说老年人更依赖旧知识，从没说老年人靠记笔记提醒、也\n没说年轻人靠记忆，属未提及。\nC) 原词陷阱\nC 项 Young adults accumulate knowledge much more quickly than older adults 盗用\n了原文的 accumulated knowledge（见第二段 accumulated knowledge），但原文讲的\n是老年人积累的知识多、要导航的材料多，从没比较谁积累得更快，选项凭空加了 much\nmore quickly 的速度比较，属过度推断兼偷换。\n借⽤原⽂：allocate more space to accumulated knowledge\nD) 原词陷阱\nD 项 Older adults generally perform cognitive tasks much slower than young adults\n盗用了原文的 cognitive task（见第三段 when given a cognitive task），但原文只说做\n认知任务时老年人更依赖旧知识，根本没提速度更慢，选项擅自加了 much slower 的速度\n论断，属原词陷阱加无中生有。\n借⽤原⽂：when given a cognitive task, older adults rely more heavily on previous knowledge"
+      }
+     },
+     {
+      "no": 11,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They show preserved, and sometimes enhanced, creativity."
+       },
+       {
+        "letter": "B",
+        "text": "They frequently suffer from disorderly crowded memories."
+       },
+       {
+        "letter": "C",
+        "text": "They can rely on their accumulated wisdom in an emergency."
+       },
+       {
+        "letter": "D",
+        "text": "They may well be served by forgetting their prior knowledge."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does evidence suggest regarding older adults?",
+       "翻译": "关于老年人,证据表明了什么?",
+       "定位": "\"Evidence suggests that older adults show preserved, and at times enhanced, creativity as a\nfunction of enriched memories,\" the researchers write.\n研究人员写道：证据表明，由于记忆更丰富，老年人的创造力得以保留、有时甚至得到\n增强。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "Evidence suggests 引出证据结论。信号是 Evidence suggests that——题干用的就是\nevidence suggest，原文这处 Evidence suggests that 之后说的 older adults show\npreserved, and at times enhanced, creativity 即答案句。",
+       "替换": "older adults show preserved, and at times enhanced, creativity ↔\nThey show preserved, and sometimes enhanced, creativity\n仅换一个程度词",
+       "排除": "B) 原词陷阱\nB 项 They frequently suffer from disorderly crowded memories 盗用了原文的\ndisorderly, crowded memories（见第四段 disorderly, crowded memories），但原文那\n处是讲这些记忆模式带来的困难，而本题问的是 evidence suggests 那句的正面发现（创\n造力），方向与问点都不对，属原词陷阱兼答非所问。\n借⽤原⽂：these disorderly, crowded memories may pose\nC) 偷换概念\nC 项 They can rely on their accumulated wisdom in an emergency 盗用了原文的\naccumulated wisdom（见第四段 accumulated wisdom），但原文说的是在 decision-\nmaking（决策）时可借助积累的智慧，并非 in an emergency（紧急情况），选项把决策\n场景偷换成应急场景，属偷换概念。\n借⽤原⽂：may be well served by their prior knowledge when it comes to decision-making\nD) 与原文相反\nD 项 They may well be served by forgetting their prior knowledge 盗用了原文 may\nbe well served by 与 prior knowledge 的近原句（见第四段 may be well served by\ntheir prior knowledge），但原文说老年人是靠旧知识 served，选项却改成靠忘掉旧知识\nserved，把方向反了，属与原文相反。\n借⽤原⽂：older adults may be well served by their prior knowledge\n1 There are at least four major problems with work in America today.\n如今，美国的工作至少存在四个主要问题。\n2 First, work can be alienating. Workers are often not in control of how they work, when they work,\nwhat is done with the goods and services they produce, and what is done with the profits made from\ntheir work.\n首先，工作可能导致异化。劳动者往往无法掌控自己的工作方式、工作时间、对其生产的商品和服务的处\n置方式，以及对其劳动所创造利润的处置方式。\n3 Second, workers are not paid the full value of their labor. Real wages have not kept pace with\nproductivity, driving economic inequality and a decline in labor's share of income.\n其次，劳动者没有获得其劳动的全部价值。实际工资未能与生产率同步增长，导致经济不平等加剧，并使\n劳动收入在总收入中的占比下降。\nQuestions 12 to 15 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n4 Third, people are time poor. In the U.S., full time employees work an average of 8.72 hours per day\ndespite productivity increases. Long working hours contribute to the feeling of \"time poverty\", which has\nan adverse effect on psychological well-being.\n第三，人们缺乏时间。尽管生产率有所提高，美国的全职雇员每天平均工作8.72小时。长时间工作加剧了\n“时间贫困”感，并对心理健康产生不利影响。\n5 Fourth, automation puts jobs and wages at risk. Technological innovation could in theory liberate\npeople from the 40-hour work week. But unless changes are made to the structure of work, automation\nwill simply exert downward pressure on wages and further diminish work opportunities.\n第四，自动化使工作岗位和工资面临风险。从理论上说，技术创新可以使人们摆脱每周40小时的工作制。\n但是，除非对工作结构进行改变，否则自动化只会给工资施加下行压力，并进一步减少工作机会。\n6 So, what can be done to alleviate these problems? There are competing visions of the best way to\narrive at a solution. One vision is what's known as the \"post-work\" position. The post-work theorists\nbelieve that work should not hold a central position in our lives or take up so much of our time. They\nassert that although doing some work might be necessary, meaning, purpose and social value reside in\nthe communities and relationships built and sustained outside of the workplace. Thus, life should be seen\nas an end in itself.\n那么，可以采取什么措施来缓解这些问题呢？对于如何实现解决方案，人们存在相互竞争的构想。其中一\n种构想被称为“后工作”立场。后工作理论家认为，工作不应在我们的生活中占据核心地位，也不应占用我\n们如此多的时间。他们主张，尽管从事一定的工作可能是必要的，但意义、目标和社会价值存在于工作场\n所以外建立并维系的社区和关系之中。因此，生活本身应被视为目的。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "intro": "Questions 12 to 15 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 12,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are actually proud of the goods and services they produce."
+       },
+       {
+        "letter": "B",
+        "text": "They are worried about being alienated from the outside world."
+       },
+       {
+        "letter": "C",
+        "text": "They are rarely in control of many things related to their work."
+       },
+       {
+        "letter": "D",
+        "text": "They are longing to share the profits made from their work."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What do we learn about American workers from the passage?",
+       "翻译": "从文章中我们对美国工人了解到什么?",
+       "定位": "Workers are often not in control of how they work, when they work, what is done with the\ngoods and services they produce, and what is done with the profits made from their work.\n工人们往往无法掌控自己如何工作、何时工作、他们生产的产品和服务被如何处置、以及他\n们劳动所创造的利润被如何使用。",
+       "信号": "分点首句\"First\"后的解释句。本段以 First, work can be alienating. 起头点出第一个问\n题，紧接着的这句 Workers are often not in control of 就是对该问题的展开说明，是承载\n答案的句子。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "Workers are often not in control of ↔\nThey are rarely in control of many things related to their work\noften not 改写为 rarely\nhow they work, when they work, what is done with the goods and services they produce, and what is\ndone with the profits\n↔ many things related to their work\n罗列细节概括为 many things",
+       "排除": "A) 原词陷阱\nA 借用录音原词 the goods and services they produce 制造熟悉感，但录音说的是工\n人\"无法掌控\"产品去向，A 却说工人\"为之自豪\"，态度与原文相反。\n借⽤原⽂：what is done with the goods and services they produce\nB) 原词陷阱\nB 盗用录音 work can be alienating 的 alienat- 词根，但录音的\"异化\"指工人与其劳动/产\n出相疏离，B 却说成\"担心被外部世界孤立\"，偷换了概念。\n借⽤原⽂：First, work can be alienating.\nD) 原词陷阱\nD 借用录音原词 the profits made from their work，但录音说的是工人\"无法掌控利润去\n向\"，D 却说工人\"渴望分享利润\"，是录音根本没提的引申。\n借⽤原⽂：what is done with the profits made from their work"
+      }
+     },
+     {
+      "no": 13,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The steady decrease in productivity."
+       },
+       {
+        "letter": "B",
+        "text": "The adverse effect on physical health."
+       },
+       {
+        "letter": "C",
+        "text": "The feeling of being time poor."
+       },
+       {
+        "letter": "D",
+        "text": "The rising economic inequality."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the passage say long working hours contribute to?",
+       "翻译": "文章认为长时间工作导致了什么?",
+       "定位": "Long working hours contribute to the feeling of \"time poverty\", which has an adverse effect\non psychological well-being.\n长时间工作会带来\"时间贫乏\"的感受，这种感受又会对心理健康产生不良影响。",
+       "信号": "因果信号 contribute to。句中 Long working hours contribute to the feeling of \"time\npoverty\" 与题干同词出现，contribute to 这个因果信号直接锁定\"长工时→时间贫乏\"，是\n答案句。",
+       "替换": "the feeling of \"time poverty\" ↔ The feeling of being time poor.\ntime poverty 与 time poor 同根改写\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 与原文相反\nA 借录音里出现过的 productivity increases 中的 productivity，但录音说的是\"尽管生产\n率提高\"（上升），A 却说\"生产率持续下降\"，与原文方向相反。\n借⽤原⽂：full time employees work an average of 8.72 hours per day despite\nproductivity increases\nB) 偷换概念\nB 几乎照搬录音 has an adverse effect on psychological well-being 的 adverse effect，\n却把 psychological（心理）换成 physical（身体）健康，偷改了范围。\n借⽤原⽂：which has an adverse effect on psychological well-being\nD) 张冠李戴\nD 的 economic inequality 出自第3段 driving economic inequality，那是\"工资跟不上生\n产率\"的后果，并非长工时的后果，被错搬到本题。\n借⽤原⽂：Real wages have not kept pace with productivity, driving economic inequality"
+      }
+     },
+     {
+      "no": 14,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It alters the structure of work."
+       },
+       {
+        "letter": "B",
+        "text": "It puts jobs and wages at risk."
+       },
+       {
+        "letter": "C",
+        "text": "It liberates people from tedious and laborious work."
+       },
+       {
+        "letter": "D",
+        "text": "It creates new work opportunities in the IT industry."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does automation do, according to the passage?",
+       "翻译": "根据文章,自动化产生了什么作用?",
+       "定位": "Fourth, automation puts jobs and wages at risk.\n第四，自动化使工作岗位和工资面临风险。",
+       "信号": "分点首句直接定调。本段分点句 Fourth, automation puts jobs and wages at risk. 开门\n见山给 automation 定调，是直接承载答案的主题句。",
+       "替换": "automation puts jobs and wages at risk ↔ It puts jobs and wages at risk.\n近乎原句对接\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 张冠李戴\nA 的 alter the structure of work 借用录音 unless changes are made to the structure of\nwork，但那是\"除非改变工作结构\"的假设条件，并非 automation 本身所做的事。\n借⽤原⽂：unless changes are made to the structure of work\nC) 原词陷阱\nC 借录音 liberate people from the 40-hour work week 的 liberate，但原文是\nTechnological innovation could in theory liberate——只是\"理论上可能\"，并被随后的\nBut 推翻，并非自动化实际的作为。\n借⽤原⽂：Technological innovation could in theory liberate people from the 40-hour work week.\nBut unless changes are made\nD) 未提及\n录音只说 automation 会 further diminish work opportunities（进一步减少工作机\n会），从未说它在IT业创造新岗位，D 属无中生有。"
+      }
+     },
+     {
+      "no": 15,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Finding meaning in work."
+       },
+       {
+        "letter": "B",
+        "text": "Prioritizing life over work."
+       },
+       {
+        "letter": "C",
+        "text": "Improving relationships in the community."
+       },
+       {
+        "letter": "D",
+        "text": "Realizing one's social value in the workplace."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do post-work theorists advocate?",
+       "翻译": "后工作理论家倡导什么?",
+       "定位": "The post-work theorists believe that work should not hold a central position in our lives or\ntake up so much of our time. ... Thus, life should be seen as an end in itself.\n后工作理论家认为，工作不应在我们的生活中占据中心位置，也不应占用我们这么多时\n间。……因此，生活本身应被视为目的。",
+       "信号": "表态动词 believe 与结论 Thus。The post-work theorists believe that work should not\nhold a central position in our lives 中的 believe 直接引出主张，段末 Thus, life should\nbe seen as an end in itself. 以 Thus 收束出结论，两处合起来锁定立场。",
+       "替换": "work should not hold a central position in our lives or take up so much of our time ↔\nPrioritizing life over work.\n工作不居中心等于生活优先\nlife should be seen as an end in itself ↔ Prioritizing life over work.\n生活本身是目的印证生活优先\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear three recordings of lectures or talks followed by three or four\nquestions. The recordings will be played only once. After you hear a question, you must choose the best\nanswer from the four choices marked A) , B) , C) and D) . Then mark the corresponding letter on\nAnswer Sheet 1 with a single line through the centre.",
+       "排除": "A) 与原文相反\nA 借录音 meaning, purpose and social value reside in the communities and\nrelationships built and sustained outside of the workplace 里的 meaning，但原文明\n说意义在职场\"之外\"，A 却说\"在工作中找意义\"，正话反说。\n借⽤原⽂：meaning, purpose and social value reside in the communities and relationships built and\nsustained outside of the workplace\nC) 原词陷阱\nC 借录音 the communities and relationships 里的 communities/relationships，但原文\n是说意义\"寓于\"社区与关系之中，并非主张\"去改善社区关系\"，把举例性说明当成了主张。\n借⽤原⽂：meaning, purpose and social value reside in the communities and relationships\nD) 与原文相反\nD 借录音 social value 一词，但原文说社会价值在职场\"之外\"的社区与关系里实现，D 却\n说\"在职场中实现社会价值\"，与原文相反。\n借⽤原⽂：social value reside in the communities and relationships built and sustained outside of\nthe workplace\nSection C\n1 Recent studies show that self-control and persistence increase academic outcomes, independence of IQ.\nEven our personal beliefs about efforts can affect academic outcomes. Children who think effort leads to\nachievement outperform those who believe ability is a fixed trait. Given the link between persistence and\nacademic success, decisions about efforts are particularly important in childhood.\n近期研究表明，自我控制和坚持不懈能够提升学业表现，而这一作用独立于智商。甚至我们对努力的个人\n看法也会影响学业表现。认为努力能够带来成就的儿童，比那些认为能力是一种固定特质的儿童表现更\n好。鉴于坚持不懈与学业成功之间的联系，童年时期对是否付出努力的判断尤为重要。\n2 Yet, relatively little research has explored how young children learn what's worth the effort. We all\nknow that infants are keen observers of the social world, but they're not just idly watching; they are tiny\nlearning machines. They can generalize such abstract concepts as causal relationships and social roles\nfrom just a few examples. Even a 15-month-old infant can outperform a high level computer in such\ntasks. Could infants also make broad generalizable inferences from a few examples when it comes to\neffort? If so, then maybe persistence isn't simply a character trait. Maybe it's flexible and adaptable\nbased on social context.\n然而，相对而言，很少有研究探讨幼儿是如何学会判断什么值得付出努力的。我们都知道，婴儿善于观察\n社会世界，但他们并非只是无所事事地观看；他们是微型的学习机器。他们仅凭几个例子，就能概括出因\nQuestions 16 to 18 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n果关系和社会角色等抽象概念。即使是15个月大的婴儿，在这类任务中的表现也可能超过高水平的计算\n机。当涉及努力时，婴儿是否也能根据少数几个例子作出广泛且可推广的推断？如果可以，那么坚持不懈\n也许并不只是某种性格特征，而是会根据社会情境灵活调整、适应变化的能力。\n3 To explore this question, we showed 15-month-old babies one of two things—an experimenter working\nhard to achieve two different goals, or an experimenter who effortlessly reached each goal. Then we\nintroduced the baby to a novel music toy that seemed as if it could be activated by pushing a big button\non top. The button could be pressed down, but didn't actually activate anything. Out of sight of the\nbabies, we turned on the music toy with a hidden button so that they heard the toy making music. We\ngave the babies the music toy and left the room. Then analysts who didn't know which condition each\nbaby was in, watched video tapes of the experiment and counted how many times babies tried to\nactivate the toy by pressing the button.\n为了探究这一问题，我们向15个月大的婴儿展示两种情形中的一种：一名实验者努力工作以实现两个不同\n的目标，或者一名毫不费力地实现每个目标的实验者。随后，我们向婴儿介绍一个新颖的音乐玩具，看起\n来似乎可以通过按下顶部的大按钮来启动。这个按钮可以被按下，但实际上并不会启动任何功能。在婴儿\n看不见的地方，我们用一个隐藏按钮打开了音乐玩具，让他们听到玩具发出音乐。我们把音乐玩具交给婴\n儿，然后离开房间。之后，不知道每个婴儿属于哪种实验条件的分析人员观看了实验录像，并统计婴儿试\n图通过按下按钮启动玩具的次数。\n4 Across one study and a pre-registered duplication, babies who had seen an adult persist and succeed\npush the button about twice as many times as those who saw an adult effortlessly succeed. In other\nwords, babies learned that effort was valuable after watching just two examples of an adult working hard\nand succeeding. Part of what's exciting about this finding is that the babies didn't just imitate the adult's\nactions. Instead, they generalized the value of effort to a novel task. The experimenter never\ndemonstrated pushing a button or trying to make music. Instead, the babies learned from different\nexamples of effortful actions that the new toy probably also required persistence.\n在一项研究及其预注册重复实验中，看过成年人坚持不懈并取得成功的婴儿，按下按钮的次数约为看过成\n年人毫不费力地取得成功的婴儿的两倍。换言之，婴儿仅仅观察成年人努力工作并取得成功的两个例子\n后，就学会了努力是有价值的。这一发现令人兴奋的部分原因在于，婴儿并不只是模仿成年人的动作。相\n反，他们把努力的价值推广到了一个全新的任务中。实验者从未示范按按钮或尝试让玩具播放音乐。相\n反，婴儿从不同的努力行为示例中学到，这个新玩具可能也需要坚持不懈。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 16,
+    "to": 18,
+    "intro": "Questions 16 to 18 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 16,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Affect our attitude to novel tasks."
+       },
+       {
+        "letter": "B",
+        "text": "Distinguish us in the social world."
+       },
+       {
+        "letter": "C",
+        "text": "Outweigh IQ in importance."
+       },
+       {
+        "letter": "D",
+        "text": "Impact academic achievements."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the speaker say even our personal beliefs about effort can do?",
+       "翻译": "说话者说，即使是我们个人关于努力的信念也能做什么?",
+       "定位": "Even our personal beliefs about efforts can affect academic outcomes.\n甚至连我们对努力的个人信念，都能影响学业成果。",
+       "信号": "题干原词复现 + Even 强调。录音 Even our personal beliefs about efforts can affect\nacademic outcomes. 几乎照搬了题干的 personal beliefs about effort，又用 Even 加重\n语气提示\"这点尤其值得注意\"——题干关键词原样出现加上 Even 的强调，就是答案句的\n信号。",
+       "替换": "affect academic outcomes ↔ Impact academic achievements.\n近义词整体替换",
+       "排除": "A) 张冠李戴\nAffect our attitude to novel tasks. 盗用了录音后文 a novel music toy / a novel task 里\n的 novel（新的）一词，但那是讲婴儿对\"新玩具 / 新任务\"，和本题\"个人信念能做什么\"无\n关，属张冠李戴。\n借⽤原⽂：a novel music toy\nB) 原词陷阱\nDistinguish us in the social world. 借了录音 keen observers of the social world 里的\nsocial world，但原文是说\"婴儿是社会世界的敏锐观察者\"，根本没说个人信念能\"在社会中\n区分我们\"，是盗用原词的答非所问。\n借⽤原⽂：keen observers of the social world\nC) 偷换概念\nOutweigh IQ in importance. 抓住了录音里的 IQ，但原文说自控力与坚持是\nindependence of IQ（独立于 IQ、与 IQ 无关），并没有说\"比 IQ 更重要\"，把\"无关\"偷换\n成了\"更重要\"，是与原文不符的偷换。\n借⽤原⽂：independence of IQ"
+      }
+     },
+     {
+      "no": 17,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "By pressing a hidden button."
+       },
+       {
+        "letter": "B",
+        "text": "By pushing a big button on top."
+       },
+       {
+        "letter": "C",
+        "text": "By pressing two buttons at the same time."
+       },
+       {
+        "letter": "D",
+        "text": "By helping the babies push the right button."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "How did the researchers turn on the music toy in their experiment?",
+       "翻译": "研究人员在他们的实验中是如何打开音乐玩具的?",
+       "定位": "Out of sight of the babies, we turned on the music toy with a hidden button so that they heard\nthe toy making music.\n在婴儿看不到的地方，我们用一个隐藏的按钮打开了音乐玩具，好让他们听到玩具发出\n音乐。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "题干动词 turned on 原样复现。录音 we turned on the music toy with a hidden\nbutton 把题干的 turn on the music toy 原样念出，紧跟 with a hidden button 交代方式\n——题干动作短语原样出现的那句，就是答案句。",
+       "替换": "turned on the music toy with a hidden button ↔ By pressing a hidden button.\nwith a hidden button 概括为 by pressing it",
+       "排除": "B) 原词陷阱\nBy pushing a big button on top. 整句盗自录音 pushing a big button on top，但原文\n说这个顶上的大按钮\"按得下去却其实不启动任何东西\"（didn't actually activate\nanything），它是给婴儿试的假按钮，不是研究者打开玩具的方式，是典型原词陷阱。\n借⽤原⽂：The button could be pressed down, but didn't actually activate anything.\nC) 未提及\nBy pressing two buttons at the same time. 里\"同时按两个按钮\"在录音中完全没有出现\n——原文只有一个隐藏按钮和一个假的大按钮，没有\"两个一起按\"的说法，属未提及。\nD) 与原文相反\nBy helping the babies push the right button. 与录音相反：原文是研究者 Out of sight\nof the babies（背着婴儿）自己用隐藏按钮打开，并非\"帮婴儿按对按钮\"，把\"偷偷开\"歪曲\n成\"协助婴儿按\"，与原文不符。\n借⽤原⽂：Out of sight of the babies, we turned on the music toy with a hidden button"
+      }
+     },
+     {
+      "no": 18,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Perform difficult tasks successfully just by observing how adults acted."
+       },
+       {
+        "letter": "B",
+        "text": "Make generalizable inferences about persistence from a few examples."
+       },
+       {
+        "letter": "C",
+        "text": "Adapt themselves to different social contexts."
+       },
+       {
+        "letter": "D",
+        "text": "Work hard to interact with experimenters."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What could the infants do in the experiment according to the speaker?",
+       "翻译": "根据说话者的说法，婴儿在实验中能做什么?",
+       "定位": "They can generalize such abstract concepts as causal relationships and social roles from just a\nfew examples. Even a 15-month-old infant can outperform a high level computer in such\ntasks. Could infants also make broad generalizable inferences from a few examples when it\ncomes to effort?\n他们能仅凭少数几个例子，就归纳出因果关系、社会角色这类抽象概念。甚至一个15个月大\n的婴儿在这类任务上都能胜过一台高水平计算机。那么，当涉及努力时，婴儿是否也能从少\n数例子中做出宽泛而可推广的推断呢？\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "选项长句原话复现 generalizable inferences from a few examples。录音 make broad\ngeneralizable inferences from a few examples 几乎照搬了选项 B 的措辞，from just a\nfew examples 又反复强调\"只凭少数例子\"——选项学术长句在录音原话里成段复现，就是\n答案信号；第4段 they generalized the value of effort 进一步证实婴儿确实做到了这种\n推广。",
+       "替换": "make broad generalizable inferences from a few examples ↔\nMake generalizable inferences about persistence from a few examples.\n近乎原词复现 + persistence 同义补足",
+       "排除": "A) 过度推断\nPerform difficult tasks successfully just by observing how adults acted. 借了录音\nkeen observers / observing 的\"观察\"之意，但原文说的是婴儿从观察中\"做出推断、推广\n努力的价值\"，并没说他们\"光靠看就成功完成难任务\"；successfully、just by 把原意夸大\n了一截，是过度推断。\n借⽤原⽂：infants are keen observers of the social world\nC) 偷换概念\nAdapt themselves to different social contexts. 盗用录音 based on social context 的\nsocial context，但原文是说\"坚持也许是灵活的、随社会情境而变\"（指坚持这一特质的性\n质），不是说\"婴儿能让自己适应不同社会情境\"，主体和意思都被偷换。\n借⽤原⽂：it's flexible and adaptable based on social context\nD) 张冠李戴\nWork hard to interact with experimenters. 借了录音里反复出现的 experimenter（实验\n者）和 effort / work hard 之意，但原文说\"努力工作\"的是录像里的成人 an adult\nworking hard，婴儿是观察者，录音从没说婴儿\"努力去和实验者互动\"，是张冠李戴。\n借⽤原⽂：an adult working hard\n1 If chronic lateness has taken over your life and turned into a defining trait of who you are, it's likely\nthat you're losing out on job offers, recreational opportunities, friendships, and more. If you are showing\nup late to your own life, get organized, prioritize punctuality, and address any underlying causes.\n如果长期迟到已经占据了你的生活，并变成了定义你这个人的特征，那么你很可能正因此错失工作机会、\n休闲活动、友谊以及更多其他东西。如果你在自己的人生中都迟到，请做好组织安排，优先重视守时，并\n处理任何潜在原因。\n2 When you have to be somewhere, try to arrive 15 to 30 minutes before you need to. If you always\nrun late, that means you must be failing to account for something you always do. Anticipate that by\ngiving yourself extra time to arrive. Keep track of whether or not you actually do arrive early. You\nmight find that leaving early gets you to places exactly on time.\n当你必须前往某个地方时，尽量提前15到30分钟到达。如果你总是迟到，这意味着你一定没有考虑到某\n件自己总会做的事情。通过给自己预留额外时间来提前应对这一点。记录自己是否真的提前到达。你可能\nQuestions 19 to 21 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n会发现，提前出发反而能让你恰好准时到达目的地。\n3 Set two alarms. Set one alarm that lets you know it's time to drop what you're doing and a second\nalarm that means you need to walk out the door. Obey the alarms. As soon as the first alarm goes off,\nstop what you're doing. If it's something you'll be coming back to, like a project for work, make a note\nto remind yourself where you left off. Grab everything you need and make sure you know how to get\nwhere you're going. Aim to be out the door and on your way before the second alarm rings. This will\nonly work if you take the alarms seriously, so make sure you react as soon as you hear them.\n设置两个闹钟。设置一个闹钟，提醒你该放下手头正在做的事情；再设置第二个闹钟，表示你必须出门\n了。遵守闹钟的提醒。第一个闹钟一响，就停止手头的事情。如果那是你之后还会继续做的事情，比如工\n作项目，就记下来提醒自己做到哪里。拿上所有需要的东西，并确保自己知道如何到达目的地。目标是在\n第二个闹钟响起之前出门上路。只有认真对待这两个闹钟，这种方法才会奏效，所以一听到闹钟响就要立\n即作出反应。\n4 Prepare for the day ahead. Have all of your notes and materials organized well in advance of each\nevent, so that all you have to do is grab them and go when it's the actual day. If mornings are a\nstruggle for you, do as much as you can to ready yourself the night before. Before you go to bed, lay\nout your clothes and pack your bag for the next day.\n为第二天做好准备。提前整理好每项活动所需的全部笔记和材料，这样到了当天，你只需拿上它们就可以\n出发。如果早晨对你来说很难熬，就尽可能在前一晚做好准备。睡觉前，准备好第二天要穿的衣服，并收\n拾好包。\n5 Learn to leave time in between tasks and meetings. It soon becomes unbearable to shift between one\nmeeting and another without space in between. If you overschedule yourself, however, you'll arrive late\nas soon as you hit a bump. As well as giving you space, this time also acts as a buffer between events,\nwhich can be borrowed from, should you be held up in a prior meeting, allowing you to still get\nto the next one on time. Calculate transit time between activities and then add 10 to 30 minutes for\nunexpected delays.\n学会在任务和会议之间留出时间。在两个会议之间没有任何间隔地转换，很快就会让人难以忍受。然而，\n如果你的日程安排得过于紧凑，一遇到意外情况，你就会迟到。除了为你提供喘息空间外，这段时间还可\n以充当活动之间的缓冲；如果你在前一个会议上被耽搁了，就可以借用这段时间，从而仍能准时参加下一\n个会议。计算各项活动之间的交通时间，然后再增加10到30分钟，以应对意外延误。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 19,
+    "to": 21,
+    "intro": "Questions 19 to 21 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 19,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Offering advice on overcoming habitual lateness."
+       },
+       {
+        "letter": "B",
+        "text": "Exemplifying various recreational opportunities."
+       },
+       {
+        "letter": "C",
+        "text": "Scrutinizing individuals' defining traits."
+       },
+       {
+        "letter": "D",
+        "text": "Suggesting ways for setting priorities."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What is the speaker's purpose of giving this talk?",
+       "翻译": "演讲者发表这次讲话的目的是什么?",
+       "定位": "If chronic lateness has taken over your life and turned into a defining trait of who you are, it's\nlikely that you're losing out on job offers, recreational opportunities, friendships, and more. If\nyou are showing up late to your own life, get organized, prioritize punctuality, and address\nany underlying causes.\n如果长期迟到已经占据了你的生活、变成你这个人的一个鲜明特征,那你很可能正在失去工作\n机会、休闲机会、友谊等等。如果你连自己的人生都总是迟到,那就把自己安排好、把准时放\n在首位、并解决背后的根本原因。",
+       "信号": "篇首点题句。目的题的答案信号是\"开头的总起句\":首段先点出\"chronic lateness\"(长期迟到)\n的危害,再用祈使句 get organized, prioritize punctuality, and address any underlying\ncauses 给出全篇要教的方向,后面各段(设两个闹钟、前一晚准备、中间留时间)都是这句的\n展开,故它统领全篇、就是目的所在。",
+       "替换": "chronic lateness ↔ habitual lateness\n同义词替换\nget organized, prioritize punctuality, and address any underlying causes ↔\nOffering advice on overcoming\n详述概括为\"给建议\"",
+       "排除": "B) 原词陷阱\nExemplifying various recreational opportunities. 盗用了首段的原词 recreational:录音里\nrecreational opportunities 只是迟到会\"失去\"的东西之一,被一笔带过,讲话根本不是在\"举\n例各种休闲机会\",属于把局部细节当主旨。\n借⽤原⽂：recreational opportunities\nC) 原词陷阱\nScrutinizing individuals' defining traits. 盗用了首段的 a defining trait of who you are:\n录音只是说\"长期迟到会变成你的一个鲜明特征\",并非要去\"剖析人的个性特质\",方向完全跑\n偏。\n借⽤原⽂：a defining trait of who you are\nD) 偷换概念\nSuggesting ways for setting priorities. 借了 prioritize punctuality(把准时放首位)里\n的\"priorit-\"做文章:录音只把\"优先准时\"作为众多建议中的一句,全篇并非教\"如何排优先级\",\n以偏概全。\n借⽤原⽂：prioritize punctuality"
+      }
+     },
+     {
+      "no": 20,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Make the breakfast simpler."
+       },
+       {
+        "letter": "B",
+        "text": "Take the alarms seriously."
+       },
+       {
+        "letter": "C",
+        "text": "Ready yourself in the early dawn."
+       },
+       {
+        "letter": "D",
+        "text": "Get prepared the night before."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What should you do if mornings are a struggle for you?",
+       "翻译": "如果早上对你来说很困难,你应该怎么做?",
+       "定位": "If mornings are a struggle for you, do as much as you can to ready yourself the night before.\nBefore you go to bed, lay out your clothes and pack your bag for the next day.\n如果早晨对你来说很吃力,那就尽量在前一晚把自己准备好。睡觉前,把衣服摆好、把第二天\n的包收拾好。",
+       "信号": "条件句原话复现+其后应对。答案信号是题干条件句在录音里的几乎原话复现:录音 If\nmornings are a struggle for you 与题干一字不差,紧跟其后的 do as much as you can to\nready yourself the night before 就是给出的做法,据\"条件句之后即答案\"锁定此句。",
+       "替换": "ready yourself the night before ↔ Get prepared the night before.\n近义短语替换",
+       "排除": "A) 未提及\nMake the breakfast simpler. 听着像应对\"早晨吃力\"的合理办法,但录音讲早晨那段只说\"前\n一晚摆衣服、收包\",从未提及早餐或把它简化,属凭常识脑补、原文未提。\nB) 张冠李戴\nTake the alarms seriously. 盗用了第三段的 take the alarms seriously:那是\"设两个闹\n钟\"那条建议里的话,和本题\"早晨吃力怎么办\"不是同一条,被错接到这道题上。\n借⽤原⽂：take the alarms seriously\nC) 与原文相反\nReady yourself in the early dawn. 把 ready yourself 的时间偷改成\"清晨(early dawn)\",\n而录音明说是 ready yourself the night before(前一晚),时间点正好相反,正中第一步预读标\n出的 C/D 对立陷阱。\n借⽤原⽂：ready yourself the night before"
+      }
+     },
+     {
+      "no": 21,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Finish the prior task 30 minutes earlier."
+       },
+       {
+        "letter": "B",
+        "text": "Keep ourselves from hitting a bump."
+       },
+       {
+        "letter": "C",
+        "text": "Leave time in between activities."
+       },
+       {
+        "letter": "D",
+        "text": "Try to avoid possible hold-ups."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "According to the speaker, what can we do to combat unexpected delays?",
+       "翻译": "根据演讲者所说,我们可以做什么来应对意外延误?",
+       "定位": "Learn to leave time in between tasks and meetings. It soon becomes unbearable to shift\nbetween one meeting and another without space in between. If you overschedule yourself,\nhowever, you'll arrive late as soon as you hit a bump. As well as giving you space, this time\nalso acts as a buffer between events, which can be borrowed from, should you be held up in a\nprior meeting, allowing you to still get to the next one on time.\n学会在各项任务和会议之间留出时间。如果会议之间没有一点空隙、一场接一场地连轴转,很\n快就会让人难以忍受。然而,如果你把日程排得过满,一遇到磕碰就会迟到。这段时间除了给\n你余地,还在各项活动之间起到缓冲作用——万一前一场会议把你拖住了,可以从这段时间里\n挪用,让你仍能准时赶到下一场。",
+       "信号": "段首主张句+buffer 缓冲解释。答案信号是第五段段首的核心主张 Learn to leave time in\nbetween tasks and meetings,其后用 acts as a buffer(充当缓冲)解释它正好能对付\"被前\n一场拖住\"的意外延误,与题干 combat unexpected delays 对上,据此锁定段首这句主张。",
+       "替换": "leave time in between tasks and meetings ↔ Leave time in between activities.\n上位词概括替换\nacts as a buffer between events ↔ Leave time in between activities.\n缓冲机制印证该做法",
+       "排除": "A) 原词陷阱\nFinish the prior task 30 minutes earlier. 盗用了末句的数字 add 10 to 30 minutes for\nunexpected delays 里的\"30 minutes\":录音是说\"为意外延误额外加留 10 到 30 分钟\",并不\n是\"把前一项任务提前 30 分钟完成\",数字念到了、事却拼错了。\n借⽤原⽂：add 10 to 30 minutes for unexpected delays\nB) 与原文相反\nKeep ourselves from hitting a bump. 盗用了 you'll arrive late as soon as you hit a\nbump 里的\"hit a bump\":录音是说\"一旦把日程排太满,碰到颠簸就会迟到\",讲的是过度排期\n的后果,而非教你\"避免碰到颠簸\";颠簸是无法避免的,要做的是留缓冲,选项把原意拧反了。\n借⽤原⽂：you'll arrive late as soon as you hit a bump\nD) 偷换概念\nTry to avoid possible hold-ups. 只是把题干目标\"应对意外延误\"换个说法重述一遍(avoid\nhold-ups),并未给出录音真正提出的可操作做法;且录音 should you be held up 把\"被拖\n住\"当成会发生、需用缓冲化解的事,而非教你\"避免\"它,这是空泛复述目标的陷阱。\n借⽤原⽂：should you be held up\n1 Do you think Bostonians put out the welcome mat? Do you find other cities to be more or less\npolite? Different cities have different feels for visitors. Some are friendly and open; some are formal and\ndistant. Boston tends to seem hurried and sometimes a little rude. That's what some tourists have said.\nOne study found that people here are less willing to volunteer to help strangers than those residents of\nother U.S. cities. Take a close look next time you're in Boston, and here are some of the things you'll\nQuestions 22 to 25 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nprobably see: people smoking in the subway stations despite the frequent reminders not to do so;\npedestrians walking when the crosswalk lights say not to do so, ignoring the cars; car drivers speeding,\nmaking a loud noise with the horn and occasionally cursing at each other. Drivers who can't be bothered\nto find a place to park, but instead simply turn on their blinker and stop in the middle of the street.\n你认为波士顿人会铺上迎宾垫吗？你觉得其他城市的人更有礼貌，还是不那么有礼貌？不同的城市给游客\n的感觉各不相同。有些城市友好而开放，有些则拘谨而疏远。波士顿往往给人一种行色匆匆、有时还有些\n粗鲁的感觉。一些游客就是这么说的。一项研究发现，这里的人主动自愿帮助陌生人的意愿低于美国其他\n城市的居民。下次你在波士顿时，不妨仔细看看，你很可能会看到以下一些情景：尽管地铁站经常提醒人\n们不要吸烟，还是有人在那里吸烟；人行横道信号灯显示禁止通行时，行人仍然无视汽车继续行走；汽车\n司机超速行驶，大声按喇叭，偶尔还互相破口大骂。有些司机懒得找停车位，反而只是打开转向灯，把车\n停在马路中央。\n2 Sometimes Bostonians seem like they're just too busy to be polite. Why is their city like that? Former\nU.S. representative Chester Atkins says it's because the Puritan founding fathers were themselves\nimpatient and bad-tempered, and had little time for courtesy. That culture has carried down to the present\nday, he believes. Boston College professor Thomas O'Connor thinks a contributing factor is Boston's\nhistory as a city where each new group of immigrants was treated with suspicion and exclusion. That's\ngiven Boston a sense of clannishness and reserve, he thinks. The idea of a stranger greeting another\nstranger is simply not part of the local culture, he says. People will begin a conversation with someone\nthey know, but not with a stranger. Ralph Whitehead, a professor of journalism at the University of\nMassachusetts at Amherst, thinks it's because Boston's upper class used manners to make class\ndistinctions. By being snobbish about manners, Proper Bostonians made other people scornful of\ncourtesy, he says.\n有时波士顿人给人的感觉是，他们只是太忙了，顾不上讲礼貌。他们的城市为什么会这样？美国前众议员\n切斯特·阿特金斯说，这是因为那些清教徒开拓者本身就缺乏耐心、脾气暴躁，没有多少时间讲究礼节。他\n认为，这种文化一直延续到了今天。波士顿学院教授托马斯·奥康纳认为，另一个促成因素是波士顿的历\n史：每一批新来的移民都曾受到猜疑和排斥。他认为，这使波士顿形成了一种排外和矜持的气质。他说，\n陌生人主动向另一个陌生人打招呼，根本不属于当地文化的一部分。人们会与自己认识的人开始交谈，却\n不会与陌生人交谈。马萨诸塞大学阿默斯特分校新闻学教授拉尔夫·怀特黑德认为，这是因为波士顿上流社\n会曾利用礼仪来划分阶层。他说，波士顿那些讲究“正统礼仪”的人对礼仪表现得势利，从而使其他人开始\n鄙视礼节。\n3 Some say that's just the way Boston is and that the city will never change. Still, other cities with\nreputations for worse rudeness are trying hard to change their images. Paris is one example where people\nare trying to be friendly. New York City is another. There, the city is trying to persuade subway riders to\nbe more considerate. If those cities can make the effort, maybe Boston should as well.\n有人说，波士顿就是这样，这座城市永远不会改变。不过，一些因粗鲁而声名更差的城市正在努力改变自\n己的形象。巴黎就是一个例子，那里的人们正在努力变得友好。纽约市是另一个例子。在那里，市政府正\n试图劝说地铁乘客更加体谅他人。如果那些城市都能付出努力，波士顿或许也应该这样做。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   },
+   {
+    "from": 22,
+    "to": 25,
+    "intro": "Questions 22 to 25 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 22,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Their lifestyles vary."
+       },
+       {
+        "letter": "B",
+        "text": "Their traits vary."
+       },
+       {
+        "letter": "C",
+        "text": "They have different customs."
+       },
+       {
+        "letter": "D",
+        "text": "They have different feels."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What do visitors find about the cities they've been to?",
+       "翻译": "游客对他们去过的城市有什么发现?",
+       "定位": "Different cities have different feels for visitors.\n不同的城市带给游客不同的感受。",
+       "信号": "开篇点题句。这是第一段抛出两个问句后给出的第一句陈述 Different cities have different\nfeels for visitors.，独白常在开头先点主题，它直接对应题干问的\"游客的发现\"，是答\n案句。",
+       "替换": "different feels for visitors ↔ They have different feels.\n近乎原句保留 feels",
+       "排除": "A) 偷换概念\nTheir lifestyles vary. 把\"feels\"偷换成 lifestyles（生活方式），原文谈的是\"感受\"不是\"生\n活方式\"，属偷换概念。\nB) 偷换概念\nTheir traits vary. 用 traits（特征）顶替原文的 feels，原文从未说城市\"特征\"不同，是换词\n制造的干扰。\nC) 未提及\nThey have different customs. 的 customs（习俗）原文没有出现，属无中生有的替换项。"
+      }
+     },
+     {
+      "no": 23,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are not as willing to help strangers."
+       },
+       {
+        "letter": "B",
+        "text": "They are not as patient with one another."
+       },
+       {
+        "letter": "C",
+        "text": "They violate traffic rules more frequently."
+       },
+       {
+        "letter": "D",
+        "text": "They become more easily irritated in public."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What did one study find about Bostonians compared with residents of other U.S. cities?",
+       "翻译": "一项研究发现,与美国其他城市的居民相比,Boston人有什么特点?",
+       "定位": "One study found that people here are less willing to volunteer to help strangers than those\nresidents of other U.S. cities.\n一项研究发现，与美国其它城市的居民相比，这里的人更不愿意主动帮助陌生人。",
+       "信号": "study found 信号词。句首 One study found that 是题干 one study 的直接对应锚点，\n其后跟的就是研究结论，是答案句。",
+       "替换": "less willing to volunteer to help strangers ↔ They are not as willing to help strangers.\nless=not as 同义改写",
+       "排除": "B) 答非所问\nnot as patient with one another 里的 patient 来自后文 too busy to be polite 的语境联\n想，但研究句说的是\"帮陌生人\"不是\"彼此有无耐心\"，把别处内容安到研究结论上，属答非\n所问。\n借⽤原⽂：Sometimes Bostonians seem like they're just too busy to be polite.\nC) 原词陷阱\nviolate traffic rules more frequently 盗用第一段后半罗列的现象——pedestrians\nwalking when the crosswalk lights say not to、car drivers speeding，但这些是说话人\n列举的所见，不是 one study 的结论，属原词陷阱。\n借⽤原⽂：car drivers speeding, making a loud noise with the horn\nD) 过度推断\nmore easily irritated in public 由后文 cursing、rude 的氛围引申而来，但研究句并未说\n波士顿人\"更易动怒\"，是顺着语气过度推断。\n借⽤原⽂：occasionally cursing at each other"
+      }
+     },
+     {
+      "no": 24,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It was practiced by Boston's founding fathers."
+       },
+       {
+        "letter": "B",
+        "text": "It is not deemed exotic by Proper Bostonians."
+       },
+       {
+        "letter": "C",
+        "text": "It was adopted by Boston's upper class."
+       },
+       {
+        "letter": "D",
+        "text": "It is not part of Boston's local culture."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does Thomas O'Connor say about the idea of strangers greeting one another?",
+       "翻译": "Thomas O'Connor对陌生人互相问候这一想法有何看法?",
+       "定位": "The idea of a stranger greeting another stranger is simply not part of the local culture, he says.\n他说，陌生人跟陌生人打招呼这种事，根本就不属于本地文化。",
+       "信号": "he says 归属信号。这句以 he says 收尾，he 回指本段正在论述的 Thomas O'Connor，\n把观点准确归到他名下；其内容直接回答\"陌生人打招呼\"与文化的关系，是答案句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "simply not part of the local culture ↔ It is not part of Boston's local culture.\nnear-原句对应",
+       "排除": "A) 张冠李戴\npracticed by Boston's founding fathers 盗用了 the Puritan founding fathers，但那是\nChester Atkins 的说法、且讲的是性情急躁，与 O'Connor 谈\"陌生人打招呼\"无关，属张冠\n李戴。\n借⽤原⽂：the Puritan founding fathers were themselves impatient and bad-tempered\nB) 原词陷阱\nnot deemed exotic by Proper Bostonians 把 Proper Bostonians 这个原词拼到不存在的\nexotic 上，Proper Bostonians 出自 Whitehead 谈\"以礼仪划阶级\"的论述，原文从无\"是否\n异域风\"之说，属原词陷阱。\n借⽤原⽂：Proper Bostonians made other people scornful of courtesy\nC) 张冠李戴\nadopted by Boston's upper class 盗用 Boston's upper class used manners to make\nclass distinctions，那是 Whitehead 的说法、讲的是上层用礼仪划分阶级，并非\nO'Connor 论\"陌生人打招呼\"，属张冠李戴。\n借⽤原⽂：Boston's upper class used manners to make class distinctions"
+      }
+     },
+     {
+      "no": 25,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Stick to its own way of showing courtesy to strangers."
+       },
+       {
+        "letter": "B",
+        "text": "Follow the examples set by Paris and New York City."
+       },
+       {
+        "letter": "C",
+        "text": "Learn from the world's major cities in promoting tourism."
+       },
+       {
+        "letter": "D",
+        "text": "Take pride in its history and adhere to its cultural tradition."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the speaker think Boston should do?",
+       "翻译": "说话者认为Boston应该做什么?",
+       "定位": "Paris is one example where people are trying to be friendly. New York City is another. There,\nthe city is trying to persuade subway riders to be more considerate. If those cities can make\nthe effort, maybe Boston should as well.\n巴黎就是一个例子，那里的人在努力变得友善。纽约也是，那座城市正设法说服地铁乘客多\n为他人着想。如果这些城市都能努力，那么也许波士顿也应该这么做。",
+       "信号": "末句 maybe…should 表态。结尾 If those cities can make the effort, maybe Boston\nshould as well. 用条件句含蓄给出说话人的建议——既然巴黎、纽约都在努力改，波士顿\n也应仿效，是承载态度的答案句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nSENTENCE INSIGHTS · 句子精讲\n70 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nW: Didn't I call for you last week?\n第2段，第1句\nM: I'm sorry, but I'm not in charge of scheduling all logistics.\n第5段，第1句\nAll I can tell you is I got the call this week and came as soon as I could.\n第5段，第3句",
+       "替换": "Paris is one example ↔ Follow the examples set by Paris and New York City.\n举例即榜样\nmaybe Boston should as well ↔ Follow the examples\nshould as well=该照做",
+       "排除": "A) 与原文相反\nStick to its own way of showing courtesy to strangers 是\"保持原样\"，恰与说话人\"也该\n努力改\"的劝告相反；它呼应的是上文 the city will never change，但那是\"some say\"的观\n点、被 Still 一转否掉了。\n借⽤原⽂：Some say that's just the way Boston is and that the city will never change.\nC) 未提及\nLearn from the world's major cities in promoting tourism 借用了\"向大城市学\"的影子，\n但原文谈的是变友善、有礼，从未提\"promoting tourism（推广旅游）\"，属未提及。\nD) 与原文相反\nTake pride in its history and adhere to its cultural tradition 盗用前文 Boston's history\n等词，主张\"守住历史与传统\"，与说话人\"该像巴黎纽约一样去改\"正好相反，属与原文相\n反。\n借⽤原⽂：Boston's history as a city where each new group of immigrants was treated\nwith suspicion\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nWell, I'll have you know, my manager is rather indignant that it's taken you this\nlong to come.\n第6段，第2句\nI understand it might not be your fault, but nevertheless, you should know what\nthe feeling is around here.\n第6段，第3句\nI will try to resolve your computer problem as swiftly and optimally as I can.\n第7段，第2句\nDo you know if it's backed up?\n第9段，第2句\nM: I mean, do you know if its contents have been copied and saved somewhere\nelse?\n第11段，第1句\nM: Well, depending on the ensuing operative scenario, if I need to wipe the system\ndirectories clean in order to reconfigure default protocols, then my first\nintervention should be to intricately retrieve all inventories that I can.\n第13段，第1句\nOtherwise, all data that was stored on its hard drive will be forever lost.\n第13段，第2句\nWhat does the woman say her manager would know?\n第4题题干\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nIn fact, this is why I wished to speak to you.\n第2段，第2句\nMany people will say it's a boring field, but I disagree.\n第3段，第2句\nW: Do you mind giving me an example?\n第6段，第1句\nLet's say for example, there are two landowners who are in a thorny disagreement\nabout something like the borders of their adjacent plots.\n第7段，第3句\nFor this reason, it's usually better to resolve problems outside of court whenever\npossible.\n第9段，第3句\nSo besides knowing the law inside out, you need good people skills, right?\n第10段，第2句\nCourts are getting too bureaucratic to function.\n第7题，B\nWhat does the man think is required of any law professional?\n第8题题干\nBut as we age, many of us have difficulty retrieving memories.\n第1段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nWhile this wealth of prior knowledge can make memory retrieval challenging, the\nresearchers say it has its upsides—this life experience can aid with creativity and\ndecision-making.\n第2段，第2句\nResearchers Tarek Amer, Jordana Wynn and Lynn Hasher looked at several\nbehavioral and brain imaging studies, which show that older adults have difficulty\nsuppressing information that is no longer relevant and that when searching for a\nspecific memory, they often retrieve other, irrelevant memories along with it.\n第3段，第1句\nThe studies also showed that when given a cognitive task, older adults rely more\nheavily on previous knowledge than younger adults do.\n第3段，第2句\n\"Evidence suggests that older adults show preserved, and at times enhanced,\ncreativity as a function of enriched memories,\" the researchers write.\n第4段，第2句\nThey further hypothesize that older adults may be well served by their prior\nknowledge when it comes to decision-making, where they can pull on their\naccumulated wisdom.\n第4段，第3句\nThey looked into the relationship between one's prior knowledge and creativity.\n第9题，A\nYoung adults rely on memory while older adults keep notes as a reminder.\n第10题，A\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nThey can rely on their accumulated wisdom in an emergency.\n第11题，C\nFirst, work can be alienating.\n第2段，第1句\nSecond, workers are not paid the full value of their labor.\n第3段，第1句\nReal wages have not kept pace with productivity, driving economic inequality and\na decline in labor's share of income.\n第3段，第2句\nIn the U.S., full time employees work an average of 8.72 hours per day despite\nproductivity increases.\n第4段，第2句\nBut unless changes are made to the structure of work, automation will simply\nexert downward pressure on wages and further diminish work opportunities.\n第5段，第3句\nThere are competing visions of the best way to arrive at a solution.\n第6段，第2句\nThe post-work theorists believe that work should not hold a central position in our\nlives or take up so much of our time.\n第6段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nThey assert that although doing some work might be necessary, meaning, purpose\nand social value reside"
+      }
+     }
+    ]
+   }
+  ],
+  "cloze": {
+   "section": "A",
+   "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+   "paragraphs": [
+    "In her second year, Charlene Duong learned of the use of poisonous, synthetic pesticides on her college campus. Shocked but not surprised, she knew she had to do something. Along with a couple of classmates, Charlene did a quick web search and discovered a small but growing movement led by the organization, Herbicide-Free Campus (HFC), to rid college campuses of artificial herbicides(灭草剂). They were  __26__  .",
+    "Like many, Charlene experiences climate anxiety—a  __27__  fear of a climate catastrophe—and was, at the time, looking for an  __28__  . When she discovered the HFC movement, she said she felt she \"had found a specific area to focus on that still fit into the larger picture of fighting for a healthier, safer, cleaner  __29__  for all.\"",
+    "Toxic herbicide use in university land care is not unique. Most institutions of higher education rely on synthetic pesticides and fertilizers to achieve  __30__  goals. Having a \"beautiful\" campus means green and perfectly maintained lawns along with flower beds and paved sidewalks. But these  __31__  managed campuses can come at a cost: increased cancer risk,  __32__  waterways, poisoned wildlife and lifeless soil.",
+    "Pesticide use on college campuses also contributes to our global climate crisis. The use of chemicals to get rid of insects or unwanted plant life can increase indirect  __33__  as they can include petroleum-based ingredients. Pesticide use also decreases the life in soil,  __34__  the ability of soils to absorb carbon or retain water and thus reducing campuses' ability to recover quickly from climate-related extreme weather events like droughts and floods.",
+    "Instead of using toxic chemicals, students working with HFC help out with  __35__  the campus grounds.",
+    "\"This work reminds me to be in the present moment as I play my role in reducing herbicide use and keeping my campus safe and healthy,\" says Charlene."
+   ],
+   "bank": [
+    {
+     "letter": "A",
+     "word": "aesthetic"
+    },
+    {
+     "letter": "B",
+     "word": "chronic"
+    },
+    {
+     "letter": "C",
+     "word": "contaminated"
+    },
+    {
+     "letter": "D",
+     "word": "conventionally"
+    },
+    {
+     "letter": "E",
+     "word": "emissions"
+    },
+    {
+     "letter": "F",
+     "word": "environment"
+    },
+    {
+     "letter": "G",
+     "word": "hampering"
+    },
+    {
+     "letter": "H",
+     "word": "incidentally"
+    },
+    {
+     "letter": "I",
+     "word": "infringement"
+    },
+    {
+     "letter": "J",
+     "word": "intrigued"
+    },
+    {
+     "letter": "K",
+     "word": "juvenile"
+    },
+    {
+     "letter": "L",
+     "word": "outlet"
+    },
+    {
+     "letter": "M",
+     "word": "rotating"
+    },
+    {
+     "letter": "N",
+     "word": "vibrations"
+    },
+    {
+     "letter": "O",
+     "word": "weeding"
+    }
+   ],
+   "blanks": [
+    {
+     "no": 26,
+     "answer": "J",
+     "explain": {
+      "词性槽": "be 动词后作表语",
+      "依据": "发现新天地→产生兴趣\n上文 discovered a small but growing movement 表明她们发现了一个新兴运动；They\nwere __(26)__ 紧承其后，自然描述她们对这场运动**产生浓厚兴趣**的状态。be intrigued\n是描述人被某事吸引的经典搭配。",
+      "竞争词": "A) aesthetic '她们是美学的'语义不通\naesthetic 修饰物的审美属性，不用于描述人的情绪反应，'They were aesthetic'语义荒谬。\nC) contaminated '她们被污染了'语义不合\ncontaminated 修饰水/土等物质或抽象意义的'被污染的（思想）'，描述这群积极投身环保的学\n生，方向完全相反。\nK) juvenile 幼稚的与积极行动矛盾\njuvenile 含贬义，会把这群有担当的大学生贬为'幼稚'，与全段她们果决行动的基调冲突。"
+     }
+    },
+    {
+     "no": 27,
+     "answer": "B",
+     "explain": {
+      "词性槽": "不定冠词与名词之间作定语",
+      "依据": "气候焦虑是长期慢性的\n破折号后是对 climate anxiety 的同位解释。气候焦虑本质上是一种**长期、持续**的恐\n惧，chronic fear（慢性恐惧）是心理学常用搭配，正好刻画这种持续不消退的状态，与\n'climate anxiety' 的本义对应。",
+      "竞争词": "A) aesthetic 审美的不能修饰 fear\naesthetic 指审美/美学的，与恐惧情绪无逻辑关系，搭配不成立。\nC) contaminated 被污染的不修饰情绪\ncontaminated 用于水、土壤等被污染的物质，不能修饰 fear 这种抽象情绪。\nJ) intrigued 感兴趣的修饰人不修饰 fear\nintrigued 表'被深深吸引的'，主语通常是人，且与恐惧情绪在情感色彩上相反。\nK) juvenile 幼稚的与气候焦虑色彩冲突\njuvenile 表'少年的/幼稚的'，带贬义，会把气候焦虑矮化为'孩子气的恐惧'，与下文积极行动的\n语调相悖。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 28,
+     "answer": "L",
+     "explain": {
+      "词性槽": "不定冠词 an 后缺单数名词",
+      "依据": "气候焦虑需要情绪出口\n上文 Charlene experiences climate anxiety—a __(27)__ fear of a climate catastrophe\n说她有气候焦虑，下文 she felt she \"had found a specific area to focus on\" 表明她找到\n了可投入精力的具体领域——这正是焦虑情绪的**释放出口**（outlet）。look for an\noutlet 是描述情绪宣泄的固定搭配。",
+      "竞争词": "I) infringement 侵权不是被'寻找'的对象\nlook for an infringement（寻找一项侵权行为）在语义上荒谬，且与 climate anxiety 的语境\n完全脱节。\nN) vibrations 辅音开头不能跟 an\nvibrations 以辅音 /v/ 开头，先被 an 拒之门外；且词义与气候焦虑无关。"
+     }
+    },
+    {
+     "no": 29,
+     "answer": "F",
+     "explain": {
+      "词性槽": "形容词串后缺名词中心词",
+      "依据": "三形容词指向'环境'\nhealthier、safer、cleaner 是描述**生存环境**的高频搭配三件套，a healthier, safer,\ncleaner __(29)__ for all 整句承接上文 fighting for，正是为所有人争取一个更健康、安\n全、洁净的**环境**，与全文反对除草剂、保护校园生态的主旨完全吻合。",
+      "竞争词": "E) emissions 排放物不能被'更健康'修饰\nemissions 指废气排放物，搭配 healthier/safer/cleaner 在语义上矛盾——人们要的是减少排\n放，而不是'更健康的排放'。\nI) infringement 侵权与三形容词南辕北辙\ninfringement 指对权利的侵犯，是负面行为，无法用 healthier/safer/cleaner 来修饰，且与本\n文话题无关。\nL) outlet 释放渠道与'更健康'不搭\noutlet 指情绪/精力的发泄出口，是个体层面的概念，不能用 healthier/safer/cleaner for all 这\n种宏观三连修饰。\nN) vibrations 振动与文章话题无关\nvibrations 指物理振动，与气候、校园生态无关，纯粹凑数的干扰项。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 30,
+     "answer": "A",
+     "explain": {
+      "词性槽": "名词 goals 前作定语",
+      "依据": "美观目标对应下文绿色草坪\n下文 Having a \"beautiful\" campus means green and perfectly maintained lawns\nalong with flower beds and paved sidewalks 立刻解释了所谓 'goals' 就是把校园弄得\n**美观漂亮**——这正是 aesthetic（审美/美观）目标。命题人用引号 \"beautiful\" 直接回\n扣 aesthetic。",
+      "竞争词": "C) contaminated 被污染的目标语义颠倒\ncontaminated goals（被污染的目标）语义不通；高校追求的不可能是'被污染'目标，方向\n反了。\nK) juvenile 幼稚目标与高校追求不符\njuvenile goals 含贬义，高校公开追求'幼稚目标'语义荒诞，与下文美观校园语境无关。"
+     }
+    },
+    {
+     "no": 31,
+     "answer": "D",
+     "explain": {
+      "词性槽": "形容词 managed 前作状语",
+      "依据": "传统方式=合成农药管理\n上文 Most institutions of higher education rely on synthetic pesticides and fertilizers\n说大多数高校沿用合成农药——这正是**传统/常规**管理方式；these __(31)__ managed\ncampuses 中的 these 回指前句，因此填 conventionally（按传统方式）正好呼应。",
+      "竞争词": "H) incidentally 顺便地与代价主句无关\nincidentally 意为'顺便提一句、偶然地'，常作插入语，无法刻画'校园被怎样管理'的方式；与下\n文 'come at a cost' 的因果论证脱节。",
+      "易错": "最具迷惑性的错误词是 H) —— 副词只剩两个，色彩不挑就翻车。31 题词性确定后只剩\nconventionally 和 incidentally 两选一。考生若只看词性、不回头读上文 Most\ninstitutions of higher education rely on synthetic pesticides and fertilizers 的'常规手\n段'铺垫，就可能误选 incidentally。防坑：副词空二选一时，必回上文找语义铺垫。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 32,
+     "answer": "C",
+     "explain": {
+      "词性槽": "名词 waterways 前作定语",
+      "依据": "并列同义堆叠负面后果\nincreased cancer risk, __(32)__ waterways, poisoned wildlife and lifeless soil 是命题人\n列出的四宗罪：增加癌症风险、__水道、毒害野生动物、贫瘠土壤。waterways 与化学品代\n价最自然的搭配就是 contaminated（被污染的），与 poisoned/lifeless 一同构成负面后\n果链。",
+      "竞争词": "K) juvenile 幼稚的水道语义不通\njuvenile waterways（幼稚的水道）搭配不成立，且不属于负面后果范畴。",
+      "易错": "最具迷惑性的错误词是 K) —— 形容词色彩一错全错。32 题在并列负面后果 poisoned\nwildlife、lifeless soil 之间，考生若只挑形容词词性不察色彩，可能把 juvenile 硬塞进去。\n防坑：并列项前的修饰词必须与左右邻居在感情色彩上一致。"
+     }
+    },
+    {
+     "no": 33,
+     "answer": "E",
+     "explain": {
+      "词性槽": "形容词后作宾语缺名词复数",
+      "依据": "石油成分对应温室气体排放\nas they can include petroleum-based ingredients 明示这些化学品含石油基成分，正是\n温室气体排放（emissions）的来源；上文 Pesticide use on college campuses also\ncontributes to our global climate crisis 也铺垫了气候话题，indirect emissions 即'间接\n排放'是气候议题的标准术语。",
+      "竞争词": "I) infringement 侵权与石油成分无逻辑链\ninfringement 指权利侵犯，无法解释为何'含石油成分'会导致它增加，与气候危机话题完全\n无关。\nL) outlet 发泄渠道与排放概念错位\noutlet 虽有'出口'义，但常指情感/能量的发泄渠道或电源插座，不用于描述温室气体的间接产\n生，与 petroleum-based ingredients 接不上。\nN) vibrations 振动与石油成分无关\nvibrations 指物理振动，与气候危机、石油成分无任何因果链。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nretain water and thus reducing campuses' ability"
+     }
+    },
+    {
+     "no": 34,
+     "answer": "G",
+     "explain": {
+      "词性槽": "并列分词作伴随状语",
+      "依据": "削弱土壤功能=妨碍其能力\ndecreases the life in soil, __(34)__ the ability of soils to absorb carbon or retain\nwater，主句说减少土壤生命，分词层进一步说**妨碍**土壤吸收碳/保水的能力；\nhampering（妨碍）与 reducing（减少）在 and 前后形成同义递进，语义、形态都对齐。",
+      "竞争词": "M) rotating 旋转土壤能力语义不通\nrotating the ability of soils（旋转土壤能力）搭配不成立；rotating 通常用于轮作（rotating\ncrops）等，与本句负面后果链脱节。"
+     }
+    },
+    {
+     "no": 35,
+     "answer": "O",
+     "explain": {
+      "词性槽": "with 后接动名词作宾语",
+      "依据": "替代农药=人工除草\n上文 Instead of using toxic chemicals 明示是有毒化学品的**替代方案**——既然不喷除\n草剂，那学生帮忙做的就是**人工除草**（weeding）。weed the campus grounds（给\n校园场地除草）也是该词的典型搭配。",
+      "竞争词": "G) hampering 妨碍校园场地语义颠倒\nhampering the campus grounds（妨碍校园场地）语义荒谬，且学生'帮忙'不可能是'妨碍'，与\nhelp out 的色彩反向。\nM) rotating 轮作场地与替代农药无关\nrotating the campus grounds（旋转/轮换校园场地）语义牵强，与上文'不用化学药品'的对照\n逻辑接不上。\nWORD BANK · 词库分类表\n15 个 候 选 词  · 词 性 与 词 义\n选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。\n下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干\n扰词。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nA ) aesthetic 形容词\n美学的、审美的\n用于第 30 空\nB ) chronic 形容词\n长期的、慢性的\n用于第 27 空\nC ) contaminated 形容词 动词\n被污染的；污染（过去分词）\n用于第 32 空\nD ) conventionally 副词\n按惯例地、传统地\n用于第 31 空\nE ) emissions 名词\n排放物（尤指废气）\n用于第 33 空\nF ) environment 名词\n环境\n用于第 29 空\nG ) hampering 动词 形容词\n妨碍、阻碍（现在分词/动名词）\n用于第 34 空\nH ) incidentally 副词\n顺便提一句、偶然地\n干扰词 · 未选用\nI ) infringement 名词\n侵犯、违反\n干扰词 · 未选用\nJ ) intrigued 形容词 动词\n被深深吸引的、产生强烈兴趣的\n用于第 26 空\nK ) juvenile 形容词 名词\n少年的、幼稚的；青少年\n干扰词 · 未选用\nL ) outlet 名词\n（情感/精力）发泄/释放渠道；出口\n用于第 28 空\nM ) rotating 动词 形容词\n旋转的、轮换的（现在分词）\n干扰词 · 未选用\nN ) vibrations 名词\n振动、震动\n干扰词 · 未选用\nO ) weeding 动词 名词\n除草（动名词/现在分词）\n用于第 35 空\n全文主旨\n学生发起无除草剂校园运动\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\n全文讲一位大学生 Charlene 因校园使用合成除草剂而加入 Herbicide-Free Campus 运动，借此\n缓解气候焦虑、推动更健康安全的校园环境，并指出除草剂对健康、水体、生态与气候的危\n害；开篇 she knew she had to do something 与 a small but growing movement led by the\norganization, Herbicide-Free Campus (HFC), to rid college campuses of artificial herbicides 已\n为通篇定调。\nDISTRACTORS · 干扰词复盘\n这  5 个 词 始 终 没 被 任 何 空 选 用\n词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该\n填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。\nH ) incidentally 31 题副词位的诱惑\nincidentally 是词库里仅有的另一个副词，词性正确，很容易与正确答案 conventionally 形成混淆；\n但它表'顺便/偶然'，无法刻画 these __(31)__ managed campuses 中'校园被如何管理'的方式。识破\n法：副词修饰分词时要回答'怎样地'，不是'顺便地'。\nI ) infringement 28/29/33 题名词位的伪装\ninfringement 是名词、单数可数、以元音 /ɪ/ 开头，三个名词空（28 an __、29 cleaner __、33\nindirect __）形态上都能套进去，是最具迷惑性的名词干扰项；但'侵权'与气候焦虑、生存环境、温\n室排放在语义上全部对不上。识破法：名词候选先看是否与上下文话题（环保/气候/情绪）同域。\nK ) juvenile 形容词位的色彩陷阱\njuvenile 是形容词，词性正确，容易在 26/27/30/32 题的形容词位被试探；但它带贬义，与本文积\n极行动、严肃环保的语调全程冲突。识破法：词性对了还得查感情色彩是否与原文基调一致。\nM ) rotating 34/35 题 V-ing 位的伪装\nrotating 是 -ing 形式，与 hampering 和 weeding 共争 V-ing 位；但'轮作/旋转'无法解释校园除草\n和削弱土壤能力的两个上下文。识破法：-ing 候选要分别代入看是否与上下文动作链同向。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nN ) vibrations 名词位形态陷阱\nvibrations 是名词复数，能挤进 29 题（healthier... __ for all）、33 题（indirect __）的复数名词\n位；但词义与全文气候/环境/情绪话题毫无交集。识破法：名词干扰词若与文章主题完全脱节，词\n性再对也是陷阱。\nSENTENCE INSIGHTS · 句子精讲\n6 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nAlong with a couple of classmates, Charlene did a quick web search and discovered\na small but growing movement led by the organization, Herbicide-Free Campus\n(HFC), to rid college campuses of artificial herbicides(灭草剂).\n第1段，第3句\nLike many, Charlene experiences climate anxiety—a chronic fear of a climate\ncatastrophe—and was, at the time, looking for an outlet.\n第2段，第1句\nWhen she discovered the HFC movement, she said she felt she \"had found a\nspecific area to focus on that still fit into the larger picture of fighting for a\nhealthier, safer, cleaner environment for all.\"\n第2段，第2句\nThe use of chemicals to get rid of insects or unwanted plant life can increase\nindirect emissions as they can include petroleum-based ingredients.\n第4段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nPesticide use also decreases the life in soil, hampering the ability of soils to absorb\ncarbon or retain water and thus reducing campuses' ability to recover quickly from\nclimate-related extreme weather events like droughts and floods.\n第4段，第3句\nInstead of using toxic chemicals, students working with HFC help out with\nweeding the campus grounds.\n第5段，第1句\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  45 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇英文短文中出现，又是 英语六级 历年真题的高频词（在该考试真题中\n出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看\n该词的释义、音标、词形与真题例句。\ncampus B 1\nn. （大学或学院的）校园\n本篇9 次 · 真题 40 句\npesticide B 2\nn. 杀虫剂\n本篇4 次 · 真题 9 句\nclimate B 1\nn. 气候\n本篇3 次 · 真题 160 句\nreduce B 1\nv. 减少，降低（数量、大小、程度等）\n本篇2 次 · 真题 138 句\nchemical B 1\nadj. 化学的\n本篇2 次 · 真题 46 句\nmovement B 1\nn. 移动\n本篇2 次 · 真题 32 句\ntoxic B 2\nadj. 有毒的，中毒性的\n本篇2 次 · 真题 24 句\nfocus B 1\nn. 重点\n本篇1 次 · 真题 200 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nrisk A 2\nn. 风险\n本篇1 次 · 真题 167 句\nglobal B 2\nadj. 全球的\n本篇1 次 · 真题 140 句\nevent A 2\nn. 事件\n本篇1 次 · 真题 99 句\ncontribute B 1\nv. 捐献\n本篇1 次 · 真题 79 句\norganization B 1\nn. 组织\n本篇1 次 · 真题 73 句\nemission B 2\nn. 排放物\n本篇1 次 · 真题 69 句\nmaintain B 1\nv. 维持\n本篇1 次 · 真题 64 句\nquickly A 2\nadv. 快速地\n本篇1 次 · 真题 63 句\ncrisis B 2\n"
+     }
+    }
+   ]
+  },
+  "long": {
+   "section": "B",
+   "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "Librarians know the value of their community services, and their patrons appreciate their importance as well. But in an increasingly digital world, we see the role of libraries as community and cultural centers at times undervalued. When shrinking municipal budgets combine with the nonstop technological revolution, public library services that focus on building communities face-to-face, inspiring and educating patrons about art, literature, and music, and helping patrons engage in civil discourse can seem old-fashioned. But it is precisely those shrinking budgets and the assault of technologically mediated life that make public libraries' cultural and community offerings more important than ever."
+    },
+    {
+     "letter": "B",
+     "text": "Many people point out the value public libraries bring to their communities. More than just books and banks of computers, libraries are still places where individuals gather to explore, interact, and imagine. Some of the specific ways in which libraries add value to our communities and serve as cultural centers for our patrons are community builders, centers for the arts, and champions of youth. Libraries serve in these capacities and are more than just about information."
+    },
+    {
+     "letter": "C",
+     "text": "As community builders libraries are engaged in incredible work. From tiny public libraries to huge city institutions with multiple branches, libraries across the United States are building community and supporting local culture in exciting ways. These are inspiring and hopefully will encourage librarians interested in community services and cultural outreach to make connections with each other, share ideas, and build partnerships. Supporters of libraries as community builders claim that unless you are out there changing neighborhoods, you are not completing the work you are to do. Strengthening neighborhoods and championing the cultural lives of communities are big responsibilities."
+    },
+    {
+     "letter": "D",
+     "text": "Place-based economic development stresses the importance of offering attractive, functional, and community-based places, such as libraries, in town squares and depressed neighborhoods. Like a major department store in a mall, libraries attract large numbers of people, creating economic opportunities for numerous businesses and organizations in the surrounding area. Large cities, medium-sized ones, and even small towns have successfully transformed their libraries into the hubs(枢纽) of vibrant neighborhoods."
+    },
+    {
+     "letter": "E",
+     "text": "As key municipal agencies, and focal points for community education, libraries are major players in creating livable, environmentally friendly cities and towns. The Urban Libraries Council released a report detailing the unique ways in which libraries can further sustainability at the local level. Beyond ensuring that library construction projects consider environmental impact, libraries can take a lead in supporting local foods and craftsmen, like the Peabody Institute Library's partnering with local businesses to pioneer a farmers' market in their courtyard, or the Richmond Public Library's seed lending library which \"nurtures locally-adapted plant varieties, and fosters community resilience(韧性), self-reliance and a culture of sharing.\""
+    },
+    {
+     "letter": "F",
+     "text": "Archives preserve historic artifacts, oral histories, digital history projects, and scholarly writings relevant to the community, including minority groups. Communities lucky enough to have archivists have a great advantage when it comes to organizing historical records and artifacts. An organized archive is a place where people can research their ancestry and immigration history, do environmental research, and more. An archivist is an advocate for preservation who, among other things, coordinates the restoration of maps and paintings, the digitization of vital records, and the creation of oral history projects. With projects like the Massachussets Memories Road Show and the Veterans History Project, evidence of the importance of archives is everywhere."
+    },
+    {
+     "letter": "G",
+     "text": "In the words of Robert Putnam, \"People may go to the library looking mainly for information, but they find each other there.\" New moms connect at baby story-times; elderly people, often facing difficult life transitions, attend events and find that they make new friends; teenagers meet up in libraries' teen spaces after school; and readers discuss current events in the periodicals room. In libraries, community-building connections are happening all the time."
+    },
+    {
+     "letter": "H",
+     "text": "As Keith Richards said, \"The public library is the great equalizer.\" Despite the rising costs of concert and theater tickets, public library events (including concerts, author visits, and gallery displays) are often offered free of charge, enabling people of any income level to attend. In addition, library book groups allow people to explore and discuss the literary arts, and the Great Stories Club introduces at-risk youth to literature. The best part: it's all free and open to the public."
+    },
+    {
+     "letter": "I",
+     "text": "In a time when education is increasingly expensive, public libraries provide information and educational opportunities free for all people, regardless of their socio-economic status. Offered by libraries across the country, American Library Association's Let's Talk about It programs are wonderful examples of scholar-facilitated learning opportunities in libraries. In addition, many libraries present classes and discussion programs, and some even provide online continuing education courses such as the Universal Class database."
+    },
+    {
+     "letter": "J",
+     "text": "Librarians know that patrons aren't just information consumers, they're information producers. Patrons use the library to gain knowledge in order to create their own new and independent works. Increasing numbers of libraries provide spaces and services that meet the needs of people who want to learn how to edit Wikipedia, set up blogs or podcasts, create their own magazines, and so much more. Many libraries offer art or writing workshops and groups, and some provide music practice rooms for patrons. Programs like ImaginOn in Charlotte, North Carolina, provide exciting models that take community partnership, creativity, and creation to a new level."
+    },
+    {
+     "letter": "K",
+     "text": "The decline of civil discourse stems in part from the fact that it is so easy for people to watch news about, buy products from, and engage—in both the virtual and real worlds—only with those of similar backgrounds and ideologies. Public libraries, through such programs as The Human Library and Socrates Café, can help build small communities of difference that encourage people to interact with and learn from each other through dialogue. By both actively promoting civil discourse through these programs, and modeling and upholding the principles of free inquiry and expression for all, libraries help individuals rediscover the importance of and increased need for civil discourse in American life."
+    },
+    {
+     "letter": "L",
+     "text": "Free tutoring, homework help programs, and summer reading programs for kids and teens help bridge the economic divide that impacts students' academic performance. The cost of hiring a private tutor is well beyond what many library patrons can afford, so libraries offer homework help and tutoring online, by phone, in person, and even through social media and homework apps. Annual summer reading programs also have a positive impact on student performance and, according to a 2010 study conducted by Dominican University's Graduate School of Library and Information Science, students' reading skills get a boost from these popular nationwide events."
+    },
+    {
+     "letter": "M",
+     "text": "Through library collections, programs, and physical spaces, children learn to share, to be engaged in their communities, to participate in the arts, and to explore their immediate world and the world at large. There are surely endless examples of innovative library services for children, including the Middle Country Public Library's Nature Explorium, which engages children in learning about the natural world."
+    },
+    {
+     "letter": "N",
+     "text": "These examples are just a few of the many amazing things that public libraries around the United States (and the world) are doing to build and maintain strong community connections. We encourage you to try some of these ideas in your own libraries, and we hope that these ideas will help you be better able to convince your community leaders of the important role that public libraries play in communities large and small."
+    }
+   ],
+   "statements": [
+    {
+     "no": 36,
+     "stem": "People going to the library in search of information can build connections with each other there.",
+     "options": [],
+     "answer": "G",
+     "explain": {
+      "锚点": "找信息却建立彼此联系",
+      "定位": "In the words of Robert Putnam, \"People may go to the library looking mainly for information,\nbut they find each other there.\"\n用罗伯特·普特南的话说：\"人们去图书馆主要是为了寻找信息，但他们在那里彼此相遇。\"",
+      "改写": "People going to the library in search of information ↔\nPeople may go to the library looking mainly for information\n\"寻找信息\"原样同义\ncan build connections with each other there ↔ they find each other there\n\"找到彼此\"=\"建立连接\"\n根 据 倡 导 图 书 馆 作 为 社 区 建 设 者 的 人 的 观 点 ,如 果 图 书 馆 员 不 改 变 他 们 的 社 区 ,就 没 有 做 好 本 职\n工 作 。"
+     }
+    },
+    {
+     "no": 37,
+     "stem": "According to advocates of libraries as community builders, librarians are not doing their job well if they do not change their communities.",
+     "options": [],
+     "answer": "C",
+     "explain": {
+      "锚点": "倡导者 + 不改变社区即未尽职\nMiddle Country Public Library's Nature Explorium, which engages children in learning about the\nnatural world.\n通过图书馆的馆藏、项目和实体空间，儿童学会分享，积极参与社区，参加艺术活动，并探索身边的\n世界和更广阔的世界。图书馆为儿童提供的创新服务例子无疑数不胜数，其中包括 Middle Country\nPublic Library 的 Nature Explorium，该项目让儿童参与了解自然世界的学习活动。\nN) These examples are just a few of the many amazing things that public libraries around the United\nStates (and the world) are doing to build and maintain strong community connections. We encourage\nyou to try some of these ideas in your own libraries, and we hope that these ideas will help you be\nbetter able to convince your community leaders of the important role that public libraries play in\ncommunities large and small.\n这些例子只是美国各地乃至全世界公共图书馆为建立和维护牢固的社区联系所开展的众多精彩工作中\n的一小部分。我们鼓励你们在自己的图书馆尝试其中的一些做法，也希望这些想法能够帮助你们更好\n地说服社区领导者认识到公共图书馆在大大小小的社区中所发挥的重要作用。\nthey do not change their communities.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "Supporters of libraries as community builders claim that unless you are out there changing\nneighborhoods, you are not completing the work you are to do.\n支持图书馆作为社区建设者的倡导者声称：除非你走出去改变所在社区，否则你就没有完成\n你该做的工作。",
+      "改写": "advocates of libraries as community builders ↔ Supporters of libraries as community builders\nadvocates ↔ Supporters 同义\nlibrarians are not doing their job well if they do not change their communities ↔\nunless you are out there changing neighborhoods, you are not completing the work you are to\ndo\nunless 双否定 ↔ if not 肯定条件",
+      "辨邻": "B B 段虽然出现 community builders 这个标签，但没有任何\"不改变社区就没做好工\n作\"的主张，缺第二层指纹。\nSome of the specific ways in which libraries add value to our communities and serve as cultural\ncenters for our patrons are community builders, centers for the arts, and champions of youth.\n随 着 教 育 成 本 不 断 上 升 ,公 共 图 书 馆 仍 然 是 所 有 人 都 能 获 得 教 育 的 场 所 。"
+     }
+    },
+    {
+     "no": 38,
+     "stem": "With the costs of education continually rising, public libraries remain places where all people can have access to education.",
+     "options": [],
+     "answer": "I",
+     "explain": {
+      "锚点": "教育成本上升 + 人人可获取教育",
+      "定位": "In a time when education is increasingly expensive, public libraries provide information and\neducational opportunities free for all people, regardless of their socio-economic status.\n在教育越来越昂贵的时代，公共图书馆免费向所有人提供信息与教育机会，无论其社会经济\n地位如何。",
+      "改写": "With the costs of education continually rising ↔\nIn a time when education is increasingly expensive\n\"成本上升\"=\"越来越贵\"名词化重构\npublic libraries remain places where all people can have access to education ↔\npublic libraries provide information and educational opportunities free for all people,\nregardless of their socio-economic status\n\"人人有教育机会\"原样同义\nhave access to education.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "辨邻": "H H 段谈的是 concerts, author visits, and gallery displays 这种文化活动免费，不是\neducation；少了\"教育越来越贵\"的前提，整句对不上。\npublic library events (including concerts, author visits, and gallery displays) are often offered free\nof charge, enabling people of any income level to attend\nL L 段聚焦 students 与 tutoring, homework help programs, and summer reading\nprograms，未提及\"教育成本不断上升\"作为整体前提，且适用人群是学生不是所\n有人。\nFree tutoring, homework help programs, and summer reading programs for kids and teens help\nbridge the economic divide that impacts students' academic performance\n图 书 馆 吸 引 大 量 人 群 ,从 而 在 周 边 地 区 创 造 了 许 多 商 业 机 会 。"
+     }
+    },
+    {
+     "no": 39,
+     "stem": "Libraries draw large crowds, thus creating lots of business opportunities in neighboring areas.",
+     "options": [],
+     "answer": "D",
+     "explain": {
+      "锚点": "吸引人流 + 周边商机",
+      "定位": "Like a major department store in a mall, libraries attract large numbers of people, creating\neconomic opportunities for numerous businesses and organizations in the surrounding area.\n就像商场里的主力百货公司一样，图书馆吸引大量人流，为周边的众多企业和机构创造经济\n机会。",
+      "改写": "Libraries draw large crowds ↔ libraries attract large numbers of people\ndraw=attract，crowds=large numbers of people\ncreating lots of business opportunities in neighboring areas ↔\ncreating economic opportunities for numerous businesses and organizations in the\nsurrounding area\nbusiness=economic for businesses，neighboring=surrounding\n随 着 世 界 越 来 越 数 字 化 ,人 们 有 时 会 低 估 图 书 馆 作 为 社 区 和 文 化 中 心 的 作 用 。"
+     }
+    },
+    {
+     "no": 40,
+     "stem": "With the world more and more digitalized, people sometimes underestimate the role of libraries as community and cultural centers.",
+     "options": [],
+     "answer": "A",
+     "explain": {
+      "锚点": "世界数字化 + 角色被低估",
+      "定位": "But in an increasingly digital world, we see the role of libraries as community and cultural\ncenters at times undervalued.\n但是，在一个日益数字化的世界里，我们有时会看到图书馆作为社区与文化中心的角色被\n低估。\ncommunity and cultural centers.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "With the world more and more digitalized ↔ in an increasingly digital world\n\"日益数字化\"原样同义\npeople sometimes underestimate the role of libraries as community and cultural centers ↔\nwe see the role of libraries as community and cultural centers at times undervalued\nunderestimate=undervalued，sometimes=at times\n公 共 图 书 馆 为 儿 童 和 青 少 年 组 织 的 各 种 项 目 有 助 于 缩 小 来 自 不 同 经 济 背 景 的 学 生 之 间 的 差 距 。"
+     }
+    },
+    {
+     "no": 41,
+     "stem": "Various programs organized by public libraries for children and adolescents help narrow the gap between students from varying economic backgrounds.",
+     "options": [],
+     "answer": "L",
+     "explain": {
+      "锚点": "面向儿童青少年的项目 + 缩小经济差距",
+      "定位": "Free tutoring, homework help programs, and summer reading programs for kids and teens\nhelp bridge the economic divide that impacts students' academic performance.\n面向少年儿童的免费辅导、作业辅导项目以及暑期阅读项目，帮助弥合那条影响学生学业表\n现的经济鸿沟。",
+      "改写": "Various programs organized by public libraries for children and adolescents ↔\nFree tutoring, homework help programs, and summer reading programs for kids and teens\n上位词 programs 总括多个具体项目\nnarrow the gap between students from varying economic backgrounds ↔\nbridge the economic divide that impacts students' academic performance\nnarrow=bridge，gap=divide",
+      "辨邻": "M M 段聚焦 children learn to share, to be engaged in their communities, to\nparticipate in the arts，与题干\"缩小经济差距\"无对应。\nThrough library collections, programs, and physical spaces, children learn to share, to be engaged\nin their communities, to participate in the arts, and to explore their immediate world and the world\nat large.\n在 有 组 织 的 档 案 馆 中 ,人 们 可 以 研 究 自 己 的 家 族 史 ,了 解 他 们 的 祖 先 是 如 何 来 到 新 大 陆 定 居 的 。"
+     }
+    },
+    {
+     "no": 42,
+     "stem": "In an organized archive, people can do research on their family history and find out how their ancestors came to settle in the new land.",
+     "options": [],
+     "answer": "F",
+     "explain": {
+      "锚点": "档案 + 家族史 + 祖辈如何来到新土地",
+      "定位": "An organized archive is a place where people can research their ancestry and immigration\nhistory, do environmental research, and more.\n一个组织有序的档案馆，是人们可以研究自己的祖辈血统与移民史、做环境研究等的地方。\nbetween students from varying economic backgrounds.\nancestors came to settle in the new land.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "In an organized archive ↔ An organized archive is a place\n原样复现\npeople can do research on their family history ↔ people can research their ancestry\nfamily history=ancestry\nfind out how their ancestors came to settle in the new land ↔ immigration history\n\"移民史\"= 祖辈如何来到新土地\n公 共 图 书 馆 组 织 文 化 活 动 ,通 常 允 许 不 同 收 入 水 平 的 人 免 费 参 加 。"
+     }
+    },
+    {
+     "no": 43,
+     "stem": "Public libraries organize cultural events, often allowing people of different income levels to attend free of charge.",
+     "options": [],
+     "answer": "H",
+     "explain": {
+      "锚点": "文化活动 + 不同收入层次免费参与",
+      "定位": "Despite the rising costs of concert and theater tickets, public library events (including\nconcerts, author visits, and gallery displays) are often offered free of charge, enabling people\nof any income level to attend.\n尽管音乐会和剧院门票越来越贵，公共图书馆举办的活动（包括音乐会、作家见面会和画廊\n展览）却常常免费提供，让任何收入水平的人都能参加。",
+      "改写": "Public libraries organize cultural events ↔\npublic library events (including concerts, author visits, and gallery displays)\ncultural events 上位概括\nallowing people of different income levels to attend free of charge ↔\noffered free of charge, enabling people of any income level to attend\nallowing=enabling，different=any income level",
+      "辨邻": "I I 段谈的是 provide information and educational opportunities free for all\npeople，与题干 cultural events 对象不一致。\npublic libraries provide information and educational opportunities free for all people, regardless of\ntheir socio-economic status\n除 了 作 为 信 息 提 供 者 之 外 ,图 书 馆 还 为 社 区 提 供 许 多 其 他 重 要 服 务 。"
+     }
+    },
+    {
+     "no": 44,
+     "stem": "Besides being an information provider, the library performs many other important services for the community.",
+     "options": [],
+     "answer": "B",
+     "explain": {
+      "锚点": "信息提供者之外的多重服务",
+      "定位": "More than just books and banks of computers, libraries are still places where individuals\ngather to explore, interact, and imagine.\n图书馆不仅是书籍与成排电脑的所在，仍是人们聚集起来探索、互动与想象的地方。\nfree of charge.\ncommunity.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "Besides being an information provider ↔ More than just books and banks of computers\nbesides=more than just，两种总览结构互替\nthe library performs many other important services for the community ↔\nLibraries serve in these capacities and are more than just about information\nperforms many other services=serve in these capacities + more than information",
+      "辨邻": "A A 段 we see the role of libraries as community and cultural centers at times\nundervalued 谈的是评价（低估），而非\"列举信息以外的多种服务\"。\npublic library services that focus on building communities face-to-face, inspiring and educating\npatrons about art, literature, and music, and helping patrons engage in civil discourse can seem\nold-fashioned\nN N 段 These examples are just a few of the many amazing things that public\nlibraries around the United States (and the world) are doing to build and\nmaintain strong community connections 落点是\"鼓励复制 + 说服领导\"，与题干的\n总览主张不一致。\nWe encourage you to try some of these ideas in your own libraries, and we hope that these ideas\nwill help you be better able to convince your community leaders of the important role that public\nlibraries play in communities large and small.\n公 共 图 书 馆 可 以 帮 助 建 立 由 不 同 背 景 和 意 识 形 态 的 人 组 成 的 小 型 社 区 。"
+     }
+    },
+    {
+     "no": 45,
+     "stem": "Public libraries can help build small communities of people with different backgrounds and ideologies.",
+     "options": [],
+     "answer": "K",
+     "explain": {
+      "锚点": "不同背景与意识形态的小型社区",
+      "定位": "Public libraries, through such programs as The Human Library and Socrates Café, can help\nbuild small communities of difference that encourage people to interact with and learn from\neach other through dialogue.\n公共图书馆通过 The Human Library 和 Socrates Café 等项目，能够帮助构建由差异组成\n的小型社区，鼓励人们通过对话相互交流、相互学习。",
+      "改写": "build small communities of people with different backgrounds and ideologies ↔\nbuild small communities of difference\nof difference 展开为 of people with different ...\nPublic libraries can help ↔\nPublic libraries, through such programs as The Human Library and Socrates Café, can help\n原样复现\nideologies.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "辨邻": "G G 段 community-building connections are happening all the time 强调的是\"找信\n息 → 找到彼此\"的反差，与题干\"不同背景与意识形态\"的限定不一致。\nNew moms connect at baby story-times; elderly people, often facing difficult life transitions, attend\nevents and find that they make new friends; teenagers meet up in libraries' teen spaces after school;\nand readers discuss current events in the periodicals room.\nPARAGRAPH MAP · 段落主旨图\n14 个 段 落 各 讲 了 什 么\n逐段一句主旨 + 该段最具区分度的「信息指纹」，是逐句回扫定位的工作台。\nA 提出全文论点：在日益数字化与预算缩减的背景下，图书馆作为社区与文化中心的角\n色被低估，但恰恰因此变得比以往更重要。\n信息指纹  数字化时代角色被低估\nB 总览段：图书馆不只是书与电脑，还是社区建设者、艺术中心、青少年守护者，承担\n信息以外的多重价值。\n信息指纹  信息之外的多重身份总览\nC 讲图书馆作为社区建设者的角色，并引述支持者观点：不走出去改变社区，就没做好\n工作。\n信息指纹  不改变社区即未完成工作\nD 以\"基于地点的经济发展\"切入，把图书馆类比为商场里的主力百货，能吸引人流、为\n周边企业带来商机。\n信息指纹  图书馆如主力百货带动周边商机\nE 讲图书馆推动城市可持续性，举例本地农夫市集与种子借阅图书馆等环保与本地经济\n实践。\n信息指纹  可持续与本地食物 / 种子借阅\nF 讲档案馆作用：保存口述史、数字化档案，帮助人们研究家族史与移民史。\n信息指纹  档案馆与家族 / 移民史研究\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nG 引用罗伯特·普特南的话：人们到图书馆找信息，却在那里找到了彼此，举新妈妈、老\n人、青少年、读者的例子说明社区连接。\n信息指纹  找信息却找到彼此\nH 引用基思·理查兹的话\"公共图书馆是伟大的平等器\"：演出和讲座往往免费，让不同收\n入层次的人都能参与。\n信息指纹  伟大的平等器 / 免费文化活动\nI 在教育日益昂贵的时代，公共图书馆免费向所有人提供信息与教育机会，举 American\nLibrary Association 的 Let's Talk about It 项目为例。\n信息指纹  教育昂贵 / 免费向所有人开放\nJ 强调读者也是\"信息生产者\"：图书馆为想做维基百科、博客、播客、杂志、艺术与音\n乐创作的人提供空间与服务。\n信息指纹  读者亦是信息生产者\nK 讲公民对话的衰落与图书馆的补救：通过 The Human Library、Socrates Café 等项\n目，把不同背景与意识形态的人聚到一起对话。\n信息指纹  不同背景与意识形态的小型社区\nL 免费辅导、作业辅导与暑期阅读项目帮助弥合影响学生学业表现的经济鸿沟。\n信息指纹  弥合学生经济鸿沟的辅导与暑期阅读\nM 讲图书馆面向儿童的服务：通过馆藏、项目与空间让孩子学会分享、参与社区与艺\n术，举 Nature Explorium 为例。\n信息指纹  面向儿童 / Nature Explorium\nN 结尾段：鼓励读者把这些做法引入自家图书馆，并向社区领导者证明公共图书馆的重\n要角色。\n信息指纹  鼓励复制 / 说服社区领导\nSENTENCE INSIGHTS · 句子精讲\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\n28 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nWhen shrinking municipal budgets combine with the nonstop technological\nrevolution, public library services that focus on building communities face-to-face,\ninspiring and educating patrons about art, literature, and music, and helping\npatrons engage in civil discourse can seem old-fashioned.\nA段，第3句\nMany people point out the value public libraries bring to their communities.\nB段，第1句\nMore than just books and banks of computers, libraries are still places where\nindividuals gather to explore, interact, and imagine.\nB段，第2句\nSome of the specific ways in which libraries add value to our communities and\nserve as cultural centers for our patrons are community builders, centers for the\narts, and champions of youth.\nB段，第3句\nAs community builders libraries are engaged in incredible work.\nC段，第1句\nSupporters of libraries as community builders claim that unless you are out there\nchanging neighborhoods, you are not completing the work you are to do.\nC段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nLike a major department store in a mall, libraries attract large numbers of people,\ncreating economic opportunities for numerous businesses and organizations in the\nsurrounding area.\nD段，第2句\nLarge cities, medium-sized ones, and even small towns have successfully\ntransformed their libraries into the hubs(枢纽) of vibrant neighborhoods.\nD段，第3句\nThe Urban Libraries Council released a report detailing the unique ways in which\nlibraries can further sustainability at the local level.\nE段，第2句\nCommunities lucky enough to have archivists have a great advantage when it\ncomes to organizing historical records and artifacts.\nF段，第2句\nAn organized archive is a place where people can research their ancestry and\nimmigration history, do environmental research, and more.\nF段，第3句\nAn archivist is an advocate for preservation who, among other things, coordinates\nthe restoration of maps and paintings, the digitization of vital records, and the\ncreation of oral history projects.\nF段，第4句\nNew moms connect at baby story-times; elderly people, often facing difficult life\ntransitions, attend events and find that they make new friends; teenagers meet up\nin libraries' teen spaces after school; and readers discuss current events in the\nperiodicals room.\nG段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nDespite the rising costs of concert and theater tickets, public library events\n(including concerts, author visits, and gallery displays) are often offered free of\ncharge, enabling people of any income level to attend.\nH段，第2句\nIn addition, library book groups allow people to explore and discuss the literary\narts, and the Great Stories Club introduces at-risk youth t"
+     }
+    }
+   ],
+   "title_parts": [
+    "Why Your Library Is the Most Important Place in Town"
+   ]
+  },
+  "reading": [
+   {
+    "title": "Passage One",
+    "paragraphs": [
+     "Nationally, one in six children miss 15 or more days of school in a year. Education officials have deplored all this missed instruction.",
+     "These chronically absent students suffer academically because of all the classroom instruction they miss out on. In 2015, the U.S. secretary of education responded to this crisis, urging communities to support every student to attend every day and be successful in school. His open letter stated that missing 10% of school days in a year for any reason—excused or unexcused—is a primary cause of low academic achievement.",
+     "Worrying about whether children attend school makes sense. After all, if students don't show up, teachers can't teach them.",
+     "But what if America's attendance crisis is about much more than students missing class? What if, instead, it is a reflection of family and community crises these students face—such as being ejected from the family apartment, fearing for their safety in their neighborhood or suffering an illness?",
+     "As social scientists we investigated how excused and unexcused absences relate to children's academic achievement.",
+     "We find that absences excused by a parent do little to harm children's learning. In fact, children with no unexcused absences—but 15 to 18 excused absences—have test scores equal to their peers who have no absences.",
+     "Meanwhile, the average child with even just one unexcused absence does much worse academically than peers with none.",
+     "We believe unexcused absence is a strong signal of the many challenges children and families face, including economic and medical hardships. Unexcused absences can be a powerful signal of how those out-of-school challenges affect children's academic progress.",
+     "Our evidence suggests unexcused absences are problematic, but for a different reason than people often think. Absence from school, and especially unexcused absence, matters mainly as a signal of many crises children and their families may be facing. It matters less as a cause of lower student achievement due to missed instruction.",
+     "How we choose to think of school absences matters for educational policy. School attendance policies typically hold schools and families accountable for the days children miss, regardless of whether they were excused or unexcused absences.",
+     "These policies assume that missing school for any reason harms children academically because they are missing classroom instruction. They also assume that schools will be able to effectively intervene by reducing student absences. We find neither to be the case.",
+     "As a result, these attendance policies end up disproportionately punishing families dealing with out-of-school crises in their lives and pressuring schools who serve them to get students to school more often.",
+     "We instead suggest using unexcused absence from school as a signal to channel resources to the children and families who need them most."
+    ],
+    "questions": [
+     {
+      "no": 46,
+      "stem": "What does the U.S. secretary of education say in his open letter?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is of vital importance to respond promptly to the school absence crisis."
+       },
+       {
+        "letter": "B",
+        "text": "The academic performance of chronically absent students is deplorable."
+       },
+       {
+        "letter": "C",
+        "text": "Low academic achievement is mainly attributed to school absences."
+       },
+       {
+        "letter": "D",
+        "text": "The effect of school absences on American education is worrisome."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What does the U.S. secretary of education say in his open letter? 问的是某人具体说的\n内容，答案就在原文某句话里，不需推断。",
+       "拆句": "结构是 What does the U.S. secretary of education say in his open letter?——典型\nwhat 引导的特殊疑问句，主语 the U.S. secretary of education，谓语 say，介词短语 in\nhis open letter 限定 say 的发生场景；无从句、无否定、无陷阱。",
+       "定位": "His open letter stated that missing 10% of school days in a year for any reason—excused or\nunexcused—is a primary cause of low academic achievement.\n他的公开信指出，一年缺课 10%——无论是否有故——是低学业成就的一个主要原因。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 过度推断\n公开信里没有任何关于 \"必须迅速回应\" 的话——urging communities to support\nevery student 是劝学校社区支持学生出勤，不是对 respond promptly 的呼吁；A 项\n把作者（urging）的动作改写成信件内容，且加了原文没有的 \"vital importance /\npromptly\" 程度词。\nB) 偷换概念\ndeplored 在原文里描述的是 Education officials 对 \"all this missed instruction\" 的态\n度，B 项把它偷换成了 \"chronically absent students 的 academic performance is\ndeplorable\"——主语从 \"缺课现象\" 偷换成 \"学生的学业表现\"，evaluatee 错位。\nC) ✓ 正确\nmissing 10% of school days in a year for any reason ↔ school absences\nis a primary cause of low academic achievement ↔\nLow academic achievement is mainly attributed to\nC 项把 missing 10% of school days … is a primary cause of low academic\nachievement 的主动因果倒装为 \"低学业主要归因于缺课\" 的被动因果，与预判 \"缺课是\n学业差的主因\" 完全吻合。\nD) 张冠李戴\n公开信原文用 primary cause 的客观因果定性，并未对 \"school absences 对美国教育\n的影响\" 作 worrisome 这种情感色彩评价——D 项把 Worrying 段的句首词搬到这里，\n但那是作者对 \"担心缺勤\" 的转述，并非教育部长公开信的内容。\n作 者 对 学 校 缺 勤 有 什 么 发 现 ?\nA) 请假缺勤对儿童学习影响很小。 B) 无故缺勤和请假缺勤之间几乎没有差别。\nC) 请假缺勤导致相对更好的学业表现。 D) 无故缺勤对学校和家庭都是一个巨大挑战。"
+      }
+     },
+     {
+      "no": 47,
+      "stem": "What do the authors find about school absences?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Excused school absences have little impact on children's learning."
+       },
+       {
+        "letter": "B",
+        "text": "There is little difference between unexcused and excused absences."
+       },
+       {
+        "letter": "C",
+        "text": "Excused absences lead to comparatively better school performance."
+       },
+       {
+        "letter": "D",
+        "text": "Unexcused absences are a big challenge to both schools and families."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What do the authors find about school absences? 问的是作者的客观发现，原文必有对\n应陈述句，不属于推断。",
+       "拆句": "结构是 What do the authors find about school absences?——What 作 find 的宾语，\n主语 the authors，介词短语 about school absences 限定 find 的话题范围；句法简单，\n没有陷阱。",
+       "定位": "We find that absences excused by a parent do little to harm children's learning.\n我们发现，由家长请假的 excused absences 对孩子的学习几乎没有伤害。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) ✓ 正确\nabsences excused by a parent ↔ Excused school absences\ndo little to harm children's learning ↔ have little impact on children's learning\nA 项是 P6 第一句的字面同义改写——主语 excused absences、谓语 do little to\nharm 全部一一对应，无任何添加或扭曲，与预判完全吻合。\nB) 与原文相反\n原文 the average child with even just one unexcused absence does much worse\nacademically than peers with none 明确指出 unexcused 与 excused 差异很大——B\n项 little difference 与原文 much worse 直接相反。\nC) 过度推断\n原文只说 excused absences do little to harm、有 excused 缺勤的孩子 have test\nscores equal to their peers who have no absences——是 \"equal to\"（相当），不\n是 comparatively better（相对更好）。\"持平\" 被悄悄抬升为 \"更好\"。\nD) 答非所问\nUnexcused absences are a big challenge to both schools and families 谈的是\nunexcused 对学校和家庭构成挑战——题干 Q47 问的是 \"authors 关于 school\nabsences 的发现\"，作者的核心发现是 excused 不损学（P6），而非 unexcused 对学\n校家庭有多挑战。话题偏离。\n作 者 对 无 故 缺 勤 持 什 么 看 法 ?\nA) 由于错过了教学,它们可能导致学生学业成绩下降。\nB) 它们直接指向儿童及其家庭面临的许多校外挑战。\nC) 在制定教育政策时,美国政府通常会忽视这些问题。\nD) 它们向儿童及其家庭发出了未来可能面临危机的明确信号。"
+      }
+     },
+     {
+      "no": 48,
+      "stem": "What do the authors believe concerning unexcused school absences?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are likely to cause a decrease in students' academic achievements due to missed instruction."
+       },
+       {
+        "letter": "B",
+        "text": "They point directly to many of the out-of-school challenges confronting children and their families."
+       },
+       {
+        "letter": "C",
+        "text": "They are matters the American government typically ignores when formulating educational policies."
+       },
+       {
+        "letter": "D",
+        "text": "They give a clear signal to children and their families of the crises they are likely to face in the future."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What do the authors believe concerning unexcused school absences? 问的是作者已\n经明说的观点，原文有原句，属于细节题。",
+       "拆句": "结构是 What do the authors believe concerning unexcused school absences?——\nconcerning 等于 about，是介词，引出讨论对象；与 Q47 唯一的差异在限定词\nunexcused，读题时务必圈出。\nfamilies.\nC) They are matters the American government typically ignores when formulating educational\npolicies.\nD) They give a clear signal to children and their families of the crises they are likely to face in the\nfuture.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "定位": "We believe unexcused absence is a strong signal of the many challenges children and families\nface, including economic and medical hardships.\n我们认为，无故缺勤是孩子和家庭所面临诸多挑战的强烈信号，包括经济与医疗方面的\n困难。",
+       "选项": "A) 与原文相反\nThey are likely to cause a decrease in students' academic achievements due to\nmissed instruction 是作者明确反对的观点——It matters less as a cause of lower\nstudent achievement due to missed instruction 中 \"matters less as a cause\" 直接\n否定了 \"缺课通过 missed instruction 导致学业下降\" 这一因果。A 项把作者反对的观\n点扣给作者本人。\nB) ✓ 正确\nis a strong signal of ↔ point directly to\nthe many challenges children and families face ↔\nmany of the out-of-school challenges confronting children and their families\nB 项把 is a strong signal of 改写为 point directly to——\"信号\" 与 \"指向\" 是六级常见\n的隐喻互换，与预判 \"无故缺勤指向校外挑战\" 完全吻合。\nC) 无中生有\n原文未说政府 typically ignores unexcused absences——恰恰相反，P10 说政策\nhold schools and families accountable for the days children miss，是 \"管太严\" 而\n非 \"忽视\"。C 项凭空捏造 \"政府忽视\" 这一事实。\nD) 偷换概念\n原文 is a strong signal of the many challenges children and families face 用一般现\n在时 face，指 \"当下面对\" 的挑战；D 项改成 the crises they are likely to face in the\nfuture 把时间挪到未来——把 \"反映当下危机\" 偷换成 \"预测未来危机\"。\n美 国 教 育 政 策 所 基 于 的 假 设 是 什 么 ?\nA) 儿童的学业表现取决于减少缺勤次数。 B) 学校可以通过有效干预提高儿童的学业表现。\nC) 学校和家庭都应对校外危机负责。 D) 儿童的学业表现与教学质量密切相关。"
+      }
+     },
+     {
+      "no": 49,
+      "stem": "What is the assumption underlying education policies in the U.S.?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Children's academic performance depends on reducing the number of absences."
+       },
+       {
+        "letter": "B",
+        "text": "Schools can boost children's academic performance by effective intervention."
+       },
+       {
+        "letter": "C",
+        "text": "Schools as well as families should be held responsible for out-of-school crises."
+       },
+       {
+        "letter": "D",
+        "text": "Children's academic performance is closely related to the quality of instruction."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What is the assumption underlying education policies in the U.S.? 问的是原文已经写\n明的预设，不是要读者推断政策背后的隐含逻辑。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "拆句": "结构是 What is the assumption underlying education policies in the U.S.?——主语是\nthe assumption，underlying 是现在分词作后置定语（= that underlies），限定\nassumption 是 \"作为政策基础的\" 那种预设；不要把 underlying 误读为时间状语。",
+       "定位": "They also assume that schools will be able to effectively intervene by reducing\nstudent absences.\n这些政策还预设，学校能通过减少学生缺勤来有效进行干预。",
+       "选项": "A) 偷换概念\n原文 missing school for any reason harms children academically 是 \"缺课损学\n业\"——A 项 Children's academic performance depends on reducing the number\nof absences 把它倒过来说 \"学业取决于减少缺勤\"，表面相近但因果主语错位：原文主\n语是 \"缺课\"，A 项主语变成 \"学业\"，且 depends on 把单向因果偷换为 \"取决于\" 这一\n更强的依存关系。\nB) ✓ 正确\nschools will be able to effectively intervene ↔\nSchools can boost children's academic performance by effective intervention\nby reducing student absences + These policies assume that missing school for any reason harms\nchildren academically\n↔ boost children's academic performance\nB 项把第二个 assume（学校能有效干预）与前一句的因果（缺课损学业）合起来——\n干预 → 减少缺勤 → 提升学业，是政策预设的完整逻辑，与预判吻合。\nC) 张冠李戴\n原文 hold schools and families accountable for the days children miss 说政策让学\n校和家庭对 \"缺课天数\" 负责，而不是对 out-of-school crises 负责——\"out-of-school\ncrises\" 是 out-of-school challenges 里的概念，C 项把它扣到了 \"政策让学校家庭负责\n的对象\" 头上，移花接木。\nD) 无中生有\n原文从头到尾在讨论 attendance / absences / missed instruction（错过的教学），\n从未讨论 the quality of instruction（教学质量）——D 项凭空引入 \"教学质量\" 概念，\n与原文核心论域无关。\n作 者 建 议 如 何 处 理 学 校 缺 勤 问 题 ?\nA) 找出其根本原因。 B) 重新制定学校出勤政策。 C) 将资源用于帮助有需要的儿童。\nD) 向学校施压以减少无故缺勤。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 50,
+      "stem": "What do the authors suggest doing regarding school absences?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Identifying their underlying causes."
+       },
+       {
+        "letter": "B",
+        "text": "Reframing school attendance policies."
+       },
+       {
+        "letter": "C",
+        "text": "Directing resources to helping needy children."
+       },
+       {
+        "letter": "D",
+        "text": "Pressuring schools to reduce unexcused ones."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What do the authors suggest doing regarding school absences? 问的是作者明说的建\n议，原文有原句，不需推断。",
+       "拆句": "结构是 What do the authors suggest doing regarding school absences?——suggest\ndoing 是 suggest 接动名词的固定搭配，What 在动名词 doing 后充当宾语；regarding\n= about，限定话题。结构平铺直叙，无陷阱。",
+       "定位": "We instead suggest using unexcused absence from school as a signal to channel resources to\nthe children and families who need them most.\n我们反而建议：把无故缺勤作为信号，把资源调配给最需要这些资源的孩子和家庭。",
+       "选项": "A) 答非所问\n原文 P13 的建议是 \"把 unexcused absence 当信号 → 把资源调配给需要者\"，不是\nIdentifying their underlying causes（找缺勤的根本原因）——作者已经在前文给出原\n因（家庭/社区危机），末段不再建议 \"找原因\"，而是 \"用信号导资源\"。\nB) 过度推断\n原文 P10–P12 批评了现行政策，但 We instead suggest 的建议内容是 \"用\nunexcused absence 当信号导资源\"，而不是 Reframing school attendance policies\n（重构考勤政策）——作者直接给出替代做法，没把 \"重构政策\" 作为建议本身提出。\nC) ✓ 正确\nchannel resources to ↔ Directing resources to\nthe children and families who need them most ↔ needy children\nC 项把 channel resources to 直接对应 Directing resources to，把 who need them\nmost 压缩为 needy——两步同义改写都是六级高频考法，与预判完全吻合。\nD) 与原文相反\n原文 P12 明确指出现行政策 pressuring schools who serve them to get students to\nschool more often 是负面后果，作者是 \"批评施压\"——D 项 Pressuring schools to\nreduce unexcused ones 反而把 \"施压学校\" 作为作者的建议，与原文立场完全相反。\nSENTENCE INSIGHTS · 句子精讲\n14 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nWorrying about whether children attend school makes sense.\n第3段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAfter all, if students don't show up, teachers can't teach them.\n第3段，第2句\nMeanwhile, the average child with even just one unexcused absence does much\nworse academically than peers with none.\n第7段，第1句\nWe believe unexcused absence is a strong signal of the many challenges children\nand families face, including economic and medical hardships.\n第8段，第1句\nSchool attendance policies typically hold schools and families accountable for the\ndays children miss, regardless of whether they were excused or unexcused\nabsences.\n第10段，第2句\nWe find neither to be the case.\n第11段，第3句\nAs a result, these attendance policies end up disproportionately punishing families\ndealing with out-of-school crises in their lives and pressuring schools who serve\nthem to get students to school more often.\n第12段，第1句\nWe instead suggest using unexcused absence from school as a signal to channel\nresources to the children and families who need them most.\n第13段，第1句\nExcused school absences have little impact on children's learning.\n第47题，A\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nUnexcused absences are a big challenge to both schools and families.\n第47题，D\nThey are likely to cause a decrease in students' academic achievements due to\nmissed instruction.\n第48题，A\nThey are matters the American government typically ignores when formulating\neducational policies.\n第48题，C\nSchools as well as families should be held responsible for out-of-school crises.\n第49题，C\nWhat do the authors suggest doing regarding school absences?\n第50题题干\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  70 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\nabsence B 1\nn. 缺席\n本篇26 次 · 真题 42 句\nunexcused B 2\nadj. （缺勤、缺席等）未经准许的，无正当…\n本篇14 次 · 真题 14 句\nacademic B 2\nadj. 学术的\n本篇11 次 · 真题 104 句\ncrisis B 2\nn. 危机\n本篇8 次 · 真题 62 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\npolicy B 1\nn. 政策\n本篇6 次 · 真题 103 句\nperformance B 1\nn. 表演\n本篇5 次 · 真题 98 句\nachievement B 1\nn. 成就\n本篇5 次 · 真题 44 句\nsignal B 1\nn. 信号\n本篇5 次 · 真题 42 句\nchallenge B 1\nn. 挑战\n本篇4 次 · 真题 119 句\nauthor A 2\nn. 作者\n本篇3 次 · 真题 264 句\nreduce B 1\nv. 减少，降低（数量、大小、程度等）\n本篇3 次 · 真题 138 句\nlikely A 2\nadj. 很可能的\n本篇2 次 · 真题 228 句\ncommunity A 2\nn. 社区\n本篇2 次 · 真题 163 句\nlearning A 1\nn. 学习\n本篇2 次 · 真题 128 句\nresource B 1\nn. 资源\n本篇2 次 · 真题 119 句\ndue B 1\nadj. 预期的\n本篇2 次 · 真题 70 句\npeer B 2\nn. 同龄人\n本篇2 次 · 真题 62 句\nsuffer B 1\nv. 遭受（痛苦、疾病、损失等）\n本篇2 次 · 真题 59 句\npressure B 1\nn. 心理压力\n本篇2 次 · 真题 57 句\nmainly B 1\nadv. 主要地\n本篇2 次 · 真题 53 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nrespond B 1\nv. 回答，答复\n本篇2 次 · 真题 52 句\nattend A 2\nv. 出席，参加（会议、活动等）\n本篇2 次 · 真题 46 句\nharm B 1\nn. 伤害\n本篇2 次 · 真题 46 句\neducational B 1\nadj. 教育的\n本篇2 次 · 真题 44 句\nassume B 2\nv. 假定\n本篇2 次 · 真题 31 句\ntypically B 1\nadv. 通常，一般\n本篇2 次 · 真题 26 句\neffect A 2\nn. 影响\n本篇1 次 · 真题 191 句\nimpact B 2\nn. 影响\n本篇1 次 · 真题 185 句\neconomic B 2\nadj. 经济的\n本篇1 次 · 真题 167 句\naffect B 1\nv. 影响\n本篇1 次 · 真题 116 句\naverage A 2\nadj. 平均的\n本篇1 次 · 真题 112 句\nquality A 2\nn. 质量\n本篇1 次 · 真题 112 句\nsupport A 2\nv. 支持\n本篇1 次 · 真题 103 句\ncase A 2\nn. 情况\n本篇1 次 · 真题 97 句\neffective B 1\nadj. 有效的，起作用的\n本篇1 次 · 真题 94 句\nevidence B 1\nn. 证据\n本篇1 次 · 真题 87 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nimportance B 1\nn. 重要性\n本篇1 次 · 真题 60 句\nboost B 2\nv. 提高\n本篇1 次 · 真题 55 句\npowerful B 1\nadj. 强大的\n本篇1 次 · 真题 50 句\nignore B 1\nv. 忽视;不理睬\n本篇1 次 · 真题 46 句\neffectively B 2\nadv. 有效地\n本篇1 次 · 真题 43 句\nresponsible B 1\nadj. 负责的\n本篇1 次 · 真题"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Passage Two",
+    "paragraphs": [
+     "After earning a bachelor's degree, I was determined to do what I love. I headed straight to graduate school to investigate the social problems that fascinated me.",
+     "For almost a decade, I told everyone I encountered that they should do the same. \"Follow your passion,\" I counseled. \"You can figure out the employment stuff later.\"",
+     "It wasn't until I began to research this widely accepted career advice that I understood how problematic it really was.",
+     "As a sociologist, I interviewed college students and professional workers to learn what it really meant to pursue their dreams, which I will refer to here as the passion principle. I was stunned by what I found out about this principle in the research for my new book.",
+     "Surveys show the American public has long held the passion principle in high regard as a career decision-making priority. And its popularity is even stronger among those facing job instability.",
+     "Advocates of the passion principle found it compelling because they believed that following one's passion can provide workers with both the motivation necessary to work hard and a place to find fulfillment.",
+     "Yet, what I found is that following one's passion does not necessarily lead to fulfillment, but is one of the most powerful cultural forces perpetuating overwork. I also found that promoting the pursuit of one's passion helps perpetuate social inequalities due to the fact that not everyone has the same economic resources to allow them to pursue their passion with ease.",
+     "While the passion principle is broadly popular, not everyone has the necessary resources to turn their passion into a stable, good-paying job. Passion-seekers from wealthy families are better able to wait until a job they are passionate about comes along without worrying about student loans in the meantime. They are also better situated to take unpaid internships to get their foot in the door while their parents pay their rent. And they often have access to parents' social networks to help them find jobs. Surveys revealed that working-class and first-generation college graduates, regardless of their career field, are more likely than their wealthier peers to end up in low-paying unskilled jobs when they pursue their passion.",
+     "Colleges, workplaces and career counselors who promote the \"follow your passion\" path for everyone, without leveling the playing field, help perpetuate socioeconomic inequalities among career aspirants.",
+     "It's not just well-off passion-seekers who benefit from the passion principle. Employers of passionate workers do, too. Potential employers showed greater interest in passionate applicants in part because they believed the applicants would work hard at their jobs without expecting an increase in pay. They even sacrifice a good salary, job stability and leisure time to work in a job they love."
+    ],
+    "questions": [
+     {
+      "no": 51,
+      "stem": "What did the author advise people do for almost a decade?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Figure out what is the most fascinating job."
+       },
+       {
+        "letter": "B",
+        "text": "Follow widely accepted career counsel."
+       },
+       {
+        "letter": "C",
+        "text": "Pursue their careers with passion."
+       },
+       {
+        "letter": "D",
+        "text": "Do whatever they are zealous for."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What did the author advise people do for almost a decade 用 What did 直接问事实，\n没有 infer/suggest/imply/mainly about 等推断或主旨信号。",
+       "拆句": "What did the author advise people do for almost a decade 是 What 引导的特殊疑问\n句，主干 the author advise people do，其中 advise people do 是 advise 后接省略 to\n的不定式（口语化结构，do 前无 to），for almost a decade 是时间状语修饰整个动作，\n无陷阱。",
+       "定位": "For almost a decade, I told everyone I encountered that they should do the same. \"Follow\nyour passion,\" I counseled. \"You can figure out the employment stuff later.\"\n在将近十年的时间里，我告诉我遇到的每一个人：他们应该和我做一样的事。我劝告说：\n「追随你的激情」「就业那些事儿你以后再琢磨」。",
+       "选项": "A) 偷换概念\nFigure out what is the most fascinating job 把 fascinated 这个形容作者自己研究方\n向的词嫁接到 job 上，原文 P2 是作者劝别人 follow passion，不是劝别人去找最有趣\n的工作。\nB) 张冠李戴\nFollow widely accepted career counsel 把作者自己当年发出的建议描述为去跟随别人\n的建议，但原文 I counseled 表明作者本人就是 counsel 的发出者。\nC) 偷换概念\nPursue their careers with passion 是『用激情去追求事业』，原文是『追随你的激\n情』，二者并不等价：前者是把激情当工作态度，后者是把激情当工作方向。\nD) ✓ 正确\nFollow your passion ↔ Do whatever they are zealous for\n预判答案是『追随激情/做自己热爱的事』，Do whatever they are zealous for 用\nzealous for 同义替换 passion，正中预判。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n作 者 通 过 研 究 对 热 情 原 则 有 何 感 受 ?\nA) 他对其后果感到震惊。 B) 他进一步确信了其合理性。 C) 他贯彻执行它实际上是正确的。\nD) 他对其广泛流行感到震撼。"
+      }
+     },
+     {
+      "no": 52,
+      "stem": "How did the author feel about the passion principle through his research?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "He was astonished by its consequences."
+       },
+       {
+        "letter": "B",
+        "text": "He was further convinced of its soundness."
+       },
+       {
+        "letter": "C",
+        "text": "He was actually right to follow it through."
+       },
+       {
+        "letter": "D",
+        "text": "He was struck by its broad popularity."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "How did the author feel about the passion principle through his research 直接问研究\n后的具体感受，是有明确指向的事实题。",
+       "拆句": "How did the author feel about the passion principle through his research 是 How 引\n导的特殊疑问句，主干 the author feel about the passion principle，through his\nresearch 作方式状语，限定感受产生的途径，无陷阱。",
+       "定位": "I was stunned by what I found out about this principle in the research for my new book.\n在为新书做的研究中，我被自己关于这一原则的发现震惊了。",
+       "选项": "A) ✓ 正确\nI was stunned by what I found out ↔ He was astonished by its consequences\n预判是『被研究发现震惊』，astonished by its consequences 把震惊源具体落到\nconsequences 上，与原文 P7 起列举的负面后果一致。\nB) 与原文相反\nHe was further convinced of its soundness 说作者更加确信激情原则的正确性，但原\n文 how problematic it really was 与 stunned 均显示作者发现了它的问题，立场是反\n向的。\nC) 与原文相反\nHe was actually right to follow it through 说作者证实自己当初跟随激情是对的，但\n原文 does not necessarily lead to fulfillment 表明作者得出的是『追随激情未必带来\n满足』的反思结论，并非自我肯定。\nD) 答非所问\nHe was struck by its broad popularity 把震惊对象错挂到『大众接受度』上，但题干\n问的是 through his research，原文 P5 谈大众接受度但用的是中性动词 hold ... in\nhigh regard，作者并未对此 struck。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n将 热 情 转 化 为 稳 定 、 高 薪 工 作 的 关 键 是 什 么 ?\nA) 愿意接受无薪实习和低薪工作。 B) 充分的学业准备和合理的职业咨询。\nC) 努力工作和牺牲休闲时间。 D) 经济支持和社会关系。"
+      }
+     },
+     {
+      "no": 53,
+      "stem": "What is important to turning one's passion into a stable, good-paying job?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Willingness to take unpaid internships and low-paying jobs."
+       },
+       {
+        "letter": "B",
+        "text": "Full academic preparedness and sound career counseling."
+       },
+       {
+        "letter": "C",
+        "text": "Hard work and sacrifice of leisure time."
+       },
+       {
+        "letter": "D",
+        "text": "Financial backing and social connections."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What is important to turning one's passion into a stable, good-paying job 问的是某\n事的关键条件，是事实层面的细节题。",
+       "拆句": "What is important to turning one's passion into a stable, good-paying job 中 turning\n... job 是动名词短语作介词 to 的宾语，a stable, good-paying job 中两个形容词并列修饰\njob，无陷阱。",
+       "定位": "Passion-seekers from wealthy families are better able to wait until a job they are passionate\nabout comes along without worrying about student loans in the meantime. They are also\nbetter situated to take unpaid internships to get their foot in the door while their parents pay\ntheir rent. And they often have access to parents' social networks to help them find jobs.\n出身富裕家庭的激情追随者更有能力等到自己真正热爱的工作出现，同时不必担心助学贷\n款；他们也更有条件接受无薪实习以打开职业大门，因为有父母替他们付房租；而且，他们\n往往可以借助父母的社会人脉帮自己找工作。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 偷换概念\nWillingness to take unpaid internships and low-paying jobs 把『愿意做无薪实习和\n低薪工作』当成转化成功的关键，但原文里无薪实习是富裕者的专利（while their\nparents pay their rent），而低薪非技能岗位则是工薪阶层 end up in low-paying\nunskilled jobs 的不利结局，二者都不是『成功条件』。\nB) 无中生有\nFull academic preparedness and sound career counseling 提到的『学业准备充分』\n在 P8 中根本没有任何线索；P9 虽出现 career counselors 但是被批评的对象、不是关\n键条件。\nC) 张冠李戴\nHard work and sacrifice of leisure time 在原文中是 P10 雇主对激情员工的期待与员\n工实际付出的代价，与题 53 问的『把激情变成稳定高薪』的关键条件无关。\nD) ✓ 正确\nwait until a job they are passionate about comes along without worrying about student loans ↔\nFinancial backing\naccess to parents' social networks to help them find jobs ↔ social connections\n预判要点是经济和人脉两个维度，Financial backing and social connections 一项即覆\n盖两条，是与原文论据结构最完整匹配的概括。\n当 每 个 人 都 被 鼓 励 追 随 自 己 的 热 情 时 会 发 生 什 么 ?\nA) 更多的职业追求者最终失业。 B) 人们不太关心社会经济不平等。\nC) 社会经济不平等可能持续存在。 D) 职业顾问将失去公信力。"
+      }
+     },
+     {
+      "no": 54,
+      "stem": "What happens when everyone is encouraged to follow their passion?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Many more career aspirants end up unemployed."
+       },
+       {
+        "letter": "B",
+        "text": "People are less concerned with socioeconomic inequality."
+       },
+       {
+        "letter": "C",
+        "text": "Socioeconomic inequality is likely to persist."
+       },
+       {
+        "letter": "D",
+        "text": "Career counselors are going to lose credibility."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What happens when everyone is encouraged to follow their passion 问的是一个已发\n生在原文里的具体结果，不需推断。",
+       "拆句": "What happens when everyone is encouraged to follow their passion 是 What 引导的\n疑问句加 when 时间从句，主干 What happens，everyone is encouraged to follow\ntheir passion 是被动语态从句，无陷阱。",
+       "定位": "Colleges, workplaces and career counselors who promote the \"follow your passion\" path for\neveryone, without leveling the playing field, help perpetuate socioeconomic inequalities\namong career aspirants.\n那些向所有人推行『跟随激情』路径却不去拉平起跑线的高校、用人单位与职业顾问，正在\n加剧职业追求者之间的社会经济不平等。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 无中生有\nMany more career aspirants end up unemployed 中的『失业』在原文中没有出现，\nP8 只说工薪阶层会落入 low-paying unskilled jobs（低薪非技能岗），那是有工作而\n非失业。\nB) 与原文相反\nPeople are less concerned with socioeconomic inequality 说人们对不平等的关注度\n下降，原文 P9 说的是不平等本身被延续，并不涉及关注度的变化，且 less 反向于作者\n的批评立场。\nC) ✓ 正确\nhelp perpetuate socioeconomic inequalities ↔ Socioeconomic inequality is likely to persist\n预判结果是『不平等被延续』，C 用 persist 同义、用 is likely to 对应 help 的中等程\n度，结构性等值，是 54 的最佳概括。\nD) 过度推断\nCareer counselors are going to lose credibility 推断职业顾问会失去公信力，原文 P9\n只是批评他们推行『跟随激情』而不拉平起跑线，并未说他们会丧失公信力。\n作 者 对 雇 用 充 满 热 情 的 员 工 的 雇 主 有 何 看 法 ?\nA) 他们为这些员工提供工作稳定性和良好的薪水。 B) 他们利用这些员工的热情为自己谋利。\nC) 他们为这些员工实现目标创造公平的竞争环境。 D) 他们鼓励这些员工实现自己的抱负。"
+      }
+     },
+     {
+      "no": 55,
+      "stem": "What does the author say about employers of passionate workers?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They provide these workers with job stability and a good salary."
+       },
+       {
+        "letter": "B",
+        "text": "They exploit these workers' passion to benefit themselves."
+       },
+       {
+        "letter": "C",
+        "text": "They level the playing field for these workers to reach their goals."
+       },
+       {
+        "letter": "D",
+        "text": "They encourage these workers to realize their aspirations."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What does the author say about employers of passionate workers 问的是作者就特定\n对象明示了什么观点，属于事实定位类。",
+       "拆句": "What does the author say about employers of passionate workers 主干 What does\nthe author say about employers，of passionate workers 是 of 短语限定 employers 的\n范围（雇佣激情工作者的雇主），无陷阱。",
+       "定位": "Employers of passionate workers do, too. Potential employers showed greater interest in\npassionate applicants in part because they believed the applicants would work hard at their\njobs without expecting an increase in pay.\n雇用激情员工的雇主也同样受益。潜在雇主对激情型应聘者更感兴趣，部分原因是他们相信\n这些应聘者会卖力工作而不会指望涨薪。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 与原文相反\nThey provide these workers with job stability and a good salary 说雇主给激情员工\n稳定和高薪，但 They even sacrifice a good salary, job stability 明示员工是在牺牲稳\n定和高薪、不是获得它。\nB) ✓ 正确\nEmployers of passionate workers do, too ↔\nThey exploit these workers' passion to benefit themselves\nwork hard at their jobs without expecting an increase in pay ↔ exploit these workers' passion\n预判定性为『雇主占便宜』，exploit 准确对应『利用他人 passion 为自己获利』，是对\nP10 整段事实最贴近的概括。\nC) 张冠李戴\nThey level the playing field for these workers to reach their goals 把『拉平起跑\n线』归给雇主，但原文 without leveling the playing field 表明这事根本没人做，更不\n是雇主在做。\nD) 偷换概念\nThey encourage these workers to realize their aspirations 用『鼓励员工实现抱负』\n的正面表述粉饰雇主行为，但 P10 揭示的恰是雇主借此让员工 work hard ... without\nexpecting an increase in pay，本质是利用而非成就员工。\nSENTENCE INSIGHTS · 句子精讲\n16 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nI headed straight to graduate school to investigate the social problems that\nfascinated me.\n第1段，第2句\n\"You can figure out the employment stuff later.\"\n第2段，第3句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nIt wasn't until I began to research this widely accepted career advice that I\nunderstood how problematic it really was.\n第3段，第1句\nAs a sociologist, I interviewed college students and professional workers to learn\nwhat it really meant to pursue their dreams, which I will refer to here as the\npassion principle.\n第4段，第1句\nAdvocates of the passion principle found it compelling because they believed that\nfollowing one's passion can provide workers with both the motivation necessary to\nwork hard and a place to find fulfillment.\n第6段，第1句\nYet, what I found is that following one's passion does not necessarily lead to\nfulfillment, but is one of the most powerful cultural forces perpetuating overwork.\n第7段，第1句\nI also found that promoting the pursuit of one's passion helps perpetuate social\ninequalities due to the fact that not everyone has the same economic resources to\nallow them to pursue their passion with ease.\n第7段，第2句\nWhile the passion principle is broadly popular, not everyone has the necessary\nresources to turn their passion into a stable, good-paying job.\n第8段，第1句\nPassion-seekers from wealthy families are better able to wait until a job they are\npassionate about comes along without worrying about student loans in the\nmeantime.\n第8段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nColleges, workplaces and career counselors who promote the \"follow your passion\"\npath for everyone, without leveling the playing field, help perpetuate\nsocioeconomic inequalities among career aspirants.\n第9段，第1句\nIt's not just well-off passion-seekers who benefit from the passion principle.\n第10段，第1句\nDo whatever they are zealous for.\n第51题，D\nHe was further convinced of its soundness.\n第52题，B\nPeople are less concerned with socioeconomic inequality.\n第54题，B\nSocioeconomic inequality is likely to persist.\n第54题，C\nThey provide these workers with job stability and a good salary.\n第55题，A\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  73 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\npassion B 2\nn. 强烈的情感\n本篇18 次 · 真题 43 句\ncareer B 1\nn. 职业\n本篇10 次 · 真题 106 句\nprinciple B 2\nn. 原则，准则\n本篇7 次 · 真题 54 句\ninequality B 2\nn. 不平等\n本篇4 次 · 真题 50 句\npursue B 2\nv. 追求\n本篇4 次 · 真题 43 句\npassionate B 2\nadj. 热情的\n本篇4 次 · 真题 14 句\nauthor A 2\nn. 作者\n本篇3 次 · 真题 264 句\nemployer B 1\nn. 雇主\n本篇3 次 · 真题 56 句\nsocioeconomic C 1\nadj. 社会经济的\n本篇3 次 · 真题 13 句\nbenefit B 1\nn. 好处\n本篇2 次 · 真题 244 句\nlikely A 2\nadj. 很可能的\n本篇2 次 · 真题 228 句\ndecade B 1\nn. 十年\n本篇2 次 · 真题 120 句\nresource B 1\nn. 资源\n本篇2 次 · 真题 119 句\ngraduate B 1\nn. 毕业生\n本篇2 次 · 真题 82 句\npromote B 2\nv. 促进\n本篇2 次 · 真题 82 句\nfigure A 2\nn. 数字\n本篇2 次 · 真题 58 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nwealthy B 2\nadj. 富有的\n本篇2 次 · 真题 39 句\nwidely B 1\nadv. 广泛地\n本篇2 次 · 真题 29 句\nsacrifice B 2\nn. 牺牲\n本篇2 次 · 真题 27 句\nsalary B 1\nn. 薪水，工资（通常指按月发放的固定报酬）\n本篇2 次 · 真题 27 句\npopularity B 2\nn. 受欢迎\n本篇2 次 · 真题 20 句\napplicant B 2\nn. 申请人\n本篇2 次 · 真题 16 句\nleisure B 1\nn. 闲暇\n本篇2 次 · 真题 16 句\nstable B 1\nadj. 稳定的\n本篇2 次 · 真题 11 句\nstability B 2\nn. 稳定（性）\n本篇2 次 · 真题 8 句\nunpaid B 2\nadj. 未付款的\n本篇2 次 · 真题 8 句\nactually A 2\nadv. 实际上，事实上（用于纠正或补充信息）\n本篇1 次 · 真题 182 句\neconomic B 2\nadj. 经济的\n本篇1 次 · 真题 167 句\nacademic B 2\nadj. 学术的\n本篇1 次 · 真题 104 句\naccess B 1\nn. 进入\n本篇1 次 · 真题 101 句\npotential B 2\nadj. 潜在的\n本篇1 次 · 真题 92 句",
+       "衔接": "第2、3句间用主语承接避免重复全名\n第2句已出现 The station，第3句主语 天宫空间站的研究成果 若再写 The Tiangong Space\nStation's research achievements 会重复冗长，改用 The research achievements of the station\n或 Its research achievements，用 the station / Its 承接，避免每句都搬出全名。\n第4句用For example承接第3句总述\n第3句总说\"产生了显著经济效益\"，第4句 例如,太空育种创造的直接经济效益高达数千亿元 是举例\n佐证，句首 For example 把两句的\"总—例\"逻辑显化，读者一眼看出第4句是为第3句举证。\n第5句用This回指全段收束\n第5句 这不仅标志… 中的\"这\"指代前文全部成就，用 This 作主语回指，把前面分述的事实收拢成一\n个总结句，形成\"现状—成果—举例—总评\"的完整信息流。\n逐句解析\n一整段连排中文、无段落标记无题号——把它切成一句句翻译单元本身就是解题动作，句前 N. 为逐句解析自切的\n句序号（非考卷题号），与卷面中文逐字对应。",
+       "主旨": "客观介绍中国天宫空间站及其成就\n全段在客观介绍中国首个太空实验室天宫空间站——开篇 天宫空间站(Tiangong Space Station)是\n中国首个太空实验室 即点明对象，随后陈述它的容积、轨道、已开展的科研项目及经济效益。这是\n典型的四六级\"中国科技成就介绍\"语体：客观陈述事实、不带个人情感，决定了用词要平实正式、\n时态以叙述现状为主。",
+       "时态": "一般现在时\n全篇主要在客观陈述天宫空间站当前的固有属性与现状，如 拥有110多立方米使用空间,可驻留三名\n宇航员,在距地球表面400-450公里的轨道上运行 都是持续存在的事实，故以一般现在时为基调；\n只有明确表\"已经完成\"的动作（如\"已实施\"\"得到了广泛应用\"\"取得了巨大进步\"）才偏离为现在完\n成时。",
+       "译法": "天宫空间站\n采用原文已给定的约定俗成英文名 Tiangong Space Station（天宫空间站(Tiangong Space\nStation) 括号内已标注，全篇直接沿用，不要另译成 Heavenly Palace 之类）。它在段中反复出\n现，第二次起可用代词 It 或 the station 承接，避免每句重复全名。\n宇航员\n可驻留三名宇航员 中的\"宇航员\"统一译为 astronauts（中国语境也常用 taikonauts，但\nastronauts 更通用稳妥），全篇用同一词，注意此处是三名，须用复数。\n太空育种\n太空育种创造的直接经济效益 中的\"太空育种\"译为 space breeding，属意译的固定搭配，全篇统\n一用这一译法。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n三 名 宇 航 员 ,在 距 地 球 表 面 400-450公 里 的 轨 道 上 运 行 。",
+       "主干": "主⼲：天宫空间站是中国⾸个太空实验室（主语策略：原句主语）\n中文已有明确主语\"天宫空间站\"，天宫空间站(Tiangong Space Station)是中国首个太空实验室 这\n一判断句最适合立为主干：主语 Tiangong Space Station，系动词 is，表语 China's first space\nlaboratory。后面\"拥有…\"\"可驻留…\"\"在…轨道上运行\"都是对它的进一步描述，不必各起一句。\n主语仍是\"天宫空间站\"，核心动作是 已实施180多个科学研究与应用项目 中的\"实施\"→ has\ncarried out / has conducted，宾语 over 180 scientific research and application\nprojects。\"涉及…等领域\"是对这些项目的补充说明，降级处理。\n研究成果在我国得到了广泛应用 中\"研究成果\"是\"应用\"这一动作的承受者，中文用\"得到了…应\n用\"本身就是被动语义，故转被动：主语 The research achievements，谓语 have been widely\napplied。后半\"产生了显著的经济效益\"承接同一主语，作并列谓语。\n本句核心是\"经济效益 + 高达 + 数千亿元\"，太空育种创造的直接经济效益高达数千亿元 中以\"直接\n经济效益\"作主语，谓语 reach / amount to，宾语 hundreds of billions of yuan。\"太空育种创\n造的\"是修饰主语的定语，\"例如\"是衔接词单独处理。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n主语\"这\"指代前文整件事，译为 This；这不仅标志中国…也表明中国… 是 not only…but also… 关\n联的两个并列谓语：not only marks… but also demonstrates / shows…。两个 that 宾语从句分\n别承载\"取得进步\"和\"做出贡献\"。",
+       "降级": "三个并列描述降级为分词与介词短语\n主干外有三个动词性成分需降级：\"拥有110多立方米使用空间\"→现在分词短语 with over 110\ncubic meters of usable space 或 boasting…；\"可驻留三名宇航员\"→ able to accommodate\nthree astronauts（形容词短语）或并入分词；\"在距地球表面400-450公里的轨道上运行\"→现在\n分词 orbiting at an altitude of 400 to 450 kilometers above the Earth's surface。三者用分词/\n介词短语挂在主干后，而不是用三个 and 平铺成流水句。\n\"涉及空间生命科学、太空医学、空间材料科学等领域\"修饰前面的 projects，降级为现在分词短语\n作后置定语：covering / involving fields such as space life science, space medicine, and\nspace materials science。\"等领域\"用 such as…、…and so on 或 fields including… 处理，不必\n把\"等\"硬译成 etc. 堆在句尾。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n本句主干较简单：\"得到了广泛应用\"和\"产生了显著的经济效益\"是同一主语的两个并列动作，用\nand 连接两个谓语（have been widely applied … and have generated significant economic\nbenefits）。\"在我国\"是地点状语，降级为介词短语 in China 放句末或谓语后。\n\"太空育种创造的\"修饰\"经济效益\"，降级为过去分词短语作后置定语 created by space\nbreeding；\"例如\"不是句子成分，是承接上句的衔接词，译为 For example / For instance 置于\n句首加逗号。整句：For example, the direct economic benefits created by space breeding\nreach hundreds of billions of yuan.\n\"标志\"\"表明\"译为两个并列谓语 marks / demonstrates，各带一个 that 宾语从句：that China\nhas made great progress in aerospace technology / that China has made significant\ncontributions to global space research and application。用 not only … but also … 连接，体\n现递进。",
+       "语法": "时态\n回指全篇基调用一般现在时：is / accommodate / orbiting 都表持续存在的事实。\n单复数\n三名宇航员 不止一名→ three astronauts 用复数；cubic meters、kilometers 是计量复数也须加\ns。\n数字范围与介词搭配\n\"110多\"→ over / more than 110；\"400-450公里\"用 from 400 to 450 kilometers 或 400 to\n450 kilometers；\"距地球表面\"用 above the Earth's surface，\"在轨道上运行\"用 orbit at an\naltitude of… 搭配。\n\"已实施\"是已完成并对现状有影响的动作，偏离基调用现在完成时 has carried out / has\nconducted，与全篇\"截至目前已取得的成果\"语境一致。\n单复数与主谓一致\n180多个…项目→ over 180 projects 复数；主语 Station 单数，故助动词用 has（不是 have）。\n并列与冠词\n三个学科领域并列用逗号 + and 连接，最后一项前加 and；学科名 space life science 等作不可数\n抽象领域名，一般不加冠词。\n\"得到了广泛应用\"用被动 have been applied；\"产生了经济效益\"主语\"成果\"是主动产生，用主动\nhave generated。一句内被动 + 主动并存，须分别判断。\n时态\n\"得到了\"\"产生了\"均为已完成动作，用现在完成时 have been applied / have generated，回指本\n篇\"已取得成果\"的语境。\n单复数\n主语 achievements 复数→助动词用 have；benefits 经济效益作可数复数。\n\"数千亿元\"→ hundreds of billions of yuan（亿 = hundred million，千亿 = hundred\nbillion；\"数千亿\"用 hundreds of billions）。货币单位 yuan 作复数计量时一般不加 s。\n时态\n陈述这一既成数值事实，可用一般现在时 reach（表目前已达到的水平），与上下文\"已取得的成\n果\"也相容；用一般过去时 reached 亦可，本篇建议跟现状统一用 reach。\n单复数与冠词\nbenefits 复数→谓语 reach；特指上文提到的这类效益，主语前用 the direct economic\nbenefits。\n从句\"取得了巨大进步\"\"做出了重大贡献\"是已完成动作，用现在完成时 has made；主句\"标志\"\"表\n明\"是对当前事实的陈述，用一般现在时 marks / demonstrates。主从时态各依语义，不必一律。\n主谓一致\n主语 This 单数→谓语 marks / demonstrates 加 s；从句主语 China 单数→ has made。\n介词搭配\n\"在航天技术上取得进步\"→ make progress in aerospace technology；\"为…做出贡献\"→ make\ncontributions to global space research and application，contribute to 的搭配介词是 to，不\n是 for。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）",
+       "译文": "The Tiangong Space Station, China's first space laboratory, boasts over 110 cubic\nmeters of usable space and is able to accommodate three astronauts, orbiting at an\naltitude of 400 to 450 kilometers above the Earth's surface.\n等 领 域 。\nprojects, covering such fields as space life science, space medicine, and space\nmaterials science.\nhave generated remarkable economic benefits.\nhundreds of billions of yuan.\n大 贡 献 。\ndemonstrates that China has made significant contributions to global space research\nand application.\n英 语 六 级 2025年6月·第1套 · 全卷构成\nPart I 写作 题目解析 →\nPart II 听力 题目解析 →\nPart III Section A 完形填空（选词填空） 题目解析 →\nPart III Section B 长篇阅读（信息匹配） 题目解析 →\nPart III Section C 阅读理解（四选一） 题目解析 →\nPart III Section C (2) 阅读理解（四选一） 题目解析 →\nPart IV 汉 译 英 （ 段 落 翻 译 ） 本题\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   }
+  ],
+  "translation": {
+   "title": "Part IV  Translation (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+   "paragraphs": [
+    "天宫空间站(Tiangong Space Station)是中国首个太空实验室,拥有110多立方米使用空间,可驻留三名宇航员,在距地球表面400-450公里的轨道上运行。天宫空间站已实施180多个科学研究与应用项目,涉及空间生命科学、太空医学、空间材料科学等领域。天宫空间站的研究成果在我国得到了广泛应用,产生了显著的经济效益。例如,太空育种创造的直接经济效益高达数千亿元。这不仅标志中国在航天技术上取得了巨大进步,也表明中国为全球的太空研究和应用做出了重大贡献。"
+   ],
+   "sample": "随着求职要求越来越高，大学生理应为未来的职业生涯做更充分的准备。在一个雇主不仅看重文凭、更看\n重实际能力的时代，等到毕业才去考虑工作的事，实在太晚了。\n每个学生都能采取一些具体的行动。首先，考取相关证书、掌握专业技能，能打下坚实的基础。比如去年\n夏天，我自学了数据分析并考取了证书，这后来帮助我在一次实习面试中脱颖而出。此外，实习能提供无"
+  },
+  "listening_title": "Part II  Listening Comprehension (30 minutes)",
+  "listening_directions": {
+   "A": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A) , B) , C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+   "B": "Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+   "C": "Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A) , B) , C) and D) . Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+  },
+  "reading_title": "Part III  Reading Comprehension (40 minutes)",
+  "reading_section": "C",
+  "reading_directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A) , B) , C) and D) . You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+  "label": "2025年6月 · 第1套",
+  "level": "cet6",
+  "levelLabel": "六级"
+ },
+ {
+  "id": "2025-06-2",
+  "title": "",
+  "writing": {
+   "title": "Part I  Writing (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay.",
+   "opening": "As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly.",
+   "minWords": 150,
+   "maxWords": 200,
+   "sample": "写作无唯一标准答案，以下为达标示范\nAs social media is used more and more extensively, there is a growing awareness of the importance of using it\nproperly and responsibly. Platforms such as WeChat and Weibo have become part of daily life, yet the way we\nbehave online shapes both our own reputation and the wider community.\nTo use social media responsibly, we should verify information before sharing it and treat others with respect.\nThis is because a single careless post can spread misinformation within minutes. A case in point is my own\nexperience: last year I nearly forwarded a false rumour about a campus event, but a quick check revealed it was\nfake. Had I shared it, I would have misled hundreds of classmates.\nTherefore, using social media properly is not a trivial habit but a genuine responsibility. If each of us pauses to\nthink before posting, the online world can become a place of trust rather than confusion. Only in this way can\nwe truly enjoy the benefits that technology offers.\n【参考译文】\n随着社交媒体的使用越来越广泛，人们越来越意识到恰当且负责任地使用它的重要性。像微信和微博这样\n的平台已经成为日常生活的一部分，然而我们在网上的言行既塑造着我们自己的声誉，也影响着更大的\n社区。\n要负责任地使用社交媒体，我们应当在分享信息前先加以核实，并尊重他人。这是因为一条草率的帖子几\n分钟之内就能传播不实信息。我自己的经历便是一例：去年我差点转发了一条关于校园活动的虚假谣言，\n但快速核实后发现它是假的。如果我当时转发了，就会误导数百名同学。"
+  },
+  "listening": [
+   {
+    "from": 1,
+    "to": 4,
+    "intro": "Questions 1 to 4 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 1,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They have to make a choice by the end of the day."
+       },
+       {
+        "letter": "B",
+        "text": "Both candidates are very keen on getting the job."
+       },
+       {
+        "letter": "C",
+        "text": "They hold different views on the procedure."
+       },
+       {
+        "letter": "D",
+        "text": "Both candidates are quite competitive."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "Why does the man think it is difficult to make the decision?",
+       "翻译": "为什么男士认为很难做出决定?",
+       "定位": "M: Yes, but it isn't an easy choice to make. Both applicants are quite strong.\n男：是啊，但这不是个容易做的选择。两位申请者都相当强。",
+       "信号": "男士应答里的转折 + 给因。这是男士对女士「今天得定」的直接应答，but it isn't an easy\nchoice to make 用 but 转出「不好选」，紧接 Both applicants are quite strong 给出原\n因——两人都很强，正是「难选」的答案句。",
+       "替换": "Both applicants are quite strong ↔ Both candidates are quite competitive\n近义改写 strong→competitive、applicants→candidates",
+       "排除": "A) 原词陷阱\nA 取自女士开场 we need to decide by the end of the day 的「by the end of the\nday」，但那是「期限」而非「难以抉择的原因」；问的是 Why difficult，时间紧不是男士\n给出的理由，属听到原词就想选的陷阱。\n借⽤原⽂：we need to decide by the end of the day\nB) 张冠李戴\n「很想要这份工作」对应录音后面 she is very keen about the job，那是评价 Rachel\n的，且只针对一人；本题问男士为何觉得难选，他给的因是「两人都强」，不是「都很想\n要」，B 张冠李戴又答非所问。\n借⽤原⽂：she is very keen about the job\nC) 未提及\n录音里两人对「流程」并无分歧，finalize this whole procedure 只是说要走完流程，并没\n有说「对 procedure 持不同看法」；C 借 procedure 一词虚构了一个原文没有的分歧。\n借⽤原⽂：finalize this whole procedure\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 2,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Both Rachel and Peter came across as respectful and professional."
+       },
+       {
+        "letter": "B",
+        "text": "Rachel scored moderately higher grades than Peter at school."
+       },
+       {
+        "letter": "C",
+        "text": "Both Rachel and Peter excelled in their academic pursuit."
+       },
+       {
+        "letter": "D",
+        "text": "Peter appeared slightly stronger than Rachel physically."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do the speakers say may be worth noting?",
+       "翻译": "说话者认为什么可能值得注意?",
+       "定位": "M: I would agree, yes. The only difference worth noting, perhaps, is that it looks like Rachel\nscored moderately stronger grades throughout high school and university. But as I said, only a\ntiny bit higher than Peter.\n男：我同意，是的。唯一也许值得一提的差别，是看起来 Rachel 在整个高中和大学的成绩\n略好一些。但正如我说的，只比 Peter 高出一点点。",
+       "信号": "明示标记 difference worth noting。男士直接说 The only difference worth noting，\n与题干 worth noting 字面对应，是教科书式的答案信号；其后 Rachel scored\nmoderately stronger grades 加上 only a tiny bit higher than Peter 就是要抓的内容。",
+       "替换": "Rachel scored moderately stronger grades throughout high school and university ↔\nRachel scored moderately higher grades than Peter at school\nstronger grades=higher grades，程度词原样保留\nonly a tiny bit higher than Peter ↔ moderately higher grades than Peter\na tiny bit higher印证「略高」",
+       "排除": "A) 原词陷阱\nA 的 respectful and professional 直接取自女士评 Peter 的 He came across as\nrespectful and professional，是真听到的原词；但那是夸 Peter 一人的面试表现，并非两\n人都如此，且不是被点为「worth noting」的那点，属原词陷阱。\n借⽤原⽂：He came across as respectful and professional\nC) 与原文相反\n录音强调 only a tiny bit higher，仅是「略高」；C 的 excelled（出类拔萃）且说「两人\n都」学业杰出，把程度从「略」拔高到「极」、把范围从「Rachel 略胜」改成「两人皆\n优」，与原文程度相反。\n借⽤原⽂：only a tiny bit higher than Peter\nD) 未提及\n录音通篇比的是成绩、面试表现、成熟度，从未提到 physically（体格）；D 把 stronger\n偷换成「身体上更强」，是录音根本没说的维度。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 3,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "His use of body language."
+       },
+       {
+        "letter": "B",
+        "text": "His accumulation of experience."
+       },
+       {
+        "letter": "C",
+        "text": "His unusual state of mind."
+       },
+       {
+        "letter": "D",
+        "text": "His knowledge about the company."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "According to the man, what might account for Peter appearing somewhat more self-\nassured than Rachel?",
+       "翻译": "根据男士的说法,什么可能是Peter看起来比Rachel更自信的原因?",
+       "定位": "M: When comparing them side by side, yes, Peter seemed more self-assured somehow.\nMaybe it was something about their body language.\n男：把他们并排比较时，是的，Peter 不知怎的显得更自信。也许跟他们的肢体语言有关。",
+       "信号": "男士的归因句 Maybe it was…。这是男士亲口给出的归因——Peter seemed more self-\nassured somehow 之后紧跟 Maybe it was something about their body language，用\nMaybe it was… 引出原因，正是 account for 所问的答案句。",
+       "替换": "Maybe it was something about their body language ↔ His use of body language\nbody language原词同指其运用",
+       "排除": "B) 原词陷阱\nB 的 experience 来自录音 practically no work experience，但原文说的是「两人几乎都\n没有工作经验」，恰恰不是经验造成差异；B 把「没有经验」偷成「经验的积累」，听到\nexperience 就选即落坑。\n借⽤原⽂：practically no work experience\nC) 偷换概念\n录音说 Peter 显得 composed and in control of his emotions（沉着、控制情绪），是正\n面的镇定，并非 unusual state of mind（异常心态）；C 把镇定歪曲成「异常」，且不是\n男士给的归因，原文未提此因。\n借⽤原⽂：composed and in control of his emotions\nD) 张冠李戴\nD 的 knowledge about the company 化用录音 asked some very good questions\nabout the position and the company，但那是说 Rachel 问了好问题、显得很想要这份工\n作，针对的是 Rachel、回答的是「是否 keen」，与本题问 Peter 自信的归因无关。\n借⽤原⽂：asked some very good questions about the position and the company\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 4,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Compare the candidates side by side again."
+       },
+       {
+        "letter": "B",
+        "text": "Ask the board to cast the deciding vote."
+       },
+       {
+        "letter": "C",
+        "text": "Find a way to break the tie next time."
+       },
+       {
+        "letter": "D",
+        "text": "Let John make the final decision."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the man say they will do if they can't reach an agreement?",
+       "翻译": "男士说如果他们无法达成一致意见会怎么做?",
+       "定位": "M: Ah, well. If there's a tie, and we can't come to an agreement, then we'll take it to John and\nlet him cast the deciding vote.\n男：啊，好吧。如果出现平局、我们没法达成一致，那我们就把它交给 John，让他来投决\n定票。",
+       "信号": "条件句 If…then 的对策落点。男士用 If there's a tie, and we can't come to an\nagreement, then we'll take it to John 给出明确的 If…then 对策；句中专有人名 John 是\n强定位信号，then 后的动作即答案。",
+       "替换": "take it to John and let him cast the deciding vote ↔ Let John make the final decision\ncast the deciding vote=make the final decision",
+       "排除": "A) 原词陷阱\nA 的 compare side by side 取自男士早前的 When comparing them side by side，确是\n原词；但那是描述他们之前已做的对比，而非「谈不拢时的对策」，问的是 if can't agree\n怎么办，A 时态与问点都不符。\n借⽤原⽂：When comparing them side by side\nB) 偷换概念\nB 的 cast the deciding vote 正是录音原词 cast the deciding vote，极具迷惑；但录音里\n投决定票的是 John 一个人，B 却说交给 the board（董事会）投票，把「个人 John」偷换\n成「集体 board」。\n借⽤原⽂：take it to John and let him cast the deciding vote\nC) 偷换概念\nC 的 break the tie 借用录音 If there's a tie 的 tie 一词，但录音对平局的对策是「这次就\n交给 John」，C 却说「找办法在下次打破平局」，把「当下交 John」偷改成「留待下\n次」，时点与做法都对不上。\n借⽤原⽂：If there's a tie, and we can't come to an agreement\nQuestions 5 to 8 are based on the conversation you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n1 M: We're here with Clementine Ortega, head designer of the private fashion label L'Orange, to discuss\nher latest collection. Ms. Ortega, how would you describe this season's look?\nM：我们现在请到了私人时装品牌 L'Orange 的首席设计师克莱门蒂娜·奥尔特加，来谈谈她的最新系列。\n奥尔特加女士，您会如何描述这一季的风格？\n2 W: To be honest, my preferred style has always been on the ambiguous side, and I think this\ncollection is even more so. I try not to adhere to social norms and expectations. Rather, I always try to\nincorporate something slightly absurd into my aesthetic.\nW：说实话，我一直偏爱比较暧昧的风格，而我觉得这个系列更是如此。我尽量不去遵循社会规范和期\n望。相反，我总是努力在自己的审美中融入一些略显荒诞的元素。\n3 M: The assortments of accessories in this collection have had quite the impact on critics. The dazzling\ncape deployed at the end of the show, for example, bewildered many in the audience. What was your\ninspiration for this piece?\nM：这个系列中各种配饰的组合给评论家们留下了相当深刻的印象。比如，时装秀最后亮相的那件耀眼披\n风就让许多观众感到困惑。您创作这件作品的灵感是什么？\n4 W: Over the summer, I traveled through rural mountain villages throughout Asia in search of\nhandicrafts to decorate my new studio with. The embroidery done by the women in a particular village\nwas so exquisite. I couldn't stop thinking about it. Trying to recreate their designs would have been\nfutile. So instead, I applied my own eccentric approach. Using glitter, I drew similar intricate patterns\nonto the velvet cape. This ended up in the glamorous, luminous look that concluded the show.\nW：夏天的时候，我走遍了亚洲各地的乡村山村，寻找可以用来装饰我新工作室的手工艺品。某个村庄里\n的妇女所做的刺绣精美绝伦，让我一直念念不忘。试图重现她们的设计肯定是徒劳的。所以，我采用了自\n己的另类手法。我用亮粉在天鹅绒披风上画出了类似的精细图案。最终呈现出华丽而明亮的效果，为整场\n秀画上了句号。\n5 M: It was indeed majestic, and yet, dare I say, masculine at the same time.\nM：确实很宏伟，不过，恕我直言，它同时也带有男性化的气质。\n6 W: Well, yes, that was intentional. I like to merge styles that are often at opposite ends of the fashion\nspectrum. Hence, the sparkling cape was paired with a traditional power suit you would typically see in\na business setting. It was sensational, if I do say so myself.\nW：嗯，是的，这是有意为之。我喜欢把通常处于时尚光谱两端的风格融合在一起。因此，这件闪闪发光\n的披风搭配了一套传统的权力套装，也就是通常会在商务场合看到的那种套装。就我个人而言，我觉得效\n果非常惊艳。\n7 M: Spectacular for sure! A stunning show all around. Going against stereotypes, the incorporation of\nindigenous aspects, along with your underlying signature touch, made this collection a statement of the\nseason. You have proven yourself a formidable young designer, and we can't wait to see what creations\nyou come up with next.\nM：当然精彩绝伦！整场秀都令人惊叹。突破刻板印象，融入原住民元素，再加上您一贯的个人风格，使\n这个系列成为本季的宣言。您已经证明自己是一位不可小觑的年轻设计师，我们迫不及待地想看看您接下\n来会创作出什么作品。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 8,
+    "intro": "Questions 5 to 8 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 5,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The private label \"L'Orange\"."
+       },
+       {
+        "letter": "B",
+        "text": "The woman's latest collection."
+       },
+       {
+        "letter": "C",
+        "text": "This season's new fashion."
+       },
+       {
+        "letter": "D",
+        "text": "The head designer's role."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What are the speakers mainly talking about?",
+       "翻译": "说话者主要在讨论什么?",
+       "定位": "We're here with Clementine Ortega, head designer of the private fashion label L'Orange, to\ndiscuss her latest collection.\n我们今天请到了私人时装品牌 L'Orange 的首席设计师 Clementine Ortega，来聊聊她的最\n新系列。",
+       "信号": "开场引入语点题。记者开场白 to discuss her latest collection 直接交代了\"今天来谈什\n么\"，访谈类对话的中心话题几乎都由开场引入句给出，这就是答案句。",
+       "替换": "to discuss her latest collection ↔ The woman's latest collection.\nher=the woman 指代对应",
+       "排除": "A) 原词陷阱\n录音确实念到品牌名 the private fashion label L'Orange，但它只是介绍设计师身份时的\n背景，全程没有围绕\"这个品牌\"展开，是听到原词就想选的原词陷阱。\n借⽤原⽂：the private fashion label L'Orange\nC) 偷换概念\n记者后面问过 this season's look，C 借这个词把话题偷换成\"本季新潮流\"这种行业泛论；\n可对话谈的始终是\"她个人的这一系列\"，不是整个时尚界的趋势。\n借⽤原⽂：this season's look\nD) 未提及\n录音用 head designer 介绍她的职位，D 借此说成\"首席设计师的职责\"；但全段没有一句在\n谈\"这个职位要干什么\"，是抓住头衔词的过度发挥。\n借⽤原⽂：head designer"
+      }
+     },
+     {
+      "no": 6,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Something reflecting the social norms."
+       },
+       {
+        "letter": "B",
+        "text": "Something meeting public expectations."
+       },
+       {
+        "letter": "C",
+        "text": "Something slightly absurd."
+       },
+       {
+        "letter": "D",
+        "text": "Something a bit ambiguous."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the woman say she always tries to incorporate into her aesthetic?",
+       "翻译": "女士说她总是试图将什么融入她的美学风格?",
+       "定位": "Rather, I always try to incorporate something slightly absurd into my aesthetic.\n相反，我总是试着把一点略显荒诞的东西融入我的审美。",
+       "信号": "I always try to 是直接应答。被问者女设计师用 I always try to incorporate something\nslightly absurd 直接讲出她总加入的东西，主语+always 的自述句正是题干所问，是答\n案句。",
+       "替换": "something slightly absurd ↔ Something slightly absurd.\n近乎原句对应",
+       "排除": "A) 与原文相反\n录音里 I try not to adhere to social norms 是她要\"避开\"的东西，A 却说她要加入\"反映社\n会规范\"的东西，正好把否定听成了肯定。\n借⽤原⽂：I try not to adhere to social norms\nB) 与原文相反\n原文 expectations 与 social norms 并列，都在 I try not to adhere to 的否定范围内；B\n说她要做\"符合公众期待\"的东西，与她的本意相反。\n借⽤原⽂：social norms and expectations\nD) 原词陷阱\n录音里 my preferred style has always been on the ambiguous side 说的是她整体风格\n偏\"含糊\"，D 借 ambiguous 这个原词来答\"她加入了什么\"，但题问的是 incorporate 进去\n的具体东西（absurd），答非所问。\n借⽤原⽂：my preferred style has always been on the ambiguous side"
+      }
+     },
+     {
+      "no": 7,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Merge styles often at opposite ends of the fashion spectrum."
+       },
+       {
+        "letter": "B",
+        "text": "Learn from the designs of the Asian rural mountain villagers."
+       },
+       {
+        "letter": "C",
+        "text": "Make velvet capes look both majestic and masculine."
+       },
+       {
+        "letter": "D",
+        "text": "Draw intricate patterns onto a traditional power suit."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the woman say she likes to do?",
+       "翻译": "女士说她喜欢做什么?",
+       "定位": "I like to merge styles that are often at opposite ends of the fashion spectrum.\n我喜欢把那些常常处于时尚光谱两端的风格融合到一起。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "I like to 直陈偏好。I like to merge styles that are often at opposite ends of the\nfashion spectrum 用 I like to 直接说出她的偏好，正中题干，是答案句。",
+       "替换": "merge styles that are often at opposite ends of the fashion spectrum ↔\nMerge styles often at opposite ends of the fashion spectrum.\n省略定语从句的同义压缩",
+       "排除": "B) 与原文相反\n录音里她去亚洲山村看了刺绣，但明说 Trying to recreate their designs would have\nbeen futile——照搬他们的设计是徒劳的，所以她没\"学他们的设计\"，B 把\"放弃模仿\"说反\n成\"向他们学习\"。\n借⽤原⽂：Trying to recreate their designs would have been futile\nC) 张冠李戴\nmajestic 和 masculine 是男主持人 masculine at the same time 给出的观感评价，C 盗用\n这两个原词，把\"别人对作品的评价\"伪装成\"她喜欢做的事\"，张冠李戴。\n借⽤原⽂：masculine at the same time\nD) 原词陷阱\nI drew similar intricate patterns onto the velvet cape 是她做那件斗篷时的一次具体操\n作，D 把这个一次性细节冒充成她长期\"喜欢做\"的事，可题问的是她声明的偏好（merge\nstyles），层级对不上。\n借⽤原⽂：I drew similar intricate patterns onto the velvet cape"
+      }
+     },
+     {
+      "no": 8,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Obtaining the woman's signature."
+       },
+       {
+        "letter": "B",
+        "text": "Seeing the woman's new creations."
+       },
+       {
+        "letter": "C",
+        "text": "Incorporating indigenous aspects into his work."
+       },
+       {
+        "letter": "D",
+        "text": "Sharing more ideas with the woman next time."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What is the man looking forward to?",
+       "翻译": "男士期待什么?",
+       "定位": "we can't wait to see what creations you come up with next.\n我们迫不及待想看看你接下来会创作出什么新作品。",
+       "信号": "结尾 can't wait 表期待。男方在结尾说 we can't wait to see what creations you come\nup with next，can't wait to see 就是\"期待\"的强信号，是答案句。",
+       "替换": "to see what creations you come up with next ↔ Seeing the woman's new creations.\ncome up with next=new creations\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear two passages. At the end of each passage, you will hear three\nor four questions. Both the passage and the questions will be spoken only once. After you hear a\nquestion, you must choose the best answer from the four choices marked A), B), C) and D). Then mark\nthe corresponding letter on Answer Sheet 1 with a single line through the centre.",
+       "排除": "A) 偷换概念\n录音 your underlying signature touch 里 signature 指她\"标志性\"的风格印记，A 却理解\n成\"获取她的签名\"，把一词多义的 signature 偷换了义项，且男方根本没说要签名。\n借⽤原⽂：your underlying signature touch\nC) 原词陷阱\nthe incorporation of indigenous aspects 是男方对本季作品已完成之处的称赞，描述的\n是过去做成的事；C 盗用 indigenous 这个原词，把\"已经做到\"说成\"他期待去做\"，时间和\n主体都错位。\n借⽤原⽂：the incorporation of indigenous aspects\nD) 未提及\n录音结尾的 next 是接在 what creations you come up with next（下次的作品）上的，D\n借这个\"下次\"感造出\"下次多分享想法\"，可对话从没提\"再聊/分享想法\"，是无中生有。\nSection B\n1 Pet dogs can often readily understand a wide range of their owners' commands and gestures, but are\nthese abilities inborn or are they exclusively learned through training? To find out, a new study\nexamined whether stray dogs could understand human gestures. The study revealed that 80% of\nparticipating dogs successfully followed pointing gestures to a specific location despite having never\nreceived prior training. The results suggest that dogs can understand complex gestures by simply\nwatching humans. This could have implications in reducing conflict between stray dogs and humans.\n宠物狗通常能够轻易理解主人的各种命令和手势，但这些能力是与生俱来的，还是完全通过训练学会的？\n为了 выяс清这一点，一项新研究考察了流浪狗是否能够理解人类的手势。研究显示，尽管从未接受过任\n何训练，参与研究的狗中有80%成功地根据指向特定地点的手势采取了行动。研究结果表明，狗只需观察\n人类，就能理解复杂的手势。这一发现可能有助于减少流浪狗与人类之间的冲突。\n2 Dogs were domesticated 10,000 to 15,000 years ago. This means they are probably the oldest\ndomesticated animals on the planet. Humans then bred dogs with the most desirable and useful traits so\nthat they could function as companions and workers. This resulted in domesticated dogs that are highly\nresponsive to human commands and gestures. However, it was not clear whether dogs understand us\nthrough training alone, or whether this was an inherent ability. Why does this matter?\n狗在一万至一万五千年前被驯化。这意味着它们很可能是地球上最早被驯化的动物。后来，人类将具有最\n理想、最有用特征的狗进行繁育，使它们能够充当伴侣和工作动物。由此形成的家犬对人类的命令和手势\n反应非常灵敏。然而，人们并不清楚，狗是否仅仅通过训练来理解我们，还是说这是一种与生俱来的能\n力。这为什么重要呢？\nQuestions 9 to 11 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n3 Stray dogs are a common feature in cities around the world. They may observe and occasionally\ninteract with people, but such dogs have never been trained, and are behaviorally \"wild\". Conflicts\nbetween stray dogs and humans are a problem. Understanding how humans shape stray dogs' behavior\nmay help alleviate this problem. According to the researchers of the new study, stray dogs are intelligent\ncreatures. They closely observe humans and use their understanding of us to make a decision. Treating\nstray dogs with sensitivity and respect, and giving them space, the researchers assert, can reduce\nmuch conflict.\n流浪狗是世界各地城市中常见的一道风景。它们可能会观察人类，偶尔也会与人接触，但这些狗从未接受\n过训练，在行为上属于“野生”状态。流浪狗与人类之间的冲突是一个问题。了解人类如何影响流浪狗的行\n为，或许有助于缓解这一问题。新研究的研究人员认为，流浪狗是聪明的动物。它们会密切观察人类，并\n利用对我们的理解来作出决定。研究人员强调，以敏感和尊重的态度对待流浪狗，并给予它们空间，可以\n减少许多冲突。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "intro": "Questions 9 to 11 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 9,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They could readily recognize their owner simply by looking."
+       },
+       {
+        "letter": "B",
+        "text": "They could understand the implications of human commands."
+       },
+       {
+        "letter": "C",
+        "text": "They could be domesticated to act as our companions."
+       },
+       {
+        "letter": "D",
+        "text": "They could follow pointing gestures without training."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the passage say about 80% of participating dogs in the new study?",
+       "翻译": "文章关于新研究中80%的参与犬只说了什么?",
+       "定位": "The study revealed that 80% of participating dogs successfully followed pointing gestures to\na specific location despite having never received prior training.\n研究表明，80% 参与实验的狗在从未接受过任何训练的情况下，成功跟随指点手势找到了\n特定地点。",
+       "信号": "数字 80% 即定位锚点。录音念到 80% of participating dogs 这个数字就是定位信号，紧\n跟其后的 successfully followed pointing gestures to a specific location despite\nhaving never received prior training 即承载答案的那句，听到数字就该锁定后半句。",
+       "替换": "followed pointing gestures ↔ follow pointing gestures\n近乎原词的同动作对应\ndespite having never received prior training ↔ without training\n让步从句压缩成介词短语\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nA readily recognize their owner simply by looking 借了录音第 1 段开头 readily\nunderstand 里的 readily 一词，但录音说的是'轻易理解命令手势'，从未说'看一眼就认出主\n人'，是把听到的熟词嫁接到没说过的事上。\n借⽤原⽂：readily understand a wide range of their owners' commands and gestures\nB) 偷换概念\nB understand the implications of human commands 用了录音里的 commands，但\n80% 那句讲的是'跟随手势找到地点'，并非'理解命令的言外之意（implications）'；\nimplications 一词录音另有出处（讲研究意义），被挪来制造混淆。\n借⽤原⽂：This could have implications in reducing conflict\nC) 张冠李戴\nC domesticated to act as our companions 的 domesticated、companions 都出自录音\n第 2 段讲'家养狗被驯化成伴侣'，但第 9 题问的是新研究里的 80% 流浪狗，C 把'家养狗'的\n事安到了'实验流浪狗'头上。\n借⽤原⽂：they could function as companions and workers"
+      }
+     },
+     {
+      "no": 10,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Cultivating them to be intelligent creatures."
+       },
+       {
+        "letter": "B",
+        "text": "Training them to behave like domesticated dogs."
+       },
+       {
+        "letter": "C",
+        "text": "Understanding how humans impact their behavior."
+       },
+       {
+        "letter": "D",
+        "text": "Taking measures to reduce their numbers."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What may help alleviate the problem caused by stray dogs?",
+       "翻译": "什么可能有助于缓解流浪犬造成的问题?",
+       "定位": "Understanding how humans shape stray dogs' behavior may help alleviate this problem.\n理解人类如何塑造流浪狗的行为，可能有助于缓解这一问题。",
+       "信号": "help alleviate 即办法落点。录音第 3 段 may help alleviate this problem 与题干\nalleviate the problem 完全呼应，这句的主语 Understanding how humans shape stray\ndogs' behavior 就是'有助于缓解'的那件事，help 一出现即落点。",
+       "替换": "Understanding how humans shape stray dogs' behavior ↔\nUnderstanding how humans impact their behavior\n同义动词替换 shape=impact\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nA Cultivating them to be intelligent creatures 借了录音 stray dogs are intelligent\ncreatures 里的 intelligent creatures，但原文是'流浪狗本就是聪明的生物'，并没说'培养它\n们变聪明'能缓解问题，盗原词却扭了意思。\n借⽤原⽂：stray dogs are intelligent creatures\nB) 与原文相反\nB Training them to behave like domesticated dogs 拼了录音的 training、\ndomesticated，但全文恰恰强调流浪狗'未经训练'也能懂人、应'给空间善待'，'训练成家养\n狗'与文章主张方向相反。\n借⽤原⽂：dogs that are highly responsive to human commands and gestures\nD) 未提及\nD Taking measures to reduce their numbers（采取措施减少其数量）录音全篇未提'减少\n流浪狗数量'，是凭'流浪狗是问题'想当然推出的极端办法，原文谈的是'理解与善待'而非清\n除。"
+      }
+     },
+     {
+      "no": 11,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Tame them through repeated training."
+       },
+       {
+        "letter": "B",
+        "text": "Treat them with sensitivity and respect."
+       },
+       {
+        "letter": "C",
+        "text": "Make them responsive to our commands."
+       },
+       {
+        "letter": "D",
+        "text": "Watch their behavior and try to improve it."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do the researchers suggest we do to reduce conflicts between stray dogs\nand humans?",
+       "翻译": "研究人员建议我们做什么来减少流浪犬与人类之间的冲突?",
+       "定位": "Treating stray dogs with sensitivity and respect, and giving them space, the researchers assert,\ncan reduce much conflict.\n研究者断言，以体贴和尊重对待流浪狗、给它们空间，可以大大减少冲突。",
+       "信号": "researchers assert 即建议落点。录音末句 the researchers assert, can reduce much\nconflict 里 the researchers assert（研究者断言）正是建议信号，与题干 suggest 对应；\n其前的 Treating stray dogs with sensitivity and respect 就是被建议的做法。",
+       "替换": "Treating stray dogs with sensitivity and respect ↔ Treat them with sensitivity and respect\n动名词转祈使、近乎原词\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 与原文相反\nA Tame them through repeated training 借了全文反复出现的 training，但研究者主\n张'善待、给空间'，且全文强调流浪狗'未经训练也能懂人'，'反复训练驯服'与建议方向相\n反。\n借⽤原⽂：such dogs have never been trained\nC) 张冠李戴\nC Make them responsive to our commands 用了录音第 2 段 highly responsive to\nhuman commands，但那是描述'家养狗被驯化后的结果'，并非研究者对'如何减少流浪狗\n冲突'的建议，对象与语境都错位。\n借⽤原⽂：highly responsive to human commands and gestures\nD) 偷换概念\nD Watch their behavior and try to improve it 蹭了录音 They closely observe humans\n的 observe/behavior，但原文是说'狗观察人'，且研究者建议是'善待给空间'，并非'人观察\n狗的行为并改进它'，主客颠倒且非建议内容。\n借⽤原⽂：They closely observe humans and use their understanding of us\n1 Think your refrigerator is just one big box of evenly cold air? Not so! The temperature inside the\naverage fridge actually varies from front to back, bottom to top and everywhere in between. Because of\nthis, food product placement within the appliance is far more important than you probably realize.\n你以为冰箱只是一个内部空气温度均匀的大箱子吗？并不是！普通冰箱内部的温度实际上会随着前后、上\n下以及中间各处的位置而变化。因此，食物在冰箱内的摆放位置比你可能意识到的要重要得多。\n2 The whole purpose of the modern refrigerator is to slow the growth of bacteria, which thrive in\ntemperatures from 4.4 to 60 degrees Celsius. As a result, refrigerators are typically set at or below\nthat low end to protect foods against bacteria. Although it might seem like time spent organizing the\nfridge will spoil your day, doing so will actually make it more user-friendly, easier to clean and food\nsafety-conscious.\n现代冰箱的全部用途，就是减缓细菌的繁殖，而细菌在4.4至60摄氏度的温度范围内容易滋生。因此，冰\n箱通常会被设定在4.4摄氏度或更低，以保护食物免受细菌侵害。虽然整理冰箱所花的时间似乎会破坏你\n一天的心情，但这样做实际上会让冰箱更便于使用、更容易清洁，也更符合食品安全要求。\n3 Those little bins on the inside of refrigerator doors are convenient, but they don't maintain a consistent\ntemperature, so definitely refrain from putting perishable foods in there. The top area is not as cold as\nthe bottom of the fridge, so save it for the foods that don't need extra-chilly temperatures. Store foods\nthat are ready to eat or already cooked on the top shelf. The middle shelf is the most temperature-\ncontrolled part of the fridge, so place eggs here. Drinks and prepared foods can also live on the middle\nshelf if you ran out of room up top. The back of the bottom shelf is the coldest spot in the fridge, so\nQuestions 12 to 15 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nstore perishable dairy products here to keep them edible longer. Never store foods with high water\ncontent here, because the water within them can and will freeze, effectively ruining them.\n冰箱门内侧的那些小格子虽然很方便，但无法保持恒定的温度，所以一定不要把易腐食品放在那里。冰箱\n顶部区域没有底部那么冷，因此应留给那些不需要特别低温的食物。把即食食品或已经烹调好的食物放在\n顶层搁板上。如果顶部没有空间，也可以把饮料和熟食放在中层搁板上。中层搁板是冰箱内温度控制最稳\n定的区域，因此应把鸡蛋放在这里。底层搁板靠后的部位是冰箱内最冷的地方，所以应把易腐乳制品存放\n在这里，以便延长其可食用时间。切勿在这里存放含水量高的食物，因为其中的水分会结冰，从而彻底毁\n掉这些食物。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "intro": "Questions 12 to 15 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 12,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The temperature inside it varies from place to place."
+       },
+       {
+        "letter": "B",
+        "text": "Proper placement facilitates access to food products."
+       },
+       {
+        "letter": "C",
+        "text": "Its different shelves are designed for different purposes."
+       },
+       {
+        "letter": "D",
+        "text": "The space in an average fridge changes from top to bottom."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "Why is food product placement within the fridge very important?",
+       "翻译": "为什么冰箱内食品摆放位置非常重要?",
+       "定位": "The temperature inside the average fridge actually varies from front to back, bottom to top\nand everywhere in between. Because of this, food product placement within the appliance is\nfar more important than you probably realize.\n普通冰箱内部的温度实际上从前到后、从下到上以及中间各处都不一样。正因如此，食物在\n冰箱内的摆放位置远比你以为的重要得多。",
+       "信号": "Because of this 因果回指。Because of this 是答案信号：this 回指前一句讲的温度处处不\n同，紧接着说正因如此摆放才重要，所以前一句 The temperature inside the average\nfridge actually varies 就是位置重要的原因。",
+       "替换": "The temperature inside the average fridge actually varies from front to back, bottom to top and\neverywhere in between\n↔ The temperature inside it varies from place to place.\n处处不同概括为因地而异\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 未提及\nProper placement facilitates access to food products. 说摆放是为了方便取放，但录音\n解释的原因只有温度因位置而异，全程没提取放是否方便，属于录音未提及的角度。\nC) 原词陷阱\nIts different shelves are designed for different purposes. 听起来很对，但它说的是层架\n被设计成不同用途，而录音第一段给的原因是温度因位置而异；它借后文反复出现的 shelf\n字眼制造听到就想选的诱惑，却答非所问。\n借⽤原⽂：The middle shelf is the most temperature-controlled part of the fridge\nD) 偷换概念\nThe space in an average fridge changes from top to bottom. 几乎照搬录音句式，却把\n变化的主语从温度换成了空间 space；录音说的是 The temperature inside the average\nfridge actually varies，变的是温度不是空间，属偷换核心概念。\n借⽤原⽂：The temperature inside the average fridge actually varies from front to back, bottom to\ntop and everywhere in between"
+      }
+     },
+     {
+      "no": 13,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "To slow the rising of temperature in it."
+       },
+       {
+        "letter": "B",
+        "text": "To provide a big box of evenly cold air."
+       },
+       {
+        "letter": "C",
+        "text": "To prevent germs from growing quickly."
+       },
+       {
+        "letter": "D",
+        "text": "To keep the food cold as long as possible."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the passage say is the whole purpose of the modern refrigerator?",
+       "翻译": "文章认为现代冰箱的全部目的是什么?",
+       "定位": "The whole purpose of the modern refrigerator is to slow the growth of bacteria, which thrive\nin temperatures from 4.4 to 60 degrees Celsius.\n现代冰箱的根本目的是减缓细菌的生长，这些细菌在 4.4 到 60 摄氏度之间会大量繁殖。",
+       "信号": "purpose is to 直接点明。The whole purpose of the modern refrigerator is to slow\nthe growth of bacteria 用 purpose is to 把目的直接说出，是最强的答案信号，听到\npurpose 就该锁定其后的 to do 内容。",
+       "替换": "to slow the growth of bacteria ↔ To prevent germs from growing quickly.\nbacteria=germs，slow growth=prevent growing quickly\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nTo slow the rising of temperature in it. 借用了录音里反复出现的 temperature 字眼，把\n目的说成减缓升温；但录音明说目的是 to slow the growth of bacteria，减缓的是细菌生\n长不是温度上升，盗词却答错对象。\n借⽤原⽂：to slow the growth of bacteria\nB) 与原文相反\nTo provide a big box of evenly cold air. 几乎照搬录音开头 one big box of evenly cold\nair，但那是录音先抛出又立刻否定（Not so）的错误印象，并非冰箱目的，盗用否定前的\n说法。\n借⽤原⽂：Think your refrigerator is just one big box of evenly cold air? Not so!\nD) 未提及\nTo keep the food cold as long as possible. 是凭常识容易选的诱饵，听起来冰箱不就是保\n冷吗；但录音点明的目的是抑制细菌生长，没说根本目的是尽量久保冷，属未提及的常识陷\n阱。"
+      }
+     },
+     {
+      "no": 14,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "On the top shelf."
+       },
+       {
+        "letter": "B",
+        "text": "In the middle section."
+       },
+       {
+        "letter": "C",
+        "text": "On the inside of its doors."
+       },
+       {
+        "letter": "D",
+        "text": "At the back of its bottom shelf."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "Where in the fridge should we store foods already cooked?",
+       "翻译": "已经烹饪好的食物应该存放在冰箱的什么位置?",
+       "定位": "Store foods that are ready to eat or already cooked on the top shelf.\n把即食或已经煮熟的食物放在顶层。",
+       "信号": "对象+位置直接配对。Store foods that are ready to eat or already cooked on the top\nshelf 把对象 already cooked 与位置 the top shelf 直接配在一句里，信号就是题干所问食\n物原词出现处，紧跟其后的就是位置。",
+       "替换": "on the top shelf ↔ On the top shelf.\n位置词原样对应\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 原词陷阱\nIn the middle section. 盗用录音里真实出现的 middle shelf，但录音说中层最恒温、用来\n放 eggs，不是放熟食；听到 middle 就选会答非所问。\n借⽤原⽂：The middle shelf is the most temperature-controlled part of the fridge, so place\neggs here.\nC) 原词陷阱\nOn the inside of its doors. 盗用录音的 inside of refrigerator doors，但录音说门内温度\n不稳、要避免放易腐食物，并未指派熟食，张冠李戴。\n借⽤原⽂：Those little bins on the inside of refrigerator doors...refrain from putting perishable\nfoods in there.\nD) 原词陷阱\nAt the back of its bottom shelf. 盗用录音真实位置 back of the bottom shelf，但录音说\n那里最冷、用来放 perishable dairy products，不是熟食，盗位置却对错食物。\n借⽤原⽂：The back of the bottom shelf is the coldest spot in the fridge, so store perishable dairy\nproducts here"
+      }
+     },
+     {
+      "no": 15,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They will be extra-chilly."
+       },
+       {
+        "letter": "B",
+        "text": "They will be hard to defrost."
+       },
+       {
+        "letter": "C",
+        "text": "They will be contaminated."
+       },
+       {
+        "letter": "D",
+        "text": "They will be ruined."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "Why should we never store foods with high water content at the back of the\nbottom shelf?",
+       "翻译": "为什么我们绝不应该把含水量高的食物存放在底层搁板后部?",
+       "定位": "Never store foods with high water content here, because the water within them can and will\nfreeze, effectively ruining them.\n绝不要把含水量高的食物放在这里，因为它们里面的水会结冰，等于把它们毁了。",
+       "信号": "because 引出后果。because the water within them can and will freeze, effectively\nruining them 由 because 引出禁止的原因，effectively ruining them 是落点后果，\nbecause 后到句末就是答案句。",
+       "替换": "effectively ruining them ↔ They will be ruined.\nruining 主动转被动\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear three recordings of lectures or talks followed by three or four\nquestions. The recordings will be played only once. After you hear a question, you must choose the best\nanswer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer\nSheet I with a single line through the centre.",
+       "排除": "A) 原词陷阱\nThey will be extra-chilly. 借用录音前文出现的 extra-chilly 字眼，但那词是讲顶层不必放\n需要极冷的食物，与底层含水食物被毁无关；底层后果是结冰损坏不是单纯变冷。\n借⽤原⽂：save it for the foods that don't need extra-chilly temperatures\nB) 过度推断\nThey will be hard to defrost. 顺着结冰往下想出难以解冻，但录音只说结冰把食物毁了，\n没提解冻难易，属在结冰基础上多推一步。\nC) 未提及\nThey will be contaminated. 说会被污染，但录音讲的后果是结冰损坏，全程没提污染，属\n录音未涉及的角度。\nSection C\n1 My current research is mainly looking at factors like stress and how it affects our immune system. So\nthe current projects that I'm quite excited about are looking at older people and factors that are important\nto them.\n我目前的研究主要关注压力及其如何影响我们的免疫系统等因素。因此，我目前颇为感兴趣的项目是研究\n老年人以及对他们而言重要的因素。\n2 In one project we are looking at hip fracture in older people, which is a common event and we're\ntrying to understand the impact of depression. Often people in hospital with a hip fracture develop\ndepression, and these are the people that then go on to become feeble a lot more quickly than others.\nThey get infections. Often these infections lead to death. So we're trying to slow down that progression\nto feebleness. So if we can better understand how these factors interact, then we can actually start doing\nsomething about it.\n在一个项目中，我们研究老年人的髋部骨折。这是一种常见事件，而我们正试图了解抑郁症的影响。髋部\n骨折住院患者常常会患上抑郁症，而这些人随后会比其他人更快地变得虚弱。他们会受到感染，而这些感\n染往往会导致死亡。因此，我们正努力减缓这一衰弱进程。如果我们能够更好地了解这些因素是如何相互\n作用的，那么我们实际上就可以开始采取措施来应对这一问题。\n3 The impact that my research will have in Birmingham, first of all, is obviously for older people\nbecause these are the people that are having hip fractures and developing depression, and we're trying to\nimprove their health and their quality of life. But this isn't just a problem in Birmingham or even in the\nUK. This is a problem globally. People are aging. There's a lot more people in the older generation who\nare living for longer but not necessarily staying healthy for a large part of their lives. So the last part of\nQuestions 16 to 18 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\ntheir life can often be full of ill health, and we're trying to understand factors that can contribute to the\nquality of life later on.\n首先，我的研究在伯明翰产生的影响显然会惠及老年人，因为髋部骨折并患上抑郁症的正是这些人，而我\n们正努力改善他们的健康状况和生活质量。但这不仅是伯明翰，甚至也不仅是英国面临的问题，而是一个\n全球性问题。人们正在变老。老年群体中有越来越多的人寿命延长了，但他们未必能在生命的大部分时间\n里保持健康。因此，他们生命的最后阶段往往充满疾病，而我们正试图了解那些可能影响晚年生活质量的\n因素。\n4 I think the thing that excites me most about my research is that it feels real and relevant. Lots of\nacademics are probably very excited about their research, but it might not be that relevant to those\naround them. Whereas I feel that the work I do is relevant to everyone because everyone is aging.\nHealth is an issue for everyone, regardless of their age, and what I'm trying to do is understand the\nfactors that affect health and how we can improve the quality of life in people. So that's one of the\nthings that really excites me about it. One of the other things is, rather than just taking one perspective,\nso rather than looking at aging and health just from the perspective of the psychologist, we are now\nbringing together a lot of different techniques and a lot of different viewpoints to actually look at the\nsort of different factors affecting health.\n我认为，研究中最让我感到兴奋的是，它真实而且与现实密切相关。许多学者可能都对自己的研究非常兴\n奋，但这些研究未必与身边的人有那么大的关联。而我觉得，我所做的工作与每个人都相关，因为每个人\n都会变老。无论年龄大小，健康都是每个人都要面对的问题，而我努力做的，就是了解影响健康的因素，\n以及我们如何改善人们的生活质量。这是让我真正感到兴奋的事情之一。另一个原因是，我们不只是采取\n单一视角，也就是说，不只是从心理学家的角度来看待衰老和健康，而是将许多不同的技术和观点结合起\n来，实际研究影响健康的各种不同因素。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 16,
+    "to": 18,
+    "intro": "Questions 16 to 18 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 16,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Chronic depression."
+       },
+       {
+        "letter": "B",
+        "text": "Growing feebleness."
+       },
+       {
+        "letter": "C",
+        "text": "Hip fracture."
+       },
+       {
+        "letter": "D",
+        "text": "Fatal infections."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the speaker say is quite common among older people?",
+       "翻译": "说话者说在老年人中什么是相当常见的?",
+       "定位": "In one project we are looking at hip fracture in older people, which is a common event and\nwe're trying to understand the impact of depression.\n在一个项目里，我们研究老年人的髋部骨折，这是一种常见的情况，我们想弄清抑郁对它的\n影响。",
+       "信号": "which is a common event 直接点\"常见\"。答案句里 which is a common event（这是\n一种常见的情况）紧跟在 hip fracture in older people 之后，which 指代的正是 hip\nfracture，这个\"常见\"信号词把答案锁死在髋部骨折上。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "hip fracture in older people, which is a common event ↔ Hip fracture.\n原词直接对应＋common 坐实",
+       "排除": "A) 原词陷阱\n录音确实念到 depression，A 的 Chronic depression. 借此勾人，但原文说的是\"骨折后常\n发展出抑郁\"，抑郁是骨折带来的结果，且并未被 common 修饰，也没说是\"chronic（慢\n性）\"，答非所问。\n借⽤原⽂：these are the people that then go on to become feeble a lot more quickly\nB) 原词陷阱\n录音说 become feeble a lot more quickly，B 的 Growing feebleness. 取了这个\nfeeble，但原文讲的是骨折＋抑郁导致\"更快变虚弱\"这一恶化进程，并非在说\"老年人中常见\n的是虚弱\"，对不上题干的\"常见\"。\n借⽤原⽂：become feeble a lot more quickly than others\nD) 原词陷阱\n录音说 They get infections. Often these infections lead to death.，D 的 Fatal\ninfections. 拼合了 infections 和\"致命\"，但原文 often 修饰的是\"感染导致死亡\"这一后续后\n果，处于\"骨折→抑郁→虚弱→感染→死亡\"链条末端，不是题干问的\"常见之事\"本身。\n借⽤原⽂：Often these infections lead to death."
+      }
+     },
+     {
+      "no": 17,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It feels real and relevant."
+       },
+       {
+        "letter": "B",
+        "text": "It contributes to psychology."
+       },
+       {
+        "letter": "C",
+        "text": "It outcompetes lots of academics' research."
+       },
+       {
+        "letter": "D",
+        "text": "It wins recognition outside of Birmingham."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the speaker think excites her most about her research?",
+       "翻译": "说话者认为她的研究最令她兴奋的是什么?",
+       "定位": "I think the thing that excites me most about my research is that it feels real and relevant.\n我认为我的研究最让我兴奋的地方，在于它让人感到真实而切身相关。",
+       "信号": "excites me most 直接领出答案。答案句 the thing that excites me most about my\nresearch is that it feels real and relevant 里 excites me most 与题干 excites her most\n是同一表态信号，is that 后面那句就是她给出的理由，定位精准。",
+       "替换": "it feels real and relevant ↔ It feels real and relevant.\n几乎原句搬入选项\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 原词陷阱\n录音确有 from the perspective of the psychologist，B 的 It contributes to\npsychology. 借 psychology 勾人，但原文是说\"不再只从心理学家的单一视角看\"，恰恰在\n强调超越心理学，而非\"为心理学做贡献\"，意思反向。\n借⽤原⽂：rather than looking at aging and health just from the perspective of the psychologist\nC) 过度推断\n录音说 Lots of academics are probably very excited about their research, but it might\nnot be that relevant，C 的 It outcompetes lots of academics' research. 借 academics\n勾人，但原文只是用别的学者作对比来突出\"自己的研究更切身相关\"，从未说\"胜过／\noutcompete\"别人，属过度拔高。\n借⽤原⽂：Lots of academics are probably very excited about their research, but it might not be\nthat relevant to those around them\nD) 原词陷阱\nBirmingham 是录音里反复出现的地名（见 The impact that my research will have in\nBirmingham），D 的 It wins recognition outside of Birmingham. 借它勾人，但录音从\n没说研究\"在伯明翰之外赢得认可\"，只说这是\"全球性问题\"，把\"问题是全球的\"偷换成\"研究\n在外地获认可\"。\n借⽤原⽂：But this isn't just a problem in Birmingham or even in the UK. This is a\nproblem globally."
+      }
+     },
+     {
+      "no": 18,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "By bringing together experts old and young."
+       },
+       {
+        "letter": "B",
+        "text": "By counting on advanced modern technology."
+       },
+       {
+        "letter": "C",
+        "text": "By making full use of her expertise."
+       },
+       {
+        "letter": "D",
+        "text": "By combining multiple perspectives."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "How does the speaker approach her research project?",
+       "翻译": "说话者如何开展她的研究项目?",
+       "定位": "rather than just taking one perspective, so rather than looking at aging and health just\nfrom the perspective of the psychologist, we are now bringing together a lot of different\ntechniques and a lot of different viewpoints to actually look at the sort of different factors\naffecting health.\n与其只采取单一视角，与其只从心理学家的角度看待衰老与健康，我们现在汇集了许多不同\n的技术和许多不同的观点，来真正审视影响健康的各种因素。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "rather than… we are now bringing together 对比转折。答案句用 rather than just\ntaking one perspective 先否定\"单一视角\"，再以 we are now bringing together a lot of\ndifferent techniques and a lot of different viewpoints 给出真正做法，\"不是A而是B\"的\n对比让 B 半句成为答案落点。",
+       "替换": "a lot of different techniques and a lot of different viewpoints ↔\nBy combining multiple perspectives.\ndifferent viewpoints＝multiple perspectives 同义改写\nbringing together ↔ combining\nbring together＝combine 同义动词",
+       "排除": "A) 原词陷阱\n录音确有 bringing together，A 的 By bringing together experts old and young. 借此\n勾人，但原文汇集的是 different techniques and viewpoints（技术与观点），不是\"老少\n专家\"，old and young 是套用别处的 older／young 之类印象，张冠李戴。\n借⽤原⽂：we are now bringing together a lot of different techniques and a lot of\ndifferent viewpoints\nB) 过度推断\n录音说 a lot of different techniques（多种不同的技术手段），B 的 By counting on\nadvanced modern technology. 借 techniques 勾人，但原文只说\"多种技术手段\"，从没\n说\"依赖先进的现代科技\"，advanced modern 是凭空添加的拔高。\n借⽤原⽂：bringing together a lot of different techniques\nC) 与原文相反\nBy making full use of her expertise. 即\"充分用她自己（心理学家）的专长\"，这正是录音\n用 rather than… just from the perspective of the psychologist 明确否定的单一视角做\n法，选项取了被否定的那一半，与原文意思相反。\n借⽤原⽂：rather than looking at aging and health just from the perspective of the psychologist\n1 Americans are obsessed with celebrity chefs. We talk about them and try to eat like them. But could\nwe learn something more from them than recipes and techniques?\n美国人痴迷于名厨。我们谈论他们，也努力像他们一样饮食。但除了食谱和技巧之外，我们还能从他们身\n上学到更多东西吗？\n2 According to market data enterprises, Americans spend nearly 10 billion dollars a year on self-help\nand personal-organization products. The market is huge, partly because most colleges and graduate\nschools don't teach basic organization, but cooking schools and professional kitchens do.\n根据市场数据公司的资料，美国人每年在自我提升和个人组织管理产品上的花费接近100亿美元。这个市\n场规模巨大，部分原因在于大多数高校和研究生院并不教授基本的组织管理方法，而烹饪学校和专业厨房\n却会教授这些内容。\nQuestions 19 to 21 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n3 Perhaps the principles of cooking organization can be extended to help even those of us who aren't\ntop chefs. The system that makes kitchens function is called \"mise-en-place\", or literally \"put in place\".\nIt's a French phrase that means to gather and arrange the ingredients and tools needed for cooking.\n也许，烹饪中的组织原则可以推广开来，甚至帮助我们这些并非顶级厨师的人。使厨房运转起来的这套系\n统叫作“mise-en-place”，字面意思是“放置到位”。这是一个法语短语，意为收集并安排好烹饪所需的食\n材和工具。\n4 But for many professional cooks, the phrase means something deeper. Some cooks call it their\nreligion. It helps them coordinate vast amounts of labor and material, and transforms the lives of its\npractitioners through focus and self-discipline. Students at the culinary institute of America view it as a\nway of life. It's a way of concentrating their mind to only focus on the aspects that they need to be\nworking on at the moment, to kind of rid themselves of distractions. And it's a habit that some students\ncarry with them even when they're not in the kitchen. They mise-en-place their life. They set up their\nbooks for class. They set up their chef whites. They shine their shoes. They know everything that they\nneed every step of the day.\n但对许多专业厨师来说，这个短语有着更深层的含义。有些厨师称之为自己的宗教。它帮助他们协调大量\n的人力和物资，并通过专注和自律改变实践者的生活。美国烹饪学院的学生把它视为一种生活方式。这是\n一种集中精神的方法，让他们只专注于当下需要处理的事情，从而摆脱各种干扰。有些学生即使不在厨房\n里，也会保持这一习惯。他们按这种方式安排自己的生活。他们为上课准备好书本，整理好厨师服，擦亮\n鞋子。他们知道一天中的每一步需要用到的一切。\n5 Then how does one attain this level of organization? The key to high-level organization is the mindset.\nCooks can easily do six hours of preparation for a three-hour dinner shift. \"Mise-en-place forces cooks\nto account for every minute of their time and every movement. Every component of one single dish is in\none single corner, so their hand literally moves inches,\" explains Dwayne Lipuma, an instructor at the\nculinary institute of America. \"Once students set up their station, I should be able to cover up their eyes.\nAnd they should know that their knives are always here, their oil is always right here, their salt and\npepper is always right here.\"\n那么，一个人如何才能达到这种程度的组织性呢？高水平组织的关键在于思维方式。厨师们很容易为三个\n小时的晚餐班次准备六个小时。“mise-en-place迫使厨师计算出时间的每一分钟和动作的每一次移动。一\n道菜的每一个组成部分都放在同一个角落里，因此他们的手实际上只需移动几英寸。”美国烹饪学院的讲\n师德韦恩·利普玛解释道，“学生们一旦布置好自己的工作台，我就算蒙住他们的眼睛，他们也应该知道刀\n具总是在这里，油总是在这里，盐和胡椒总是在这里。”\n6 But practiced at its highest level, mise-en-place says that time is precious, resources are precious,\nspace is precious, your self-respect and the respect of others are precious. Use them wisely. Isn't that a\nphilosophy for our time?\n但当mise-en-place得到最高程度的实践时，它所传达的是：时间很宝贵，资源很宝贵，空间很宝贵，\n你的自尊以及他人的尊重都很宝贵。要明智地使用它们。这难道不正是适合我们这个时代的一种人生哲\n学吗？\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   },
+   {
+    "from": 19,
+    "to": 21,
+    "intro": "Questions 19 to 21 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 19,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They don't teach basic organization."
+       },
+       {
+        "letter": "B",
+        "text": "They don't focus on teaching techniques."
+       },
+       {
+        "letter": "C",
+        "text": "They attach little importance to recipes."
+       },
+       {
+        "letter": "D",
+        "text": "They hire very few distinguished chefs."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the speaker say about most colleges and graduate schools in America?",
+       "翻译": "说话者对美国大多数学院和研究生院有何看法?",
+       "定位": "The market is huge, partly because most colleges and graduate schools don't teach basic\norganization, but cooking schools and professional kitchens do.\n这个市场之所以巨大，部分原因在于大多数大学和研究生院并不教授基本的组织方法，而烹\n饪学校和专业厨房却教。",
+       "信号": "原因状语 because 引出的因果句。答案句由 partly because most colleges and\ngraduate schools don't teach basic organization 这个 because 因果结构托出，讲者在\n解释“市场为何巨大”时正面说出了学校“不教什么”，这种交代原因的从句往往就是细节答案\n所在。",
+       "替换": "most colleges and graduate schools don't teach basic organization ↔\nThey don't teach basic organization.\n把主语换成代词，其余几乎照搬",
+       "排除": "B) 原词陷阱\n选项 They don't focus on teaching techniques. 借了录音开头 recipes and techniques\n里的 techniques 制造熟耳感，但讲者从没说学校“不重视教技巧”，学校被说成不教的是\norganization，不是 techniques，属听到原词就想选的陷阱。\n借⽤原⽂：recipes and techniques\nC) 原词陷阱\n选项 They attach little importance to recipes. 取了开头 recipes and techniques 的\nrecipes，但录音并未说学校“不重视食谱”，更没把 recipes 和大学挂钩，是借原词编出的无\n中生有。\n借⽤原⽂：recipes and techniques\nD) 未提及\n选项 They hire very few distinguished chefs. 用了贯穿全篇的 chefs 蹭话题，但录音通篇\n没提“学校聘用名厨多少”，hire very few distinguished chefs 完全是没听到的内容。\n借⽤原⽂：celebrity chefs\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 20,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It's unique to celebrity chefs."
+       },
+       {
+        "letter": "B",
+        "text": "It's a way of transformation."
+       },
+       {
+        "letter": "C",
+        "text": "It's too demanding for them."
+       },
+       {
+        "letter": "D",
+        "text": "It's a way of life to them."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "How do students of the culinary institute of America view \"mise-en-place\" or \"put\nin place\"?",
+       "翻译": "美国烹饪学院的学生如何看待\"mise-en-place\"或\"就位\"?",
+       "定位": "Students at the culinary institute of America view it as a way of life.\n美国烹饪学院的学生把它视为一种生活方式。",
+       "信号": "被点名群体后紧跟的“view it as…”态度句。讲者点出 Students at the culinary institute\nof America 这一群体后，紧接 view it as a way of life 直接给出他们的看法，这种“某群人\n+ view/see it as……”的句子就是态度题的标准答案落点。",
+       "替换": "view it as a way of life ↔ It's a way of life to them.\nview it as A 改写成 It's A to them",
+       "排除": "A) 偷换概念\n选项 It's unique to celebrity chefs. 借了开头 celebrity chefs 的熟词，但录音说把它当生\n活方式的是学生，不是名厨独有；unique（独有）这个范围限定录音根本没说，属偷换概念\n加原词诱选。\n借⽤原⽂：celebrity chefs\nB) 答非所问\n选项 It's a way of transformation. 取自录音 transforms the lives of its practitioners 的\ntransform，听起来很耳熟，但那句是讲者总述 mise-en-place 的功效，不是“学生怎么看\n它”的答案；题问的是学生的 view，答案句明确是 a way of life。\n借⽤原⽂：transforms the lives of its practitioners\nC) 过度推断\n选项 It's too demanding for them. 利用 focus and self-discipline 让人联想“很苛刻”，但\n录音从未说学生觉得它“太苛刻”，反而把它当生活方式正面接纳，too demanding 是凭印\n象的过度推断。\n借⽤原⽂：focus and self-discipline\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 21,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Respect others so as to be respected."
+       },
+       {
+        "letter": "B",
+        "text": "Use time and resources in a wise way."
+       },
+       {
+        "letter": "C",
+        "text": "Cultivate a habit of self-discipline."
+       },
+       {
+        "letter": "D",
+        "text": "Learn from philosophers earnestly."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the speaker advise us to do at the end of the talk?",
+       "翻译": "说话者在讲话结尾建议我们做什么?",
+       "定位": "But practiced at its highest level, mise-en-place says that time is precious, resources are\nprecious, space is precious, your self-respect and the respect of others are precious. Use\nthem wisely.\n但在最高层次上去实践，mise-en-place 告诉我们：时间是宝贵的，资源是宝贵的，空间是\n宝贵的，你的自尊和对他人的尊重都是宝贵的。要明智地使用它们。",
+       "信号": "结尾的祈使劝告句“Use them wisely”。整段在罗列 time is precious, resources are\nprecious 之后，以祈使句 Use them wisely. 收束，这句独立成句的劝告正是讲者在结尾给\n出的建议，是答案的落点。",
+       "替换": "time is precious, resources are precious ↔ Use time and resources in a wise way.\n把要珍惜的对象同义搬进祈使句\nUse them wisely. ↔ in a wise way\nwisely 改写成 in a wise way\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\n选项 Respect others so as to be respected. 借了 your self-respect and the respect of\nothers are precious 里的 respect，但录音只把“尊重”列为“宝贵之物”之一，最后的劝告是\nUse them wisely（明智使用），并非“尊重别人以换取被尊重”，且 so as to be respected\n是录音没有的因果，属原词陷阱加过度推断。\n借⽤原⽂：your self-respect and the respect of others are precious\nC) 原词陷阱\n选项 Cultivate a habit of self-discipline. 取自第四段 focus and self-discipline 的 self-\ndiscipline，这是前文描述 mise-en-place 作用时的词，不是结尾劝告；题问 at the end，\n结尾讲者劝的是明智使用时间资源，不是培养自律。\n借⽤原⽂：focus and self-discipline\nD) 偷换概念\n选项 Learn from philosophers earnestly. 利用结尾 Isn't that a philosophy for our\ntime? 的 philosophy 设套，但那只是反问“这难道不是我们时代的一种哲理吗”，并非叫人\n“认真向哲学家学习”，philosophers 与 learn from 都是录音没有的捏造。\n借⽤原⽂：Isn't that a philosophy for our time?\n1 Why do we stop making goals for ourselves and stop progressing in life? One reason is the belief that\nwe should accept who we are and not constantly strive to improve ourselves. The mistake we make with\nthis is that whilst self-acceptance is imperative, it should actually be used as the basis for growth. When\nwe're not growing, learning and seeking improvements in our lives, we tend to stagnate, accepting what\nis, and stop believing we can be better.\n为什么我们会停止为自己设定目标，停止在人生中不断进步？其中一个原因，是我们认为应该接受真实的\n自我，而不是不断努力提升自己。我们在这件事上犯的错误是：尽管自我接纳至关重要，但它实际上应当\n成为成长的基础。当我们不再成长、学习，也不再寻求改善生活时，往往就会停滞不前，接受现状，并不\n再相信自己能够变得更好。\n2 A key tool for creating goals and progressing, is using our imagination. Yet as is so often the case, by\nthe time we've reached midlife, we've stopped dreaming about what we want to achieve and feel quite\nnegatively about goal setting. Instead of feeling confidence, happiness and satisfaction from achieving our\ngoals, we feel we are always falling short. That leads to disappointment, and we stop dreaming. We stop\nimagining the life we'd like to have or the person we'd like to be, quickly finding ourselves shattered by\nthe pain of our reality.\n创造目标并取得进步的一个重要工具，是运用我们的想象力。然而，正如经常发生的那样，到了中年，我\n们已经不再憧憬自己想要实现的事情，并且对设定目标抱有相当消极的态度。实现目标本应带来自信、幸\n福感和满足感，但我们感受到的却总是自己未能达到要求。这会导致失望，于是我们不再憧憬，也不再想\n象自己想要拥有的生活或想成为的人，很快便会因现实的痛苦而感到心碎。\n3 Up until now, unless we work in the creative industry, we've found the idea of using \"play\" a bit\nchildish. In the West, we're mostly operating from our heads, the rational mind. But it's beginning to be\nQuestions 22 to 25 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nbetter understood, because using our imagination is actually one of the most powerful things we could\never do.\n到目前为止，除非我们从事创意行业，否则我们一直觉得运用“玩耍”这个概念有些幼稚。在西方，我们大\n多依赖头脑，也就是理性思维来行动。但人们开始更好地理解这一点，因为运用想象力实际上是我们所能\n做的最强大、最有力量的事情之一。\n4 The problem with finding ourselves irritated for not achieving the goal is because the goal always\nchanges and we're always adapting, whether we realize it or not. What happens, therefore, is that we end\nup feeling like we're never going to reach our goals. And herein lies one of the biggest misconceptions\nand reasons for failure, dissatisfaction and unhappiness. We measure against the goal, rather than where\nwe've come from. Dan Sullivan calls this \"the gap and the gain\". We measure always against the goal,\nwhich we never feel we're reaching, rather than the gain, that is where we've come from. In measuring\nwhere we've come from, rather than where we're trying to get to, we see results. We see things we've\ntaken for granted, or not noticed. It's a simple, yet profound change in perception, and what I love about\nit is the power it has to instantly shift us up a gear. It's so, so simple, yet has an immediate, positive\nimpact on our thinking.\n之所以会因未能实现目标而感到恼怒，问题在于目标总是在变化，而我们也始终在不断调整自己，无论是\n否意识到这一点。因此，最终我们会觉得自己永远不可能实现目标。这正是人们对失败、不满和不幸福最\n大的误解和原因之一。我们总是拿自己与目标进行比较，而不是与过去的自己比较。Dan Sullivan 将此称\n为“差距与收获”。我们总是以目标为参照进行衡量，而我们从未觉得自己正在接近目标；我们没有衡量收\n获，也就是自己从何处走来。衡量自己从何处走来，而不是试图走向何方时，我们就能看到成果。我们会\n看到那些曾经视为理所当然或未曾注意到的事情。这是观念上的一个简单却深刻的改变，而我喜欢它的地\n方在于，它所拥有的力量能够让我们立刻提升一个层次。它非常非常简单，却能立即对我们的思维产生积\n极影响。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 22,
+    "to": 25,
+    "intro": "Questions 22 to 25 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 22,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The motive for hard work."
+       },
+       {
+        "letter": "B",
+        "text": "The reason for stagnation."
+       },
+       {
+        "letter": "C",
+        "text": "The basis for self-improvement."
+       },
+       {
+        "letter": "D",
+        "text": "The justification for self-confidence."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What should self-acceptance be used as according to the speaker?",
+       "翻译": "根据讲话者的观点,自我接纳应该被用作什么?",
+       "定位": "The mistake we make with this is that whilst self-acceptance is imperative, it should actually\nbe used as the basis for growth.\n我们在这件事上犯的错误是：尽管自我接纳至关重要，但它其实应当被用作成长的基础。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "转折 whilst + 定性结构 used as。答案句先用让步 whilst self-acceptance is imperative\n（尽管自我接纳重要）退一步，再用 it should actually be used as the basis for growth\n给出真正主张，actually 加重了转折后的落点，正是这句对 self-acceptance 做了定性。",
+       "替换": "used as the basis for growth ↔ The basis for self-improvement.\ngrowth = self-improvement 同义替换",
+       "排除": "A) 未提及\nThe motive for hard work. 把 self-acceptance 说成『努力工作的动机』，原文只讲它是\n成长的基础，从未提 hard work，也未提 motive，属无中生有。\nB) 原词陷阱\nThe reason for stagnation. 借用了原文 we tend to stagnate 的同根词 stagnation 制造\n耳熟，但原文说『不成长才会停滞』，stagnation 是不接纳成长的后果，绝非 self-\nacceptance 被用作的角色，属听到原词就想选的陷阱。\n借⽤原⽂：we tend to stagnate\nD) 偷换概念\nThe justification for self-confidence. 利用 self- 前缀与 C 的 self-improvement 混淆，但\n原文落点是 growth/improvement，不是 self-confidence，且 justification（理由）也非\n原文的 basis，属偷换概念。\n借⽤原⽂：the basis for growth"
+      }
+     },
+     {
+      "no": 23,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Feel confidence, happiness and satisfaction."
+       },
+       {
+        "letter": "B",
+        "text": "Believe they have achieved their life goals."
+       },
+       {
+        "letter": "C",
+        "text": "Use a key tool for setting ambitious goals."
+       },
+       {
+        "letter": "D",
+        "text": "Stop imagining further progress in life."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What do people tend to do when they have reached midlife?",
+       "翻译": "当人们步入中年时,他们往往会做什么?",
+       "定位": "Yet as is so often the case, by the time we've reached midlife, we've stopped dreaming about\nwhat we want to achieve and feel quite negatively about goal setting. ... We stop imagining\nthe life we'd like to have or the person we'd like to be.\n然而正如常见的那样，到我们步入中年时，我们已经不再梦想自己想要实现什么，并对设定\n目标抱有相当负面的感受。……我们不再去想象自己想过的生活或想成为的人。",
+       "信号": "转折 Yet + midlife 时间锚 + 重复 stop。Yet as is so often the case, by the time we've\nreached midlife 用 Yet 转折并点出时间锚 midlife，随后 we've stopped dreaming 与\nWe stop imagining the life we'd like to have 两次出现 stop，反复强调的负向行为正是\n答案落点。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "We stop imagining the life we'd like to have or the person we'd like to be ↔\nStop imagining further progress in life.\nstop imagining 原词 + 概括化\nwe've stopped dreaming about what we want to achieve ↔\nStop imagining further progress in life.\nstop dreaming = stop imagining progress",
+       "排除": "A) 与原文相反\nFeel confidence, happiness and satisfaction. 三个词全部来自原文 Instead of feeling\nconfidence, happiness and satisfaction from achieving our goals，但原文前面是\nInstead of（而不是），意思恰恰是人们没有这些感受，选项却取了被否定的内容，是典型\n听到原词就选的陷阱。\n借⽤原⽂：Instead of feeling confidence, happiness and satisfaction from achieving our goals\nB) 与原文相反\nBelieve they have achieved their life goals. 说人们相信已达成人生目标，而原文说中年\n时人们 feel we are always falling short（总觉得没达到），方向完全相反，属无中生有又\n反向。\n借⽤原⽂：we feel we are always falling short\nC) 张冠李戴\nUse a key tool for setting ambitious goals. 里 a key tool 来自第 2 段开头 A key tool\nfor creating goals and progressing, is using our imagination，但那是作者讲『工具是\n什么』，并非说中年人会去用它；原文恰恰说中年时人们停止了想象，选项张冠李戴。\n借⽤原⽂：A key tool for creating goals and progressing, is using our imagination"
+      }
+     },
+     {
+      "no": 24,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "We feel we are always falling behind others."
+       },
+       {
+        "letter": "B",
+        "text": "We have to adapt to the ever-changing goal."
+       },
+       {
+        "letter": "C",
+        "text": "There are various misconceptions about goal setting."
+       },
+       {
+        "letter": "D",
+        "text": "There are always problems with the goal originally set."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "Why do we find ourselves irritated for not achieving the goal?",
+       "翻译": "为什么我们会因未能达成目标而感到恼怒?",
+       "定位": "The problem with finding ourselves irritated for not achieving the goal is because the goal\nalways changes and we're always adapting, whether we realize it or not.\n我们因没达成目标而恼火，问题在于：目标总在变化，而无论我们是否意识到，我们也总在\n不断适应。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "因果结构 The problem with … is because。The problem with finding ourselves\nirritated for not achieving the goal is because the goal always changes 用 The\nproblem … is because 直接给出原因，because 后的 the goal always changes and\nwe're always adapting 就是答案句核心。",
+       "替换": "the goal always changes and we're always adapting ↔\nWe have to adapt to the ever-changing goal.\nalways changes + always adapting → ever-changing + adapt",
+       "排除": "A) 偷换概念\nWe feel we are always falling behind others. 借了原文反复出现的 always 与 falling 的\n语感（如 we feel we are always falling short），但加了 others（落后于他人）。原文讲\n的是和自己的目标比、和来路比，从未说和别人比，others 是凭空添加。\n借⽤原⽂：we feel we are always falling short\nC) 原词陷阱\nThere are various misconceptions about goal setting. 搬用了原文 herein lies one of\nthe biggest misconceptions 的 misconceptions，听着耳熟，但题目问的是『恼火的原\n因』，原因是 the goal always changes，而非泛泛地说『存在各种误解』，属听到原词就\n选的陷阱。\n借⽤原⽂：herein lies one of the biggest misconceptions\nD) 偷换概念\nThere are always problems with the goal originally set. 借了原文 The problem with…\n的 problem 一词，但原文说的是『恼火这件事的问题在于目标在变』，不是说『当初设的\n目标本身有毛病』，把问题归错了对象。\n借⽤原⽂：The problem with finding ourselves irritated for not achieving the goal"
+      }
+     },
+     {
+      "no": 25,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "A noticeable change in the number of goals to achieve."
+       },
+       {
+        "letter": "B",
+        "text": "Measuring always against the gap rather than the gain."
+       },
+       {
+        "letter": "C",
+        "text": "Measuring where we've come from instead of measuring against the goal."
+       },
+       {
+        "letter": "D",
+        "text": "A proper conception of what we fail to notice in trying to achieve our goals."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the speaker say has an immediate positive impact on our thinking?",
+       "翻译": "讲话者说什么对我们的思维有立即的积极影响?",
+       "定位": "We measure against the goal, rather than where we've come from. ... In measuring where\nwe've come from, rather than where we're trying to get to, we see results. ... It's a simple, yet\nprofound change in perception ... yet has an immediate, positive impact on our thinking.\n我们对着目标来衡量，而不是衡量自己走过了多远。……当我们衡量自己走过了多远、而非\n衡量离要去的地方还差多少时，我们就看到了成果。……这是一种简单却深刻的认知转变……\n却对我们的思维有着即时而正面的影响。",
+       "信号": "正面评价 profound/positive impact 指向 measuring where we've come from。has\nan immediate, positive impact on our thinking 这句的『它』回指前文反复强调的 In\nmeasuring where we've come from, rather than where we're trying to get to，作者用\nprofound、positive impact 正面定性的正是这种衡量来路的做法。",
+       "替换": "measuring where we've come from, rather than where we're trying to get to ↔\nMeasuring where we've come from instead of measuring against the goal.\nrather than = instead of，goal = where we're trying to get to",
+       "排除": "A) 未提及\nA noticeable change in the number of goals to achieve. 说『要达成的目标数量发生明\n显变化』，原文谈的是衡量基准的转变（量来路 vs 量目标），从未提目标的数量变化，属\n未提及。\nB) 与原文相反\nMeasuring always against the gap rather than the gain. 搬用了原文术语 We measure\nalways against the goal 与 gap/gain，但作者批评的恰恰是『总对着 gap/goal 量』、推\n崇的是量 gain（来路）。选项说『量 gap 而非 gain』正好取了被否定的一面，与原文相\n反。\n借⽤原⽂：We measure always against the goal\nD) 偷换概念\nA proper conception of what we fail to notice in trying to achieve our goals. 借了原\n文 things we've taken for granted, or not noticed 的 not noticed，拼成『对我们没注意\n到之物的正确认知』，但原文说有即时正面影响的是『衡量来路这一做法』本身，不是某种\nconception，属偷换概念/过度拼凑。\n借⽤原⽂：things we've taken for granted, or not noticed\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nW: We are down to two candidates for one position, and we need to decide by the\nend of the day in order to finalize this whole procedure.\n第1段，第1句\nThe only difference worth noting, perhaps, is that it looks like Rachel scored\nmoderately stronger grades throughout high school and university.\n第4段，第2句\nIn addition, Rachel interviewed very well.\n第5段，第3句\nI thought she came across as bright and alert.\n第5段，第4句\nShe asked some very good questions about the position and the company, which\nmade me think she is very keen about the job.\n第6段，第2句\nHe came across as respectful and professional, wouldn't you say?\n第7段，第4句\nSo, we agree that Rachel appeared inexperienced and less mature than Peter, even\nthough both candidates are the same age and have practically no work experience.\n第9段，第2句\nTo be honest, I think I like Rachel better.\n第12段，第3句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nIf there's a tie, and we can't come to an agreement, then we'll take it to John and\nlet him cast the deciding vote.\n第14段，第2句\nWhy does the man think it is difficult to make the decision?\n第1题题干\nBoth candidates are very keen on getting the job.\n第1题，B\nWhat do the speakers say may be worth noting?\n第2题题干\nBoth Rachel and Peter came across as respectful and professional.\n第2题，A\nBoth Rachel and Peter excelled in their academic pursuit.\n第2题，C\nAccording to the man, what might account for Peter appearing somewhat more\nself-assured than Rachel?\n第3题题干\nW: To be honest, my preferred style has always been on the ambiguous side, and I\nthink this collection is even more so.\n第2段，第1句\nI try not to adhere to social norms and expectations.\n第2段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nW: Over the summer, I traveled through rural mountain villages throughout Asia\nin search of handicrafts to decorate my new studio with.\n第4段，第1句\nI couldn't stop thinking about it.\n第4段，第3句\nTrying to recreate their designs would have been futile.\n第4段，第4句\nSo instead, I applied my own eccentric approach.\n第4段，第5句\nUsing glitter, I drew similar intricate patterns onto the velvet cape.\n第4段，第6句\nM: It was indeed majestic, and yet, dare I say, masculine at the same time.\n第5段，第1句\nHence, the sparkling cape was paired with a traditional power suit you would\ntypically see in a business setting.\n第6段，第3句\nIt was sensational, if I do say so myself.\n第6段，第4句\nYou have proven yourself a formidable young designer, and we can't wait to see\nwhat creations you come up with next.\n第7段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nMake velvet capes look both majestic and masculine.\n第7题，C\nWhat is the man looking forward to?\n第8题题干\nTo find out, a new study examined whether stray dogs could understand human\ngestures.\n第1段，第2句\nThe study revealed that 80% of participating dogs successfully followed pointing\ngestures to a specific location despite having never received prior training.\n第1段，第3句\nThe results suggest that dogs can understand complex gestures by simply\nwatching humans.\n第1段，第4句\nHumans then bred dogs with the most desirable and useful traits so that they\ncould function as companions and workers.\n第2段，第3句\nThis resulted in domesticated dogs that are highly responsive to human\ncommands and gestures.\n第2段，第4句\nHowever, it was not clear whether dogs understand us through training alone, or\nwhether this was an inherent ability.\n第2段，第5句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nAccording to the researchers of the new study, stray dogs are intelligent creatures.\n第3段，第5句\nTreating stray dogs with sensitivity and respect, and giving them space, the\nresearchers assert, can reduce much conflict.\n第3段，第7句\nWhat do the researchers suggest we do to reduce conflicts between stray dogs and\nhumans?\n第11题题干\nWatch their behavior and try to "
+      }
+     }
+    ]
+   }
+  ],
+  "cloze": {
+   "section": "A",
+   "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+   "paragraphs": [
+    "No beast on Earth is tougher than the tiny tardigrade(缓步类动物). It can  __26__  being frozen at -272° Celsius, being exposed to the vacuum of outer space and even being  __27__  with 500 times the dose of X-rays that would kill a human. In other words, the creature can endure conditions that don't even exist on Earth. And researchers are looking to the microscopic animals to learn how to prepare humans and crops to handle the  __28__  of space travel.",
+    "The tardigrade's indestructibility stems from its  __29__  to its environment—which may seem surprising, since it lives in  __30__  comfortable places, like the cool, wet patches of moss(青苔) that dot a garden wall.",
+    "But it turns out that a tardigrade's damp, mossy home can dry out many times each year. Drying is pretty  __31__  for most living things. It does damage to cells in some of the same ways that freezing, vacuum and radiation do. Tardigrades, however, have  __32__  special strategies for dealing with these kinds of damage.",
+    "As a tardigrade dries out, its cells produce several strange proteins that are unlike anything found in other animals. In water, the proteins are shapeless. But as water disappears, the proteins self-assemble into long fibers that fill the cell's  __33__  . The fibers support the cell's membranes(细胞膜) and proteins, preventing them from breaking or  __34__  .",
+    "Emulating tardigrades could one day help humans colonize outer space. Food crops could be engineered to produce tardigrade proteins, allowing these organisms to grow more efficiently on spacecraft where levels of radiation are elevated compared with on Earth.",
+    "So if humans ever succeed in reaching the stars, they may accomplish this  __35__  , in part, by standing on the shoulders of the tiny eight-legged endurance specialists in your backyard."
+   ],
+   "bank": [
+    {
+     "letter": "A",
+     "word": "adaptations"
+    },
+    {
+     "letter": "B",
+     "word": "blasted"
+    },
+    {
+     "letter": "C",
+     "word": "catastrophic"
+    },
+    {
+     "letter": "D",
+     "word": "evolved"
+    },
+    {
+     "letter": "E",
+     "word": "feat"
+    },
+    {
+     "letter": "F",
+     "word": "interior"
+    },
+    {
+     "letter": "G",
+     "word": "probing"
+    },
+    {
+     "letter": "H",
+     "word": "recurrence"
+    },
+    {
+     "letter": "I",
+     "word": "rigors"
+    },
+    {
+     "letter": "J",
+     "word": "seemingly"
+    },
+    {
+     "letter": "K",
+     "word": "survive"
+    },
+    {
+     "letter": "L",
+     "word": "tempt"
+    },
+    {
+     "letter": "M",
+     "word": "thrill"
+    },
+    {
+     "letter": "N",
+     "word": "unanimously"
+    },
+    {
+     "letter": "O",
+     "word": "unfolding"
+    }
+   ],
+   "blanks": [
+    {
+     "no": 26,
+     "answer": "K",
+     "explain": {
+      "词性槽": "情态动词 can 后需动词原形",
+      "依据": "与开篇\"地球最坚韧\"主旨吻合，survive doing 是地道搭配\n全文开篇 No beast on Earth is tougher than the tiny tardigrade 在强调它能 \"挺过\" 各\n种极端条件；survive 后接动名词意为\"挺过、幸存于\"，正好对应 being frozen / being\nexposed / being blasted 这一连串极端待遇。",
+      "竞争词": "L) tempt \"引诱\"语义牛头不对马嘴\ntempt 是\"诱惑/吸引\"，宾语通常是人，且后接不定式 to do；说\"它诱惑被冷冻在 -272 度\"既不\n搭配也与文意完全相反。\n33\n34\n35\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 27,
+     "answer": "B",
+     "explain": {
+      "词性槽": "being ___ with 结构需被动语态过去分词",
+      "依据": "be blasted with 是\"被…强力照射/轰击\"的固定搭配\n空后接 500 times the dose of X-rays（500 倍剂量的 X 射线），动作是\"被高剂量 X 射线\n轰击\"；blast with 表\"用…猛烈轰击/照射\"，与 X-rays 搭配标准，且与前面 being\nfrozen、being exposed 三件\"极端遭遇\"形成排比。",
+      "竞争词": "D) evolved evolve 是不及物动词，没有被动义\nevolve 意为\"进化\"，本身不能说\"被进化\"；evolve with X-rays 也无固定搭配，更与本句\"承受\n极端伤害\"的语义方向相反。"
+     }
+    },
+    {
+     "no": 28,
+     "answer": "I",
+     "explain": {
+      "词性槽": "定冠词 the 后接介词 of，需名词作 of 短语中心词",
+      "依据": "the rigors of space travel 是新闻文本中描述\"太空旅行严酷条件\"的高频搭配\n上文刚说缓步类动物能 endure conditions that don't even exist on Earth，研究者要让人\n类与作物准备应对 the __(28)__ of space travel，需要 handle 的应是\"严酷条件\"；the\nrigors of X（X 的严酷条件）正是六级阅读常见的固定搭配，与 handle 的宾语\"困难/考\n验\"语义匹配。",
+      "竞争词": "H) recurrence \"复发\"与\"太空旅行\"搭配不成立\nrecurrence 用于事件再次发生，the recurrence of space travel 意思变成\"太空旅行的复发\"，\n与\"应对严酷条件\"的因果链完全错位。"
+     }
+    },
+    {
+     "no": 29,
+     "answer": "A",
+     "explain": {
+      "词性槽": "形容词性物主代词 its 后需名词",
+      "依据": "adaptation to environment 是地道搭配，且与下文进化呼应\n本句说\"不可摧毁性源自它对环境的某物\"，下文 Tardigrades, however, have __(32)__\nspecial strategies for dealing with these kinds of damage 直接给出\"特殊策略\"，正\n是\"适应\"的具体表现；adaptations to its environment 意为\"对环境的（多项）适应\"，完\n全贴合。",
+      "竞争词": "H) recurrence \"复发\"与\"环境适应\"语义无关\nrecurrence to its environment 不是固定搭配，且\"对环境的复发\"在语义上不成立。\nI) rigors rigors 表外部严酷，不是它\"自己的\"特质\nrigors to its environment 不通；况且 its rigors 意为\"它自己的严酷\"，与\"不可摧毁性来源\"的\n因果链方向不对，应是\"环境的严酷\"而非\"它的严酷\"。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 30,
+     "answer": "J",
+     "explain": {
+      "词性槽": "形容词 comfortable 前需副词修饰",
+      "依据": "与下文的极端耐受形成转折反差\n上一段刚说缓步类动物的不可摧毁源自对环境的适应，作者紧接着用 which may seem\nsurprising 提示读者：它住的地方其实 cool, wet patches of moss，看着挺舒服。所以这\n里要的就是\"看似、表面上\"——seemingly comfortable 与后文实际会反复干涸的真相形成\n反差。",
+      "竞争词": "N) unanimously 语义牛头不对马嘴\nunanimously 意为\"一致地\"，只用于描述群体的投票或意见完全一致，无法修饰 places 的舒适\n程度；把它代回 it lives in __(30)__ comfortable places 整句讲不通，也与后文 like the cool,\nwet patches of moss 所铺垫的\"看似舒适、实则不然\"的转折意味对不上，故排除。"
+     }
+    },
+    {
+     "no": 31,
+     "answer": "C",
+     "explain": {
+      "词性槽": "be 动词 is 后接表语，需形容词",
+      "依据": "与下句\"破坏细胞、堪比冷冻真空辐射\"等量齐观\n紧接着的下一句 It does damage to cells in some of the same ways that freezing,\nvacuum and radiation do 把\"干燥\"的伤害与冷冻、真空、辐射并列；这种伤害程度只能\n用\"灾难性的\"来形容，catastrophic 程度恰好对得上。"
+     }
+    },
+    {
+     "no": 32,
+     "answer": "D",
+     "explain": {
+      "词性槽": "have ___ special strategies 需过去分词构成现在完成时",
+      "依据": "evolve 在此作及物动词，意为\"演化出\"\n前句指出干燥具有破坏性，本句用 however 转折，强调缓步类动物却\"已经演化出\"特殊策\n略；evolve special strategies 表示\"（通过进化）形成了特殊策略\"，与全段\"它的适应性来\n源\"主旨一致，并与 29 题 adaptations 形成主旨内回环。",
+      "易错": "最具迷惑性的错误词是 B) —— blasted 也可作过去分词，词性陷阱。have + 过去分词 +\n名词宾语的现在完成时框架里，blasted 与 evolved 都是过去分词，词性符合；但 blast\nstrategies 搭配不成立，且本句靠 however 引出的\"它却演化出策略\"才是文意。识破法：\n动词不仅看词性，还要看与宾语 special strategies 是否能搭配。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 33,
+     "answer": "F",
+     "explain": {
+      "词性槽": "形容词性所有格 the cell's 后需名词",
+      "依据": "fill ... interior 是描述细胞内部空间的典型搭配\n上下文谈到蛋白质组装成长纤维并 fill the cell's __(33)__，下文还说这些纤维 support the\ncell's membranes(细胞膜) and proteins——能被纤维\"填满\"且能支撑膜与蛋白的，只能是\n细胞的\"内部空间\"，interior 名词义\"内部\"完全契合。",
+      "竞争词": "A) adaptations 义为\"适应性变化\"，不可被纤维填满\nadaptations 指生物层面的适应性特征，是抽象概念，不存在\"被长纤维填满\"的物理空间含义，\n与 fill 在语义上不兼容。\nE) feat \"壮举\"是抽象成就，不能被填满\nfeat 用于人或行为的伟大成就（如下文 they may accomplish this __(35)__ 才是它的归宿），\n与细胞物理结构毫无关系。\nH) recurrence \"复发\"指事件重复，不指空间\nrecurrence 是\"再次发生\"的动作性名词，不是一个可以被纤维 fill 的位置或空间。\nI) rigors \"严酷条件\"指环境而非细胞内部\nrigors 表抽象的\"艰难考验\"，复数语义偏外部环境，且后文马上要用它来描述太空旅行的严酷\n（见 26 题语境），与本句\"细胞内部\"语义错位。\nor __(34)__"
+     }
+    },
+    {
+     "no": 34,
+     "answer": "O",
+     "explain": {
+      "词性槽": "介词 from 后并列的动名词",
+      "依据": "unfold 是生化语境下\"蛋白质解折叠/结构散开\"的标准说法\n本句说纤维 support the cell's membranes(细胞膜) and proteins，防止它们 breaking 或\n本空所表的另一种损坏；蛋白质受损的两种典型方式就是\"断裂\"（breaking）与\"解折叠/散\n开\"（unfolding），二者并列正好构成对细胞膜/蛋白损伤的全面描述。",
+      "竞争词": "G) probing \"探测\"是主动动作，与被防止的损坏无关\nprobe 意为\"探查、调查\"，主语应是\"探查者\"；细胞膜或蛋白被防止\"探查\"在语义上完全说不\n通，与 breaking 也不成对。",
+      "易错": "最具迷惑性的错误词是 G) —— probing 与 unfolding 同为 -ing 形态，易混。在\npreventing them from breaking or __(34)__ 处，两词词性一致；但 probing\"探测\"是主\n动动作，与被并列项 breaking\"断裂\"不在同一语义场。防坑法：or 并列项必须同语义方\n向，立刻砍掉异类。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nlegged endurance specialists"
+     }
+    },
+    {
+     "no": 35,
+     "answer": "E",
+     "explain": {
+      "词性槽": "指示代词 this 后需单数名词",
+      "依据": "accomplish a feat 是\"完成壮举\"的固定搭配\n前文 if humans ever succeed in reaching the stars 把人类抵达星辰定调为巨大成就，\nthis feat 正好回指这一壮举，并与 accomplish 构成最地道的\"完成壮举\"搭配。",
+      "竞争词": "H) recurrence \"复发\"与\"完成壮举\"语义相反\nrecurrence 暗示\"再次发生\"，常用于疾病或负面事件复发，accomplish this recurrence 既不搭\n配也与本段\"人类首次抵达星辰\"的壮举语境完全冲突。\nWORD BANK · 词库分类表\n15 个 候 选 词  · 词 性 与 词 义\n选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。\n下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干\n扰词。\nA ) adaptations 名词\n适应（性变化），名词复数\n用于第 29 空\nB ) blasted 动词 形容词\n（被）轰击、强力照射；过去分词/过去式\n用于第 27 空\nC ) catastrophic 形容词\n灾难性的、毁灭性的\n用于第 31 空\nD ) evolved 动词 形容词\n进化（出）；演化形成的；过去式/过去分词\n用于第 32 空\nE ) feat 名词\n壮举、功绩\n用于第 35 空\nF ) interior 名词 形容词\n内部（空间）；内部的\n用于第 33 空\nG ) probing 动词 形容词 名词\n探查（中）的；探测；现在分词/动名词\n干扰词 · 未选用\nH ) recurrence 名词\n再发生、复发\n干扰词 · 未选用\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nI ) rigors 名词\n严酷（条件）、艰苦，名词复数\n用于第 28 空\nJ ) seemingly 副词\n看似、表面上\n用于第 30 空\nK ) survive 动词\n幸存、挺过\n用于第 26 空\nL ) tempt 动词\n引诱、吸引\n干扰词 · 未选用\nM ) thrill 名词 动词\n兴奋、激动；使兴奋\n干扰词 · 未选用\nN ) unanimously 副词\n一致地、无异议地\n干扰词 · 未选用\nO ) unfolding 动词 形容词 名词\n展开、铺开；现在分词/动名词\n用于第 34 空\n全文主旨\n缓步类动物的极端耐受力可启发人类太空殖民\n全文围绕一种微小的缓步类动物展开：开篇 No beast on Earth is tougher than the tiny\ntardigrade 定调它是地球上最坚韧的生物，随后说明科学家希望借此 learn how to prepare\nhumans and crops to handle the __(28)__ of space travel，最后落到 Emulating tardigrades\ncould one day help humans colonize outer space 这一应用前景。\nDISTRACTORS · 干扰词复盘\n这  5 个 词 始 终 没 被 任 何 空 选 用\n词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该\n填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nG ) probing 最像 34 题的答案，靠 -ing 形态诱导\n形态上与 unfolding 一样是 -ing 动名词，考生在 preventing them from breaking or __(34)__ 处看\n到 -ing 容易直接对应；但语义上\"探查\"是主动动作，与\"被防止的损坏\"对不上，须用 breaking 同语\n义场的 unfolding 才对。\nH ) recurrence 最像 28 / 35 题的名词答案\n考生在 handle the __(28)__ of space travel 或 they may accomplish this __(35)__ 处看到\"the X\nof\"/\"this X\"框架，可能误以为只要是单数名词都行，但 recurrence 表\"复发\"，与\"严酷条件\"和\"完成\n壮举\"在语义上完全错位。识破法：动宾搭配优先于盲选名词。\nL ) tempt 最像 26 题的动词原形答案\n形态上与 survive 同为动词原形，能直接接 can 后；考生若忽略宾语形态，可能误选。但 tempt 后\n通常接人作宾语 + to do，且语义\"诱惑\"与\"挺过极端条件\"完全相反。识破法：can 后空除了看原\n形，还要看后续宾语形态。\nM ) thrill 最像 28 题的名词干扰项\n形态上既可作名词也可作动词，可能被误填进 handle the __(28)__ of space travel，让人误读为\"应\n对太空旅行的兴奋\"；但 handle the thrill 搭配不地道，且与上下文\"承受极端条件\"的方向相反——\n它是正面情绪词。\nN ) unanimously 最像 30 题的副词答案\n形态上是仅有的两个副词之一，考生看到 lives in __(30)__ comfortable places 形容词前空时容易在\nJ / N 两词里犹豫；但 unanimously 是\"一致地\"，描述群体表决，与单数主语 it 的居住环境无关，\n必须用 seemingly。\nSENTENCE INSIGHTS · 句子精讲\n8 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nIt can survive being frozen at -272° Celsius, being exposed to the vacuum of outer\nspace and even being blasted with 500 times the dose of X-rays that would kill a\nhuman.\n第1段，第2句\nIn other words, the creature can endure conditions that don't even exist on Earth.\n第1段，第3句\nAnd researchers are looking to the microscopic animals to learn how to prepare\nhumans and crops to handle the rigors of space travel.\n第1段，第4句\nThe tardigrade's indestructibility stems from its adaptations to its environment—\nwhich may seem surprising, since it lives in seemingly comfortable places, like the\ncool, wet patches of moss(⻘苔) that dot a garden wall.\n第2段，第1句\nBut it turns out that a tardigrade's damp, mossy home can dry out many times\neach year.\n第3段，第1句\nAs a tardigrade dries out, its cells produce several strange proteins that are unlike\nanything found in other animals.\n第4段，第1句\nThe fibers support the cell's membranes(细胞膜) and proteins, preventing them\nfrom breaking or unfolding.\n第4段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nFood crops could be engineered to produce tardigrade proteins, allowing these\norganisms to grow more efficiently on spacecraft where levels of radiation are\nelevated compared with on Earth.\n第5段，第2句\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  31 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇英文短文中出现，又是 英语六级 历年真题的高频词（在该考试真题中\n出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看\n该词的释义、音标、词形与真题例句。\nprotein B 1\nn. 蛋白质\n本篇5 次 · 真题 64 句\ncell B 1\nn. 细胞\n本篇4 次 · 真题 47 句\ncrop B 1\nn. 农作物\n本篇2 次 · 真题 95 句\ndamage B 1\nn. 损害\n本篇2 次 · 真题 46 句\nfiber B 2\nn. 纤维\n本篇2 次 · 真题 16 句\nouter B 1\nadj. 外部的，外面的\n本篇2 次 · 真题 14 句\nwould A 1\naux. （will 的过去式）将要，会\n本篇1 次 · 真题 568 句\nresearcher B 2\nn. 研究人员\n本篇1 次 · 真题 363 句\nsupport A 2\nv. 支持\n本篇1 次 · 真题 103 句\nexist A 2\nv. 存在;实际上有\n本篇1 次 · 真题 77 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nstrategy B 2\nn. 策略\n本篇1 次 · 真题 63 句\nsurvive B 1\nv. 幸存\n本篇1 次 · 真题 42 句\nhandle A 2\nv. 处理\n本篇1 次 · 真题 32 句\nunlike B 1\nprep. 不像\n本篇1 次 · 真题 31 句\nexpose B 2\nv. 使暴露\n本篇1 次 · 真题 30 句\nevol"
+     }
+    }
+   ]
+  },
+  "long": {
+   "section": "B",
+   "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "As the scale and impacts of climate change become increasingly alarming, meat is a popular target for action. Advocates for the protection of the natural environment from destruction or pollution urge the public to eat less meat. Some activists have even called for taxing meat to reduce consumption of it."
+    },
+    {
+     "letter": "B",
+     "text": "A key claim underlying these arguments holds that globally, meat production generates more greenhouse gases than the entire transportation sector. However, this claim is demonstrably wrong, as I will show. And its persistence has led to false assumptions about the linkage between meat and climate change."
+    },
+    {
+     "letter": "C",
+     "text": "My recent research focuses on ways in which animal agriculture affects air quality and climate change. In my view, there are many reasons for either choosing animal protein or opting for a vegetarian selection. However, abandoning meat and meat products is not the environmental panacea(万灵药) many would have us believe. And if taken to an extreme, it also could have harmful nutritional consequences."
+    },
+    {
+     "letter": "D",
+     "text": "A healthy portion of meat's negative reputation centers on the assertion that livestock is the largest source of greenhouse gases worldwide. For example, an analysis published in 2009 by the World Watch Institute based in Washington, D.C. asserted that 51 percent of global greenhouse gas emissions come from rearing and processing livestock. According to the U.S. Environmental Protection Agency, the largest sources of U.S. greenhouse gas emissions in 2016 were electricity production (28 percent of total emissions), transportation (28 percent) and industry (22 percent). All of agriculture accounted for a total of 9 percent, but all of animal agriculture contributes less than half of this amount, representing 3.9 percent of the total greenhouse emission in the U.S. That is very different from claiming that livestock represents as much as or more than transportation."
+    },
+    {
+     "letter": "E",
+     "text": "Why is there such a misconception? In 2006 the United Nations Food and Agriculture Organization (FAO) published a study titled \"Livestock's Long Shadow,\" which received widespread international attention. It stated that livestock produced a staggering 18 percent of the world's greenhouse gas emissions. The agency drew a startling conclusion that livestock was doing more to harm the climate than all modes of transportation combined. This latter claim was wrong, and has since been corrected by Henning Stenfeld, the report's senior author."
+    },
+    {
+     "letter": "F",
+     "text": "The problem was that analysts from the FAO used a comprehensive life-cycle assessment to study the climate impact of livestock, but a different method when they analyzed transportation. For livestock, they considered every factor associated with producing meat. This included emissions from fertilizer production, converting land from forests to pastures, growing feed, and direct emissions from animals (manure as well as expelling of gas from the stomach) from birth to death."
+    },
+    {
+     "letter": "G",
+     "text": "However, when they looked at transportation's carbon footprint, they ignored impacts on the climate from manufacturing vehicle materials and parts, assembling vehicles and maintaining roads, bridges and airports. Instead, they only considered the exhaust smoke emitted by finished cars, trucks, trains and planes. As a result, the FAO's comparison of greenhouse gas emissions from livestock to those from transportation was greatly distorted."
+    },
+    {
+     "letter": "H",
+     "text": "I pointed out this flaw during a speech to fellow scientists in San Francisco on March 22, 2010, which led to a flood of media coverage. To its credit, the FAO immediately owned up to its error. Unfortunately, the agency's initial claim that livestock was responsible for the lion's share of world greenhouse gas emissions had already received wide coverage. To this day, we struggle to \"unring\" the bell. In its most recent assessment report, the FAO estimated that livestock produces 14.5 percent of global greenhouse gas emissions from human activities. There is no comparable full life-cycle assessment for transportation. However, as Stenfeld has pointed out, direct emissions from transportation versus livestock can be compared and amount to 14 versus 5 percent, respectively."
+    },
+    {
+     "letter": "I",
+     "text": "Many people continue to think that avoiding meat as infrequently as once a week will make a significant difference to the climate. But according to one recent study, even if Americans eliminated all animal protein from their diets, they would reduce U.S. greenhouse gas emissions by only 2.6 percent. According to our research at the University of California, Davis, if the practice of Meatless Monday were to be adopted by all Americans, we'd see a reduction of only 0.5 percent."
+    },
+    {
+     "letter": "J",
+     "text": "Moreover, technological, genetic and management changes that have taken place in U.S. agriculture over the past 70 years have made livestock production more efficient and less greenhouse gas-intensive. According to the FAO's statistical database, total direct greenhouse gas emissions from U.S. livestock have declined by 11.3 percent since 1961, while production of livestock meat has more than doubled."
+    },
+    {
+     "letter": "K",
+     "text": "Demand for meat is rising in developing and emerging economies, especially in the Middle East, North Africa and Southeast Asia. For example, raising livestock such as goats in Kenya is an important source of food and income for many small-scale farmers and herders. But meat consumption per person in these regions still lags that of developed countries. In 2015, average annual meat consumption per person in developed countries was 92 kilograms, compared to 24 kilograms in the Middle East and North Africa and 18 kilograms in Southeast Asia. Still, given projected population growth in the developing world, there will certainly be an opportunity for countries such as the United States to bring their sustainable livestock rearing practices to the table."
+    },
+    {
+     "letter": "L",
+     "text": "Removing animals from U.S. agriculture would lower national greenhouse gas emissions to a small degree, but it would also make it harder to meet people's nutritional requirements. Many critics of animal agriculture are quick to point out that if farmers raised only plants, they could produce more pounds of food and more calories per person. But humans also need many essential micro- and macro-nutrients for good health. It's hard to make a compelling argument that the United States has a calorie deficit, given its high national rates of adult and child obesity. Moreover, not all plant parts are edible or desirable. Raising livestock is a way to add nutritional and economic value to plant agriculture."
+    },
+    {
+     "letter": "M",
+     "text": "As one example, the energy in plants that livestock consume is most often contained in cellulose(纤维素), which is indigestible for humans and many other mammals. But cows, sheep and other ruminant(反刍的) animals can break cellulose down and release the solar energy contained in this vast resource. According to the FAO, as much as 70 percent of all agricultural land globally is range land that can only be utilized as grazing land for ruminant livestock."
+    },
+    {
+     "letter": "N",
+     "text": "The world population is currently projected to reach 9.8 billion by 2050. Feeding this many people will raise immense challenges. Meat is more calorie-dense per serving than vegetarian options, and ruminant animals largely thrive on feed that is not suitable for humans. Raising livestock also offers much-needed income for small-scale farmers in developing nations. Worldwide, livestock provides a livelihood for 1 billion people."
+    },
+    {
+     "letter": "O",
+     "text": "Climate change demands urgent attention, and the livestock industry has a large overall environmental footprint that affects air, water and land. These, combined with a rapidly rising world population, give us plenty of compelling reasons to continue to work for greater efficiencies in animal agriculture. I believe the place to start is with science-based facts."
+    }
+   ],
+   "statements": [
+    {
+     "no": 36,
+     "stem": "The FAO concluded that farm animals were producing more greenhouse gases than all modes of transportation combined.",
+     "options": [],
+     "answer": "E",
+     "explain": {
+      "锚点": "FAO 与 all modes of transportation combined",
+      "定位": "The agency drew a startling conclusion that livestock was doing more to harm the climate\nthan all modes of transportation combined.\n该机构得出一个令人震惊的结论：畜牧业对气候造成的危害超过所有交通方式加在一起。",
+      "改写": "The FAO concluded that ↔ The agency drew a startling conclusion that\n同义改写加指代回指\nfarm animals were producing more greenhouse gases than all modes of transportation combined ↔\nlivestock was doing more to harm the climate than all modes of transportation combined\n上位概念替换",
+      "辨邻": "H H 描述的是作者点出错误后 FAO 承认错误并更新数据，对应的是 To this day, we\nstruggle to unring the bell 与 14.5 percent，而非题干所指的最初下结论的时刻。\nthe FAO immediately owned up to its error\n发 展 中 国 家 人 均 肉 类 消 费 量 远 低 于 美 国 等 国 家 。"
+     }
+    },
+    {
+     "no": 37,
+     "stem": "Consumption of meat per person in developing countries is much less than that in countries like the U.S.",
+     "options": [],
+     "answer": "K",
+     "explain": {
+      "锚点": "人均肉消费与发展中国家对比",
+      "定位": "But meat consumption per person in these regions still lags that of developed countries.\n但这些地区的人均肉类消费仍落后于发达国家。\npopulation, give us plenty of compelling reasons to continue to work for greater efficiencies in\nanimal agriculture. I believe the place to start is with science-based facts.\n气候变化需要得到紧迫关注，而畜牧业总体上留下了巨大的环境足迹，影响着空气、水和土地。这些\n因素，加上世界人口的快速增长，为我们继续努力提高畜牧业效率提供了充分而有说服力的理由。我\n认为，起点应当是以科学为依据的事实。\ntransportation combined.\nU.S.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "Consumption of meat per person in developing countries ↔\nmeat consumption per person in these regions\n短语顺序与代词指代\nmuch less than that in countries like the U.S. ↔ still lags that of developed countries\nlag 改写成 much less",
+      "辨邻": "N N 谈的是养畜对发展中国家小农生计的意义，与题干追问的人均消费对比无关。\nRaising livestock also offers much-needed income for small-scale farmers in developing nations\n联 合 国 粮 农 组 织 值 得 赞 扬 ,因 为 它 一 旦 被 指 出 错 误 就 承 认 了 。"
+     }
+    },
+    {
+     "no": 38,
+     "stem": "The FAO was worthy of praise in that it admitted its mistake once it was pointed out.",
+     "options": [],
+     "answer": "H",
+     "explain": {
+      "锚点": "FAO 承认错误值得称道",
+      "定位": "To its credit, the FAO immediately owned up to its error.\n值得肯定的是，FAO 立刻承认了自己的错误。",
+      "改写": "The FAO was worthy of praise ↔ To its credit, the FAO\n习语等价\nit admitted its mistake once it was pointed out ↔ the FAO immediately owned up to its error\n短语动词与名词同义",
+      "辨邻": "E E 写的是 FAO 当初下结论被点为错，并未写承认错误这一动作，本段不是承认错误的\n承载段。\nThis latter claim was wrong, and has since been corrected by Henning Stenfeld, the report's\nsenior author\n环 保 主 义 者 努 力 让 人 们 减 少 肉 类 消 费 以 应 对 气 候 变 化 。"
+     }
+    },
+    {
+     "no": 39,
+     "stem": "Environmentalists try hard to make people consume less meat to combat climate change.",
+     "options": [],
+     "answer": "A",
+     "explain": {
+      "锚点": "环保人士劝公众少吃肉以应对气候变化",
+      "定位": "Advocates for the protection of the natural environment from destruction or pollution urge the\npublic to eat less meat.\n保护自然环境不被破坏或污染的倡导者敦促公众少吃肉。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "Environmentalists ↔\nAdvocates for the protection of the natural environment from destruction or pollution\n压缩词与长定语等价\ntry hard to make people consume less meat ↔ urge the public to eat less meat\n动词同义\nto combat climate change ↔\nAs the scale and impacts of climate change become increasingly alarming, meat is a popular\ntarget for action\n目的状语对应背景句\n最 近 的 研 究 表 明 ,即 使 美 国 人 完 全 停 止 吃 肉 ,美 国 温 室 气 体 的 减 排 幅 度 也 会 很 小 。"
+     }
+    },
+    {
+     "no": 40,
+     "stem": "Recent research has shown that even if Americans quit eating meat altogether, the resulting reduction of greenhouse gases in the U.S. would be slight.",
+     "options": [],
+     "answer": "I",
+     "explain": {
+      "锚点": "全戒肉减排幅度仅轻微",
+      "定位": "But according to one recent study, even if Americans eliminated all animal protein from their\ndiets, they would reduce U.S. greenhouse gas emissions by only 2.6 percent.\n但根据近期一项研究，即使美国人完全戒掉所有动物蛋白，也只能让美国温室气体排放减\n少 2.6%。",
+      "改写": "Recent research has shown ↔ according to one recent study\n句式重构\neven if Americans quit eating meat altogether ↔\neven if Americans eliminated all animal protein from their diets\naltogether 与 all 的同义\nthe resulting reduction of greenhouse gases in the U.S. would be slight ↔\nthey would reduce U.S. greenhouse gas emissions by only 2.6 percent\nonly 加小百分比等于 slight",
+      "辨邻": "J J 给出的 total direct greenhouse gas emissions from U.S. livestock have\ndeclined by 11.3 percent since 1961 是过去已发生的事实，不是题干追问的全戒肉\n假设下的减排幅度。\ntotal direct greenhouse gas emissions from U.S. livestock have declined by 11.3 percent since 1961\n世 界 上 一 半 以 上 的 农 田 只 适 合 牛 等 动 物 放 牧 。"
+     }
+    },
+    {
+     "no": 41,
+     "stem": "More than half of the world's farmland is suitable only for animals like cows to graze on.",
+     "options": [],
+     "answer": "M",
+     "explain": {
+      "锚点": "一半以上农地只能放牧\nof greenhouse gases in the U.S. would be slight.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "According to the FAO, as much as 70 percent of all agricultural land globally is range land\nthat can only be utilized as grazing land for ruminant livestock.\n根据 FAO 的数据，全球高达 70% 的农用地是只能用作反刍家畜放牧的牧场。",
+      "改写": "More than half of the world's farmland ↔ as much as 70 percent of all agricultural land globally\n笼统概括与具体百分比\nis suitable only for animals like cows to graze on ↔\ncan only be utilized as grazing land for ruminant livestock\nruminant livestock 举例为 cows\n关 于 农 场 动 物 产 生 世 界 上 最 大 份 额 温 室 气 体 的 指 控 是 肉 类 声 誉 不 佳 的 原 因 。"
+     }
+    },
+    {
+     "no": 42,
+     "stem": "The allegation that farm animals produce the world's largest portion of greenhouse gases is responsible for meat's bad reputation.",
+     "options": [],
+     "answer": "D",
+     "explain": {
+      "锚点": "全球最大温室气体来源之说致坏名声",
+      "定位": "A healthy portion of meat's negative reputation centers on the assertion that livestock is the\nlargest source of greenhouse gases worldwide.\n肉类负面声誉中很大一部分源于一种说法：畜牧业是全球温室气体最大的来源。",
+      "改写": "The allegation that farm animals produce the world's largest portion of greenhouse gases ↔\nthe assertion that livestock is the largest source of greenhouse gases worldwide\n断言类名词同义\nis responsible for meat's bad reputation ↔\nA healthy portion of meat's negative reputation centers on\n因果方向同向",
+      "辨邻": "E E 解释的是 Why is there such a misconception，举的是 FAO 报告这一具体来源，\n而非题干追问的负面声誉的成因表述。\nLivestock's Long Shadow\n饲 养 农 场 动 物 使 满 足 人 们 的 营 养 需 求 变 得 更 容 易 。"
+     }
+    },
+    {
+     "no": 43,
+     "stem": "Raising farm animals makes it easier to meet people's nutritional needs.",
+     "options": [],
+     "answer": "L",
+     "explain": {
+      "锚点": "养畜利于满足营养需求",
+      "定位": "Removing animals from U.S. agriculture would lower national greenhouse gas emissions to a\nsmall degree, but it would also make it harder to meet people's nutritional requirements.\n把动物从美国农业中抽走会让全国温室气体排放小幅下降，但也会让人们的营养需求更难得\n到满足。\nresponsible for meat's bad reputation.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "Raising farm animals ↔ Removing animals from U.S. agriculture\n反向假设\nmakes it easier to meet people's nutritional needs ↔\nwould also make it harder to meet people's nutritional requirements\n反向假设加反向程度词等于正向",
+      "辨邻": "N N 写的是 Feeding this many people will raise immense challenges 与\nWorldwide, livestock provides a livelihood for 1 billion people，而非题干所指养\n畜让营养需求更易满足这一因果。\nMeat is more calorie-dense per serving than vegetarian options\n作 者 不 相 信 放 弃 肉 类 和 肉 制 品 会 成 为 环 境 问 题 的 万 能 药 。"
+     }
+    },
+    {
+     "no": 44,
+     "stem": "The author doesn't believe giving up meat and meat products will be a cure-all for the environmental problem.",
+     "options": [],
+     "answer": "C",
+     "explain": {
+      "锚点": "戒肉非环境万灵药",
+      "定位": "However, abandoning meat and meat products is not the environmental panacea(万灵药)\nmany would have us believe.\n然而，放弃肉类与肉制品并不是许多人想让我们相信的那种环境万灵药。",
+      "改写": "The author doesn't believe giving up meat and meat products will be a cure-all ↔\nabandoning meat and meat products is not the environmental panacea(万灵药) many would\nhave us believe\n比喻同义\nfor the environmental problem ↔ the environmental panacea\n形容词到名词的还原\n过 去 几 十 年 美 国 农 业 技 术 和 管 理 的 变 化 提 高 了 效 率 并 减 少 了 肉 类 生 产 中 的 温 室 气 体 排 放 。"
+     }
+    },
+    {
+     "no": 45,
+     "stem": "Changes in America's farming technology and management in the past decades have increased efficiency and reduced greenhouse gas emissions in meat production.",
+     "options": [],
+     "answer": "J",
+     "explain": {
+      "锚点": "近几十年美国农业技术与管理变化降排",
+      "定位": "Moreover, technological, genetic and management changes that have taken place in U.S.\nagriculture over the past 70 years have made livestock production more efficient and less\ngreenhouse gas-intensive.\n此外，过去 70 年里美国农业经历的技术、遗传与管理变革使畜牧业生产更高效、温室气体\n排放强度更低。\nproblem.\nefficiency and reduced greenhouse gas emissions in meat production.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "Changes in America's farming technology and management in the past decades ↔\ntechnological, genetic and management changes that have taken place in U.S. agriculture over\nthe past 70 years\n并列三词同义\nhave increased efficiency and reduced greenhouse gas emissions in meat production ↔\nhave made livestock production more efficient and less greenhouse gas-intensive\n形容词比较级与动词的同向改写",
+      "辨邻": "D D 给出的是 in 2016 的截面数据如 3.9 percent，没有提到过去几十年农业技术与管理\n变化导致的下降，不符合题干追问的时间跨度。\nAll of agriculture accounted for a total of 9 percent\nPARAGRAPH MAP · 段落主旨图\n15 个 段 落 各 讲 了 什 么\n逐段一句主旨 + 该段最具区分度的「信息指纹」，是逐句回扫定位的工作台。\nA 开篇点题：气候变化日益严峻，肉食成为众矢之的，环保人士呼吁公众少吃肉，甚至\n有人主张对肉类征税以减少消费。\n信息指纹  呼吁少吃肉与征税\nB 指出一个流传甚广的关键说法：全球肉类生产的温室气体比整个交通部门还多；作者\n断言这个说法可以被证伪，且这种说法导致了人们对肉与气候变化关系的错误假设。\n信息指纹  关键说法可被证伪\nC 作者交代自己的研究方向，并表明立场：放弃肉与肉制品并不是许多人鼓吹的环境万\n灵药，走极端还可能带来营养上的负面后果。\n信息指纹  肉不是环境万灵药\nD 解释肉类背负坏名声的核心原因——一种把畜牧业说成全球温室气体最大来源的断\n言；随后用美国 EPA 与 World Watch Institute 的数据加以辨析。\n信息指纹  坏名声来自最大来源之说\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nE 追溯误解之源：2006 年联合国粮农组织报告 Livestock's Long Shadow 给出 18% 的数\n字，并得出畜牧业对气候的危害超过所有交通方式之和这一惊人结论。\n信息指纹  FAO 2006 报告 18%\nF 揭示 FAO 比较方法的漏洞：对畜牧业用了全生命周期评估，把饲料、土地转换、动物\n排放等都算上。\n信息指纹  畜牧业用全生命周期评估\nG 继续揭示漏洞另一半：对交通的核算只看尾气，忽略了制造车辆、装配、维护道路桥\n梁机场等环节，导致比较被严重扭曲。\n信息指纹  交通核算只看尾气\nH 作者 2010 年在旧金山的演讲点出这一缺陷并引发媒体广泛报道，FAO 也及时承认错\n误；但最初的说法早已传开，难以收回。\n信息指纹  FAO 承认错误值得肯定\nI 反驳每周少吃一次肉就能显著改善气候的流行观点：即便美国人完全不吃动物蛋白，\n美国温室气体也只减 2.6%；只搞 Meatless Monday 更只有 0.5%。\n信息指纹  全戒肉只减 2.6%\nJ 美国农业近 70 年的技术、遗传与管理变革，让畜牧业生产效率更高、温室气体排放\n强度下降；自 1961 年以来畜牧业直接温室气体下降 11.3%，肉产量翻倍多。\n信息指纹  美国 70 年农业变革降排\nK 描述发展中国家与新兴经济体的肉类需求上升，但人均消费仍远低于发达国家，并给\n出 2015 年具体公斤数。\n信息指纹  发展中国家人均肉消费远低\nL 把动物从美国农业里抽走能略降温室气体，但也会让人们的营养需求更难满足；只种\n植物虽能产出更多卡路里，但人类还需要多种微量与宏量营养素。\n信息指纹  去畜牧难以满足营养需求\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nM 举例说明畜牧业的不可替代性：植物能量多储存在人类无法消化的纤维素中，反刍动\n物可以分解并释放其中能量；全球高达 70% 的农用地只能作牧场。\n信息指纹  70% 农地只宜放牧反刍\nN 面向 2050 年 98 亿人口的喂养挑战：肉类每份卡路里更高，反刍动物吃的多是人类无\n法食用的饲料，畜牧业也为发展中国家小农提供生计，全球有 10 亿人靠它谋生。\n信息指纹  2050 年喂养 98 亿与生计\nO 结尾呼吁：气候变化需紧急应对，畜牧业对空气、水、土地确有总体足迹，应基于科\n学事实继续提高动物农业效率。\n信息指纹  基于科学事实继续提效\nSENTENCE INSIGHTS · 句子精讲\n36 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nSome activists have even called for taxing meat to reduce consumption of it.\nA段，第3句\nHowever, this claim is demonstrably wrong, as I will show.\nB段，第2句\nAnd if taken to an extreme, it also could have harmful nutritional consequences.\nC段，第4句\nFor example, an analysis published in 2009 by the World Watch Institute based in\nWashington, D.C. asserted that 51 percent of global greenhouse gas emissions\ncome from rearing and processing livestock.\nD段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAccording to the U.S. Environmental Protection Agency, the largest sources of\nU.S. greenhouse gas emissions in 2016 were electricity production (28 percent of\ntotal emissions), transportation (28 percent) and industry (22 percent).\nD段，第3句\nAll of agriculture accounted for a total of 9 percent, but all of animal agriculture\ncontributes less than half of this amount, representing 3.9 percent of the total\ngreenhouse emission in the U.S.\nD段，第4句\nThat is very different from claiming that livestock represents as much as or more\nthan transportation.\nD段，第5句\nIn 2006 the United Nations Food and Agriculture Organization (FAO) published a\nstudy titled \"Livestock's Long Shadow,\" which received widespread international\nattention.\nE段，第2句\nThe agency drew a startling conclusion that livestock was doing more to harm the\nclimate than all modes of transportation combined.\nE段，第4句\nThe problem was that analysts from the FAO used a comprehensive life-cycle\nassessment to study the climate impact of livestock, but a different method when\nthey analyzed transportation.\nF段，第1句\nInstead, they only considered the exhaust smoke emitted by finished cars, trucks,\ntrains and planes.\nG段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAs a result, the FAO's comparison of greenhouse gas emissions from livestock to\nthose from transportation was greatly distorted.\nG段，第3句\nI pointed out this flaw during a speech to fellow scientists in San Francisco on\nMarch 22, 2010, which led to a flood of media coverage.\nH段，第1句\nUnfortunately, the agency's initial claim that livestock was responsible for the\nlion's share of world greenhouse gas emissions had already received wide\ncoverage.\nH段，第3句\nThere is no comparable full life-cycle assessment for transportation.\nH段，第6句\nHowever, as Stenfeld has pointed out, direct emissions from transportation versus\nlivestock can be compared and amount to 14 versus 5 percent, respectively.\nH段，第7句\nMany people continue to think that avoiding meat as infrequently as once a week\nwill make a significant difference to the climate.\nI段，第1句\nBut according to one recent study, even if Americans eliminated all animal protein\nfrom the"
+     }
+    }
+   ],
+   "title_parts": [
+    "Yes, eating meat affects the environment, but cows are not killing the climate"
+   ]
+  },
+  "reading": [
+   {
+    "title": "Passage One",
+    "paragraphs": [
+     "Why are we so worried about our careers? Partly it's to do with money, but there's a psychological aspect to our fears as well.",
+     "We worry because we suspect—not wrongly—that the world is full of a frightening sort of person ready to judge us ruthlessly and swiftly: a person we can call a snob.",
+     "A snob is anyone who takes a relatively small part of us and uses it to come to a rigid conclusion about how much of their attention we deserve. In the past, that might be your ancestry and royal connections. Nowadays, the snob cares about one thing only: what you do for a living.",
+     "This explains why the first question we will be asked in any new social context is 'What do you do?' and according to how we answer, snobs will either welcome us with broad smiles, or leave us in the cold.",
+     "And that is why we are fired up by such a desperate urge to achieve and impress.",
+     "Sometimes our behaviour is mistaken for greed and vanity, but it is more than this. A lot of our interest in fancy cars, jobs and houses has nothing to do with materialism. It has to do with a hunger for the respect and esteem that is only available in our societies through the acquisition of material goods. It isn't the goods themselves we seek, it is the love we stand to gain through our possession of them. The next time we see someone driving a Ferrari, we shouldn't condemn them for their greed, we should pity them for the intensity of their need for love from the world.",
+     "At the root of snobbery is a lack of imagination and confidence about how to decide who in the world is valuable. The snobs are brutally misguided and slavish in their beliefs about how the superior individuals can be identified. For snobs, it is the already acclaimed and already successful who are the only ones worthy of respect. There is no room in their timid regimented minds to imagine that someone might be clever, kind or good—and yet somehow have been overlooked entirely by society, their qualities lying hidden beneath an unfamiliar veil, and having as yet discovered no obvious outlet.",
+     "The true answer to snobbery is not to say that there is no such thing as a better or worse person, but to insist that better or worse exist in constantly unexpected places and carry none of the outward signs of distinction. And because we are such poor judges of the worth of others, our ultimate duty remains to be kind, good, curious and imaginative about pretty much everyone who ever crosses our path."
+    ],
+    "questions": [
+     {
+      "no": 46,
+      "stem": "What gives rise to our worry about careers apart from money?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Fear of being judged in a snobbish manner."
+       },
+       {
+        "letter": "B",
+        "text": "The prospect of facing fault-finding managers."
+       },
+       {
+        "letter": "C",
+        "text": "The ruthless way employees are often treated."
+       },
+       {
+        "letter": "D",
+        "text": "Fright at the difficulty in hunting for a job."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What gives rise to our worry about careers apart from money? 问的是一个具体原因，\n且用排除句式锁定方向，属典型细节题而非推断题",
+       "拆句": "主干 What gives rise to our worry，gives rise to 是固定搭配，等于 cause；apart from\nmoney 是介词短语作状语，意为「除金钱之外」，提示原文里还另有一因。结构简单，无\n陷阱。",
+       "定位": "Partly it's to do with money, but there's a psychological aspect to our fears as well.\n部分原因与金钱有关，但我们的恐惧还有一个心理层面。",
+       "选项": "A) ✓ 正确\na psychological aspect to our fears ↔ Fear of being judged in a snobbish manner\nready to judge us ruthlessly and swiftly: a person we can call a snob ↔ in a snobbish manner\n预判要的是「金钱之外的心理因 = 怕被评判」，A 项 Fear of being judged in a\nsnobbish manner 把「心理因—怕—被评判—被势利者」四要素全部覆盖\nB) 无中生有\n原文谈的是 a person we can call a snob，并未把恐惧对象限定为 fault-finding\nmanagers——经理只是势利者的一种可能，但原文没说\nC) 偷换概念\n原文是「我们怕被人评判」（we are judged），主体是 we；选项 The ruthless way\nemployees are often treated 主语变成 employees，且 treated 把视角换成了「被对\n待」，与原文 judge us ruthlessly 的「评判」含义不一致\nD) 答非所问\nFright at the difficulty in hunting for a job 谈的是「找工作难」，本质仍属经济或金\n钱因；而题干用 apart from money 明确把金钱因排除在外\n从 文 章 中 我 们 对 当 今 的 势 利 之 人 了 解 到 什 么 ?\nA) 他们努力挖掘一个人的过去。 B) 他们对人们得出僵化的结论。 C) 他们通过职业来评判一个人。\nD) 他们倾向于将人置于社会语境中。"
+      }
+     },
+     {
+      "no": 47,
+      "stem": "What do we learn from the passage about today's snobs?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They try hard to dig into a person's past."
+       },
+       {
+        "letter": "B",
+        "text": "They draw a rigid conclusion about people."
+       },
+       {
+        "letter": "C",
+        "text": "They judge a person by their occupation."
+       },
+       {
+        "letter": "D",
+        "text": "They tend to place people in a social context."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What do we learn from the passage about today's snobs? 问的是当代势利者的客观特\n征，未含推断信号\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "拆句": "主干 What do we learn from the passage about today's snobs，about today's snobs\n作 learn 的间接宾语，about 引出询问对象。结构简单，无陷阱。",
+       "定位": "Nowadays, the snob cares about one thing only: what you do for a living.\n如今，势利者只在乎一件事：你以何为生。",
+       "选项": "A) 与原文相反\n原文说今天势利者只看职业；至于 dig into a person's past（挖某人的过去），对应的\n是 In the past, that might be your ancestry and royal connections——但那是说\n「过去势利者看祖宗」，不是「今天势利者挖过去」，正话反说\nB) 答非所问\nA snob is anyone who takes a relatively small part of us and uses it to come to a\nrigid conclusion 是势利者的通用定义，不专属于今天；题问的是 today's snobs 与过\n去相比的独有特征，应取 cares about... what you do for a living\nC) ✓ 正确\nwhat you do for a living ↔ judge a person by their occupation\nthe snob cares about one thing only ↔ judge a person by\n预判核心是「只看职业」，C 项 They judge a person by their occupation. 把「只\n看」显性化为「以...为判断依据」，吻合\nD) 偷换概念\nin any new social context is 'What do you do?' 是描写「在新社交场合问问题」的情\n境，不是「势利者把人放在某种社交语境里评判」；选项 tend to place people in a\nsocial context 把这一场景偷换成势利者的主动行为\n作 者 关 于 人 们 对 物 质 商 品 的 兴 趣 说 了 什 么 ?\nA) 这是谴责他们贪婪的原因。 B) 这与物质商品提供的舒适度有很大关系。\nC) 这引起富人的怜悯而非尊重。 D) 这源于他们对社会认可的渴望。"
+      }
+     },
+     {
+      "no": 48,
+      "stem": "What does the author say about people's interest in material goods?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is the cause for condemnation of their greed."
+       },
+       {
+        "letter": "B",
+        "text": "It has a lot to do with the comforts they provide."
+       },
+       {
+        "letter": "C",
+        "text": "It arouses pity rather than respect from the wealthy."
+       },
+       {
+        "letter": "D",
+        "text": "It arises from their craving for social recognition."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What does the author say about people's interest in material goods? 问的是作者就该\n现象给出的明示论断，仍属细节题范畴",
+       "拆句": "主干 What does the author say about people's interest in material goods，介词\nabout 引出谈论对象 people's interest in material goods。结构简单，无陷阱。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "定位": "It has to do with a hunger for the respect and esteem that is only available in our societies\nthrough the acquisition of material goods.\n（人们对豪车好工作好房子的兴趣）与对尊重和敬意的渴求有关——而在我们的社会里，这\n种尊重只能通过占有物质来获得。",
+       "选项": "A) 与原文相反\nwe shouldn't condemn them for their greed 明确反对「把对物质的兴趣等同于贪婪\n并加以谴责」；选项 It is the cause for condemnation of their greed 把「对物质兴\n趣」说成「谴责其贪婪的原因」，与作者立场相反\nB) 无中生有\nthe comforts they provide 指物质带来的「舒适」，但 P6 谈的是「通过物质获得尊\n重」，不是「物质提供舒适」——comfort 维度是选项凭空添加的\nC) 张冠李戴\n原文 we should pity them for the intensity of their need for love 说「我们应怜悯豪\n车车主对爱的渴求」——施动者是「我们」，对象是「豪车车主」；选项 It arouses\npity rather than respect from the wealthy 却说「（兴趣）引起富人的怜悯而非尊\n重」，施动者变成了 the wealthy、且把 respect 与 pity 错误对立\nD) ✓ 正确\na hunger for the respect and esteem ↔ their craving for social recognition\nonly available in our societies through the acquisition of material goods ↔ arises from\n预判的核心三要素：第一是「渴求」（hunger 对应 craving）、第二是对象是「社会层\n面的尊重」（respect and esteem 对应 social recognition）、第三是驱动了对物质的\n兴趣（arises from）。D 项三要素全中\n势 利 之 人 认 为 什 么 样 的 人 值 得 尊 重 和 敬 重 ?\nA) 那些拥有名望和财富的人。 B) 那些思想受到严格管束的人。 C) 那些拥有智慧和想象力的人。\nD) 那些品质隐藏在伪装之下的人。"
+      }
+     },
+     {
+      "no": 49,
+      "stem": "What kind of people do snobs deem worth respect and esteem?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Those with fame and fortune."
+       },
+       {
+        "letter": "B",
+        "text": "Those with regimented minds."
+       },
+       {
+        "letter": "C",
+        "text": "Those with intelligence and imagination."
+       },
+       {
+        "letter": "D",
+        "text": "Those with qualities lying hidden in disguise."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What kind of people do snobs deem worth respect and esteem? 问的是被势利者认定\n值得尊重的具体人群类别，是文中明示的事实",
+       "拆句": "主干 What kind of people do snobs deem worth respect and esteem，deem 是「认\n为、视为」的正式动词，等于 consider；worth respect and esteem 作 deem 的宾语补\n足语。需注意 deem 不是常见词，但句式 deem sb. worth doing/sth. 与 consider sb.\nworth 同构。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "定位": "For snobs, it is the already acclaimed and already successful who are the only ones worthy\nof respect.\n在势利者眼中，唯有那些已经获得赞誉、已经取得成功的人，才是值得尊重的对象。",
+       "选项": "A) ✓ 正确\nthe already acclaimed and already successful ↔ Those with fame and fortune\n预判核心是「已获得外在声名地位的人」，A 项 Those with fame and fortune 用名词\nfame and fortune 浓缩了 acclaimed 与 successful 两个分词\nB) 张冠李戴\nThere is no room in their timid regimented minds 中的 regimented minds 是描写\n势利者 their 的心智状态（胆怯、刻板），不是「被尊重的对象」；选项把势利者的特\n征张冠到「被尊重者」头上\nC) 与原文相反\nAt the root of snobbery is a lack of imagination and confidence 说势利者缺乏想象\n力；someone might be clever, kind or good—and yet somehow have been\noverlooked entirely by society 说「聪明、善良的人反而被社会忽略」——这部分人恰\n恰是势利者「看不到」的，而不是势利者尊敬的对象\nD) 与原文相反\ntheir qualities lying hidden beneath an unfamiliar veil 中的「品质藏于陌生面纱之\n下」，主体仍是被社会忽略的、品质未显的人，正是势利者「看不见」而非「尊敬」的\n对象\n作 者 暗 示 我 们 应 该 做 什 么 来 避 免 势 利 ?\nA) 意识到从来就不存在更好或更差的人这回事。 B) 对我们生活中碰巧遇到的人保持善意和好奇。\nC) 认识到更好或更差以意想不到的方式不断变化。 D) 根据人们独特的性格特征来评判他们。"
+      }
+     },
+     {
+      "no": 50,
+      "stem": "What does the author imply we should do to avoid being snobbish?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Be aware there has never been such a thing as a better or worse person."
+       },
+       {
+        "letter": "B",
+        "text": "Be kind to and curious about those who we happen to meet in our lives."
+       },
+       {
+        "letter": "C",
+        "text": "Realize that better or worse keeps changing in unexpected ways."
+       },
+       {
+        "letter": "D",
+        "text": "Judge people on the basis of their distinctive character traits."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What does the author imply we should do 中的 imply 是明确的推断信号词，要求由作\n者明示主张做「一步逻辑延伸」得出建议",
+       "拆句": "主干 What does the author imply we should do，to avoid being snobbish 是不定式作\n目的状语；being snobbish 是 avoid 的动名词宾语（avoid 后只跟 v-ing）。结构简单，\n无陷阱。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "定位": "And because we are such poor judges of the worth of others, our ultimate duty remains to be\nkind, good, curious and imaginative about pretty much everyone who ever crosses our path.\n正因为我们其实并不善于判断他人的价值，所以我们最根本的义务始终是——对几乎每一个\n与我们相遇的人保持善良、温厚、好奇与想象力。",
+       "选项": "A) 与原文相反\n原文 The true answer to snobbery is not to say that there is no such thing as a\nbetter or worse person 明确反对「无所谓好人坏人」这种说法；选项 there has\nnever been such a thing as a better or worse person 却正是被作者明确否定的命题\nB) ✓ 正确\nto be kind, good, curious and imaginative about pretty much everyone who ever crosses our path\n↔ Be kind to and curious about those who we happen to meet in our lives\nour ultimate duty remains ↔ Be kind to...\n预判三要素：第一是态度（善良、好奇）、第二是对象（每一个相遇者）、第三是语气\n（建议、应该）。B 项以祈使句 Be kind to and curious about those who we\nhappen to meet 三要素全中\nC) 偷换概念\nbetter or worse exist in constantly unexpected places 说的是「好坏的人出现在意想\n不到的地方」——位置出乎意料；选项 better or worse keeps changing in\nunexpected ways 把它偷换成「好坏不断以意想不到的方式变化」——把空间分布偷换\n成动态变化\nD) 与原文相反\ncarry none of the outward signs of distinction 直白说「不带任何显赫的外在标\n志」；选项 Judge people on the basis of their distinctive character traits 却要求依\n据「显著的性格特征」判断人，与原文明确否定的方向一致\nSENTENCE INSIGHTS · 句子精讲\n15 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nWhy are we so worried about our careers?\n第1段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nWe worry because we suspect—not wrongly—that the world is full of a frightening\nsort of person ready to judge us ruthlessly and swiftly: a person we can call a snob.\n第2段，第1句\nA snob is anyone who takes a relatively small part of us and uses it to come to a\nrigid conclusion about how much of their attention we deserve.\n第3段，第1句\nThis explains why the first question we will be asked in any new social context is\n'What do you do?' and according to how we answer, snobs will either welcome us\nwith broad smiles, or leave us in the cold.\n第4段，第1句\nAnd that is why we are fired up by such a desperate urge to achieve and impress.\n第5段，第1句\nSometimes our behaviour is mistaken for greed and vanity, but it is more than\nthis.\n第6段，第1句\nA lot of our interest in fancy cars, jobs and houses has nothing to do with\nmaterialism.\n第6段，第2句\nIt isn't the goods themselves we seek, it is the love we stand to gain through our\npossession of them.\n第6段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAt the root of snobbery is a lack of imagination and confidence about how to\ndecide who in the world is valuable.\n第7段，第1句\nFor snobs, it is the already acclaimed and already successful who are the only ones\nworthy of respect.\n第7段，第3句\nThere is no room in their timid regimented minds to imagine that someone might\nbe clever, kind or good—and yet somehow have been overlooked entirely by\nsociety, their qualities lying hidden beneath an unfamiliar veil, and having as yet\ndiscovered no obvious outlet.\n第7段，第4句\nWhat gives rise to our worry about careers apart from money?\n第46题题干\nIt arouses pity rather than respect from the wealthy.\n第48题，C\nWhat does the author imply we should do to avoid being snobbish?\n第50题题干\nJudge people on the basis of their distinctive character traits.\n第50题，D\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  71 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n的释义、音标、词形与真题例句。\nsnob C 1\nn. 势利小人\n本篇8 次 · 真题 8 句\njudge B 1\nv. 判断，评判\n本篇5 次 · 真题 26 句\nauthor A 2\nn. 作者\n本篇2 次 · 真题 264 句\nquality A 2\nn. 质量\n本篇2 次 · 真题 112 句\ncareer B 1\nn. 职业\n本篇2 次 · 真题 106 句\nmaterial B 1\nn. 材料\n本篇2 次 · 真题 66 句\ncontext B 2\nn. （事情发生的）背景、环境\n本篇2 次 · 真题 32 句\nunexpected B 1\nadj. 意外的\n本篇2 次 · 真题 18 句\nhidden B 1\nadj. 隐藏的\n本篇2 次 · 真题 16 句\nimagination B 1\nn. 想象力\n本篇2 次 · 真题 16 句\ncurious B 1\nadj. 好奇的\n本篇2 次 · 真题 11 句\nemployee A 2\nn. 雇员，员工\n本篇1 次 · 真题 190 句\ntend B 1\nv. 倾向于，往往会\n本篇1 次 · 真题 170 句\naccord C 1\nn. （国家、团体间的）协议\n本篇1 次 · 真题 167 句\nindividual B 2\nadj. 单独的\n本篇1 次 · 真题 142 句\ngain B 1\nv. 获得;赢得\n本篇1 次 · 真题 96 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nlack B 1\nv. 缺少\n本篇1 次 · 真题 89 句\nbelief B 1\nn. 相信\n本篇1 次 · 真题 85 句\nexist A 2\nv. 存在;实际上有\n本篇1 次 · 真题 77 句\nidentify B 1\nv. 识别\n本篇1 次 · 真题 75 句\nseek B 1\nv. 寻找\n本篇1 次 · 真题 70 句\nintelligence B 2\nn. 智力\n本篇1 次 · 真题 64 句\nrealize B 1\nv. 意识到，认识到\n本篇1 次 · 真题 64 句\navailable A 2\nadj. 可获得的\n本篇1 次 · 真题 63 句\naspect B 2\nn. 方面\n本篇1 次 · 真题 50 句\nconnection B 1\nn. 联系\n本篇1 次 · 真题 50 句\nsign A 1\nn. 标志\n本篇1 次 · 真题 49 句\npsychological B 2\nadj. 心理的\n本篇1 次 · 真题 39 句\ntrait B 2\nn. 特征\n本篇1 次 · 真题 39 句\nwealthy B 2\nadj. 富有的\n本篇1 次 · 真题 39 句\nbasis B 2\nn. 基础;根据\n本篇1 次 · 真题 37 句\nrelatively B 2\nadv. 相对地\n本篇1 次 · 真题 37 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Passage Two",
+    "paragraphs": [
+     "Women have historically been paid less. But in the US in the 1980s, they began to catch up—fast. During that decade, the gender pay gap closed by about one percentage point a year. Had that trend continued, the gender wage gap would have been closed by 2017.",
+     "But the trend didn't continue, and the gap remains yawning.",
+     "According to a new study from academics at Harvard, the stagnation can be put down, perhaps counterintuitively, to the introduction of state and federal family leave policies.",
+     "The academics argue that during the 1990s, as governments began to introduce leave policies, it was mainly women who took advantage of them. Though the leave policies might have helped those women to stay in the workplace—instead of dropping out to have families—those who returned saw their wages had increased at lower rates than the men.",
+     "After family leave was introduced in the US, in fact, the rate of gender wage convergence fell to just 0.03 percentage points per year, and has remained there ever since.",
+     "Those monitoring the process towards salary equity at work have long watched as progress slowed in many countries around the world. In fact, that progress began to reverse during the pandemic(大流行病).",
+     "The gender pay gap is one of the most outstanding examples of that lack of parity(平等), and still exists just about everywhere. The motherhood penalty has become a shorthand for describing why: In many places, especially rich countries, women earn the same as men until they reach their childbearing years. Women who have children begin to see their salaries slip behind their male counterparts.",
+     "Part of this is because women take on more of the unpaid labor at home, which can eat into time available for work and energy for career advancement. But it's also because mothers are passed over for raises and promotion, and because time out of the workplace sets women back, even if that time is taken voluntarily, and supported by company or government policy.",
+     "What would have happened if leave policies hadn't been introduced? The study doesn't go into that question, other than to say that if the 1980s trend continued, we would have been at parity by now.",
+     "It's possible, however, that the journey towards wage parity would have stalled either way. If women's gains in the 1980s were made through the erasure of things like bias, once those less uncontrollable problems had been addressed, there would still have been an issue with women—who are the ones to bear children and take care of them in the early weeks because of biological factors like the ability to breastfeed, forcing them to take breaks, whether or not those breaks were mandated."
+    ],
+    "questions": [
+     {
+      "no": 51,
+      "stem": "What do we learn about the gender pay gap in the US during the 1980s?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It was being slowly closed."
+       },
+       {
+        "letter": "B",
+        "text": "It was shrinking rapidly."
+       },
+       {
+        "letter": "C",
+        "text": "It started to yawn."
+       },
+       {
+        "letter": "D",
+        "text": "It remained substantial."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What do we learn about the gender pay gap in the US during the 1980s 直接问一个\n客观时间段的客观状况，没有 infer / imply / main idea 这类信号。",
+       "拆句": "题干主干是 What do we learn about the gender pay gap，in the US during the 1980s\n是修饰 \"the gender pay gap\" 的时间地点状语，句子结构简单、无陷阱。",
+       "定位": "But in the US in the 1980s, they began to catch up—fast. During that decade, the gender pay\ngap closed by about one percentage point a year.\n但在美国 1980 年代，女性的薪酬开始追赶——而且速度很快。在那十年里，性别薪酬差距\n以每年约一个百分点的速度在缩小。",
+       "选项": "A) 与原文相反\nIt was being slowly closed 把原文的 fast 偷换成 slowly，方向完全相反。\nB) ✓ 正确\nthey began to catch up—fast ↔ shrinking rapidly\nclosed by about one percentage point a year ↔ rapidly\n预判强调\"差距在 1980 年代快速缩小\"，It was shrinking rapidly 与之完全等值，且未\n引入任何额外含义，直接锁定 B。\nC) 张冠李戴\nIt started to yawn 借用 the gap remains yawning 制造关联，但 yawning 在原文描\n述的是 P2 之后趋势停滞后差距依旧巨大的状态，不是 1980 年代发生的事，属于张冠\n李戴。\nD) 答非所问\nIt remained substantial 描述的是 Women have historically been paid less 这种历史\n背景下的总体状态，并不针对题干所问的 1980 年代特征。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n州 和 联 邦 家 庭 休 假 政 策 出 台 后 发 生 了 什 么 ?\nA) 工作中薪酬平等的进程开始逆转。 B) 性别工资趋同的速度开始明显下降。\nC) 女性产后重返工作的趋势开始出现。 D) 性别薪酬差距的缩小引起了更多关注。"
+      }
+     },
+     {
+      "no": 52,
+      "stem": "What happened with the introduction of state and federal family leave policies?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The process towards salary equity at work began to reverse."
+       },
+       {
+        "letter": "B",
+        "text": "The rate of gender wage convergence started to fall noticeably."
+       },
+       {
+        "letter": "C",
+        "text": "The trend of women returning to work after childbirth started."
+       },
+       {
+        "letter": "D",
+        "text": "The narrowing of the gender pay gap attracted more attention."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What happened with the introduction of... 问的是政策推行这一具体事件之后的客观结\n果，是典型的事实型提问。",
+       "拆句": "with the introduction of state and federal family leave policies 是介词短语作状语，提\n示时间背景；句子无从句、无否定，结构平铺直叙。",
+       "定位": "After family leave was introduced in the US, in fact, the rate of gender wage convergence fell\nto just 0.03 percentage points per year, and has remained there ever since.\n事实上，美国引入家庭休假政策之后，性别工资收敛率降至每年仅 0.03 个百分点，并自此\n一直停留在这个水平。",
+       "选项": "A) 张冠李戴\nThe process towards salary equity at work began to reverse 借用 that progress\nbegan to reverse during the pandemic，但原文的\"反转\"发生在大流行期间，不是家\n庭休假政策引入之后。\nB) ✓ 正确\nthe rate of gender wage convergence fell to just 0.03 percentage points per year ↔\nThe rate of gender wage convergence started to fall noticeably\n选项几乎逐词保留了 the rate of gender wage convergence...fell 的主干，只把后面的\n具体数字抽象化，是最高度等值的同义替换，直接锁定 B。\nC) 无中生有\nThe trend of women returning to work after childbirth started 借用 helped those\nwomen to stay in the workplace—instead of dropping out to have families，但原\n文只说政策让一些女性留下来，没有说\"产后返岗成为新趋势\"，且这不是题\n干\"introduction后发生了什么\"的核心结果。\nD) 无中生有\nThe narrowing of the gender pay gap attracted more attention 把\"差距缩小\"和\"引\n起更多关注\"拼接在一起，但原文从未提及关注度变化，是凭空捏造。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n女 性 薪 酬 下 滑 的 部 分 原 因 是 什 么 ?\nA) 女性在职业晋升方面普遍缺乏足够的动力。 B) 众多女性为加薪和晋升而放弃的机会。\nC) 女性在照顾家庭上花费的大量时间和精力。 D) 政府和商业公司缺乏政策支持。"
+      }
+     },
+     {
+      "no": 53,
+      "stem": "What partly accounts for the slip in women's salaries?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The insufficient motivation women generally have for career advancement."
+       },
+       {
+        "letter": "B",
+        "text": "The opportunities numerous women give up for pay raise and promotion."
+       },
+       {
+        "letter": "C",
+        "text": "The huge amounts of time and energy women spend taking care of the family."
+       },
+       {
+        "letter": "D",
+        "text": "The lack of policy support from government and business corporations."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What partly accounts for the slip in women's salaries 问的是导致薪水下滑的部分原\n因，答案应在原文有明确文本对应，不需推断。",
+       "拆句": "题干主干 What partly accounts for the slip，in women's salaries 修饰 slip；副词 partly\n提示原文只承担\"部分\"原因，不要求穷尽所有因素。",
+       "定位": "Part of this is because women take on more of the unpaid labor at home, which can eat into\ntime available for work and energy for career advancement.\n部分原因在于女性在家承担了更多无偿劳动，这会侵蚀她们可用于工作的时间，以及用于职\n业发展的精力。",
+       "选项": "A) 无中生有\nThe insufficient motivation women generally have for career advancement 把原因\n归结为女性自身\"职业发展动力不足\"，原文从未做出此种心理动机层面的归因。\nB) 与原文相反\nThe opportunities numerous women give up for pay raise and promotion 暗示女\n性\"主动放弃\"涨薪机会，但原文 mothers are passed over for raises and promotion\n是被动语态——她们是\"被跳过\"，不是\"主动放弃\"。\nC) ✓ 正确\nwomen take on more of the unpaid labor at home ↔ taking care of the family\neat into time available for work and energy for career advancement ↔\nThe huge amounts of time and energy\nC 同时包含\"时间和精力\"与\"照顾家庭\"两个核心要素，对应定位句的两段含义，是定位句\n的高度同义改写，直接锁定 C。\nD) 与原文相反\nThe lack of policy support from government and business corporations 把原因归\n为\"缺乏政策支持\"，但原文恰恰相反：政策（family leave）已经引入并提供支持，问题\n反而出在政策支持的副作用上。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n新 研 究 对 薪 酬 平 等 是 怎 么 说 的 ?\nA) 如果这些可控问题没有得到解决,它就会停滞不前。\nB) 如果企业和政府没有共同努力,它就会停滞不前。 C) 随着性别偏见的完全消除,它本可以实现。\nD) 随着20世纪80年代趋势的延续,它本可以实现。"
+      }
+     },
+     {
+      "no": 54,
+      "stem": "What does the new study say about wage parity?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It would have stalled if those controllable problems had not been addressed."
+       },
+       {
+        "letter": "B",
+        "text": "It would have halted if company and government had not worked together."
+       },
+       {
+        "letter": "C",
+        "text": "It would have been achieved with the complete erasure of gender biases."
+       },
+       {
+        "letter": "D",
+        "text": "It would have been attained with the continuation of the 1980s trend."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What does the new study say about wage parity 要求复述研究的明确表述，而非读者推\n论，属于细节复述。",
+       "拆句": "题干是简单疑问句，about wage parity 是介词短语作 say 的状语；结构简单。",
+       "定位": "The study doesn't go into that question, other than to say that if the 1980s trend continued, we\nwould have been at parity by now.\n这项研究没有深入探讨那个问题，只是说如果 1980 年代的趋势延续下去，我们现在本应已\n经实现了薪酬平等。",
+       "选项": "A) 与原文相反\nIt would have stalled if those controllable problems had not been addressed 借用\nonce those less uncontrollable problems had been addressed 制造对应，但原文\n是\"问题已被解决之后还会有别的问题\"，选项却说\"如果没解决就会停滞\"，方向颠倒。\nB) 无中生有\nIt would have halted if company and government had not worked together 把\"公\n司和政府合作\"作为条件，但原文从未提及二者协同与否，只是说休假可由 company or\ngovernment policy 支持。\nC) 过度推断\nIt would have been achieved with the complete erasure of gender biases 借用\nthrough the erasure of things like bias，但原文用了 things like bias 这种举例口\n吻，且只是 if 假设下的推测，并未说\"完全消除偏见就能实现\"。\nD) ✓ 正确\nif the 1980s trend continued ↔ with the continuation of the 1980s trend\nwe would have been at parity by now ↔ It would have been attained\nD 把虚拟条件 if the 1980s trend continued 和结果 would have been at parity 一一\n对应，无缺漏无外加，是定位句最严格的同义改写。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n归 根 结 底 ,是 什 么 阻 止 女 性 实 现 与 男 性 的 平 等 ?\nA) 忽视工作场所对女性的偏见。 B) 生育和抚养孩子。 C) 未能强制规定生育和照料的休假。\nD) 缺乏解决生理问题的资源。"
+      }
+     },
+     {
+      "no": 55,
+      "stem": "What prevents women from achieving parity with men in the final analysis?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Ignoring biases against women in the workplace."
+       },
+       {
+        "letter": "B",
+        "text": "Giving birth to children and taking care of them."
+       },
+       {
+        "letter": "C",
+        "text": "Failing to mandate breaks for childbirth and care."
+       },
+       {
+        "letter": "D",
+        "text": "Lacking resources to address biological problems."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What prevents women from achieving parity with men in the final analysis 询问作者\n最终归因，答案对应原文末段一句明确归因句，不需多步推理。",
+       "拆句": "prevents women from achieving parity with men 是 prevent sb from doing sth 结\n构；in the final analysis 是状语，意为\"归根结底\"，需要识别这个固定搭配才能锁定原文\n末段。",
+       "定位": "If women's gains in the 1980s were made through the erasure of things like bias, once those\nless uncontrollable problems had been addressed, there would still have been an issue with\nwomen—who are the ones to bear children and take care of them in the early weeks because\nof biological factors like the ability to breastfeed, forcing them to take breaks, whether or not\nthose breaks were mandated.\n如果 1980 年代女性的进步是通过消除偏见之类的东西取得的，那么一旦这些相对可控的问\n题被处理掉之后，女性身上仍然会存在一个问题——她们是承担生育以及在最初几周照料孩\n子的人，因为像哺乳能力这样的生理因素，迫使她们休假，无论这种休假是否被强制规定。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 与原文相反\nIgnoring biases against women in the workplace 把原因归为\"忽视偏见\"，但原文\nthrough the erasure of things like bias 恰是说偏见已被消除，且作者强调即便消除之\n后仍有问题——并非\"忽视\"导致。\nB) ✓ 正确\nwho are the ones to bear children and take care of them in the early weeks ↔\nGiving birth to children and taking care of them\nB 把末段长句中的两个核心动作（生育 + 照护）抽出并列，正好对应预判中的\"生育和照\n顾孩子\"两层根因，是最纯粹的同义改写，直接锁定 B。\nC) 与原文相反\nFailing to mandate breaks for childbirth and care 把\"不强制规定休假\"作为最终原\n因，但原文 whether or not those breaks were mandated 明确指出强制与否都没\n用，最终原因不是强制不强制。\nD) 无中生有\nLacking resources to address biological problems 借用 biological factors like the\nability to breastfeed，但原文从未说\"缺乏资源去解决生物学问题\"，且作者立场是生物\n学因素本身就难以绕开，不是资源问题。\nSENTENCE INSIGHTS · 句子精讲\n15 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nHad that trend continued, the gender wage gap would have been closed by 2017.\n第1段，第4句\nThe academics argue that during the 1990s, as governments began to introduce\nleave policies, it was mainly women who took advantage of them.\n第4段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nThough the leave policies might have helped those women to stay in the workplace\n—instead of dropping out to have families—those who returned saw their wages\nhad increased at lower rates than the men.\n第4段，第2句\nIn fact, that progress began to reverse during the pandemic(⼤流⾏病).\n第6段，第2句\nThe motherhood penalty has become a shorthand for describing why: In many\nplaces, especially rich countries, women earn the same as men until they reach\ntheir childbearing years.\n第7段，第2句\nWomen who have children begin to see their salaries slip behind their male\ncounterparts.\n第7段，第3句\nPart of this is because women take on more of the unpaid labor at home, which\ncan eat into time available for work and energy for career advancement.\n第8段，第1句\nWhat would have happened if leave policies hadn't been introduced?\n第9段，第1句\nThe study doesn't go into that question, other than to say that if the 1980s trend\ncontinued, we would have been at parity by now.\n第9段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nIt's possible, however, that the journey towards wage parity would have stalled\neither way.\n第10段，第1句\nWhat partly accounts for the slip in women's salaries?\n第53题题干\nIt would have stalled if those controllable problems had not been addressed.\n第54题，A\nIt would have halted if company and government had not worked together.\n第54题，B\nIt would have been achieved with the complete erasure of gender biases.\n第54题，C\nIt would have been attained with the continuation of the 1980s trend.\n第54题，D\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  58 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\ngender B 1\nn. 性别（社会与文化层面）\n本篇8 次 · 真题 28 句\npolicy B 1\nn. 政策\n本篇7 次 · 真题 103 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nwage B 1\nn. 工资\n本篇6 次 · 真题 63 句\ngap B 1\nn. 间隙\n本篇6 次 · 真题 54 句\ntrend B 1\nn. 趋势\n本篇5 次 · 真题 63 句\nsalary B 1\nn. 薪水，工资（通常指按月发放的固定报酬）\n本篇4 次 · 真题 27 句\nrate A 2\nn. 速度\n本篇3 次 · 真题 121 句\nlack B 1\nv. 缺少\n本篇3 次 · 真题 89 句\nworkplace B 1\nn. 工作场所\n本篇3 次 · 真题 70 句\nbias B 2\nn. 偏见\n本篇3 次 · 真题 29 句\nprocess B 1\nn. 过程\n本篇2 次 · 真题 126 句\ncareer B 1\nn. 职业\n本篇2 次 · 真题 106 句\nacademic B 2\nadj. 学术的\n本篇2 次 · 真题 104 句\nsupport A 2\nv. 支持\n本篇2 次 · 真题 103 句\nfederal B 2\nadj. 联邦（制）的\n本篇2 次 · 真题 29 句\npromotion B 2\nn. 晋升，升职\n本篇2 次 · 真题 29 句\npercentage B 1\nn. 百分比，百分率\n本篇2 次 · 真题 21 句\nadvancement B 2\nn. 进步\n本篇2 次 · 真题 18 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nbiological B 2\nadj. 生物的\n本篇2 次 · 真题 18 句\nreverse B 2\nv. 颠倒\n本篇2 次 · 真题 17 句\nequity C 1\nn. （公司的）股本，股权\n本篇2 次 · 真题 14 句\nslip B 1\nv. 滑倒\n本篇2 次 · 真题 13 句\nissue B 1\nn. 问题\n本篇1 次 · 真题 158 句\ndecade B 1\nn. 十年\n本篇1 次 · 真题 120 句\nresource B 1\nn. 资源\n本篇1 次 · 真题 119 句\nopportunity B 1\nn. 机会\n本篇1 次 · 真题 115 句\nfactor B 1\nn. 因素\n本篇1 次 · 真题 108 句\nargue B 1\nv. 争论\n本篇1 次 · 真题 106 句\naccording B 1\nprep. 根据\n本篇1 次 · 真题 96 句\ngain B 1\nv. 获得;赢得\n本篇1 次 · 真题 96 句\naccount A 2\nn. 账户\n本篇1 次 · 真题 93 句\namount A 2\nn. 数量\n本篇1 次 · 真题 84 句\nexist A 2\nv. 存在;实际上有\n本篇1 次 · 真题 77 句\nattract B 1\nv. 吸引（注意力、兴趣）\n本篇1 次 · 真题 67 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nearn A 2\nv. 赚得，挣得（金钱）\n本篇1 次 · 真题 64 句\navailable A 2\nadj. 可获得的\n本篇1 次 · 真题 63 句\ngenerally B 1\nadv. 通常，一般地\n本篇1 次 · 真题 60 句\nmainly B 1\nadv. 主要地\n本篇1 次 · 真题 53 句\nper B 1\nprep. 每\n本篇1 次 · 真题 53 句\nanalysis B 2\nn. 分析\n本篇1 次 · 真题 49 句\nignore B 1\nv. 忽视;不理睬\n本篇1 次 · 真题 46 句\nlabor",
+       "衔接": "第1、2句之间：用代词承接避免主语重复\n第1句主语已是全称 the Guangdong-Hong Kong-Macao Greater Bay Area，第2句若再写全称\n会冗长。第2句起改用简称 the Greater Bay Area，其后第3、4、5句也以简称或代词承接，全篇\n只在首句给全称，符合英文「首次全称、后文简称」的承接习惯。\n第2、3句之间：现状到规划的语义过渡\n第2句讲现有地位（is/holds），第3句转入未来规划 大湾区不仅将建成。两句时态从现在转将来，\n靠 will 自然标示语义转折，无需硬加关联词，但要确保从现在时平滑切到将来时、读者能感到「从\n现状谈到前景」。\n第4、5句之间：发展推动与最终目标的递进\n第4句讲建设「将推动区域经济发展」，第5句给出 到2035年 的最终目标，两句是「过程→结果」\n的递进关系。可在第5句承上保留 By 2035 时间标记，让读者看出这是发展的最终落点，时间线索\n把全篇收束。\n逐句解析\n一整段连排中文、无段落标记无题号——把它切成一句句翻译单元本身就是解题动作，句前 N. 为逐句解析自切的\n句序号（非考卷题号），与卷面中文逐字对应。",
+       "主旨": "客观介绍粤港澳大湾区的优势、地位与发展规划\n全段是对粤港澳大湾区的客观陈述与规划介绍，属典型的「中国社会经济介绍」语体。开篇 粤港澳\n大湾区(Guangdong-Hong Kong-Macao Greater Bay Area)具有得天独厚的地理位置 即在陈述\n其当前已有的客观特征，后半段 大湾区不仅将建成充满活力的世界级城市群 转入未来规划。语体\n决定了用词应正式、客观，避免口语化。",
+       "时态": "一般现在时\n通篇主要在客观陈述大湾区「现在已具备」的特征与地位，如 具有得天独厚的地理位置、大湾区是\n中国开放程度最高、经济活力最强的区域之一，描述既成事实与现状用一般现在时。仅在表达未来\n规划处（如「将建成」「到2035年将实现」）偏离为一般将来时。",
+       "译法": "粤港澳大湾区\n原文已自带官方英译 粤港澳大湾区(Guangdong-Hong Kong-Macao Greater Bay Area)，故全\n篇统一采用约定俗成的官方译名 the Guangdong-Hong Kong-Macao Greater Bay Area；后文\n反复出现的简称 大湾区 统一译作 the Greater Bay Area（首字母大写、定冠词不可省），全篇不\n可一会儿 Bay Area 一会儿 Great Bay Area。\n改革开放\n改革开放 是固定的中国政策术语，统一译作约定俗成的 the reform and opening-up，不要自创\n为 reform and open 之类。\n国际一流湾区\n国际一流湾区 译作 a world-class bay area / a first-class bay area，统一选其一；与前文 世界级\n城市群 的 world-class 用词风格保持一致。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n善 的 交 通 基 础 设 施 和 丰 富 的 产 业 资 源 。",
+       "主干": "⼤湾区作主语，「具有/拥有」合并为⼀个谓语 boasts/has（主语策略：原句主语）\n中文有明确主语 粤港澳大湾区，直接作英文主语。句中 具有得天独厚的地理位置 与 拥有完善的交\n通基础设施和丰富的产业资源 是两个并列的「拥有」动作，英文不必拆成两句，可用一个谓语\nboasts（含「自豪地拥有」的褒义，恰配「得天独厚」「丰富」）统领其后三个宾语。\n主语仍是 大湾区。句子前半 是中国开放程度最高、经济活力最强的区域之一 是「A 是 B 之一」的\n判断句，主干用系动词 is + one of the … regions；后半 在国家经济发展中具有重要的战略地位\n另起一个动作，可降级处理而非新立一句。\n中文 大湾区不仅将建成……还将打造成…… 的「建成/打造成」其实是「(大湾区)被建设成」，承受\n者是大湾区。英文用被动把承受者提作主语：the Greater Bay Area will not only be built into …\nbut also be turned into …，比生硬补一个主语 we 更客观、更合介绍语体。\n主干取自 大湾区的建设将进一步推动区域经济发展：主语是 the construction of the Greater Bay\nArea，谓语 will further promote，宾语 regional economic development。句首 随着改革开放\n的不断深入 是背景状语，不入主干。\n主语是 大湾区，谓语取 将实现……目标 的「实现」译 achieve，宾语是 its goal。到2035年 是时\n间状语，成为国际一流湾区 是「目标」的具体内容，作 goal 的同位修饰。",
+       "降级": "三个宾语用 and 并列，修饰词作前置定语\n三样「拥有物」——得天独厚的地理位置、完善的交通基础设施、丰富的产业资源——降级为同一\n谓语下并列的名词宾语：a favorable geographical location, well-developed transport\ninfrastructure and abundant industrial resources，「得天独厚的/完善的/丰富的」均作前置形\n容词定语，结构整齐，无需从句。\n开放程度最高、经济活力最强 译成两个并列最高级定语 the most open and economically\ndynamic；在国家经济发展中具有重要的战略地位 与前半同主语，降级为 and 连接的并列谓语\nand holds an important strategic position in …，不必重复主语另起一句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n不仅……还…… 用关联词 not only … but also 框住两个并列将来动作。两个宾语的长修饰降级安\n放：充满活力的世界级城市群→a dynamic world-class city cluster；具有全球影响力的国际科技\n创新中心→an international center for sci-tech innovation with global influence，「具有全球\n影响力」用 with 介词短语后置；适合工作、购物、旅游的优质生活圈→a quality living circle\nsuitable for working, shopping and traveling，「适合……的」用 suitable for + 动名词后置。\n随着改革开放的不断深入 降级为伴随状语，用 With the deepening of the reform and\nopening-up 这一介词短语前置，「不断深入」化为名词 deepening，避免另起从句。主干其余部\n分本就是简单的主谓宾，无需再降级。\n成为国际一流湾区 是目标的内容，降级为 the goal of becoming a world-class bay area，用 of\n+ 动名词承接；到2035年 译为 By 2035 时间状语置于句首。整句主干简洁，无需从句。",
+       "语法": "时态\n回指全篇基调，陈述既有优势，用一般现在时 boasts。\n主谓一致\n主语 the Greater Bay Area 是单数，谓语用第三人称单数 boasts/has，注意词尾 -s 不要漏。\n单复数与冠词\ninfrastructure（基础设施）、resources 中 infrastructure 不可数、不加 a、不加 -s；resources\n可数且泛指多种，用复数；location 可数、泛指一处用 a favorable location。\n「最……之一」固定译为 one of the + 最高级 + 复数名词：one of the most open … regions，\nthe 不可省、regions 必须复数。\n单复数\n「区域之一」意味着存在多个区域，one of 后的名词 regions 必须用复数，这是最高频失分点。\n时态\n陈述现状的地位，回指基调用一般现在时 is / holds。\n「将建成/将打造成」是未来规划，偏离基调，用一般将来时 will be built/turned into。\n关联词搭配\nnot only … but also 须成对出现、后接结构对称：be built into … 与 (be) turned into … 两个被\n动结构平行。\n动名词并列\n「适合工作、购物、旅游」三项作 for 的宾语须用动名词并列 working, shopping and\ntraveling，词性一致、形式平行。\n「将进一步推动」是未来趋势，用一般将来时 will further promote。\n冠词\nthe construction of …、the deepening of the reform and opening-up，特指此地此事用定冠\n词 the；reform and opening-up 作固定术语前加 the。\n单复数\nregional economic development（区域经济发展）作抽象不可数名词，不加 -s、不加 a。\n「到2035年将实现」是对未来某时点的预期，用一般将来时 will achieve；By 2035 与 will 搭配自\n然。\n时间状语介词\n「到2035年」表「在2035年之前完成」用 By 2035，不用 In 2035（In 仅表「在2035这一年\n内」，与「实现目标」的截止含义不符）。\n冠词\nits goal 用物主代词 its 承接大湾区，避免重复；a world-class bay area 泛指一类用不定冠词 a。",
+       "译文": "The Guangdong-Hong Kong-Macao Greater Bay Area boasts a favorable\ngeographical location, well-developed transport infrastructure and abundant\nindustrial resources.\n地 位 。\nGreater Bay Area holds an important strategic position in the country's\neconomic development.\n成 适 合 工 作 、 购 物 、 旅 游 的 优 质 生 活 圈 。\nand an international center for sci-tech innovation with global influence, but also be\nturned into a quality living circle suitable for working, shopping and traveling.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\nBay Area will further promote regional economic development.\nbay area.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n英 语 六 级 2025年6月·第2套 · 全卷构成\nPart I 写作 题目解析 →\nPart II 听力 题目解析 →\nPart III Section A 完形填空（选词填空） 题目解析 →\nPart III Section B 长篇阅读（信息匹配） 题目解析 →\nPart III Section C 阅读理解（四选一） 题目解析 →\nPart III Section C (2) 阅读理解（四选一） 题目解析 →\nPart IV 汉 译 英 （ 段 落 翻 译 ） 本题\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   }
+  ],
+  "translation": {
+   "title": "Part IV  Translation (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+   "paragraphs": [
+    "粤港澳大湾区(Guangdong-Hong Kong-Macao Greater Bay Area)具有得天独厚的地理位置,拥有完善的交通基础设施和丰富的产业资源。大湾区是中国开放程度最高、经济活力最强的区域之一,在国家经济发展中具有重要的战略地位。大湾区不仅将建成充满活力的世界级城市群和具有全球影响力的国际科技创新中心,还将打造成适合工作、购物、旅游的优质生活圈。随着改革开放的不断深入,大湾区的建设将进一步推动区域经济发展。到2035年,大湾区将实现成为国际一流湾区的目标。"
+   ],
+   "sample": "随着社交媒体的使用越来越广泛，人们越来越意识到恰当且负责任地使用它的重要性。像微信和微博这样\n的平台已经成为日常生活的一部分，然而我们在网上的言行既塑造着我们自己的声誉，也影响着更大的\n社区。\n要负责任地使用社交媒体，我们应当在分享信息前先加以核实，并尊重他人。这是因为一条草率的帖子几\n分钟之内就能传播不实信息。我自己的经历便是一例：去年我差点转发了一条关于校园活动的虚假谣言，\n但快速核实后发现它是假的。如果我当时转发了，就会误导数百名同学。"
+  },
+  "listening_title": "Part II  Listening Comprehension (30 minutes)",
+  "listening_directions": {
+   "A": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+   "B": "Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+   "C": "Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre."
+  },
+  "reading_title": "Part III  Reading Comprehension (40 minutes)",
+  "reading_section": "C",
+  "reading_directions": "Directions:  There  are 2 passages  in this section.Each passage  is followed by some questions or unfinished statements.For each of them  there  are four choices marked A),B),C)and D).You should decide  on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+  "label": "2025年6月 · 第2套",
+  "level": "cet6",
+  "levelLabel": "六级"
+ },
+ {
+  "id": "2025-06-3",
+  "title": "",
+  "writing": {
+   "title": "Part I  Writing (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay.",
+   "opening": "With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.",
+   "minWords": 150,
+   "maxWords": 200,
+   "sample": "写作无唯一标准答案，以下为达标示范\nWith the increasing application of AI technology, there is a growing concern that it may negatively impact\nhuman creativity. In my view, this worry is well-grounded, for excessive reliance on AI can gradually dull our\ncapacity to think and create independently.\nThe reason is straightforward. Creativity is a muscle that strengthens only through active practice. When we\nask AI to generate essays, ideas, or solutions at the click of a button, we skip the very struggle that sparks\noriginal thinking. Take my own experience as an example. Last semester, I turned to an AI tool whenever an\nassignment felt difficult. Although the drafts came quickly, I soon realized that my mind had grown lazy: I\ncould no longer brainstorm freely, and my writing lost its personal voice.\nTherefore, the concern deserves our serious attention. AI should serve as a helpful assistant rather than a\nreplacement for our own minds. Only by keeping our thinking active can we ensure that technology enriches,\nrather than erodes, human creativity.\n【参考译文】\n随着人工智能技术应用的日益普及，人们越来越担忧它可能会对人类的创造力产生负面影响。在我看来，\n这种担忧不无道理，因为过度依赖人工智能会逐渐削弱我们独立思考和创造的能力。\n原因很简单。创造力就像一块肌肉，只有通过主动练习才会变强。当我们一键让人工智能生成文章、点子\n或解决方案时，我们恰恰跳过了那段激发原创思维的艰难摸索。以我自己的经历为例。上学期，每当作业"
+  },
+  "listening": [
+   {
+    "from": 1,
+    "to": 4,
+    "intro": "Questions 1 to 4 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 1,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Met the computer technician."
+       },
+       {
+        "letter": "B",
+        "text": "Told the man about her trouble."
+       },
+       {
+        "letter": "C",
+        "text": "Called the man's company."
+       },
+       {
+        "letter": "D",
+        "text": "Visited Alpha Maintenance."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What did the woman do last Tuesday?",
+       "翻译": "这位女士上周二做了什么?",
+       "定位": "I spoke to a lady there last Tuesday, which is now 10 days ago. I made it clear it was an\nurgent matter and please send someone as soon as possible.\n我上周二跟你们那边一位女士通过话，到现在已经十天了。我讲得很清楚这是急事，请尽快\n派人来。",
+       "信号": "时间锚 last Tuesday 后的应答。女士主动说 I spoke to a lady there last Tuesday，这里\n的 last Tuesday 正对上题干的时间锚，紧跟的动作 spoke to a lady there（there 指上文\n男士提到的 central office）就是她那天做的事，这就是答案句。",
+       "替换": "I spoke to a lady there last Tuesday ↔ Called the man's company\n通话沟通改写成打电话给公司",
+       "排除": "A) 原词陷阱\n选项盗用了对话开头出现的 computer technician 一词，但她见到这位技术员是今天上门\n这一刻，并非上周二；上周二她做的是打电话，时间对不上，属答非所问。\n借⽤原⽂：I'm the computer technician\nB) 张冠李戴\n上周二她是给公司打电话，电话那头是 a lady，而男士本人这周才接到任务上门，上周二两\n人根本没接触，把通话对象说成 the man 是张冠李戴。\n借⽤原⽂：I spoke to a lady there last Tuesday\nD) 原词陷阱\n选项盗用男士自报的 Alpha Maintenance，但那是他工作的公司名，女士只是打电话过\n去，并没有亲自上门拜访，visited 这个动作无中生有。\n借⽤原⽂：I work for Alpha Maintenance"
+      }
+     },
+     {
+      "no": 2,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Consulted someone in charge."
+       },
+       {
+        "letter": "B",
+        "text": "Came as soon as possible."
+       },
+       {
+        "letter": "C",
+        "text": "Informed the central office at once."
+       },
+       {
+        "letter": "D",
+        "text": "Designated an engineer to the case."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the man say he did when he got the call?",
+       "翻译": "这位男士说他接到电话后做了什么?",
+       "定位": "I'm sorry, but I'm not in charge of scheduling all logistics. I simply do not know. All I can tell\nyou is I got the call this week and came as soon as I could.\n抱歉，调度安排不归我管，我确实不清楚。我能告诉你的就是，我这周接到电话，已经尽快\n赶过来了。",
+       "信号": "被问者的直接应答句 All I can tell you is。女士追问他能不能早点来，男士的应答里 All I\ncan tell you is I got the call this week and came as soon as I could 用 All I can tell\nyou is 把重点框出来，这句他亲口交代自己接电话后的动作，是答案句。",
+       "替换": "came as soon as I could ↔ Came as soon as possible\n尽我所能快换成尽可能快",
+       "排除": "A) 与原文相反\n选项的 in charge 直接盗用原文 I'm not in charge of scheduling all logistics，但原文是\n否定，他强调调度不归他负责、自己也不清楚，根本没说去请示负责人，正好与原文相反。\n借⽤原⽂：I'm not in charge of scheduling all logistics\nC) 张冠李戴\ncentral office 来自男士早先的推测 someone from your office called our central\noffice，那是女方办公室的人打给总部，不是他接电话后做的；把别人的动作安到他头上，\n是张冠李戴。\n借⽤原⽂：someone from your office called our central office\nD) 原词陷阱\ndesignated an engineer 盗用 I'm the engineer designated to your case，那是他猜测\n自己被指派的过程、动作发出方是公司，不是他本人接电话后所为，属答非所问。\n借⽤原⽂：I'm the engineer designated to your case"
+      }
+     },
+     {
+      "no": 3,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Frustration."
+       },
+       {
+        "letter": "B",
+        "text": "Intimidation."
+       },
+       {
+        "letter": "C",
+        "text": "Desperation."
+       },
+       {
+        "letter": "D",
+        "text": "Indignation."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What is the feeling about the problem around the woman's workplace?",
+       "翻译": "这位女士的工作场所周围对这个问题的感受是什么?",
+       "定位": "Well, I'll have you know, my manager is rather indignant that it's taken you this long to come.\n这么说吧，我得让你知道，我的经理对你们拖这么久才来相当愤慨。",
+       "信号": "评价性形容词 indignant。女士说 my manager is rather indignant that it's taken you\nthis long to come，indignant 是直接的情绪形容词，又被 rather 加重，正是描述工作场\n所对这件事感受的答案句。",
+       "替换": "my manager is rather indignant ↔ Indignation\n形容词 indignant 转成名词 Indignation",
+       "排除": "A) 未提及\nFrustration 是常见情绪词的合理猜测，但原文用的明确是 indignant（愤慨），二者程度\n和指向不同：indignant 是对怠慢的气愤，不是单纯的受挫，原文并未表达 frustration。\nB) 未提及\nIntimidation 指被威胁、被吓住，对话里女方是在抱怨对方来得慢，没有任何被恐吓的内\n容，与原文情绪不符，属未提及。\nC) 过度推断\nDesperation 表示绝望、走投无路，程度远超原文。女方只是不满拖延、表达气愤，并未到\n绝望地步，属过度推断。"
+      }
+     },
+     {
+      "no": 4,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Whether the contents have been backed up."
+       },
+       {
+        "letter": "B",
+        "text": "Whether they can find help somewhere else."
+       },
+       {
+        "letter": "C",
+        "text": "Whether all data stored on the hard drive has got lost."
+       },
+       {
+        "letter": "D",
+        "text": "Whether they need to wipe the system directories clean."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the woman say her manager would know?",
+       "翻译": "这位女士说她的经理会知道什么?",
+       "定位": "M: Okay. Do you know if it's backed up?\n男：好的。你知道它有没有做备份吗？",
+       "信号": "一问一答的指代承接。男士先问 Do you know if it's backed up?，他随后解释 it 指 its\ncontents have been copied and saved somewhere else；女士最后说 My manager\nwould know，这句 would know 承接的正是前面备份这个问题，所以经理会知道的就是有\n没有备份。",
+       "替换": "Do you know if it's backed up? ↔ Whether the contents have been backed up\nif it's backed up 改写成 whether…backed up\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 未提及\n对话里没有任何关于到别处找帮助的内容，女士只说叫经理来确认备份情况，find help\nsomewhere else 是无中生有，属未提及。\nC) 原词陷阱\n选项盗用男士那句 all data that was stored on its hard drive will be forever lost，但那\n是他对不备份后果的假设性说明，并不是女士说经理会知道的内容；经理会知道的是有没有\n备份，不是数据是否已全丢，属答非所问。\n借⽤原⽂：all data that was stored on its hard drive will be forever lost\nD) 原词陷阱\nwipe the system directories clean 直接取自 if I need to wipe the system directories\nclean，那是男士对自己后续可能操作的描述，是他要不要做的事，不是女士说经理会知道\n的内容，属答非所问。\n借⽤原⽂：if I need to wipe the system directories clean in order to reconfigure default protocols\n1 M: Have you given more thought to studying law?\nM: 你有没有进一步考虑过学法律？\n2 W: I've been thinking about it a lot, yes. In fact, this is why I wished to speak to you. I wanted to\nhear more about what it's like.\nW: 我确实认真考虑过很多次。事实上，这就是我想和你谈谈的原因。我想多了解一下这个职业到底是什\n么样的。\n3 M: A career in law is a beautiful thing in my opinion. Many people will say it's a boring field, but I\ndisagree. The thing is there are many different branches of law and many different jobs.\nM: 在我看来，从事法律工作是一件很美好的事。很多人会说这是个无聊的领域，但我不这么认为。问题\n在于，法律有许多不同的分支，也有许多不同的工作。\n4 W: You are involved with buildings and construction, right?\nW: 你是从事建筑和施工方面工作的，对吧？\n5 M: Correct. I'm a solicitor, specializing in real estate. Most of my work involves mediating\nland disputes.\nM: 没错。我是一名事务律师，专门从事房地产法律事务。我的大部分工作都涉及调解土地纠纷。\n6 W: Do you mind giving me an example?\nW: 你介意举个例子吗？\n7 M: Sure. So in many cases I am employed to arbitrate between two clashing parties. Let's say for\nexample, there are two landowners who are in a thorny disagreement about something like the borders of\nQuestions 5 to 8 are based on the conversation you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\ntheir adjacent plots. Someone may employ me to break the deadlock and resolve the dispute. Often my\nwork involves negotiating agreements, plain and simple.\nM: 当然可以。很多时候，我会受雇在两个发生冲突的当事人之间进行仲裁。比如说，有两位土地所有\n者，因为相邻地块的边界之类的问题而陷入棘手的争执。有人可能会聘请我来打破僵局，解决这场纠纷。\n很多时候，我的工作就是协商达成协议，仅此而已。\n8 W: So you are saying that a lot of what you do is fix people's legal issues, like you try to find a\nsolution that benefits everyone and that prevents a problem from escalating.\nW: 所以你的意思是，你所做的很多事情都是在解决人们的法律问题，比如努力找到一个对大家都有利的\n解决方案，防止问题进一步恶化。\n9 M: Exactly, well put. You need to remember that courts, like all bureaucracies really, can be very\nmessy, frustrating, and expensive. For this reason, it's usually better to resolve problems outside of court\nwhenever possible.\nM: 没错，你说得很准确。你要记住，法院和所有官僚机构一样，往往会非常混乱、令人沮丧，而且费用\n高昂。因此，只要有可能，通常最好在法院之外解决问题。\n10 W: I see. So besides knowing the law inside out, you need good people skills, right?\nW: 我明白了。所以除了要对法律了如指掌之外，还需要有很好的人际交往能力，对吧？\n11 M: Of course. Any job that involves people requires good interpersonal skills, and any law\nprofessional needs to be very eloquent at articulating that argument.\nM: 当然。任何涉及与人打交道的工作都需要良好的人际交往能力，而任何法律从业者都需要非常善于清\n晰、有说服力地表达自己的观点。\n12 W: Right. So I've been thinking about studying criminal law. I think it sounds very interesting.\nW: 对。所以我一直在考虑学习刑法。我觉得这听起来很有意思。\n13 M: Mm-hmm, yes. I'd say there's more money in property law, but the stakes are higher in criminal\nlaw. I can see how you would find it more interesting.\nM: 嗯，是的。我想房地产法能赚更多钱，但刑法涉及的利害关系更大。我能理解你为什么会觉得它更\n有趣。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 8,
+    "intro": "Questions 5 to 8 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 5,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It's boring."
+       },
+       {
+        "letter": "B",
+        "text": "It's challenging."
+       },
+       {
+        "letter": "C",
+        "text": "It's a beautiful thing."
+       },
+       {
+        "letter": "D",
+        "text": "It's unlike most jobs."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What will many people say about a career in law?",
+       "翻译": "许多人会如何评价法律职业?",
+       "定位": "A career in law is a beautiful thing in my opinion. Many people will say it's a boring field, but\nI disagree.\n在我看来，从事法律是件美好的事。许多人会说这是个枯燥的领域，但我不同意。",
+       "信号": "归属信号 Many people will say。答案落点不在 a beautiful thing in my opinion，而在\nMany people will say it's a boring field 这句——题干问的是 many people，必须抓住\nMany people will say 这个明确的归属信号，它后面跟的才是『许多人』的说法。",
+       "替换": "a boring field ↔ It's boring.\n同义浓缩",
+       "排除": "C) 张冠李戴\nIt's a beautiful thing. 盗用了录音原话 a beautiful thing in my opinion，但那是男士『我\n个人』的看法，题干问的是 many people 怎么说——把说话人的观点安到『许多人』头\n上，归属错位。\n借⽤原⽂：a beautiful thing in my opinion\nB) 未提及\nIt's challenging. 听上去合理，但录音里无论是 many people 还是说话人，都没说过从事\n法律『有挑战性』，属凭常识脑补、原文无据。\nD) 未提及\nIt's unlike most jobs. 在录音中找不到对应，男士只说了 many people 觉得 boring、自己\n觉得 beautiful，从未拿它和『多数工作』作比较。"
+      }
+     },
+     {
+      "no": 6,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Arbitrating between disagreeing solicitors."
+       },
+       {
+        "letter": "B",
+        "text": "Preventing disputes from escalating."
+       },
+       {
+        "letter": "C",
+        "text": "Buying and selling property."
+       },
+       {
+        "letter": "D",
+        "text": "Mediating land disputes."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the man say most of his work involves?",
+       "翻译": "这位男士说他的大部分工作涉及什么?",
+       "定位": "I'm a solicitor, specializing in real estate. Most of my work involves mediating land disputes.\n我是一名事务律师，专攻房地产。我的工作大部分涉及调解土地纠纷。",
+       "信号": "限定信号 Most of my work。录音 Most of my work involves mediating land disputes\n与题干的 most of his work 用词几乎一致，Most of my work 就是定位信号，它后面跟的\n动作即答案。",
+       "替换": "mediating land disputes ↔ Mediating land disputes.\n近乎原词对应\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "C) 原词陷阱\nBuying and selling property. 蹭了录音 specializing in real estate 的房地产话题，听到\n『房产』就想选；但男士说的主要工作是 mediating land disputes，不是买卖房产，属答\n非所问的原词陷阱。\n借⽤原⽂：specializing in real estate\nA) 偷换概念\nArbitrating between disagreeing solicitors. 借用了后文 arbitrate between two\nclashing parties 的 arbitrate，但把对象偷换成 disagreeing solicitors(意见不合的律师)；\n录音里仲裁的对象是两个地主/当事人，不是律师，对象错位。\n借⽤原⽂：arbitrate between two clashing parties\nB) 答非所问\nPreventing disputes from escalating. 对应后文 prevents a problem from escalating，\n但那是女士事后归纳男士工作意义的话，且题干问的是 most of his work 的具体内容；用\n『防止问题升级』这个意义层面的概括来答『主要做什么』，答非所问。\n借⽤原⽂：prevents a problem from escalating"
+      }
+     },
+     {
+      "no": 7,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Courts are intended for fixing major legal disputes."
+       },
+       {
+        "letter": "B",
+        "text": "Courts are getting too bureaucratic to function."
+       },
+       {
+        "letter": "C",
+        "text": "Courts can be frustrating and expensive."
+       },
+       {
+        "letter": "D",
+        "text": "Courts can be frightening and arbitrary."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "Why does the man say it's usually better to resolve problems outside of court\nwhenever possible?",
+       "翻译": "为什么这位男士说在可能的情况下最好在法庭外解决问题?",
+       "定位": "You need to remember that courts, like all bureaucracies really, can be very messy,\nfrustrating, and expensive. For this reason, it's usually better to resolve problems outside of\ncourt whenever possible.\n你要记住，法庭和所有官僚机构一样，可能非常混乱、令人沮丧而且昂贵。正因如此，能在\n庭外解决问题通常更好。",
+       "信号": "因果信号 For this reason。For this reason 是明确的因果连接词，它前面那句\ncourts...can be very messy, frustrating, and expensive 就是『为什么庭外解决更好』的\n原因，顺着 For this reason 往前一句即定位到答案。",
+       "替换": "frustrating, and expensive ↔ Courts can be frustrating and expensive.\n原词提取，去掉多余特征\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "D) 偷换概念\nCourts can be frightening and arbitrary. 与正确项仅差两个形容词，但录音说的是\nfrustrating(沮丧)和 expensive(昂贵)，不是 frightening(可怕)和 arbitrary(武断)；这两个\n词录音根本没念，是替换掉真实形容词的近形陷阱。\nA) 答非所问\nCourts are intended for fixing major legal disputes. 说的是法庭的用途，录音里男士并\n没有用『法庭是用来解决重大纠纷的』来解释为何庭外更好，方向不符。\nB) 过度推断\nCourts are getting too bureaucratic to function. 蹭了录音 like all bureaucracies 的\nbureaucracy，但录音只是把法庭比作官僚机构、说它混乱昂贵，从没说法庭『过于官僚以\n致无法运转』，属由原词过度推断。\n借⽤原⽂：like all bureaucracies"
+      }
+     },
+     {
+      "no": 8,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The ability to make arguments in a unique way."
+       },
+       {
+        "letter": "B",
+        "text": "The skill of preventing conflicts between parties concerned."
+       },
+       {
+        "letter": "C",
+        "text": "The skill of foreseeing any potential stakes in their work."
+       },
+       {
+        "letter": "D",
+        "text": "The ability to express themselves clearly and forcefully."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the man think is required of any law professional?",
+       "翻译": "这位男士认为任何法律专业人士需要具备什么?",
+       "定位": "Any job that involves people requires good interpersonal skills, and any law professional\nneeds to be very eloquent at articulating that argument.\n任何与人打交道的工作都需要良好的人际交往能力，而任何法律从业者都需要非常善于清楚\n地表达论点。",
+       "信号": "要求信号 needs to be。题干问 required of any law professional，录音 any law\nprofessional needs to be very eloquent at articulating that argument 用 needs to 直\n接回应，needs to be 就是要求信号，其后描述的能力即答案。",
+       "替换": "eloquent at articulating that argument ↔\nThe ability to express themselves clearly and forcefully.\n同义替换\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear two passages. At the end of each passage, you will hear three\nor four questions. Both the passage and the questions will be spoken only once. After you hear a\nquestion, you must choose the best answer from the four choices marked A), B), C) and D). Then mark\nthe corresponding letter on Answer Sheet 1 with a single line through the centre.",
+       "排除": "B) 原词陷阱\nThe skill of preventing conflicts between parties concerned. 蹭了前文 prevents a\nproblem from escalating 与调解纠纷的整段话题，听上去和这职业最贴；但题干问 any\nlaw professional 被要求的能力，录音对此的回答是 eloquent at articulating，不是预防\n冲突，属答非所问的原词陷阱。\n借⽤原⽂：prevents a problem from escalating\nA) 偷换概念\nThe ability to make arguments in a unique way. 借了录音 articulating that argument\n的 argument，但录音只说要 eloquent(善于表达)，从未说要『以独特的方式』论辩，\nunique 是凭空加上的限定。\n借⽤原⽂：articulating that argument\nC) 张冠李戴\nThe skill of foreseeing any potential stakes in their work. 盗用了结尾 the stakes are\nhigher in criminal law 的 stakes，但那是男士比较两类法律时说的话，与『法律从业者被\n要求的能力』无关，且录音从没说要『预见潜在利害』。\n借⽤原⽂：the stakes are higher in criminal law\nSection B\n1 When a person tries to access a memory, their brains quickly examine everything stored in it to find\nthe relevant information. But as we age, many of us have difficulty retrieving memories.\n当一个人试图提取一段记忆时，其大脑会迅速检查其中储存的所有内容，以找出相关信息。但随着年龄增\n长，我们中的许多人会难以回忆起记忆。\n2 In a review published in the journal *Trends in Cognitive Sciences* on February 11th, researchers\npropose an explanation for why this might be happening: the brains of older adults allocate more space\nto accumulated knowledge and have more material to navigate when attempting to access memories.\nWhile this wealth of prior knowledge can make memory retrieval challenging, the researchers say it has\nits upsides—this life experience can aid with creativity and decision-making.\n研究人员在2月11日发表于《认知科学趋势》杂志的一篇综述中提出了这一现象可能发生的原因：老年人\n的大脑会为积累的知识分配更多空间，因此在尝试提取记忆时需要在更多内容中进行搜索。研究人员表\n示，尽管这些丰富的既有知识会使记忆提取变得更具挑战性，但它也有积极的一面——这些人生经历能够\n帮助人们进行创造和决策。\n3 Researchers Tarek Amer, Jordana Wynn and Lynn Hasher looked at several behavioral and brain\nimaging studies, which show that older adults have difficulty suppressing information that is no longer\nQuestions 9 to 11 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nrelevant and that when searching for a specific memory, they often retrieve other, irrelevant memories\nalong with it. The studies also showed that when given a cognitive task, older adults rely more heavily\non previous knowledge than younger adults do.\n研究人员塔雷克·阿梅尔、乔丹娜·温和林恩·哈舍尔考察了多项行为研究和脑成像研究。这些研究显示，老\n年人难以抑制已经不再相关的信息；在寻找某一特定记忆时，他们常常会连同其他无关记忆一起提取出\n来。研究还显示，在面对认知任务时，老年人比年轻人更加依赖既有知识。\n4 While the researchers focus primarily on the difficulties that these disorderly, crowded memories may\npose, they also highlight a few situations in which these same memory patterns may be useful.\n\"Evidence suggests that older adults show preserved, and at times enhanced, creativity as a function\nof enriched memories,\" the researchers write. They further hypothesize that older adults may be well\nserved by their prior knowledge when it comes to decision-making, where they can pull on their\naccumulated wisdom.\n尽管研究人员主要关注这些杂乱、拥挤的记忆可能造成的困难，但他们也指出了几种相同记忆模式可能发\n挥作用的情形。研究人员写道：“证据表明，老年人的创造力得益于记忆内容的丰富，不仅得以保持，有\n时还会有所增强。”他们进一步推测，在进行决策时，老年人可能会受益于自己的既有知识，因为他们能\n够运用积累的智慧。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "intro": "Questions 9 to 11 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 9,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They looked into the relationship between one's prior knowledge and creativity."
+       },
+       {
+        "letter": "B",
+        "text": "They offered novel ways to help older adults to keep their memories from aging."
+       },
+       {
+        "letter": "C",
+        "text": "They proposed an explanation for old people's difficulty in retrieving memories."
+       },
+       {
+        "letter": "D",
+        "text": "They advanced a new model concerning human information storage and retrieval."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What did the researchers do in their review in the journal Trends in Cognitive Sciences?",
+       "翻译": "研究人员在《认知科学趋势》杂志上的综述中做了什么?",
+       "定位": "researchers propose an explanation for why this might be happening: the brains of older\nadults allocate more space to accumulated knowledge and have more material to navigate\nwhen attempting to access memories.\n研究人员提出了一个解释，说明为什么会发生这种情况：老年人的大脑把更多空间分配给积\n累的知识，因而在试图提取记忆时要导航的材料更多。",
+       "信号": "研究行为动词 propose。定位信号是描述研究者行为的那个动词 propose an explanation\nfor why this might be happening——题干问 do（做了什么），原文里紧跟 researchers\n的那个动作动词 propose 就是答案句标志。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "propose an explanation for why this might be happening ↔ proposed an explanation\n近乎同词的动作\nwhy this might be happening ↔ old people's difficulty in retrieving memories\n指代还原为具体所指",
+       "排除": "A) 原词陷阱\nA 项 looked into the relationship between one's prior knowledge and creativity 盗用\n了原文确实出现过的 prior knowledge 与 creativity（见第四段 enhanced, creativity），\n但那是后文讲记忆模式的好处时顺带提到的，研究综述本身做的核心动作是 propose an\nexplanation，不是去研究知识与创造力的关系，属听到原词就想选的陷阱。\n借⽤原⽂：older adults may be well served by their prior knowledge\nB) 未提及\nB 项 offered novel ways to help older adults to keep their memories from aging 借用\n了 older adults、memories 等话题词，但原文从头到尾只是提出解释、分析现象，没有任\n何研究者提供新方法去防止记忆衰老的内容，属未提及。\nD) 偷换概念\nD 项 advanced a new model concerning human information storage and retrieval 用\nretrieval 这个原文反复出现的词制造熟悉感，但原文研究者做的是 propose an\nexplanation（提出一个解释），不是 advance a new model（提出一个新模型）；一个解\n释和一个新模型不是同一层级的成果，属偷换概念。\n借⽤原⽂：propose an explanation for why this might be happening"
+      }
+     },
+     {
+      "no": 10,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Young adults rely on memory while older adults keep notes as a reminder."
+       },
+       {
+        "letter": "B",
+        "text": "Older adults often retrieve irrelevant memories along with what they want."
+       },
+       {
+        "letter": "C",
+        "text": "Young adults accumulate knowledge much more quickly than older adults."
+       },
+       {
+        "letter": "D",
+        "text": "Older adults generally perform cognitive tasks much slower than young adults."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do several behavioral and brain imaging studies show?",
+       "翻译": "几项行为和脑成像研究显示了什么?",
+       "定位": "studies, which show that older adults have difficulty suppressing information that is no longer\nrelevant and that when searching for a specific memory, they often retrieve other, irrelevant\nmemories along with it.\n这些研究显示，老年人难以抑制不再相关的信息，并且在搜寻某一具体记忆时，常常连带提\n取出其他无关的记忆。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "show that 引出研究结论。信号是 which show that——题干问 studies show，原文里\nstudies which show that 之后的内容就是答案句，紧跟其后列出的 retrieve other,\nirrelevant memories 正是落点。",
+       "替换": "they often retrieve other, irrelevant memories along with it ↔\nOlder adults often retrieve irrelevant memories along with what they want\n代词还原后近乎同句",
+       "排除": "A) 未提及\nA 项 Young adults rely on memory while older adults keep notes as a reminder 听着\n像在讲两类人记忆方式，但原文只说老年人更依赖旧知识，从没说老年人靠记笔记提醒、也\n没说年轻人靠记忆，属未提及。\nC) 原词陷阱\nC 项 Young adults accumulate knowledge much more quickly than older adults 盗用\n了原文的 accumulated knowledge（见第二段 accumulated knowledge），但原文讲的\n是老年人积累的知识多、要导航的材料多，从没比较谁积累得更快，选项凭空加了 much\nmore quickly 的速度比较，属过度推断兼偷换。\n借⽤原⽂：allocate more space to accumulated knowledge\nD) 原词陷阱\nD 项 Older adults generally perform cognitive tasks much slower than young adults\n盗用了原文的 cognitive task（见第三段 when given a cognitive task），但原文只说做\n认知任务时老年人更依赖旧知识，根本没提速度更慢，选项擅自加了 much slower 的速度\n论断，属原词陷阱加无中生有。\n借⽤原⽂：when given a cognitive task, older adults rely more heavily on previous knowledge"
+      }
+     },
+     {
+      "no": 11,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They show preserved, and sometimes enhanced, creativity."
+       },
+       {
+        "letter": "B",
+        "text": "They frequently suffer from disorderly crowded memories."
+       },
+       {
+        "letter": "C",
+        "text": "They can rely on their accumulated wisdom in an emergency."
+       },
+       {
+        "letter": "D",
+        "text": "They may well be served by forgetting their prior knowledge."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does evidence suggest regarding older adults?",
+       "翻译": "关于老年人,证据表明了什么?",
+       "定位": "\"Evidence suggests that older adults show preserved, and at times enhanced, creativity as a\nfunction of enriched memories,\" the researchers write.\n研究人员写道：证据表明，由于记忆更丰富，老年人的创造力得以保留、有时甚至得到\n增强。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "Evidence suggests 引出证据结论。信号是 Evidence suggests that——题干用的就是\nevidence suggest，原文这处 Evidence suggests that 之后说的 older adults show\npreserved, and at times enhanced, creativity 即答案句。",
+       "替换": "older adults show preserved, and at times enhanced, creativity ↔\nThey show preserved, and sometimes enhanced, creativity\n仅换一个程度词",
+       "排除": "B) 原词陷阱\nB 项 They frequently suffer from disorderly crowded memories 盗用了原文的\ndisorderly, crowded memories（见第四段 disorderly, crowded memories），但原文那\n处是讲这些记忆模式带来的困难，而本题问的是 evidence suggests 那句的正面发现（创\n造力），方向与问点都不对，属原词陷阱兼答非所问。\n借⽤原⽂：these disorderly, crowded memories may pose\nC) 偷换概念\nC 项 They can rely on their accumulated wisdom in an emergency 盗用了原文的\naccumulated wisdom（见第四段 accumulated wisdom），但原文说的是在 decision-\nmaking（决策）时可借助积累的智慧，并非 in an emergency（紧急情况），选项把决策\n场景偷换成应急场景，属偷换概念。\n借⽤原⽂：may be well served by their prior knowledge when it comes to decision-making\nD) 与原文相反\nD 项 They may well be served by forgetting their prior knowledge 盗用了原文 may\nbe well served by 与 prior knowledge 的近原句（见第四段 may be well served by\ntheir prior knowledge），但原文说老年人是靠旧知识 served，选项却改成靠忘掉旧知识\nserved，把方向反了，属与原文相反。\n借⽤原⽂：older adults may be well served by their prior knowledge\n1 There are at least four major problems with work in America today.\n如今，美国的工作至少存在四个主要问题。\n2 First, work can be alienating. Workers are often not in control of how they work, when they work,\nwhat is done with the goods and services they produce, and what is done with the profits made from\ntheir work.\n首先，工作可能导致异化。劳动者往往无法掌控自己的工作方式、工作时间、对其生产的商品和服务的处\n置方式，以及对其劳动所创造利润的处置方式。\n3 Second, workers are not paid the full value of their labor. Real wages have not kept pace with\nproductivity, driving economic inequality and a decline in labor's share of income.\n其次，劳动者没有获得其劳动的全部价值。实际工资未能与生产率同步增长，导致经济不平等加剧，并使\n劳动收入在总收入中的占比下降。\nQuestions 12 to 15 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n4 Third, people are time poor. In the U.S., full time employees work an average of 8.72 hours per day\ndespite productivity increases. Long working hours contribute to the feeling of \"time poverty\", which has\nan adverse effect on psychological well-being.\n第三，人们缺乏时间。尽管生产率有所提高，美国的全职雇员每天平均工作8.72小时。长时间工作加剧了\n“时间贫困”感，并对心理健康产生不利影响。\n5 Fourth, automation puts jobs and wages at risk. Technological innovation could in theory liberate\npeople from the 40-hour work week. But unless changes are made to the structure of work, automation\nwill simply exert downward pressure on wages and further diminish work opportunities.\n第四，自动化使工作岗位和工资面临风险。从理论上说，技术创新可以使人们摆脱每周40小时的工作制。\n但是，除非对工作结构进行改变，否则自动化只会给工资施加下行压力，并进一步减少工作机会。\n6 So, what can be done to alleviate these problems? There are competing visions of the best way to\narrive at a solution. One vision is what's known as the \"post-work\" position. The post-work theorists\nbelieve that work should not hold a central position in our lives or take up so much of our time. They\nassert that although doing some work might be necessary, meaning, purpose and social value reside in\nthe communities and relationships built and sustained outside of the workplace. Thus, life should be seen\nas an end in itself.\n那么，可以采取什么措施来缓解这些问题呢？对于如何实现解决方案，人们存在相互竞争的构想。其中一\n种构想被称为“后工作”立场。后工作理论家认为，工作不应在我们的生活中占据核心地位，也不应占用我\n们如此多的时间。他们主张，尽管从事一定的工作可能是必要的，但意义、目标和社会价值存在于工作场\n所以外建立并维系的社区和关系之中。因此，生活本身应被视为目的。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "intro": "Questions 12 to 15 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 12,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are actually proud of the goods and services they produce."
+       },
+       {
+        "letter": "B",
+        "text": "They are worried about being alienated from the outside world."
+       },
+       {
+        "letter": "C",
+        "text": "They are rarely in control of many things related to their work."
+       },
+       {
+        "letter": "D",
+        "text": "They are longing to share the profits made from their work."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What do we learn about American workers from the passage?",
+       "翻译": "从文章中我们对美国工人了解到什么?",
+       "定位": "Workers are often not in control of how they work, when they work, what is done with the\ngoods and services they produce, and what is done with the profits made from their work.\n工人们往往无法掌控自己如何工作、何时工作、他们生产的产品和服务被如何处置、以及他\n们劳动所创造的利润被如何使用。",
+       "信号": "分点首句\"First\"后的解释句。本段以 First, work can be alienating. 起头点出第一个问\n题，紧接着的这句 Workers are often not in control of 就是对该问题的展开说明，是承载\n答案的句子。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "Workers are often not in control of ↔\nThey are rarely in control of many things related to their work\noften not 改写为 rarely\nhow they work, when they work, what is done with the goods and services they produce, and what is\ndone with the profits\n↔ many things related to their work\n罗列细节概括为 many things",
+       "排除": "A) 原词陷阱\nA 借用录音原词 the goods and services they produce 制造熟悉感，但录音说的是工\n人\"无法掌控\"产品去向，A 却说工人\"为之自豪\"，态度与原文相反。\n借⽤原⽂：what is done with the goods and services they produce\nB) 原词陷阱\nB 盗用录音 work can be alienating 的 alienat- 词根，但录音的\"异化\"指工人与其劳动/产\n出相疏离，B 却说成\"担心被外部世界孤立\"，偷换了概念。\n借⽤原⽂：First, work can be alienating.\nD) 原词陷阱\nD 借用录音原词 the profits made from their work，但录音说的是工人\"无法掌控利润去\n向\"，D 却说工人\"渴望分享利润\"，是录音根本没提的引申。\n借⽤原⽂：what is done with the profits made from their work"
+      }
+     },
+     {
+      "no": 13,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The steady decrease in productivity."
+       },
+       {
+        "letter": "B",
+        "text": "The adverse effect on physical health."
+       },
+       {
+        "letter": "C",
+        "text": "The feeling of being time poor."
+       },
+       {
+        "letter": "D",
+        "text": "The rising economic inequality."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the passage say long working hours contribute to?",
+       "翻译": "文章认为长时间工作导致了什么?",
+       "定位": "Long working hours contribute to the feeling of \"time poverty\", which has an adverse effect\non psychological well-being.\n长时间工作会带来\"时间贫乏\"的感受，这种感受又会对心理健康产生不良影响。",
+       "信号": "因果信号 contribute to。句中 Long working hours contribute to the feeling of \"time\npoverty\" 与题干同词出现，contribute to 这个因果信号直接锁定\"长工时→时间贫乏\"，是\n答案句。",
+       "替换": "the feeling of \"time poverty\" ↔ The feeling of being time poor.\ntime poverty 与 time poor 同根改写\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 与原文相反\nA 借录音里出现过的 productivity increases 中的 productivity，但录音说的是\"尽管生产\n率提高\"（上升），A 却说\"生产率持续下降\"，与原文方向相反。\n借⽤原⽂：full time employees work an average of 8.72 hours per day despite\nproductivity increases\nB) 偷换概念\nB 几乎照搬录音 has an adverse effect on psychological well-being 的 adverse effect，\n却把 psychological（心理）换成 physical（身体）健康，偷改了范围。\n借⽤原⽂：which has an adverse effect on psychological well-being\nD) 张冠李戴\nD 的 economic inequality 出自第3段 driving economic inequality，那是\"工资跟不上生\n产率\"的后果，并非长工时的后果，被错搬到本题。\n借⽤原⽂：Real wages have not kept pace with productivity, driving economic inequality"
+      }
+     },
+     {
+      "no": 14,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It alters the structure of work."
+       },
+       {
+        "letter": "B",
+        "text": "It puts jobs and wages at risk."
+       },
+       {
+        "letter": "C",
+        "text": "It liberates people from tedious and laborious work."
+       },
+       {
+        "letter": "D",
+        "text": "It creates new work opportunities in the IT industry."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does automation do, according to the passage?",
+       "翻译": "根据文章,自动化产生了什么作用?",
+       "定位": "Fourth, automation puts jobs and wages at risk.\n第四，自动化使工作岗位和工资面临风险。",
+       "信号": "分点首句直接定调。本段分点句 Fourth, automation puts jobs and wages at risk. 开门\n见山给 automation 定调，是直接承载答案的主题句。",
+       "替换": "automation puts jobs and wages at risk ↔ It puts jobs and wages at risk.\n近乎原句对接\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 张冠李戴\nA 的 alter the structure of work 借用录音 unless changes are made to the structure of\nwork，但那是\"除非改变工作结构\"的假设条件，并非 automation 本身所做的事。\n借⽤原⽂：unless changes are made to the structure of work\nC) 原词陷阱\nC 借录音 liberate people from the 40-hour work week 的 liberate，但原文是\nTechnological innovation could in theory liberate——只是\"理论上可能\"，并被随后的\nBut 推翻，并非自动化实际的作为。\n借⽤原⽂：Technological innovation could in theory liberate people from the 40-hour work week.\nBut unless changes are made\nD) 未提及\n录音只说 automation 会 further diminish work opportunities（进一步减少工作机\n会），从未说它在IT业创造新岗位，D 属无中生有。"
+      }
+     },
+     {
+      "no": 15,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Finding meaning in work."
+       },
+       {
+        "letter": "B",
+        "text": "Prioritizing life over work."
+       },
+       {
+        "letter": "C",
+        "text": "Improving relationships in the community."
+       },
+       {
+        "letter": "D",
+        "text": "Realizing one's social value in the workplace."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do post-work theorists advocate?",
+       "翻译": "后工作理论家倡导什么?",
+       "定位": "The post-work theorists believe that work should not hold a central position in our lives or\ntake up so much of our time. ... Thus, life should be seen as an end in itself.\n后工作理论家认为，工作不应在我们的生活中占据中心位置，也不应占用我们这么多时\n间。……因此，生活本身应被视为目的。",
+       "信号": "表态动词 believe 与结论 Thus。The post-work theorists believe that work should not\nhold a central position in our lives 中的 believe 直接引出主张，段末 Thus, life should\nbe seen as an end in itself. 以 Thus 收束出结论，两处合起来锁定立场。",
+       "替换": "work should not hold a central position in our lives or take up so much of our time ↔\nPrioritizing life over work.\n工作不居中心等于生活优先\nlife should be seen as an end in itself ↔ Prioritizing life over work.\n生活本身是目的印证生活优先\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear three recordings of lectures or talks followed by three or four\nquestions. The recordings will be played only once. After you hear a question, you must choose the best\nanswer from the four choices marked A) , B) , C) and D) . Then mark the corresponding letter on\nAnswer Sheet 1 with a single line through the centre.",
+       "排除": "A) 与原文相反\nA 借录音 meaning, purpose and social value reside in the communities and\nrelationships built and sustained outside of the workplace 里的 meaning，但原文明\n说意义在职场\"之外\"，A 却说\"在工作中找意义\"，正话反说。\n借⽤原⽂：meaning, purpose and social value reside in the communities and relationships built and\nsustained outside of the workplace\nC) 原词陷阱\nC 借录音 the communities and relationships 里的 communities/relationships，但原文\n是说意义\"寓于\"社区与关系之中，并非主张\"去改善社区关系\"，把举例性说明当成了主张。\n借⽤原⽂：meaning, purpose and social value reside in the communities and relationships\nD) 与原文相反\nD 借录音 social value 一词，但原文说社会价值在职场\"之外\"的社区与关系里实现，D 却\n说\"在职场中实现社会价值\"，与原文相反。\n借⽤原⽂：social value reside in the communities and relationships built and sustained outside of\nthe workplace\nSection C\n1 Recent studies show that self-control and persistence increase academic outcomes, independence of IQ.\nEven our personal beliefs about efforts can affect academic outcomes. Children who think effort leads to\nachievement outperform those who believe ability is a fixed trait. Given the link between persistence and\nacademic success, decisions about efforts are particularly important in childhood.\n近期研究表明，自我控制和坚持不懈能够提升学业表现，而这一作用独立于智商。甚至我们对努力的个人\n看法也会影响学业表现。认为努力能够带来成就的儿童，比那些认为能力是一种固定特质的儿童表现更\n好。鉴于坚持不懈与学业成功之间的联系，童年时期对是否付出努力的判断尤为重要。\n2 Yet, relatively little research has explored how young children learn what's worth the effort. We all\nknow that infants are keen observers of the social world, but they're not just idly watching; they are tiny\nlearning machines. They can generalize such abstract concepts as causal relationships and social roles\nfrom just a few examples. Even a 15-month-old infant can outperform a high level computer in such\ntasks. Could infants also make broad generalizable inferences from a few examples when it comes to\neffort? If so, then maybe persistence isn't simply a character trait. Maybe it's flexible and adaptable\nbased on social context.\n然而，相对而言，很少有研究探讨幼儿是如何学会判断什么值得付出努力的。我们都知道，婴儿善于观察\n社会世界，但他们并非只是无所事事地观看；他们是微型的学习机器。他们仅凭几个例子，就能概括出因\nQuestions 16 to 18 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n果关系和社会角色等抽象概念。即使是15个月大的婴儿，在这类任务中的表现也可能超过高水平的计算\n机。当涉及努力时，婴儿是否也能根据少数几个例子作出广泛且可推广的推断？如果可以，那么坚持不懈\n也许并不只是某种性格特征，而是会根据社会情境灵活调整、适应变化的能力。\n3 To explore this question, we showed 15-month-old babies one of two things—an experimenter working\nhard to achieve two different goals, or an experimenter who effortlessly reached each goal. Then we\nintroduced the baby to a novel music toy that seemed as if it could be activated by pushing a big button\non top. The button could be pressed down, but didn't actually activate anything. Out of sight of the\nbabies, we turned on the music toy with a hidden button so that they heard the toy making music. We\ngave the babies the music toy and left the room. Then analysts who didn't know which condition each\nbaby was in, watched video tapes of the experiment and counted how many times babies tried to\nactivate the toy by pressing the button.\n为了探究这一问题，我们向15个月大的婴儿展示两种情形中的一种：一名实验者努力工作以实现两个不同\n的目标，或者一名毫不费力地实现每个目标的实验者。随后，我们向婴儿介绍一个新颖的音乐玩具，看起\n来似乎可以通过按下顶部的大按钮来启动。这个按钮可以被按下，但实际上并不会启动任何功能。在婴儿\n看不见的地方，我们用一个隐藏按钮打开了音乐玩具，让他们听到玩具发出音乐。我们把音乐玩具交给婴\n儿，然后离开房间。之后，不知道每个婴儿属于哪种实验条件的分析人员观看了实验录像，并统计婴儿试\n图通过按下按钮启动玩具的次数。\n4 Across one study and a pre-registered duplication, babies who had seen an adult persist and succeed\npush the button about twice as many times as those who saw an adult effortlessly succeed. In other\nwords, babies learned that effort was valuable after watching just two examples of an adult working hard\nand succeeding. Part of what's exciting about this finding is that the babies didn't just imitate the adult's\nactions. Instead, they generalized the value of effort to a novel task. The experimenter never\ndemonstrated pushing a button or trying to make music. Instead, the babies learned from different\nexamples of effortful actions that the new toy probably also required persistence.\n在一项研究及其预注册重复实验中，看过成年人坚持不懈并取得成功的婴儿，按下按钮的次数约为看过成\n年人毫不费力地取得成功的婴儿的两倍。换言之，婴儿仅仅观察成年人努力工作并取得成功的两个例子\n后，就学会了努力是有价值的。这一发现令人兴奋的部分原因在于，婴儿并不只是模仿成年人的动作。相\n反，他们把努力的价值推广到了一个全新的任务中。实验者从未示范按按钮或尝试让玩具播放音乐。相\n反，婴儿从不同的努力行为示例中学到，这个新玩具可能也需要坚持不懈。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 16,
+    "to": 18,
+    "intro": "Questions 16 to 18 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 16,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Affect our attitude to novel tasks."
+       },
+       {
+        "letter": "B",
+        "text": "Distinguish us in the social world."
+       },
+       {
+        "letter": "C",
+        "text": "Outweigh IQ in importance."
+       },
+       {
+        "letter": "D",
+        "text": "Impact academic achievements."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the speaker say even our personal beliefs about effort can do?",
+       "翻译": "说话者说，即使是我们个人关于努力的信念也能做什么?",
+       "定位": "Even our personal beliefs about efforts can affect academic outcomes.\n甚至连我们对努力的个人信念，都能影响学业成果。",
+       "信号": "题干原词复现 + Even 强调。录音 Even our personal beliefs about efforts can affect\nacademic outcomes. 几乎照搬了题干的 personal beliefs about effort，又用 Even 加重\n语气提示\"这点尤其值得注意\"——题干关键词原样出现加上 Even 的强调，就是答案句的\n信号。",
+       "替换": "affect academic outcomes ↔ Impact academic achievements.\n近义词整体替换",
+       "排除": "A) 张冠李戴\nAffect our attitude to novel tasks. 盗用了录音后文 a novel music toy / a novel task 里\n的 novel（新的）一词，但那是讲婴儿对\"新玩具 / 新任务\"，和本题\"个人信念能做什么\"无\n关，属张冠李戴。\n借⽤原⽂：a novel music toy\nB) 原词陷阱\nDistinguish us in the social world. 借了录音 keen observers of the social world 里的\nsocial world，但原文是说\"婴儿是社会世界的敏锐观察者\"，根本没说个人信念能\"在社会中\n区分我们\"，是盗用原词的答非所问。\n借⽤原⽂：keen observers of the social world\nC) 偷换概念\nOutweigh IQ in importance. 抓住了录音里的 IQ，但原文说自控力与坚持是\nindependence of IQ（独立于 IQ、与 IQ 无关），并没有说\"比 IQ 更重要\"，把\"无关\"偷换\n成了\"更重要\"，是与原文不符的偷换。\n借⽤原⽂：independence of IQ"
+      }
+     },
+     {
+      "no": 17,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "By pressing a hidden button."
+       },
+       {
+        "letter": "B",
+        "text": "By pushing a big button on top."
+       },
+       {
+        "letter": "C",
+        "text": "By pressing two buttons at the same time."
+       },
+       {
+        "letter": "D",
+        "text": "By helping the babies push the right button."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "How did the researchers turn on the music toy in their experiment?",
+       "翻译": "研究人员在他们的实验中是如何打开音乐玩具的?",
+       "定位": "Out of sight of the babies, we turned on the music toy with a hidden button so that they heard\nthe toy making music.\n在婴儿看不到的地方，我们用一个隐藏的按钮打开了音乐玩具，好让他们听到玩具发出\n音乐。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "题干动词 turned on 原样复现。录音 we turned on the music toy with a hidden\nbutton 把题干的 turn on the music toy 原样念出，紧跟 with a hidden button 交代方式\n——题干动作短语原样出现的那句，就是答案句。",
+       "替换": "turned on the music toy with a hidden button ↔ By pressing a hidden button.\nwith a hidden button 概括为 by pressing it",
+       "排除": "B) 原词陷阱\nBy pushing a big button on top. 整句盗自录音 pushing a big button on top，但原文\n说这个顶上的大按钮\"按得下去却其实不启动任何东西\"（didn't actually activate\nanything），它是给婴儿试的假按钮，不是研究者打开玩具的方式，是典型原词陷阱。\n借⽤原⽂：The button could be pressed down, but didn't actually activate anything.\nC) 未提及\nBy pressing two buttons at the same time. 里\"同时按两个按钮\"在录音中完全没有出现\n——原文只有一个隐藏按钮和一个假的大按钮，没有\"两个一起按\"的说法，属未提及。\nD) 与原文相反\nBy helping the babies push the right button. 与录音相反：原文是研究者 Out of sight\nof the babies（背着婴儿）自己用隐藏按钮打开，并非\"帮婴儿按对按钮\"，把\"偷偷开\"歪曲\n成\"协助婴儿按\"，与原文不符。\n借⽤原⽂：Out of sight of the babies, we turned on the music toy with a hidden button"
+      }
+     },
+     {
+      "no": 18,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Perform difficult tasks successfully just by observing how adults acted."
+       },
+       {
+        "letter": "B",
+        "text": "Make generalizable inferences about persistence from a few examples."
+       },
+       {
+        "letter": "C",
+        "text": "Adapt themselves to different social contexts."
+       },
+       {
+        "letter": "D",
+        "text": "Work hard to interact with experimenters."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What could the infants do in the experiment according to the speaker?",
+       "翻译": "根据说话者的说法，婴儿在实验中能做什么?",
+       "定位": "They can generalize such abstract concepts as causal relationships and social roles from just a\nfew examples. Even a 15-month-old infant can outperform a high level computer in such\ntasks. Could infants also make broad generalizable inferences from a few examples when it\ncomes to effort?\n他们能仅凭少数几个例子，就归纳出因果关系、社会角色这类抽象概念。甚至一个15个月大\n的婴儿在这类任务上都能胜过一台高水平计算机。那么，当涉及努力时，婴儿是否也能从少\n数例子中做出宽泛而可推广的推断呢？\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "选项长句原话复现 generalizable inferences from a few examples。录音 make broad\ngeneralizable inferences from a few examples 几乎照搬了选项 B 的措辞，from just a\nfew examples 又反复强调\"只凭少数例子\"——选项学术长句在录音原话里成段复现，就是\n答案信号；第4段 they generalized the value of effort 进一步证实婴儿确实做到了这种\n推广。",
+       "替换": "make broad generalizable inferences from a few examples ↔\nMake generalizable inferences about persistence from a few examples.\n近乎原词复现 + persistence 同义补足",
+       "排除": "A) 过度推断\nPerform difficult tasks successfully just by observing how adults acted. 借了录音\nkeen observers / observing 的\"观察\"之意，但原文说的是婴儿从观察中\"做出推断、推广\n努力的价值\"，并没说他们\"光靠看就成功完成难任务\"；successfully、just by 把原意夸大\n了一截，是过度推断。\n借⽤原⽂：infants are keen observers of the social world\nC) 偷换概念\nAdapt themselves to different social contexts. 盗用录音 based on social context 的\nsocial context，但原文是说\"坚持也许是灵活的、随社会情境而变\"（指坚持这一特质的性\n质），不是说\"婴儿能让自己适应不同社会情境\"，主体和意思都被偷换。\n借⽤原⽂：it's flexible and adaptable based on social context\nD) 张冠李戴\nWork hard to interact with experimenters. 借了录音里反复出现的 experimenter（实验\n者）和 effort / work hard 之意，但原文说\"努力工作\"的是录像里的成人 an adult\nworking hard，婴儿是观察者，录音从没说婴儿\"努力去和实验者互动\"，是张冠李戴。\n借⽤原⽂：an adult working hard\n1 If chronic lateness has taken over your life and turned into a defining trait of who you are, it's likely\nthat you're losing out on job offers, recreational opportunities, friendships, and more. If you are showing\nup late to your own life, get organized, prioritize punctuality, and address any underlying causes.\n如果长期迟到已经占据了你的生活，并变成了定义你这个人的特征，那么你很可能正因此错失工作机会、\n休闲活动、友谊以及更多其他东西。如果你在自己的人生中都迟到，请做好组织安排，优先重视守时，并\n处理任何潜在原因。\n2 When you have to be somewhere, try to arrive 15 to 30 minutes before you need to. If you always\nrun late, that means you must be failing to account for something you always do. Anticipate that by\ngiving yourself extra time to arrive. Keep track of whether or not you actually do arrive early. You\nmight find that leaving early gets you to places exactly on time.\n当你必须前往某个地方时，尽量提前15到30分钟到达。如果你总是迟到，这意味着你一定没有考虑到某\n件自己总会做的事情。通过给自己预留额外时间来提前应对这一点。记录自己是否真的提前到达。你可能\nQuestions 19 to 21 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n会发现，提前出发反而能让你恰好准时到达目的地。\n3 Set two alarms. Set one alarm that lets you know it's time to drop what you're doing and a second\nalarm that means you need to walk out the door. Obey the alarms. As soon as the first alarm goes off,\nstop what you're doing. If it's something you'll be coming back to, like a project for work, make a note\nto remind yourself where you left off. Grab everything you need and make sure you know how to get\nwhere you're going. Aim to be out the door and on your way before the second alarm rings. This will\nonly work if you take the alarms seriously, so make sure you react as soon as you hear them.\n设置两个闹钟。设置一个闹钟，提醒你该放下手头正在做的事情；再设置第二个闹钟，表示你必须出门\n了。遵守闹钟的提醒。第一个闹钟一响，就停止手头的事情。如果那是你之后还会继续做的事情，比如工\n作项目，就记下来提醒自己做到哪里。拿上所有需要的东西，并确保自己知道如何到达目的地。目标是在\n第二个闹钟响起之前出门上路。只有认真对待这两个闹钟，这种方法才会奏效，所以一听到闹钟响就要立\n即作出反应。\n4 Prepare for the day ahead. Have all of your notes and materials organized well in advance of each\nevent, so that all you have to do is grab them and go when it's the actual day. If mornings are a\nstruggle for you, do as much as you can to ready yourself the night before. Before you go to bed, lay\nout your clothes and pack your bag for the next day.\n为第二天做好准备。提前整理好每项活动所需的全部笔记和材料，这样到了当天，你只需拿上它们就可以\n出发。如果早晨对你来说很难熬，就尽可能在前一晚做好准备。睡觉前，准备好第二天要穿的衣服，并收\n拾好包。\n5 Learn to leave time in between tasks and meetings. It soon becomes unbearable to shift between one\nmeeting and another without space in between. If you overschedule yourself, however, you'll arrive late\nas soon as you hit a bump. As well as giving you space, this time also acts as a buffer between events,\nwhich can be borrowed from, should you be held up in a prior meeting, allowing you to still get\nto the next one on time. Calculate transit time between activities and then add 10 to 30 minutes for\nunexpected delays.\n学会在任务和会议之间留出时间。在两个会议之间没有任何间隔地转换，很快就会让人难以忍受。然而，\n如果你的日程安排得过于紧凑，一遇到意外情况，你就会迟到。除了为你提供喘息空间外，这段时间还可\n以充当活动之间的缓冲；如果你在前一个会议上被耽搁了，就可以借用这段时间，从而仍能准时参加下一\n个会议。计算各项活动之间的交通时间，然后再增加10到30分钟，以应对意外延误。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 19,
+    "to": 21,
+    "intro": "Questions 19 to 21 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 19,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Offering advice on overcoming habitual lateness."
+       },
+       {
+        "letter": "B",
+        "text": "Exemplifying various recreational opportunities."
+       },
+       {
+        "letter": "C",
+        "text": "Scrutinizing individuals' defining traits."
+       },
+       {
+        "letter": "D",
+        "text": "Suggesting ways for setting priorities."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What is the speaker's purpose of giving this talk?",
+       "翻译": "演讲者发表这次讲话的目的是什么?",
+       "定位": "If chronic lateness has taken over your life and turned into a defining trait of who you are, it's\nlikely that you're losing out on job offers, recreational opportunities, friendships, and more. If\nyou are showing up late to your own life, get organized, prioritize punctuality, and address\nany underlying causes.\n如果长期迟到已经占据了你的生活、变成你这个人的一个鲜明特征,那你很可能正在失去工作\n机会、休闲机会、友谊等等。如果你连自己的人生都总是迟到,那就把自己安排好、把准时放\n在首位、并解决背后的根本原因。",
+       "信号": "篇首点题句。目的题的答案信号是\"开头的总起句\":首段先点出\"chronic lateness\"(长期迟到)\n的危害,再用祈使句 get organized, prioritize punctuality, and address any underlying\ncauses 给出全篇要教的方向,后面各段(设两个闹钟、前一晚准备、中间留时间)都是这句的\n展开,故它统领全篇、就是目的所在。",
+       "替换": "chronic lateness ↔ habitual lateness\n同义词替换\nget organized, prioritize punctuality, and address any underlying causes ↔\nOffering advice on overcoming\n详述概括为\"给建议\"",
+       "排除": "B) 原词陷阱\nExemplifying various recreational opportunities. 盗用了首段的原词 recreational:录音里\nrecreational opportunities 只是迟到会\"失去\"的东西之一,被一笔带过,讲话根本不是在\"举\n例各种休闲机会\",属于把局部细节当主旨。\n借⽤原⽂：recreational opportunities\nC) 原词陷阱\nScrutinizing individuals' defining traits. 盗用了首段的 a defining trait of who you are:\n录音只是说\"长期迟到会变成你的一个鲜明特征\",并非要去\"剖析人的个性特质\",方向完全跑\n偏。\n借⽤原⽂：a defining trait of who you are\nD) 偷换概念\nSuggesting ways for setting priorities. 借了 prioritize punctuality(把准时放首位)里\n的\"priorit-\"做文章:录音只把\"优先准时\"作为众多建议中的一句,全篇并非教\"如何排优先级\",\n以偏概全。\n借⽤原⽂：prioritize punctuality"
+      }
+     },
+     {
+      "no": 20,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Make the breakfast simpler."
+       },
+       {
+        "letter": "B",
+        "text": "Take the alarms seriously."
+       },
+       {
+        "letter": "C",
+        "text": "Ready yourself in the early dawn."
+       },
+       {
+        "letter": "D",
+        "text": "Get prepared the night before."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What should you do if mornings are a struggle for you?",
+       "翻译": "如果早上对你来说很困难,你应该怎么做?",
+       "定位": "If mornings are a struggle for you, do as much as you can to ready yourself the night before.\nBefore you go to bed, lay out your clothes and pack your bag for the next day.\n如果早晨对你来说很吃力,那就尽量在前一晚把自己准备好。睡觉前,把衣服摆好、把第二天\n的包收拾好。",
+       "信号": "条件句原话复现+其后应对。答案信号是题干条件句在录音里的几乎原话复现:录音 If\nmornings are a struggle for you 与题干一字不差,紧跟其后的 do as much as you can to\nready yourself the night before 就是给出的做法,据\"条件句之后即答案\"锁定此句。",
+       "替换": "ready yourself the night before ↔ Get prepared the night before.\n近义短语替换",
+       "排除": "A) 未提及\nMake the breakfast simpler. 听着像应对\"早晨吃力\"的合理办法,但录音讲早晨那段只说\"前\n一晚摆衣服、收包\",从未提及早餐或把它简化,属凭常识脑补、原文未提。\nB) 张冠李戴\nTake the alarms seriously. 盗用了第三段的 take the alarms seriously:那是\"设两个闹\n钟\"那条建议里的话,和本题\"早晨吃力怎么办\"不是同一条,被错接到这道题上。\n借⽤原⽂：take the alarms seriously\nC) 与原文相反\nReady yourself in the early dawn. 把 ready yourself 的时间偷改成\"清晨(early dawn)\",\n而录音明说是 ready yourself the night before(前一晚),时间点正好相反,正中第一步预读标\n出的 C/D 对立陷阱。\n借⽤原⽂：ready yourself the night before"
+      }
+     },
+     {
+      "no": 21,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Finish the prior task 30 minutes earlier."
+       },
+       {
+        "letter": "B",
+        "text": "Keep ourselves from hitting a bump."
+       },
+       {
+        "letter": "C",
+        "text": "Leave time in between activities."
+       },
+       {
+        "letter": "D",
+        "text": "Try to avoid possible hold-ups."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "According to the speaker, what can we do to combat unexpected delays?",
+       "翻译": "根据演讲者所说,我们可以做什么来应对意外延误?",
+       "定位": "Learn to leave time in between tasks and meetings. It soon becomes unbearable to shift\nbetween one meeting and another without space in between. If you overschedule yourself,\nhowever, you'll arrive late as soon as you hit a bump. As well as giving you space, this time\nalso acts as a buffer between events, which can be borrowed from, should you be held up in a\nprior meeting, allowing you to still get to the next one on time.\n学会在各项任务和会议之间留出时间。如果会议之间没有一点空隙、一场接一场地连轴转,很\n快就会让人难以忍受。然而,如果你把日程排得过满,一遇到磕碰就会迟到。这段时间除了给\n你余地,还在各项活动之间起到缓冲作用——万一前一场会议把你拖住了,可以从这段时间里\n挪用,让你仍能准时赶到下一场。",
+       "信号": "段首主张句+buffer 缓冲解释。答案信号是第五段段首的核心主张 Learn to leave time in\nbetween tasks and meetings,其后用 acts as a buffer(充当缓冲)解释它正好能对付\"被前\n一场拖住\"的意外延误,与题干 combat unexpected delays 对上,据此锁定段首这句主张。",
+       "替换": "leave time in between tasks and meetings ↔ Leave time in between activities.\n上位词概括替换\nacts as a buffer between events ↔ Leave time in between activities.\n缓冲机制印证该做法",
+       "排除": "A) 原词陷阱\nFinish the prior task 30 minutes earlier. 盗用了末句的数字 add 10 to 30 minutes for\nunexpected delays 里的\"30 minutes\":录音是说\"为意外延误额外加留 10 到 30 分钟\",并不\n是\"把前一项任务提前 30 分钟完成\",数字念到了、事却拼错了。\n借⽤原⽂：add 10 to 30 minutes for unexpected delays\nB) 与原文相反\nKeep ourselves from hitting a bump. 盗用了 you'll arrive late as soon as you hit a\nbump 里的\"hit a bump\":录音是说\"一旦把日程排太满,碰到颠簸就会迟到\",讲的是过度排期\n的后果,而非教你\"避免碰到颠簸\";颠簸是无法避免的,要做的是留缓冲,选项把原意拧反了。\n借⽤原⽂：you'll arrive late as soon as you hit a bump\nD) 偷换概念\nTry to avoid possible hold-ups. 只是把题干目标\"应对意外延误\"换个说法重述一遍(avoid\nhold-ups),并未给出录音真正提出的可操作做法;且录音 should you be held up 把\"被拖\n住\"当成会发生、需用缓冲化解的事,而非教你\"避免\"它,这是空泛复述目标的陷阱。\n借⽤原⽂：should you be held up\n1 Do you think Bostonians put out the welcome mat? Do you find other cities to be more or less\npolite? Different cities have different feels for visitors. Some are friendly and open; some are formal and\ndistant. Boston tends to seem hurried and sometimes a little rude. That's what some tourists have said.\nOne study found that people here are less willing to volunteer to help strangers than those residents of\nother U.S. cities. Take a close look next time you're in Boston, and here are some of the things you'll\nQuestions 22 to 25 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nprobably see: people smoking in the subway stations despite the frequent reminders not to do so;\npedestrians walking when the crosswalk lights say not to do so, ignoring the cars; car drivers speeding,\nmaking a loud noise with the horn and occasionally cursing at each other. Drivers who can't be bothered\nto find a place to park, but instead simply turn on their blinker and stop in the middle of the street.\n你认为波士顿人会铺上迎宾垫吗？你觉得其他城市的人更有礼貌，还是不那么有礼貌？不同的城市给游客\n的感觉各不相同。有些城市友好而开放，有些则拘谨而疏远。波士顿往往给人一种行色匆匆、有时还有些\n粗鲁的感觉。一些游客就是这么说的。一项研究发现，这里的人主动自愿帮助陌生人的意愿低于美国其他\n城市的居民。下次你在波士顿时，不妨仔细看看，你很可能会看到以下一些情景：尽管地铁站经常提醒人\n们不要吸烟，还是有人在那里吸烟；人行横道信号灯显示禁止通行时，行人仍然无视汽车继续行走；汽车\n司机超速行驶，大声按喇叭，偶尔还互相破口大骂。有些司机懒得找停车位，反而只是打开转向灯，把车\n停在马路中央。\n2 Sometimes Bostonians seem like they're just too busy to be polite. Why is their city like that? Former\nU.S. representative Chester Atkins says it's because the Puritan founding fathers were themselves\nimpatient and bad-tempered, and had little time for courtesy. That culture has carried down to the present\nday, he believes. Boston College professor Thomas O'Connor thinks a contributing factor is Boston's\nhistory as a city where each new group of immigrants was treated with suspicion and exclusion. That's\ngiven Boston a sense of clannishness and reserve, he thinks. The idea of a stranger greeting another\nstranger is simply not part of the local culture, he says. People will begin a conversation with someone\nthey know, but not with a stranger. Ralph Whitehead, a professor of journalism at the University of\nMassachusetts at Amherst, thinks it's because Boston's upper class used manners to make class\ndistinctions. By being snobbish about manners, Proper Bostonians made other people scornful of\ncourtesy, he says.\n有时波士顿人给人的感觉是，他们只是太忙了，顾不上讲礼貌。他们的城市为什么会这样？美国前众议员\n切斯特·阿特金斯说，这是因为那些清教徒开拓者本身就缺乏耐心、脾气暴躁，没有多少时间讲究礼节。他\n认为，这种文化一直延续到了今天。波士顿学院教授托马斯·奥康纳认为，另一个促成因素是波士顿的历\n史：每一批新来的移民都曾受到猜疑和排斥。他认为，这使波士顿形成了一种排外和矜持的气质。他说，\n陌生人主动向另一个陌生人打招呼，根本不属于当地文化的一部分。人们会与自己认识的人开始交谈，却\n不会与陌生人交谈。马萨诸塞大学阿默斯特分校新闻学教授拉尔夫·怀特黑德认为，这是因为波士顿上流社\n会曾利用礼仪来划分阶层。他说，波士顿那些讲究“正统礼仪”的人对礼仪表现得势利，从而使其他人开始\n鄙视礼节。\n3 Some say that's just the way Boston is and that the city will never change. Still, other cities with\nreputations for worse rudeness are trying hard to change their images. Paris is one example where people\nare trying to be friendly. New York City is another. There, the city is trying to persuade subway riders to\nbe more considerate. If those cities can make the effort, maybe Boston should as well.\n有人说，波士顿就是这样，这座城市永远不会改变。不过，一些因粗鲁而声名更差的城市正在努力改变自\n己的形象。巴黎就是一个例子，那里的人们正在努力变得友好。纽约市是另一个例子。在那里，市政府正\n试图劝说地铁乘客更加体谅他人。如果那些城市都能付出努力，波士顿或许也应该这样做。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   },
+   {
+    "from": 22,
+    "to": 25,
+    "intro": "Questions 22 to 25 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 22,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Their lifestyles vary."
+       },
+       {
+        "letter": "B",
+        "text": "Their traits vary."
+       },
+       {
+        "letter": "C",
+        "text": "They have different customs."
+       },
+       {
+        "letter": "D",
+        "text": "They have different feels."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What do visitors find about the cities they've been to?",
+       "翻译": "游客对他们去过的城市有什么发现?",
+       "定位": "Different cities have different feels for visitors.\n不同的城市带给游客不同的感受。",
+       "信号": "开篇点题句。这是第一段抛出两个问句后给出的第一句陈述 Different cities have different\nfeels for visitors.，独白常在开头先点主题，它直接对应题干问的\"游客的发现\"，是答\n案句。",
+       "替换": "different feels for visitors ↔ They have different feels.\n近乎原句保留 feels",
+       "排除": "A) 偷换概念\nTheir lifestyles vary. 把\"feels\"偷换成 lifestyles（生活方式），原文谈的是\"感受\"不是\"生\n活方式\"，属偷换概念。\nB) 偷换概念\nTheir traits vary. 用 traits（特征）顶替原文的 feels，原文从未说城市\"特征\"不同，是换词\n制造的干扰。\nC) 未提及\nThey have different customs. 的 customs（习俗）原文没有出现，属无中生有的替换项。"
+      }
+     },
+     {
+      "no": 23,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are not as willing to help strangers."
+       },
+       {
+        "letter": "B",
+        "text": "They are not as patient with one another."
+       },
+       {
+        "letter": "C",
+        "text": "They violate traffic rules more frequently."
+       },
+       {
+        "letter": "D",
+        "text": "They become more easily irritated in public."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What did one study find about Bostonians compared with residents of other U.S. cities?",
+       "翻译": "一项研究发现,与美国其他城市的居民相比,Boston人有什么特点?",
+       "定位": "One study found that people here are less willing to volunteer to help strangers than those\nresidents of other U.S. cities.\n一项研究发现，与美国其它城市的居民相比，这里的人更不愿意主动帮助陌生人。",
+       "信号": "study found 信号词。句首 One study found that 是题干 one study 的直接对应锚点，\n其后跟的就是研究结论，是答案句。",
+       "替换": "less willing to volunteer to help strangers ↔ They are not as willing to help strangers.\nless=not as 同义改写",
+       "排除": "B) 答非所问\nnot as patient with one another 里的 patient 来自后文 too busy to be polite 的语境联\n想，但研究句说的是\"帮陌生人\"不是\"彼此有无耐心\"，把别处内容安到研究结论上，属答非\n所问。\n借⽤原⽂：Sometimes Bostonians seem like they're just too busy to be polite.\nC) 原词陷阱\nviolate traffic rules more frequently 盗用第一段后半罗列的现象——pedestrians\nwalking when the crosswalk lights say not to、car drivers speeding，但这些是说话人\n列举的所见，不是 one study 的结论，属原词陷阱。\n借⽤原⽂：car drivers speeding, making a loud noise with the horn\nD) 过度推断\nmore easily irritated in public 由后文 cursing、rude 的氛围引申而来，但研究句并未说\n波士顿人\"更易动怒\"，是顺着语气过度推断。\n借⽤原⽂：occasionally cursing at each other"
+      }
+     },
+     {
+      "no": 24,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It was practiced by Boston's founding fathers."
+       },
+       {
+        "letter": "B",
+        "text": "It is not deemed exotic by Proper Bostonians."
+       },
+       {
+        "letter": "C",
+        "text": "It was adopted by Boston's upper class."
+       },
+       {
+        "letter": "D",
+        "text": "It is not part of Boston's local culture."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does Thomas O'Connor say about the idea of strangers greeting one another?",
+       "翻译": "Thomas O'Connor对陌生人互相问候这一想法有何看法?",
+       "定位": "The idea of a stranger greeting another stranger is simply not part of the local culture, he says.\n他说，陌生人跟陌生人打招呼这种事，根本就不属于本地文化。",
+       "信号": "he says 归属信号。这句以 he says 收尾，he 回指本段正在论述的 Thomas O'Connor，\n把观点准确归到他名下；其内容直接回答\"陌生人打招呼\"与文化的关系，是答案句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "simply not part of the local culture ↔ It is not part of Boston's local culture.\nnear-原句对应",
+       "排除": "A) 张冠李戴\npracticed by Boston's founding fathers 盗用了 the Puritan founding fathers，但那是\nChester Atkins 的说法、且讲的是性情急躁，与 O'Connor 谈\"陌生人打招呼\"无关，属张冠\n李戴。\n借⽤原⽂：the Puritan founding fathers were themselves impatient and bad-tempered\nB) 原词陷阱\nnot deemed exotic by Proper Bostonians 把 Proper Bostonians 这个原词拼到不存在的\nexotic 上，Proper Bostonians 出自 Whitehead 谈\"以礼仪划阶级\"的论述，原文从无\"是否\n异域风\"之说，属原词陷阱。\n借⽤原⽂：Proper Bostonians made other people scornful of courtesy\nC) 张冠李戴\nadopted by Boston's upper class 盗用 Boston's upper class used manners to make\nclass distinctions，那是 Whitehead 的说法、讲的是上层用礼仪划分阶级，并非\nO'Connor 论\"陌生人打招呼\"，属张冠李戴。\n借⽤原⽂：Boston's upper class used manners to make class distinctions"
+      }
+     },
+     {
+      "no": 25,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Stick to its own way of showing courtesy to strangers."
+       },
+       {
+        "letter": "B",
+        "text": "Follow the examples set by Paris and New York City."
+       },
+       {
+        "letter": "C",
+        "text": "Learn from the world's major cities in promoting tourism."
+       },
+       {
+        "letter": "D",
+        "text": "Take pride in its history and adhere to its cultural tradition."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the speaker think Boston should do?",
+       "翻译": "说话者认为Boston应该做什么?",
+       "定位": "Paris is one example where people are trying to be friendly. New York City is another. There,\nthe city is trying to persuade subway riders to be more considerate. If those cities can make\nthe effort, maybe Boston should as well.\n巴黎就是一个例子，那里的人在努力变得友善。纽约也是，那座城市正设法说服地铁乘客多\n为他人着想。如果这些城市都能努力，那么也许波士顿也应该这么做。",
+       "信号": "末句 maybe…should 表态。结尾 If those cities can make the effort, maybe Boston\nshould as well. 用条件句含蓄给出说话人的建议——既然巴黎、纽约都在努力改，波士顿\n也应仿效，是承载态度的答案句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nSENTENCE INSIGHTS · 句子精讲\n70 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nW: Didn't I call for you last week?\n第2段，第1句\nM: I'm sorry, but I'm not in charge of scheduling all logistics.\n第5段，第1句\nAll I can tell you is I got the call this week and came as soon as I could.\n第5段，第3句",
+       "替换": "Paris is one example ↔ Follow the examples set by Paris and New York City.\n举例即榜样\nmaybe Boston should as well ↔ Follow the examples\nshould as well=该照做",
+       "排除": "A) 与原文相反\nStick to its own way of showing courtesy to strangers 是\"保持原样\"，恰与说话人\"也该\n努力改\"的劝告相反；它呼应的是上文 the city will never change，但那是\"some say\"的观\n点、被 Still 一转否掉了。\n借⽤原⽂：Some say that's just the way Boston is and that the city will never change.\nC) 未提及\nLearn from the world's major cities in promoting tourism 借用了\"向大城市学\"的影子，\n但原文谈的是变友善、有礼，从未提\"promoting tourism（推广旅游）\"，属未提及。\nD) 与原文相反\nTake pride in its history and adhere to its cultural tradition 盗用前文 Boston's history\n等词，主张\"守住历史与传统\"，与说话人\"该像巴黎纽约一样去改\"正好相反，属与原文相\n反。\n借⽤原⽂：Boston's history as a city where each new group of immigrants was treated\nwith suspicion\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nWell, I'll have you know, my manager is rather indignant that it's taken you this\nlong to come.\n第6段，第2句\nI understand it might not be your fault, but nevertheless, you should know what\nthe feeling is around here.\n第6段，第3句\nI will try to resolve your computer problem as swiftly and optimally as I can.\n第7段，第2句\nDo you know if it's backed up?\n第9段，第2句\nM: I mean, do you know if its contents have been copied and saved somewhere\nelse?\n第11段，第1句\nM: Well, depending on the ensuing operative scenario, if I need to wipe the system\ndirectories clean in order to reconfigure default protocols, then my first\nintervention should be to intricately retrieve all inventories that I can.\n第13段，第1句\nOtherwise, all data that was stored on its hard drive will be forever lost.\n第13段，第2句\nWhat does the woman say her manager would know?\n第4题题干\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nIn fact, this is why I wished to speak to you.\n第2段，第2句\nMany people will say it's a boring field, but I disagree.\n第3段，第2句\nW: Do you mind giving me an example?\n第6段，第1句\nLet's say for example, there are two landowners who are in a thorny disagreement\nabout something like the borders of their adjacent plots.\n第7段，第3句\nFor this reason, it's usually better to resolve problems outside of court whenever\npossible.\n第9段，第3句\nSo besides knowing the law inside out, you need good people skills, right?\n第10段，第2句\nCourts are getting too bureaucratic to function.\n第7题，B\nWhat does the man think is required of any law professional?\n第8题题干\nBut as we age, many of us have difficulty retrieving memories.\n第1段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nWhile this wealth of prior knowledge can make memory retrieval challenging, the\nresearchers say it has its upsides—this life experience can aid with creativity and\ndecision-making.\n第2段，第2句\nResearchers Tarek Amer, Jordana Wynn and Lynn Hasher looked at several\nbehavioral and brain imaging studies, which show that older adults have difficulty\nsuppressing information that is no longer relevant and that when searching for a\nspecific memory, they often retrieve other, irrelevant memories along with it.\n第3段，第1句\nThe studies also showed that when given a cognitive task, older adults rely more\nheavily on previous knowledge than younger adults do.\n第3段，第2句\n\"Evidence suggests that older adults show preserved, and at times enhanced,\ncreativity as a function of enriched memories,\" the researchers write.\n第4段，第2句\nThey further hypothesize that older adults may be well served by their prior\nknowledge when it comes to decision-making, where they can pull on their\naccumulated wisdom.\n第4段，第3句\nThey looked into the relationship between one's prior knowledge and creativity.\n第9题，A\nYoung adults rely on memory while older adults keep notes as a reminder.\n第10题，A\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nThey can rely on their accumulated wisdom in an emergency.\n第11题，C\nFirst, work can be alienating.\n第2段，第1句\nSecond, workers are not paid the full value of their labor.\n第3段，第1句\nReal wages have not kept pace with productivity, driving economic inequality and\na decline in labor's share of income.\n第3段，第2句\nIn the U.S., full time employees work an average of 8.72 hours per day despite\nproductivity increases.\n第4段，第2句\nBut unless changes are made to the structure of work, automation will simply\nexert downward pressure on wages and further diminish work opportunities.\n第5段，第3句\nThere are competing visions of the best way to arrive at a solution.\n第6段，第2句\nThe post-work theorists believe that work should not hold a central position in our\nlives or take up so much of our time.\n第6段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nThey assert that although doing some work might be necessary, meaning, purpose\nand social value reside"
+      }
+     }
+    ]
+   }
+  ],
+  "cloze": {
+   "section": "A",
+   "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+   "paragraphs": [
+    "The slow progress of women in elective office is frustrating for some political observers and experts—including myself. Achieving gender equality in Congress is an important goal. This is because the number of women involved in legislative decisions has significant  __26__  for all the policies that governments  __27__  . Female legislators are more likely than men to introduce, speak about and work to pass policies that disproportionately affect women and girls, such as paid family leave, pay  __28__  and gender-based violence.",
+    "Having more women in Congress also fosters a greater sense of connection between female voters and government. In addition, it  __29__  women's sense that government cares about their concerns and inspires young women to become more politically engaged.",
+    "While women are underrepresented in governments around the globe, it is a particularly  __30__  problem in the United States. Currently, the U.S. ranks 73rd in the world when it comes to female representation in government.",
+    "But the reason women are so  __31__  underrepresented in U.S. government is not because they face resistance from voters or struggle to raise money. On the contrary, decades of research shows that female candidates raise as much money and win as often as male politicians with similar  __32__  .",
+    "Rather, the slow progress of women in politics is a tale of two political parties.",
+    "In the next Congress, there will be 107 female Democratic lawmakers and 42 female Republican lawmakers in the Senate and House combined.",
+    "In order for women to gain half of the seats in Congress, more women need to run,  __33__  on Republican tickets. This will require the Republican Party as a whole to  __34__  recruiting women—and not just for one election cycle, but in a  __35__  way."
+   ],
+   "bank": [
+    {
+     "letter": "A",
+     "word": "bolsters"
+    },
+    {
+     "letter": "B",
+     "word": "consequences"
+    },
+    {
+     "letter": "C",
+     "word": "credentials"
+    },
+    {
+     "letter": "D",
+     "word": "dramatically"
+    },
+    {
+     "letter": "E",
+     "word": "enact"
+    },
+    {
+     "letter": "F",
+     "word": "equity"
+    },
+    {
+     "letter": "G",
+     "word": "especially"
+    },
+    {
+     "letter": "H",
+     "word": "evasively"
+    },
+    {
+     "letter": "I",
+     "word": "formidable"
+    },
+    {
+     "letter": "J",
+     "word": "impetus"
+    },
+    {
+     "letter": "K",
+     "word": "lavish"
+    },
+    {
+     "letter": "L",
+     "word": "prioritize"
+    },
+    {
+     "letter": "M",
+     "word": "suffices"
+    },
+    {
+     "letter": "N",
+     "word": "sustained"
+    },
+    {
+     "letter": "O",
+     "word": "tenured"
+    }
+   ],
+   "blanks": [
+    {
+     "no": 26,
+     "answer": "B",
+     "explain": {
+      "词性槽": "形容词 significant + ___ + for 介词短语",
+      "依据": "have consequences for 是高频固定搭配，意为'对…产生影响'\n本句解释'女性议员数量对所有政策都有重要影响'，与 Female legislators are more likely\nthan men to introduce, speak about and work to pass policies 一脉相承，\nconsequences for policies 完全贴合。",
+      "竞争词": "C) credentials '资历'与 for policies 搭配不成立\ncredentials 指个人证书、资格，对应的是 candidate 本身，不能说'议员数量对政策\n有 credentials'。\nF) equity 义为'公平'，与 have ... for 搭不成立\nhave significant equity for policies 既不成搭配，也不通逻辑。\nJ) impetus '推动力'常用 give/provide impetus to，不用 have impetus for\nimpetus 与 for 共现表'对…的推动'虽可，但句意偏'对政策有影响'而非'推动'，consequences\n更贴。",
+      "易错": "最具迷惑性的错误词是 J) —— impetus 看似也能与 for 搭，'对…的推动'',词性也对。考生\n易被 has significant impetus for policies 的字面看似通顺骗到；防坑点是 have\nconsequences for 才是英语里'对…有影响'的固定搭配，且本段紧接的例证 Female\nlegislators are more likely than men to introduce, speak about and work to pass\npolicies 说的是'影响政策内容'而非'推动政策出现'。"
+     }
+    },
+    {
+     "no": 27,
+     "answer": "E",
+     "explain": {
+      "词性槽": "定语从句 that governments + ___，缺谓语动词",
+      "依据": "enact policies 是固定搭配'颁布/制定政策'\n上文谈'女性议员推动政策通过' work to pass policies that disproportionately affect\nwomen and girls，governments enact policies 与之同义，且 enact 与 policies/laws 是\n公认搭配。",
+      "竞争词": "L) prioritize '优先处理'语义偏'排序'，且要被 34 题占用\nprioritize policies 也能说，但语义在'优先排序'而非'制定'；而且 34 题需要 prioritize 与\nrecruiting 搭配，词只能用一次。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 28,
+     "answer": "F",
+     "explain": {
+      "词性槽": "并列名词项 paid family leave, pay ___ and gender-based violence",
+      "依据": "pay equity = 同工同酬，影响女性的典型议题\n本段例证 policies that disproportionately affect women and girls 列举与女性相关的政\n策议题，pay equity（同工同酬）与 paid family leave、gender-based violence 同属'女\n性权益'范畴，是英语世界讨论性别平等的高频术语。",
+      "竞争词": "J) impetus pay impetus 不成搭配，且与女性议题无关\nimpetus 是'推动力'，不与 pay 构成复合名词，也无法作为'议题'与 paid family leave 并列。"
+     }
+    },
+    {
+     "no": 29,
+     "answer": "A",
+     "explain": {
+      "词性槽": "主语 it + ___ + 宾语 women's sense",
+      "依据": "bolster one's sense 是'增强某人的…感'的常见搭配\n上文 Having more women in Congress also fosters a greater sense of connection 已\n用 foster；本句用并列动词继续推进同向语义，bolsters women's sense that\ngovernment cares 自然衔接。",
+      "竞争词": "M) suffices suffices 是不及物动词，不能带宾语\nsuffice 表'足够'，常说 it suffices to do/that...，后面跟从句或不定式；不能直接接 women's\nsense 作宾语，语法不通。"
+     }
+    },
+    {
+     "no": 30,
+     "answer": "I",
+     "explain": {
+      "词性槽": "不定冠词 a + 副词 particularly + ___ + 名词 problem",
+      "依据": "与 problem 构成常见搭配'棘手的问题'\n上下文交代美国排名第 73 the U.S. ranks 73rd in the world，说明这一问题在美国'尤其棘\n手'；formidable problem 是英语高频搭配，与 particularly 程度副词自然衔接。",
+      "竞争词": "K) lavish 词义指向'奢华、铺张'，与 problem 不搭\nlavish 多形容花费、款待，无法描述社会问题的严重程度。\nO) tenured 义为'终身聘任的'，专用于职位\ntenured 常见搭配是 tenured professor/position，修饰 problem 完全不通。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 31,
+     "answer": "D",
+     "explain": {
+      "词性槽": "be 动词 are + ___ + 过去分词 underrepresented",
+      "依据": "强调'代表性偏低'的程度，呼应美国排第 73\n上文已用 particularly formidable 渲染问题严重，本句继续追问'为何如此严重地代表不\n足'；dramatically underrepresented 是英文报道里固定的'程度极大'表达。",
+      "竞争词": "G) especially 意为'尤其'，常引出比较或例子\nespecially 通常需要一个比较对象或后接具体范畴（especially on Republican tickets 那种），\n单独修饰 underrepresented 表程度则不自然，且 G 已被 33 题强需占用。\nH) evasively 义为'回避地、含糊地'，与 underrepresented 逻辑不通\nevasively 多修饰 answer/respond 等言语动词，描述'代表性不足'毫无语义关联。\nsimilar __(32)__."
+     }
+    },
+    {
+     "no": 32,
+     "answer": "C",
+     "explain": {
+      "词性槽": "介词 with + 形容词 similar + ___",
+      "依据": "candidates with similar credentials = '资历相当的候选人'\n本段反驳一种误解 not because they face resistance from voters or struggle to raise\nmoney，再以研究为据 female candidates raise as much money and win as often as\nmale politicians with similar __(32)__. 进行同等条件下的对比，credentials（资历）正是\n这种'公平比较'的基准。",
+      "竞争词": "J) impetus '推动力'不可用 similar 衡量，且与候选人能力比较无关\nsimilar impetus 在政客比较语境下毫无意义，无法构成对照基准。"
+     }
+    },
+    {
+     "no": 33,
+     "answer": "G",
+     "explain": {
+      "词性槽": "逗号后 + ___ + 介词短语 on Republican tickets",
+      "依据": "聚焦到共和党票上，呼应'两党之别'主旨\n上文 there will be 107 female Democratic lawmakers and 42 female Republican\nlawmakers 表明共和党女议员人数远少；本句强调 more women need to run, especially\non Republican tickets，正是把'更多女性参选'的火力点向共和党聚焦。",
+      "竞争词": "H) evasively 义不搭\nevasively 描述'回避地、含糊地'参选毫无意义，逻辑指向反。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 34,
+     "answer": "L",
+     "explain": {
+      "词性槽": "情态动词 to + ___ + 动名词 recruiting",
+      "依据": "prioritize doing 是'优先去做某事'的固定搭配\n上文已点出共和党女议员稀少 42 female Republican lawmakers，本句号召共和党把'招募\n女性'放到优先级首位，prioritize recruiting women 既合搭配也合语义。"
+     }
+    },
+    {
+     "no": 35,
+     "answer": "N",
+     "explain": {
+      "词性槽": "介词 in + 限定词 a + ___ + 名词 way",
+      "依据": "与 not just for one election cycle 形成时间维度的对照——'持续的'\n本句要点 not just for one election cycle, but in a __(35)__ way：not just one cycle 暗\n含'不止一次性'，与之对照的正是'持续地、长期地'，in a sustained way 是英文里强调长期\n坚持的固定写法。",
+      "竞争词": "K) lavish 义为'奢华的'，与时间维度无关\nin a lavish way 形容方式'铺张奢侈'，与'不止一次选举周期'的对照无任何逻辑联系。",
+      "易错": "最具迷惑性的错误词是 K) —— lavish 与 way 搭配看似通顺。in a lavish way 字面读起来\n似乎成立，考生不细看上下文易误选；防坑点是利用 not just A, but B 的对照结构——A\n是 one election cycle（短期），B 必为'长期持续'，sustained 才合方向。\nWORD BANK · 词库分类表\n15 个 候 选 词  · 词 性 与 词 义\n选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。\n下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干\n扰词。\nA ) bolsters 动词\n增强、支持（第三人称单数）\n用于第 29 空\nB ) consequences 名词\n影响、后果（复数）\n用于第 26 空\nC ) credentials 名词\n资历、资格证书（复数）\n用于第 32 空\nD ) dramatically 副词\n显著地、极大地\n用于第 31 空\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nE ) enact 动词\n颁布、制定（法律/政策）\n用于第 27 空\nF ) equity 名词\n公平、公正\n用于第 28 空\nG ) especially 副词\n尤其、特别是\n用于第 33 空\nH ) evasively 副词\n回避地、含糊其辞地\n干扰词 · 未选用\nI ) formidable 形容词\n棘手的、令人生畏的\n用于第 30 空\nJ ) impetus 名词\n推动力、动力\n干扰词 · 未选用\nK ) lavish 形容词 动词\n奢华的；挥霍\n干扰词 · 未选用\nL ) prioritize 动词\n优先考虑、优先处理\n用于第 34 空\nM ) suffices 动词\n足够（第三人称单数）\n干扰词 · 未选用\nN ) sustained 形容词 动词\n持续的；维持（过去式/过去分词）\n用于第 35 空\nO ) tenured 形容词\n终身（聘任）的\n干扰词 · 未选用\n全文主旨\n美国女性在国会代表性偏低，根源在政党\n全文聚焦美国女性在国会任职比例偏低的问题：作者先指出 Achieving gender equality in\nCongress is an important goal.，再点明 it is a particularly __(30)__ problem in the United\nStates，最后把症结归到两党之别——the slow progress of women in politics is a tale of two\npolitical parties.\nDISTRACTORS · 干扰词复盘\n这  5 个 词 始 终 没 被 任 何 空 选 用\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\n词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该\n填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。\nH ) evasively 副词位置最像 31 或 33 题的答案\nevasively 词性是副词，理论上能填进 women are so __(31)__ underrepresented 与 more women\nneed to run, __(33)__ on Republican tickets. 任意一空；识破点是 evasively 表'回避地'，与'代表性极\n低'或'特别是共和党票'毫无逻辑关联。\nJ ) impetus 名词位置在 26/28/32 题都像得过去\nimpetus 是名词，初看 has significant __(26)__ for ... policies 似乎可填'对政策的推动力'；但精准对\n应该是 consequences for；同理在 with similar __(32)__ 中 impetus 也无法承担'可比较的基准属\n性'。识破点是看搭配：have consequences for / similar credentials 是固定搭配。\nK ) lavish 形容词位置在 30/35 都形似\nlavish 是形容词，能进 a particularly __(30)__ problem 与 in a __(35)__ way；识破点是 lavish 意为'奢\n华、铺张'，既不修饰 problem 也不与 not just for one cycle 形成时间对照。\nM ) suffices 单三动词形态像 29 题\nsuffices 是单三动词，与 it __(29)__ women's sense 的语法槽吻合；识破点是 suffice 不及物，不能\n带宾语 women's sense，语法直接判错。\nO ) tenured 形容词位置在 30 像得过去\ntenured 是形容词，可填 a particularly __(30)__ problem；识破点是 tenured 专指'终身聘任的'，常\n修饰 professor/position，修饰 problem 完全不搭。\nSENTENCE INSIGHTS · 句子精讲\n3 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nThis is because the number of women involved in legislative decisions has\nsignificant consequences for all the policies that governments enact.\n第1段，第3句\nIn addition, it bolsters women's sense that government cares about their concerns\nand inspires young women to become more politically engaged.\n第2段，第2句\nOn the contrary, decades of research shows that female candidates raise as much\nmoney and win as often as male politicians with similar credentials.\n第4段，第2句\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  41 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇英文短文中出现，又是 英语六级 历年真题的高频词（在该考试真题中\n出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看\n该词的释义、音标、词形与真题例句。\nfemale A 2\nadj. 女性的\n本篇6 次 · 真题 42 句\ncongress B 2\nn. 国会\n本篇4 次 · 真题 17 句\nrepublican C 1\nadj. 共和政体的\n本篇3 次 · 真题 10 句\npolicy B 1\nn. 政策\n本篇2 次 · 真题 103 句\npolitical B 1\nadj. 政治的\n本篇2 次 · 真题 59 句\nlikely A 2\nadj. 很可能的\n本篇1 次 · 真题 228 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\ndecade B 1\nn. 十年\n本篇1 次 · 真题 120 句\naffect B 1\nv. 影响\n本篇1 次 · 真题 116 句\nexpert B 1\nn. 专家\n本篇1 次 · 真题 114 句\nunited B 1\nadj. 联合的\n本篇1 次 · 真题 97 句\ngain B 1\nv. 获得;赢得\n本篇1 次 · 真题 96 句\nconcern B 1\nv. 涉及\n本篇1 次 · 真题 88 句\ninvolve B 1\nv. 包含\n本篇1 次 · 真题 82 句\nstates A 1\nn. 国家\n本篇1 次 · 真题 80 句\nconsequence B 2\nn. 结果\n本篇1 次 · 真题 66 句\nsignificant B 2\nadj. 重要的\n本篇1 次 · 真题 65 句\nparticularly B 2\nadv. 尤其，特别（强调某事物）\n本篇1 次 · 真题 57 句\nstruggle B 1\nv. 奋斗\n本篇1 次 · 真题 54 句\nconnection B 1\nn. 联系\n本篇1 次 · 真题 50 句\ncandidate B 1\nn. 候选人\n本篇1 次 · 真题 48 句\ncurrently B 1\nadv. 目前，当前\n本篇1 次 · 真题 42 句\naddition A 2\nn. 增加\n本篇1 次 · 真题 41 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nmale A 2\nadj. 男性的\n本篇1 次 · 真题 34 句\npolitician B 2\nn. 政治家\n本篇1 次 · 真题 34 句\ngender B 1\nn. 性别（社会与文化层面）\n本篇1 次 · 真题 28 句\nfoster B 2\nv. 培养\n本篇1 次 · 真题 22 句\npolitics B 1\nn. 政治\n本篇1 次 · 真题 21 句\ninspire B 2\nv. 激励\n本篇1 次 · 真题 20 句\nprioritize B 2\nv. 优先处理\n本篇1 次 · 真题 19 句\nrank B 2\nn. 等级\n本篇1 次 · 真题 19 句\nglobe B 1\nn. 地球\n本篇1 次 · 真题 18 句\ncontrary B 2\nadj. 相反的\n本篇1 次 · 真题 17 句\ncycle B 1\nn. 循环\n本篇1 次 · 真题 16 句\ndramatically B 2\nadv. 显著地\n本篇1 次 · 真题 16 句\nrecruit B "
+     }
+    }
+   ]
+  },
+  "long": {
+   "section": "B",
+   "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "I can be a reluctant socialiser. I'm sometimes secretly pleased when social plans are called off. I get restless a few hours into a hangout. I even once went on a free 10-day silent meditation(冥想) retreat—not for the meditation, but for the silence."
+    },
+    {
+     "letter": "B",
+     "text": "So I can relate to author Anneli Rufus, who wrote in *Party of One: The Loners' Manifesto*: \"When parents on TV shows punished their kids by ordering them to go to their rooms, I was confused. I loved my room. Being there behind a locked door was a treat. To me a punishment was being ordered to play games with my cousin Louis.\""
+    },
+    {
+     "letter": "C",
+     "text": "Unsocial tendencies like these are often far from ideal. Abundant research shows the harms of social isolation, considered a serious public health problem in countries that have rapidly ageing populations (though talk of a 'loneliness epidemic' may be exaggerated). In the UK, the Royal College of General Practitioners says that loneliness has the same risk level for premature death as diabetes. Strong social connections are important for cognitive functioning, motor function and a smoothly running immune system."
+    },
+    {
+     "letter": "D",
+     "text": "This is especially clear from cases of extreme social isolation. Examples of people kept in captivity, children kept isolated in abusive orphanages, and prisoners kept in solitary confinement all show how prolonged solitude can lead to hallucinations(幻觉) and other forms of mental instability."
+    },
+    {
+     "letter": "E",
+     "text": "But these are severe and involuntary cases of aloneness. For those of us who just prefer plenty of alone time, emerging research suggests some good news: there are upsides to being alone—for both our work lives and our emotional well-being."
+    },
+    {
+     "letter": "F",
+     "text": "Solitude is a time for reflection, for thinking about things more deeply. In a world increasingly focused on speed and competitiveness, solitude is precious and something to be treasured. And there are benefits in learning to love your solitude."
+    },
+    {
+     "letter": "G",
+     "text": "One key benefit of solitude is improved creativity. Gregory Feist, who focuses on the psychology of creativity at California's San Jose State University, has defined creativity as thinking or activity with two key elements: originality and usefulness. He has found that personality traits commonly associated with creativity are openness (receptiveness to new thoughts and experiences), self-confidence, and autonomy—which may include \"a lack of concern for social norms\" and \"a preference for being alone\". In fact, Feist's research on both artists and scientists shows that one of the most prominent features of creative folks is their lesser interest in socialising."
+    },
+    {
+     "letter": "H",
+     "text": "One reason for this is that such people are likely to spend sustained time alone working on their craft. Plus, Feist says, many artists \"are trying to make sense of their internal world and a lot of internal personal experiences that they're trying to give expression and meaning to through their art.\" Solitude allows for the reflection and observation necessary for that creative process."
+    },
+    {
+     "letter": "I",
+     "text": "A recent justification of these ideas came from University at Buffalo psychologist Julie Bowker, who researches social withdrawal. Social withdrawal is usually categorised into three types: shyness caused by fear or anxiety; avoidance, from a dislike of socialising; and unsociability, from a preference for solitude. A paper by Bowker and her colleagues was the first to show that a type of social withdrawal could have a positive effect—they found that creativity was linked specifically to unsociability. They also found that unsociability had no correlation with aggression (shyness and avoidance did). This was significant because while previous research had suggested that unsociability might be harmless, Bowker and colleagues' paper showed that it could actually be beneficial. Unsociable people are likely to be \"having just enough interaction,\" Bowker says. \"They have a preference for being alone, but they also don't mind being with others.\""
+    },
+    {
+     "letter": "J",
+     "text": "Still, it turns out that solitude is important for more than creativity. It's commonly believed that leaders need to be sociable. But this depends, among other things, on the personalities of their employees. One 2011 study showed that in branches of a pizza chain where employees were more passive, outgoing bosses were associated with higher profits. But in branches where employees were more active, introverted(内向的) leaders were more effective. One reason for this is that introverted people are less likely to feel threatened by strong personalities and suggestions. They're also more likely to listen."
+    },
+    {
+     "letter": "K",
+     "text": "Since ancient times, meanwhile, people have been aware of a link between isolation and mental focus. After all, cultures with traditions of religious hermits(隐士) believe that solitude is important for enlightenment. Recent research has given us a better understanding of why. One benefit of unsociability is the brain's state of active mental rest, which goes hand-in-hand with the stillness of being alone. When another person is present, your brain can't help but pay some attention. This can be a positive distraction. But it's still a distraction."
+    },
+    {
+     "letter": "L",
+     "text": "Daydreaming in the absence of such distractions activates the brain's default-mode network. Among other functions, this network helps to consolidate memory and understand others' emotions. Giving free rein to a wandering mind not only helps with focus in the long term but strengthens your sense of both yourself and others. Paradoxically, therefore, periods of solitude actually help when it comes time to socialise once more. And the occasional absence of focus ultimately helps concentration in the long run."
+    },
+    {
+     "letter": "M",
+     "text": "A more recent advocate of thoughtful and productive solitude is Susan Cain, author of *Quiet: The Power of Introverts in a World That Can't Stop Talking* and founder of Quiet Revolution, a company that promotes quiet and introvert-friendly workplaces. \"These days, we tend to believe that creativity emerges from a decidedly unreserved socialising process, but in fact it requires sustained attention and deep focus,\" she says. \"Also, humans are such absorbent social beings that when we surround ourselves with others, we automatically take in their opinions and aesthetics. To truly chart our own path or vision, we have to be willing to isolate ourselves, at least for some period of time.\""
+    },
+    {
+     "letter": "N",
+     "text": "Still, the line between useful solitude and dangerous isolation can be blurry. \"Almost anything can be adaptive and maladaptive, depending on how extreme they get,\" Feist says. A disorder has to do with dysfunction. If someone stops caring about people and cuts off all contact, this could point to an irrational neglect of social relations. But creative unsociability is a far cry from this. In fact, Feist says, \"there's a real danger with people who are never alone.\" It's hard to examine one's own thoughts, feelings and motives, to be self-aware, and fully relaxed unless you have occasional solitude. In addition, introverts tend to have fewer but stronger friendships—which has been linked to greater happiness."
+    },
+    {
+     "letter": "O",
+     "text": "As with many things, quality reigns over quantity. Nurturing a few solid relationships without feeling the need to constantly populate your life with endless chatting ultimately may be better for you."
+    }
+   ],
+   "statements": [
+    {
+     "no": 36,
+     "stem": "Lots of research demonstrates that being socially isolated is harmful to the elderly.",
+     "options": [],
+     "answer": "C",
+     "explain": {
+      "锚点": "老年人 + 社交隔离有害",
+      "定位": "Abundant research shows the harms of social isolation, considered a serious public health\nproblem in countries that have rapidly ageing populations (though talk of a 'loneliness\nepidemic' may be exaggerated).\n大量研究显示社交隔离的危害，它被视为快速老龄化国家的一项严重公共卫生问题（尽管\n「孤独流行病」的说法可能夸大其词）。",
+      "改写": "Lots of research demonstrates ↔ Abundant research shows\n同义词替换\nbeing socially isolated is harmful ↔ the harms of social isolation\n形容词结构 → 名词化\nthe elderly ↔ rapidly ageing populations\n概括上位换写",
+      "辨邻": "D D 段虽然也谈隔离的害处，但范围被锁在「极端且非自愿」的案例：被囚禁者、孤儿院\n儿童、单独监禁的犯人，Examples of people kept in captivity, children kept\nisolated in abusive orphanages, and prisoners kept in solitary confinement，并\n不针对「老年人 the elderly」这一人群，故不是 36 题的源头段。\nprolonged solitude can lead to hallucinations(幻觉) and other forms of mental instability\n独 处 使 艺 术 家 能 够 思 考 和 观 察 ,这 是 他 们 创 作 的 必 要 条 件 。"
+     }
+    },
+    {
+     "no": 37,
+     "stem": "Being alone enables artists to think and observe, which is a must for their creation.",
+     "options": [],
+     "answer": "H",
+     "explain": {
+      "锚点": "艺术家创作所需的思考与观察",
+      "定位": "Solitude allows for the reflection and observation necessary for that creative process.\n独处为这一创作过程所必需的反思与观察提供了空间。\ngood for your well-being or productivity, there's no point agonising over how to fit a square\npersonality into a round hole.\n因此，如果你的性格倾向于不合群，就不必觉得自己需要改变。当然，这一结论也有一些条件。但只\n要你保持定期的社会交往，选择独处而不是被迫孤立，至少拥有几位好朋友，并且独处有益于你的身\n心健康或工作效率，就没有必要为如何把方形的性格塞进圆形的孔洞而苦恼。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "think and observe ↔ reflection and observation\n动词 → 名词化\na must for their creation ↔ necessary for that creative process\n口语化与正式表达互换\nBeing alone enables artists ↔ Solitude allows for\n近义词替换 + 主语让位",
+      "辨邻": "G G 段是 Feist 的研究结论 Feist's research on both artists and scientists shows that\none of the most prominent features of creative folks is their lesser interest in\nsocialising，并未出现「思考、观察、创作过程所需」的机制陈述。\na lack of concern for social norms\n对 一 位 作 家 来 说 ,被 迫 与 他 人 玩 耍 是 一 种 惩 罚 ,而 独 自 待 在 房 间 里 则 是 一 种 享 受 。"
+     }
+    },
+    {
+     "no": 38,
+     "stem": "To one writer, being forced to play with others was a penalty while being kept alone in a room was quite a pleasure.",
+     "options": [],
+     "answer": "B",
+     "explain": {
+      "锚点": "作家：被迫和别人玩＝惩罚，独处＝乐事",
+      "定位": "When parents on TV shows punished their kids by ordering them to go to their rooms, I was\nconfused. I loved my room. Being there behind a locked door was a treat. To me a\npunishment was being ordered to play games with my cousin Louis.\n当电视剧里的父母用「回房间去」来惩罚孩子时，我感到困惑。我爱我的房间。锁着门待在\n里面是一种享受。对我来说，惩罚是被要求和表哥 Louis 一起玩游戏。",
+      "改写": "To one writer ↔ author Anneli Rufus\n上位概括\nbeing forced to play with others was a penalty ↔\na punishment was being ordered to play games with my cousin Louis\n近义词替换\nbeing kept alone in a room was quite a pleasure ↔ Being there behind a locked door was a treat\n近义词替换 + 同景概括",
+      "辨邻": "A A 段的「我」是文章作者本人，I'm sometimes secretly pleased when social plans\nare called off 与题干的「作家受罚说」无关，未提「被迫与人玩＝惩罚」这一独家\n细节。\nI can be a reluctant socialiser\nquite a pleasure.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\n最 新 研 究 首 次 表 明 ,创 造 力 与 不 善 社 交 之 间 存 在 特 定 联 系 。"
+     }
+    },
+    {
+     "no": 39,
+     "stem": "Recent research shows for the first time that there is a specific link between being creative and being unsociable.",
+     "options": [],
+     "answer": "I",
+     "explain": {
+      "锚点": "首次发现：创造力与不爱社交专门挂钩",
+      "定位": "A paper by Bowker and her colleagues was the first to show that a type of social\nwithdrawal could have a positive effect—they found that creativity was linked specifically\nto unsociability.\nBowker 及同事的一篇论文首次表明，一类社交回避行为可以带来正面效应——他们发现，\n创造力专门与「不爱社交」相关联。",
+      "改写": "Recent research shows for the first time ↔\nA paper by Bowker and her colleagues was the first to show\n副词「first」直接保留\na specific link between being creative and being unsociable ↔\ncreativity was linked specifically to unsociability\n副词 specifically 与形容词 specific 互换 + 形名互换",
+      "辨邻": "G G 段中 Feist's research on both artists and scientists shows 给的是较早的总体结\n论，并无「首次发现」与「专门挂钩」的表述，主语是 Feist 而非 Bowker。\none of the most prominent features of creative folks is their lesser interest in socialising\n我 们 必 须 愿 意 至 少 在 一 段 时 间 内 独 处 ,以 便 规 划 自 己 的 道 路 。"
+     }
+    },
+    {
+     "no": 40,
+     "stem": "We must be willing to stay alone at least for some time in order to plot our own course.",
+     "options": [],
+     "answer": "M",
+     "explain": {
+      "锚点": "为「走自己的路」而愿意独处",
+      "定位": "To truly chart our own path or vision, we have to be willing to isolate ourselves, at least for\nsome period of time.\n要真正规划我们自己的道路或愿景，我们必须愿意把自己与他人隔离开来，至少一段时间。",
+      "改写": "plot our own course ↔ chart our own path or vision\n罕见同源隐喻短语\nWe must be willing to stay alone at least for some time ↔\nwe have to be willing to isolate ourselves, at least for some period of time\n近义短语对换 + 时间表达保留\nunsociable.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "辨邻": "F F 段只是泛论 Solitude is a time for reflection, for thinking about things more\ndeeply，没有「plot our own course / chart our own path」的目的状语，不是 40\n题的源头段。\nthere are benefits in learning to love your solitude\n根 据 新 研 究 ,对 于 喜 欢 独 处 的 人 来 说 ,孤 独 对 他 们 的 工 作 生 活 和 情 绪 健 康 都 有 益 处 。"
+     }
+    },
+    {
+     "no": 41,
+     "stem": "According to new research, for people who prefer being alone, solitude can be beneficial to their work lives and emotional health.",
+     "options": [],
+     "answer": "E",
+     "explain": {
+      "锚点": "偏好独处者：工作 + 情绪健康双受益",
+      "定位": "For those of us who just prefer plenty of alone time, emerging research suggests some\ngood news: there are upsides to being alone—for both our work lives and our emotional\nwell-being.\n对于我们这些只是更喜欢有大量独处时间的人来说，新近的研究带来一些好消息：独处对我\n们的工作生活和情绪健康都有正面意义。",
+      "改写": "According to new research, for people who prefer being alone ↔\nFor those of us who just prefer plenty of alone time, emerging research suggests\n近义词替换 + 限定词保留\nsolitude can be beneficial to their work lives and emotional health ↔\nthere are upsides to being alone—for both our work lives and our emotional well-being\n形 / 名互换 + 复合名词保留",
+      "辨邻": "F F 段以散文化笔调说 Solitude is a time for reflection、something to be\ntreasured，但既无 emerging / new research 这一研究信号，也没把「work lives +\nemotional well-being」并列起来。\nthere are benefits in learning to love your solitude\n对 一 个 人 来 说 ,培 养 几 段 稳 定 的 关 系 可 能 比 忙 于 社 交 更 好 。"
+     }
+    },
+    {
+     "no": 42,
+     "stem": "It may turn out to be better for one to cultivate a few steady relationships than to busy themselves socialising.",
+     "options": [],
+     "answer": "O",
+     "explain": {
+      "锚点": "少数稳固关系 ＞ 忙于社交",
+      "定位": "As with many things, quality reigns over quantity. Nurturing a few solid relationships without\nfeeling the need to constantly populate your life with endless chatting ultimately may be\nbetter for you.\n如同许多事一样，质量胜过数量。培育少数几段稳固的关系，而不必感到必须用无休止的闲\n聊把生活填满，从长远看也许对你更好。\nwork lives and emotional health.\nsocialising.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "to cultivate a few steady relationships ↔ Nurturing a few solid relationships\n近义动词 + 近义形容词\nthan to busy themselves socialising ↔\nwithout feeling the need to constantly populate your life with endless chatting\n比较结构同义改写\nIt may turn out to be better for one ↔ ultimately may be better for you\n情态词与「最终」副词保留",
+      "辨邻": "N N 段说 introverts tend to have fewer but stronger friendships—which has been\nlinked to greater happiness，与本题相近但不带「质胜于量 quality reigns over\nquantity」与「不停闲聊」这两个题干精确锚点。\nintroverts tend to have fewer but stronger friendships\n让 思 绪 自 由 漫 游 从 长 远 来 看 有 助 于 提 高 专 注 力 。"
+     }
+    },
+    {
+     "no": 43,
+     "stem": "Allowing your mind to wander freely is conducive to sharpening your focus in the long run.",
+     "options": [],
+     "answer": "L",
+     "explain": {
+      "锚点": "放任思绪游走 → 长远更专注",
+      "定位": "Giving free rein to a wandering mind not only helps with focus in the long term but\nstrengthens your sense of both yourself and others.\n放任游走的思绪不仅有助于长期保持专注，还会增强你对自我和他人的感知。",
+      "改写": "Allowing your mind to wander freely ↔ Giving free rein to a wandering mind\n近义习语 + 形名互换\nis conducive to sharpening your focus in the long run ↔ helps with focus in the long term\n近义动词 + 时间副词同义",
+      "辨邻": "K K 段说 the brain's state of active mental rest, which goes hand-in-hand with the\nstillness of being alone，但「mind to wander freely」「focus in the long run」\n这两个题干关键锚点都在 L 段才出现。\nWhen another person is present, your brain can't help but pay some attention\n对 艺 术 家 和 科 学 家 进 行 的 研 究 表 明 ,有 创 造 力 的 人 对 与 他 人 交 往 不 太 感 兴 趣 。"
+     }
+    },
+    {
+     "no": 44,
+     "stem": "Research conducted on artists and scientists indicates that creative people are less interested in hanging out with others.",
+     "options": [],
+     "answer": "G",
+     "explain": {
+      "锚点": "对艺术家与科学家做的研究\nhanging out with others.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "In fact, Feist's research on both artists and scientists shows that one of the most prominent\nfeatures of creative folks is their lesser interest in socialising.\n事实上，Feist 对艺术家与科学家的研究都表明，富有创造力的人最显著的特征之一是对社\n交的兴趣较低。",
+      "改写": "Research conducted on artists and scientists ↔ Feist's research on both artists and scientists\n近义动词 + 研究对象逐字复现\ncreative people are less interested in hanging out with others ↔\none of the most prominent features of creative folks is their lesser interest in socialising\n口语 ↔ 正式词替换 + 比较级保留",
+      "辨邻": "I I 段是 University at Buffalo psychologist Julie Bowker 的研究，谈的是社交回避的\n三种类型，并未明确说研究对象是 artists and scientists。\nthey found that creativity was linked specifically to unsociability\n根 据 Feist的 观 点 ,如 果 不 偶 尔 独 处 ,你 将 很 难 了 解 自 己 。"
+     }
+    },
+    {
+     "no": 45,
+     "stem": "According to Feist, you will have difficulty knowing yourself if you do not stay alone occasionally.",
+     "options": [],
+     "answer": "N",
+     "explain": {
+      "锚点": "Feist：不独处便难自知",
+      "定位": "It's hard to examine one's own thoughts, feelings and motives, to be self-aware, and fully\nrelaxed unless you have occasional solitude.\n除非你偶尔独处，否则很难审视自己的想法、感受与动机，做到自我觉察并彻底放松。",
+      "改写": "According to Feist ↔ Feist says\n信源逐字一致\nyou will have difficulty knowing yourself ↔\nIt's hard to examine one's own thoughts, feelings and motives, to be self-aware\n概括上位\nif you do not stay alone occasionally ↔ unless you have occasional solitude\n否定句式等价",
+      "辨邻": "G G 段中 Feist 的研究指向 lesser interest in socialising，并未提到「不独处便难自\n知」这一论断，故不是 45 题的源头段。\nGregory Feist, who focuses on the psychology of creativity\nPARAGRAPH MAP · 段落主旨图\n16 个 段 落 各 讲 了 什 么\n逐段一句主旨 + 该段最具区分度的「信息指纹」，是逐句回扫定位的工作台。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nA 作者自述是一个有些勉强的社交者，有时取消社交计划反而暗自高兴，甚至参加过十\n天静默冥想营，看中的不是冥想而是静默。\n信息指纹  十天静默冥想营\nB 作者引用 Anneli Rufus 的话：童年时被父母罚回房间不觉得是惩罚，反而觉得被要求\n和表哥 Louis 玩游戏才是惩罚。\n信息指纹  Rufus 童年被罚回房的反向感受\nC 大量研究显示社交隔离有害健康，对快速老龄化国家的老年人尤其严重，孤独感对早\n死的风险等同于糖尿病。\n信息指纹  孤独风险等同糖尿病、老龄化国家\nD 极端社交隔离的案例（被囚禁、孤儿院虐待、单独监禁）会导致幻觉与心理失常。\n信息指纹  极端非自愿隔离与幻觉\nE 前面讲的是极端且非自愿的隔离，对那些仅仅偏好独处时间的人来说，新研究显示独\n处对工作和情绪都有好处。\n信息指纹  偏好独处者的工作与情绪好处\nF 独处是反思与深思的时间，在速度与竞争至上的世界里独处尤其珍贵，学会爱上独处\n是有益的。\n信息指纹  独处＝深思与珍贵反思时间\nG 心理学家 Gregory Feist 把创造力定义为有原创性与有用性的活动，他对艺术家与科学\n家的研究发现，创造性强的人最显著的特征之一是对社交的兴趣较弱。\n信息指纹  Feist 对艺术家与科学家研究、社交兴趣较弱\nH 解释创造性人群较少社交的原因：他们花长时间独自打磨技艺，并要通过艺术表达内\n心世界，独处提供了创作所需的反思与观察。\n信息指纹  独处提供创作所需的反思与观察\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nI Bowker 把社交回避分为羞怯、回避、不爱社交三类，她的论文首次显示创造力专门与\n「不爱社交」这一类相关，且不爱社交者不会更具攻击性。\n信息指纹  Bowker 首次显示创造力与「不爱社交」专门关联\nJ 独处对领导力也重要：一项 2011 年披萨连锁店研究显示，员工主动型时内向老板效\n益更高，因为内向者不被强势提议威胁、更愿倾听。\n信息指纹  披萨连锁店内向领导研究\nK 古人早已意识到隔离与心智专注的关联，宗教隐士传统视独处为开悟之要；近期研究\n解释了机制——独处带来主动心智休息，他人在场会必然分散注意。\n信息指纹  宗教隐士传统与心智专注\nL 没有干扰时的走神会激活大脑默认模式网络，帮助巩固记忆与理解他人情绪；放任思\n绪游走长远反而有助于专注，也强化对自我与他人的感知。\n信息指纹  默认模式网络与走神长远助专注\nM Susan Cain 主张深度独处对创造性必不可少：今天人们以为创造来自不拘束的社交，\n其实创造需要持续注意与深度专注；要真正走自己的路，必须愿意独处一段时间。\n信息指纹  Susan Cain 与「走自己的路需独处」\nN 有用独处与危险孤立的界线模糊；Feist 警告「从不独处的人才真危险」，缺少独处难\n以审视自我；且内向者朋友少而牢，与更高幸福感相关。\n信息指纹  Feist「从不独处才危险」、内向者朋友少而牢\nO 如同许多事一样，质量胜过数量；维持少数稳固的关系、而不必不停地用闲聊填满生\n活，最终可能对人更好。\n信息指纹  质重于量、少数稳固关系\nP 若个性偏向不爱社交，不必强求改变，前提是仍有规律社交、是主动选择独处、有几\n个好友、独处对你身心或工作有益。\n信息指纹  不爱社交不必强行改变\nSENTENCE INSIGHTS · 句子精讲\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\n40 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nI even once went on a free 10-day silent meditation(冥想) retreat—not for the\nmeditation, but for the silence.\nA段，第4句\nSo I can relate to author Anneli Rufus, who wrote in *Party of One: The Loners'\nManifesto*: \"When parents on TV shows punished their kids by ordering them to\ngo to their rooms, I was confused.\nB段，第1句\nUnsocial tendencies like these are often far from ideal.\nC段，第1句\nIn the UK, the Royal College of General Practitioners says that loneliness has the\nsame risk level for premature death as diabetes.\nC段，第3句\nExamples of people kept in captivity, children kept isolated in abusive orphanages,\nand prisoners kept in solitary confinement all show how prolonged solitude can\nlead to hallucinations(幻觉) and other forms of mental instability.\nD段，第2句\nFor those of us who just prefer plenty of alone time, emerging research suggests\nsome good news: there are upsides to being alone—for both our work lives and our\nemotional well-being.\nE段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nGregory Feist, who focuses on the psychology of creativity at California's San Jose\nState University, has defined creativity as thinking or activity with two key\nelements: originality and usefulness.\nG段，第2句\nOne reason for this is that such people are likely to spend sustained time alone\nworking on their craft.\nH段，第1句\nPlus, Feist says, many artists \"are trying to make sense of their internal world and\na lot of internal personal experiences that they're trying to give expression and\nmeaning to through their art.\"\nH段，第2句\nThis was significant because while previous research had suggested that\nunsociability might be harmless, Bowker and colleagues' paper showed that it\ncould actually be beneficial.\nI段，第5句\nUnsociable people are likely to be \"having just enough interaction,\" Bowker says.\nI段，第6句\n\"They have a preference for being alone, but they also don't mind being with\nothers.\"\nI段，第7句\nStill, it turns out that solitude is important for more than creativity.\nJ段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nIt's commonly believed that leaders need to be sociable.\nJ段，第2句\nOne 2011 study showed that in branches of a pizza chain where employees were\nmore passive, outgoing bosses were associated with higher profits.\nJ段，第4句\nThey're also more likely to listen.\nJ段，第7句\nSince ancient times, meanwhile, people have been aware of a link between\nisolation and mental focus.\nK段，第1句\nAfter all, cultures with traditions of religious hermits(隐⼠) believe that solitude is\nimportant for enlightenment.\nK段，第2句\nWhen ano"
+     }
+    }
+   ],
+   "title_parts": [
+    "The Benefits of Solitude",
+    "P)  Thus, if your personality tends toward unsociability, you shouldn't feel the need to change. Of course, that comes with qualifications. But as long as you have regular social contact, you are choosing solitude rather than being forced into it, you have at least a few good friends and your solitude is good for your well-being or productivity, there's no point agonising over how to fit a square personality into a round hole."
+   ]
+  },
+  "reading": [
+   {
+    "title": "Passage One",
+    "paragraphs": [
+     "Simulators are most often utilized within industries such as nuclear power, aviation and surgery where failure results in disastrous consequences. To maximize the value from a simulation learning experience, participants should immediately and directly apply their learning to a specific intervention within their organization.",
+     "Most organizations aspire to deploy significant change programs, only to find them nearly impossible to implement. That is largely because successful change requires more than a vision, it requires a workforce that not only doesn't resist change, but embraces it.",
+     "To achieve success, an organization must build a transformation program that will allow change to be rapidly pulled across its departments and throughout its layers. Regardless of the level of senior management commitment, unless key thought leaders at all levels embrace the change, the initiative will wither and die. To create this kind of widespread passion, learning leaders must expose the workforce to what could be, which will enable them to rethink their mental models, enable them to break free from their deep-rooted paradigms and embrace the opportunity to learn.",
+     "Allowing participants to enter a simulated environment provides them with the opportunity to experience alternative realities which can prompt them to rethink their current beliefs.",
+     "Behavioral change is not easy for most adults. Lectures, training programs and workshops can explain the intellectual elements of transformation, but they are seldom effective at getting to the behavioral aspects that lie at the heart of a significant change initiative. Further, under normal working conditions, managers rarely see the full effect of their employee development efforts. As such, an intervention like a simulation can provide the stimulus for change.",
+     "An effective simulation can be better than experience as a learning tool because it accelerates time, compresses space, and unlike reality, is specifically designed to maximize participant learning. Simulations provide an immersive learning experience where skills, processes and knowledge all can be highlighted in a way reality cannot. The ability to explore, experiment and repeatedly apply new knowledge in unlimited, risk-free models is what makes simulation one of the most productive forms of learning.",
+     "Well-designed simulations can enable individuals and groups to develop a deep level of understanding about how their decisions and intuitive responses to business stimuli affect their fellow participants and the organization as a whole. To reap the benefits, however, simulations must feel like reality. At the end of the successful simulation, participants must declare \"this is us.\" If they don't, they will view the experience as a game, which can be difficult to apply on the job, or worse, irrelevant to everyday work tasks. To maximize benefits from simulation, participants should immediately apply the learning from the experience to forge a smooth link between learning and doing."
+    ],
+    "questions": [
+     {
+      "no": 46,
+      "stem": "What do we learn about successful changes in organizations?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They can be immediately implemented with great ease."
+       },
+       {
+        "letter": "B",
+        "text": "They are usually led by organization leaders of vision."
+       },
+       {
+        "letter": "C",
+        "text": "They call for enthusiastic support from the workforce."
+       },
+       {
+        "letter": "D",
+        "text": "They often result from simulation learning experiences."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "题干 What do we learn about successful changes in organizations? 是对客观信息的直\n接询问，没有 infer/imply 等推断信号，也没有 main idea/title 等主旨信号，属于典型细\n节题。",
+       "拆句": "What do we learn about successful changes in organizations? 是 What 引导的特殊疑\n问句，主干 we learn，about 介词短语限定 learn 的内容，successful changes 是真正的\n题眼，in organizations 是发生场域。结构平铺直叙，无陷阱。",
+       "定位": "That is largely because successful change requires more than a vision, it requires a workforce\nthat not only doesn't resist change, but embraces it.\n这在很大程度上是因为成功的变革不只需要愿景，它还需要一支不但不抵触变革、还会拥抱\n变革的员工队伍。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 与原文相反\nThey can be immediately implemented with great ease. 称变革「轻易立刻落地」，\n但 Most organizations aspire to deploy significant change programs, only to find\nthem nearly impossible to implement 明说大多数变革极难落地，两者完全相反。\nB) 偷换概念\nThey are usually led by organization leaders of vision. 把成功变革的关键归到「有\n远见的领导」上，但定位句 successful change requires more than a vision 恰恰说仅\n有 vision 不够，关键在 workforce；把强调点偷换了。\nC) ✓ 正确\nit requires a workforce that not only doesn't resist change, but embraces it ↔\nThey call for enthusiastic support from the workforce.\na workforce ↔ the workforce\nThey call for enthusiastic support from the workforce. 的「require + 全员热情支\n持」与定位句 requires a workforce that ... embraces it 精准对位，且对位完整、无外\n加成分。\nD) 强加因果\nThey often result from simulation learning experiences. 说成功变革「源于」模拟\n学习，但全文逻辑是 simulation 服务于 change，并非 change 的来源；定位句也未涉\n及 simulation。\n学 习 领 导 者 应 该 做 什 么 来 激 发 学 习 者 对 变 革 的 热 情 ?\nA) 让他们看到可能实现的目标。 B) 帮助他们摆脱旧有的范式。\nC) 鼓励他们重新思考自己的思维模式。 D) 激励他们拥抱新的机会。"
+      }
+     },
+     {
+      "no": 47,
+      "stem": "What should learning leaders do to arouse learners' passion for change?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Allow them to see what could possibly be achieved."
+       },
+       {
+        "letter": "B",
+        "text": "Help them break free from their old paradigms."
+       },
+       {
+        "letter": "C",
+        "text": "Encourage them to rethink their thought models."
+       },
+       {
+        "letter": "D",
+        "text": "Stimulate them to embrace fresh opportunities."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "题干 What should learning leaders do to arouse learners' passion for change? 在问主\n体的具体动作，答案对应原文里一句明确的「该做什么」，属细节题。",
+       "拆句": "What should learning leaders do to arouse learners' passion for change? 主干 What\nshould learning leaders do，to arouse learners' passion for change 是目的状语，for\nchange 进一步修饰 passion。结构清晰，无陷阱。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "定位": "To create this kind of widespread passion, learning leaders must expose the workforce to\nwhat could be, which will enable them to rethink their mental models, enable them to break\nfree from their deep-rooted paradigms and embrace the opportunity to learn.\n为了激发这种广泛的热情，learning leaders 必须把员工带去看「事情本可以是什么样」，\n这将使他们重新审视心智模型、挣脱根深蒂固的旧范式，并拥抱学习机会。",
+       "选项": "A) ✓ 正确\nexpose the workforce to what could be ↔\nAllow them to see what could possibly be achieved.\nthe workforce ↔ them\n预判落在主句动作 expose…to what could be 上，A 用 allow them to see what\ncould possibly be achieved 与之一一对应。\nB) 答非所问\nHelp them break free from their old paradigms. 取自定位句后面的 which 从句中的\n并列动作 enable them to break free from their deep-rooted paradigms，那是\nexpose 之后的结果，而非 learning leaders 直接「应做」的动作。\nC) 答非所问\nEncourage them to rethink their thought models. 取自 which 从句中的 rethink\ntheir mental models，依然属于 expose 之后的结果，不是题干所问的直接动作。\nD) 答非所问\nStimulate them to embrace fresh opportunities. 改写自 embrace the opportunity\nto learn，仍是 which 结果从句尾部的并列结果之一，不是题干问的 learning leaders\n的直接动作。\n文 章 关 于 讲 座 、 培 训 项 目 和 研 讨 会 说 了 什 么 ?\nA) 它们通常无法改变员工在工作中的行为。 B) 它们是不同于模拟的干预措施,用于创造变革的刺激。\nC) 它们旨在改变组织中员工的行为。 D) 它们帮助管理者充分实现员工发展工作的效果。"
+      }
+     },
+     {
+      "no": 48,
+      "stem": "What does the passage say about lectures, training programs and workshops?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are generally incapable of changing workers' behaviors on the job."
+       },
+       {
+        "letter": "B",
+        "text": "They are interventions different from simulations in creating stimuli for change."
+       },
+       {
+        "letter": "C",
+        "text": "They aim at transforming the behaviors of the workers in an organization."
+       },
+       {
+        "letter": "D",
+        "text": "They help managers achieve the full effect of employee development efforts."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What does the passage say about lectures, training programs and workshops? 是\nsay about + 主体的标准细节题问法，无推断信号。",
+       "拆句": "What does the passage say about lectures, training programs and workshops? 主干\nWhat does the passage say，about 引出讨论对象，对象是三项并列名词。无从句、无否\n定，无陷阱。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "定位": "Lectures, training programs and workshops can explain the intellectual elements of\ntransformation, but they are seldom effective at getting to the behavioral aspects that lie at the\nheart of a significant change initiative.\n讲座、培训项目和工作坊能讲清变革的认知层面，但它们在触及行为层面（而行为层面恰是\n重大变革的核心）这件事上几乎无效。",
+       "选项": "A) ✓ 正确\nthey are seldom effective at getting to the behavioral aspects ↔\nThey are generally incapable of changing workers' behaviors on the job.\nthe behavioral aspects that lie at the heart of a significant change initiative ↔\nworkers' behaviors on the job\n预判「改不了行为」直接对应 generally incapable of changing workers'\nbehaviors，两端的否定强度通过 seldom↔generally not 桥接成立。\nB) 无中生有\nThey are interventions different from simulations in creating stimuli for change.\n把三者说成「在制造变革刺激上不同于 simulation 的干预」，原文只把它们与\nsimulation 在「能不能触及行为」上作对照，未把它们也定性为 intervention，更未谈\n它们「创造刺激」。\nC) 与原文相反\nThey aim at transforming the behaviors of the workers in an organization. 称它们\n「以改变行为为目标」，与原文「在行为层面 seldom effective」的判定方向相反——\n原文恰是说它们做不到这件事。\nD) 张冠李戴\nThey help managers achieve the full effect of employee development efforts. 让\n三者「帮助管理者获得员工发展投入的全部成效」，但原文 managers rarely see the\nfull effect of their employee development efforts 是说在常规工作里 managers\n几乎看不到全部成效，且这一判断是关于「常规工作条件」整体，不是三者帮助下的\n状况。\n是 什 么 使 模 拟 成 为 最 富 有 成 效 的 学 习 形 式 之 一 ?\nA) 它能够通过加速沉浸式学习体验来节省时间。\nB) 它让学习者有可能审视自己的技能、知识和学习过程。\nC) 它能够为所有参与者提供实践性的学习体验。\nD) 它让学习者有可能在没有任何风险的情况下探索、试验和实践。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 49,
+      "stem": "What makes simulation one of the most fruitful forms of learning?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Its capability of saving time by accelerating the immersive learning experience."
+       },
+       {
+        "letter": "B",
+        "text": "Its potential for learners to examine their skills, knowledge and learning process."
+       },
+       {
+        "letter": "C",
+        "text": "Its capability of providing all participants with a practical learning experience."
+       },
+       {
+        "letter": "D",
+        "text": "Its potential for learners to explore, experiment and practice without any risk."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What makes simulation one of the most fruitful forms of learning? 用「What makes\nX Y?」结构直问 simulation 之所以 fruitful 的原因，原文给出明确归因。",
+       "拆句": "What makes simulation one of the most fruitful forms of learning? make 引导\nsb./sth. + 宾补结构，simulation 是宾语，one of the most fruitful forms of learning 是\n宾补；fruitful 与原文 productive 同义。无陷阱。",
+       "定位": "The ability to explore, experiment and repeatedly apply new knowledge in unlimited, risk-\nfree models is what makes simulation one of the most productive forms of learning.\n在数量无限、零风险的模型里探索、实验并反复运用新知的能力，正是让 simulation 成为\n最高效学习方式之一的原因。",
+       "选项": "A) 偷换概念\nIts capability of saving time by accelerating the immersive learning experience.\n把 accelerates time 拎出来当主因，但原文里它只是 simulation 优点的描述之一，不\n是 is what makes 强调结构所归的原因。\nB) 偷换概念\nIts potential for learners to examine their skills, knowledge and learning process.\n取自 skills, processes and knowledge all can be highlighted，但原文是 processes\n（业务流程/作业过程），选项改成了 learning process（学习过程），主体偷换；且原\n文是 simulation 来 highlight，不是 learners 来 examine。\nC) 以偏概全\nIts capability of providing all participants with a practical learning experience. 用\npractical learning experience 模糊概括 simulation，未含 risk-free、reflect、\nexperiment 等核心元素；原文 is what makes 主语处也并未用 practical 来归因。\nD) ✓ 正确\nThe ability to explore, experiment and repeatedly apply new knowledge ↔\nIts potential for learners to explore, experiment and practice without any risk.\nin unlimited, risk-free models ↔ without any risk\nThe ability ↔ Its potential\nD 保留了原文的三动词并列与 risk-free 条件，是唯一同时满足两项核心的选项。\n参 与 者 在 模 拟 中 应 该 做 什 么 才 能 获 得 最 大 可 能 的 收 益 ?\nA) 将这种体验仅仅当作游戏。 B) 将所学内容迅速应用到工作中。 C) 培养深层次的理解。\nD) 努力与领导者建立紧密联系。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 50,
+      "stem": "What should participants do in a simulation to reap the greatest benefits possible?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Take the experience as a mere game."
+       },
+       {
+        "letter": "B",
+        "text": "Apply promptly what they learn to their jobs."
+       },
+       {
+        "letter": "C",
+        "text": "Develop a deep level of understanding."
+       },
+       {
+        "letter": "D",
+        "text": "Strive to connect closely with their leaders."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What should participants do in a simulation to reap the greatest benefits possible?\n是问明确做法的标准细节题。",
+       "拆句": "What should participants do in a simulation to reap the greatest benefits possible?\n主干 What should participants do，in a simulation 是地点状语，to reap the greatest\nbenefits possible 是目的不定式，possible 后置修饰 benefits。无陷阱。",
+       "定位": "To maximize benefits from simulation, participants should immediately apply the learning\nfrom the experience to forge a smooth link between learning and doing.\n为最大化从模拟中获得的收益，参与者应立刻把从体验中所学应用到工作中，以打通「学」\n与「做」之间的桥梁。",
+       "选项": "A) 与原文相反\nTake the experience as a mere game. 让参与者「把体验当作单纯的游戏」，但 If\nthey don't, they will view the experience as a game, which can be difficult to\napply on the job 明确把「视为游戏」当作负面后果。\nB) ✓ 正确\nparticipants should immediately apply the learning from the experience ↔\nApply promptly what they learn to their jobs.\nto forge a smooth link between learning and doing ↔ to their jobs\nB 在副词（promptly ↔ immediately）、核心动作（apply what they learn ↔ apply\nthe learning）与落点（to their jobs ↔ between learning and doing）三处与定位句\n完全对位。\nC) 答非所问\nDevelop a deep level of understanding. 取自 enable individuals and groups to\ndevelop a deep level of understanding，那是 simulation 的功效（果），不是参与\n者「应当做什么以最大化收益」（因）。\nD) 无中生有\nStrive to connect closely with their leaders. 让参与者「努力与领导紧密联系」，但全\n文从未要求 participants 去与 leaders 建立紧密联系，原文 forge a link 的对象是\nlearning 与 doing，不是 participants 与 leaders。\nSENTENCE INSIGHTS · 句子精讲\n16 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nSimulators are most often utilized within industries such as nuclear power,\naviation and surgery where failure results in disastrous consequences.\n第1段，第1句\nMost organizations aspire to deploy significant change programs, only to find\nthem nearly impossible to implement.\n第2段，第1句\nRegardless of the level of senior management commitment, unless key thought\nleaders at all levels embrace the change, the initiative will wither and die.\n第3段，第2句\nTo create this kind of widespread passion, learning leaders must expose the\nworkforce to what could be, which will enable them to rethink their mental\nmodels, enable them to break free from their deep-rooted paradigms and embrace\nthe opportunity to learn.\n第3段，第3句\nAllowing participants to enter a simulated environment provides them with the\nopportunity to experience alternative realities which can prompt them to rethink\ntheir current beliefs.\n第4段，第1句\nAs such, an intervention like a simulation can provide the stimulus for change.\n第5段，第4句\nAn effective simulation can be better than experience as a learning tool because it\naccelerates time, compresses space, and unlike reality, is specifically designed to\nmaximize participant learning.\n第6段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nSimulations provide an immersive learning experience where skills, processes and\nknowledge all can be highlighted in a way reality cannot.\n第6段，第2句\nThe ability to explore, experiment and repeatedly apply new knowledge in\nunlimited, risk-free models is what makes simulation one of the most productive\nforms of learning.\n第6段，第3句\nAt the end of the successful simulation, participants must declare \"this is us.\"\n第7段，第3句\nIf they don't, they will view the experience as a game, which can be difficult to\napply on the job, or worse, irrelevant to everyday work tasks.\n第7段，第4句\nThey call for enthusiastic support from the workforce.\n第46题，C\nThey often result from simulation learning experiences.\n第46题，D\nWhat should learning leaders do to arouse learners' passion for change?\n第47题题干\nAllow them to see what could possibly be achieved.\n第47题，A\nHelp them break free from their old paradigms.\n第47题，B\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  91 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\nlearning A 1\nn. 学习\n本篇14 次 · 真题 128 句\nsimulation B 2\nn. 模拟;仿真\n本篇13 次 · 真题 16 句\nparticipant B 2\nn. 参与者\n本篇8 次 · 真题 91 句\norganization B 1\nn. 组织\n本篇7 次 · 真题 73 句\napply A 2\nv. 申请\n本篇5 次 · 真题 63 句\nreality B 1\nn. 现实\n本篇4 次 · 真题 57 句\nembrace B 2\nv. 拥抱\n本篇4 次 · 真题 30 句\nbenefit B 1\nn. 好处\n本篇3 次 · 真题 244 句\nopportunity B 1\nn. 机会\n本篇3 次 · 真题 115 句\nenable B 1\nv. 使能够\n本篇3 次 · 真题 68 句\nintervention C 1\nn. 干预\n本篇3 次 · 真题 32 句\nlearner A 2\nn. 学习者\n本篇3 次 · 真题 23 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nworkforce B 2\nn. （一国或一地区的）劳动力，劳动人口\n本篇3 次 · 真题 19 句\nstimulus C 1\nn. 刺激物\n本篇3 次 · 真题 12 句\neffect A 2\nn. 影响\n本篇2 次 · 真题 191 句\nemployee A 2\nn. 雇员，员工\n本篇2 次 · 真题 190 句\nbehavior B 1\nn. 行为\n本篇2 次 · 真题 171 句\nprocess B 1\nn. 过程\n本篇2 次 · 真题 126 句\neffective B 1\nadj. 有效的，起作用的\n本篇2 次 · 真题 94 句\npotential B 2\nadj. 潜在的\n本篇2 次 · 真题 92 句\nunderstanding B 1\nn. 理解;领悟\n本篇2 次 · 真题 84 句\nsignificant B 2\nadj. 重要的\n本篇2 次 · 真题 65 句\nexplore B 1\nv. 探索\n本篇2 次 · 真题 52 句\npassion B 2\nn. 强烈的情感\n本篇2 次 · 真题 43 句\nlecture B 1\nn. 讲座\n本篇2 次 · 真题 35 句\nimplement B 2\nv. 实施\n本篇2 次 · 真题"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Passage Two",
+    "paragraphs": [
+     "GDP growth is not a good indicator of how well a country is performing, and should not be the primary goal of governments. Unlimited growth is not sustainable, and economic thinking is moving toward the idea that we should aim for sustainability in our economic models. But while a sustainable economy is vital to our future, it is a means to an end, not an end in itself.",
+     "The idea that governments should focus on happiness has its critics. There are concerns about how happiness can be measured. Is happiness not a fleeting and subjective psychological state? Don't different people experience different levels of happiness? Even on the broadest interpretation of 'happiness' as prosperity or 'life satisfaction', people want different things.",
+     "Of course, governments cannot impose life satisfaction on citizens. But our happiness relies on collaborative efforts as a society. A government's obligation lies in creating conditions that promote prosperity. And there is good reason to suppose that such conditions exist, are globally applicable, and are discoverable through research.",
+     "In a recently published article, philosopher Julian Baggini suggests we should focus on 'real wealth' for citizens, which does not depend on GDP growth. Access is key: people do not need to own, but rather access things that enable them to live well. Technological advances and changes in social behavior enable us to make more efficient use of the assets that we already have. And focusing on access to the resources people need to live better lives could help reduce inequality.",
+     "As far as it goes, this has much in common with proposals tabled by 'happiness' advocates. But it sets the bar far too low for what governments can and should be doing for their citizens.",
+     "For example, it's not clear how a 'real wealth' economy would remedy the epidemic of mental ill-health that plagues our society. In Western countries, at least—poor mental health is more detrimental to wellbeing than poverty. Over and above a vastly improved provision of therapeutic mental healthcare, there are preventative measures for improving mental health that governments could and should adopt. The WHO recommends establishing institutions that facilitate community participation—educational programs and interventions that provide skills for promoting mental wellbeing. It says a lot, however, that the WHO feels the need to appeal to the economic benefits of improving mental health to persuade governments that the cost of taking proposed measures is justified. As long as the economy is their priority, governments need go no further than ensuring citizens' continued productivity.",
+     "To demand that governments set the 'happiness' of citizens as their highest priority is to demand that they view citizens as ends in themselves."
+    ],
+    "questions": [
+     {
+      "no": 51,
+      "stem": "What does the passage say is the more recent thinking of economic growth?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It should be made sustainable."
+       },
+       {
+        "letter": "B",
+        "text": "It is vital to the future of humanity."
+       },
+       {
+        "letter": "C",
+        "text": "It should be governments' chief concern."
+       },
+       {
+        "letter": "D",
+        "text": "It is an indicator of government performance."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What does the passage say is the more recent thinking of economic growth? 问「文\n章说……是什么」，要的是原文给出的具体表述，不是要考生推断。",
+       "拆句": "主干是 What does the passage say is the more recent thinking of economic\ngrowth?，what 是 say 的宾语，is 引导的从句作 say 的真正宾语；不要把 is 误读成主句谓\n语。结构清晰、无陷阱。",
+       "定位": "Unlimited growth is not sustainable, and economic thinking is moving toward the idea that\nwe should aim for sustainability in our economic models.\n无限增长不可持续，经济思潮正转向「我们应当在经济模型中以可持续为目标」这一理念。",
+       "选项": "A) ✓ 正确\nwe should aim for sustainability in our economic models ↔ It should be made sustainable\n预判「应追求可持续」与 It should be made sustainable 字面同向，无需推断，直接\n锁定。\nB) 偷换概念\n原文说「可持续经济」对未来重要 a sustainable economy is vital to our future，主\n语是「sustainable economy」，而非 It（指 economic growth）本身。\nC) 与原文相反\n原文明确 GDP growth … should not be the primary goal of governments，作者主\n张增长不应是政府首要关切，It should be governments' chief concern 正好相反。\nD) 与原文相反\n原文首句即否定 GDP growth is not a good indicator of how well a country is\nperforming，It is an indicator of government performance 正是这个被否定的旧\n观点。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n为 什 么 有 些 人 反 对 政 府 应 当 关 注 幸 福 的 观 点 ?\nA) 政府无法将幸福强加给公民。 B) 人们的幸福建立在自己的努力之上。\nC) 幸福对不同的人意味着不同的事物。 D) 幸福依赖于可持续的经济增长。"
+      }
+     },
+     {
+      "no": 52,
+      "stem": "Why are some people opposed to the idea that governments should focus on happiness?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Governments cannot impose happiness on citizens."
+       },
+       {
+        "letter": "B",
+        "text": "People's happiness is built upon their own endeavor."
+       },
+       {
+        "letter": "C",
+        "text": "Happiness means different things to different people."
+       },
+       {
+        "letter": "D",
+        "text": "Happiness depends on sustainable economic growth."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "Why are some people opposed to the idea that governments should focus on\nhappiness? 问「反对的原因」，原文必有一段集中陈述反对理由。",
+       "拆句": "主干 Why are some people opposed to the idea，后接 that 引导的同位语从句解释\nidea 的内容；opposed to 是固定搭配「反对」，不要看成被动语态。",
+       "定位": "Even on the broadest interpretation of 'happiness' as prosperity or 'life satisfaction', people\nwant different things.\n即使把「幸福」理解到最宽泛的程度——视为「繁荣」或「生活满意度」——人们想要的东\n西也各不相同。",
+       "选项": "A) 张冠李戴\nGovernments cannot impose happiness on citizens 是作者本人的让步\n（governments cannot impose life satisfaction on citizens），而非反对者的反对原\n因，时空错位。\nB) 无中生有\n原文 P2 从未提到「幸福建立在个人努力上」；endeavor 在全文不存在，是凭空添加的\n因果。\nC) ✓ 正确\npeople want different things ↔ Happiness means different things to different people\nDon't different people experience different levels of happiness? ↔\nHappiness means different things to different people\n「幸福因人而异」与 Happiness means different things to different people 同义，\n三个反问句的共同指向皆收束于此。\nD) 强加因果\nP1 把 sustainable 与 happiness 视为两条不同线索，原文从未说 Happiness depends\non sustainable economic growth；该选项把两个概念强行嫁接。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n哲 学 家 Julian Baggini在 最 近 发 表 的 一 篇 文 章 中 建 议 政 府 做 什 么 ?\nA) 努力减少贫富之间的不平等。 B) 为人们提供获得更好生活的资源渠道。\nC) 改变人们的行为以更好地利用社会财富。 D) 利用先进技术改善人们的生活。"
+      }
+     },
+     {
+      "no": 53,
+      "stem": "What does philosopher Julian Baggini suggest governments do in a recently published article?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Try to reduce inequality between the rich and the poor."
+       },
+       {
+        "letter": "B",
+        "text": "Provide people with access to resources for a better life."
+       },
+       {
+        "letter": "C",
+        "text": "Change people's behaviors to put social wealth to better use."
+       },
+       {
+        "letter": "D",
+        "text": "Make use of advanced technologies to improve people's lives."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What does philosopher Julian Baggini suggest governments do 是经典「某人的具体\n主张」型细节题。",
+       "拆句": "主干 What does philosopher Julian Baggini suggest governments do，suggest 后接\n省略 that 的宾语从句 governments do (what)，what 是 do 的宾语前置——理解为\n「Baggini 建议政府做什么」。",
+       "定位": "Access is key: people do not need to own, but rather access things that enable them to\nlive well.\n「使用权」是关键：人们不必拥有，而是要能用上那些让他们生活得更好的东西。",
+       "选项": "A) 以偏概全\ncould help reduce inequality 只是 Baggini 主张的「附带效益」（could help），不\n是其建议政府该做的核心；选项 A 把附带效益当成主张主体。\nB) ✓ 正确\naccess things that enable them to live well ↔\nProvide people with access to resources for a better life\n预判「让公民能用上让生活更好的资源」与 Provide people with access to resources\nfor a better life 字面同向。\nC) 偷换概念\n原文说 changes in social behavior enable us to make more efficient use of the\nassets，是「社会行为已发生的变化」让现有资产用得更高效；选项把它改成「政府去\n改变人们行为以更好利用社会财富」，主动者与目的都被偷换。\nD) 以偏概全\nTechnological advances 在原文同样只是 access 模型成立的「条件」，不是 Baggini\n给政府的建议；选项 D 抓了边缘条件而漏掉主张句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n为 什 么 WHO认 为 有 必 要 诉 诸 改 善 心 理 健 康 的 经 济 效 益 来 证 明 其 建 议 的 合 理 性 ?\nA) 没有GDP增长就无法执行心理健康项目。 B) 心理干预有助于人们的幸福感。\nC) 心理健康不良对国家经济体系有害。 D) 政府仍然将经济发展作为优先事项。"
+      }
+     },
+     {
+      "no": 54,
+      "stem": "Why does the WHO feel the need to appeal to the economic benefits of improving mental health to justify its recommendations?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Mental health programs cannot be executed without GDP growth."
+       },
+       {
+        "letter": "B",
+        "text": "Psychological interventions are conducive to people's wellbeing."
+       },
+       {
+        "letter": "C",
+        "text": "Poor mental health is detrimental to a nation's economic system."
+       },
+       {
+        "letter": "D",
+        "text": "Governments still take economic development as their priority."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "Why does the WHO feel the need to appeal to the economic benefits 问「WHO 为何\n觉得有必要诉诸经济利益」，答案不在 WHO 这句的字面，而要从作者紧接的评论中推断政\n府的倾向。",
+       "拆句": "主干 Why does the WHO feel the need to appeal to the economic benefits of\nimproving mental health to justify its recommendations?，feel the need to do = 觉\n得有必要做，to justify 是目的状语——「为了让其建议显得合理」。",
+       "定位": "It says a lot, however, that the WHO feels the need to appeal to the economic benefits of\nimproving mental health to persuade governments that the cost of taking proposed measures\nis justified. As long as the economy is their priority, governments need go no further than\nensuring citizens' continued productivity.\n然而，WHO 不得不诉诸「改善心理健康带来的经济收益」来说服政府这一举措的成本合\n理，这一点本身就说明了问题：只要政府仍把经济置于首位，他们就只关心公民能否继续创\n造产值。\njustify its recommendations?\nA) Mental health programs cannot be executed without GDP growth.\nB) Psychological interventions are conducive to people's wellbeing.\nC) Poor mental health is detrimental to a nation's economic system.\nD) Governments still take economic development as their priority.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 无中生有\n原文从未说「无 GDP 增长就执行不了心理健康项目」，仅说「政府要看到经济收益才肯\n掏钱」；选项 A 把动机改成了执行前提，凭空捏造。\nB) 答非所问\nPsychological interventions are conducive to people's wellbeing 是事实陈述，原文\nimproving mental health 也支持这一点，但题干问的是「WHO 为何要诉诸经济收\n益」，与「干预有益健康」无关。\nC) 偷换概念\n原文强调「政府以经济为先」是导致 WHO 必须用经济话术的「原因」；选项 C 反过来\n说「心理健康差对经济不利」是 WHO 用经济话术的原因——把工具变成了动机来源。\nD) ✓ 正确\nAs long as the economy is their priority ↔\nGovernments still take economic development as their priority\nIt says a lot, however, that the WHO feels the need to appeal to the economic benefits ↔\nGovernments still take economic development as their priority\n「政府只听经济话术」的根本原因即「政府仍以经济为先」，与 Governments still\ntake economic development as their priority 同义。\n作 者 在 文 章 结 尾 试 图 传 达 什 么 信 息 ?\nA) 政府的目标应当以繁荣为导向。 B) 政府的目标应当以人为本。\nC) 政府在决策时应当考虑公民的观点。 D) 政府应当将持续生产力设为首要任务。"
+      }
+     },
+     {
+      "no": 55,
+      "stem": "What message does the author try to convey at the end of the passage?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Governments' goal should be prosperity-driven."
+       },
+       {
+        "letter": "B",
+        "text": "Governments' goal should be people-oriented."
+       },
+       {
+        "letter": "C",
+        "text": "Governments should consider citizens' views in decision-making."
+       },
+       {
+        "letter": "D",
+        "text": "Governments should set sustained productivity as their top priority."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What message does the author try to convey at the end of the passage? 问作者结尾\n要传达的核心信息，是局部主旨题。",
+       "拆句": "主干 What message does the author try to convey at the end of the passage?，try\nto convey = 试图传达；message 是宾语前置至 what。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 与原文相反\n全文反对把繁荣/产值当目标（should not be the primary goal / ensuring citizens'\ncontinued productivity 被作者批评），Governments' goal should be prosperity-\ndriven 正好是作者反对的立场。\nB) ✓ 正确\nview citizens as ends in themselves ↔ Governments' goal should be people-oriented\nset the 'happiness' of citizens as their highest priority ↔\nGovernments' goal should be people-oriented\n末段「把公民视为目的」是全文落点，与 Governments' goal should be people-\noriented 同义。\nC) 无中生有\n原文从未谈及「决策时听取公民意见」（views in decision-making）；这是把「以人\n为本」误解为「问政于民」，添加了原文不存在的程序性内容。\nD) 与原文相反\n作者在 governments need go no further than ensuring citizens' continued\nproductivity 中明显嘲讽了「以产值为先」的政府逻辑；sustained productivity as\ntheir top priority 正是作者批评的对象。\nSENTENCE INSIGHTS · 句子精讲\n17 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nUnlimited growth is not sustainable, and economic thinking is moving toward the\nidea that we should aim for sustainability in our economic models.\n第1段，第2句\nOf course, governments cannot impose life satisfaction on citizens.\n第3段，第1句\nIn a recently published article, philosopher Julian Baggini suggests we should\nfocus on 'real wealth' for citizens, which does not depend on GDP growth.\n第4段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAccess is key: people do not need to own, but rather access things that enable\nthem to live well.\n第4段，第2句\nTechnological advances and changes in social behavior enable us to make more\nefficient use of the assets that we already have.\n第4段，第3句\nAs far as it goes, this has much in common with proposals tabled by 'happiness'\nadvocates.\n第5段，第1句\nFor example, it's not clear how a 'real wealth' economy would remedy the epidemic\nof mental ill-health that plagues our society.\n第6段，第1句\nIt says a lot, however, that the WHO feels the need to appeal to the economic\nbenefits of improving mental health to persuade governments that the cost of\ntaking proposed measures is justified.\n第6段，第5句\nAs long as the economy is their priority, governments need go no further than\nensuring citizens' continued productivity.\n第6段，第6句\nTo demand that governments set the 'happiness' of citizens as their highest\npriority is to demand that they view citizens as ends in themselves.\n第7段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nIt is vital to the future of humanity.\n第51题，B\nHappiness depends on sustainable economic growth.\n第52题，D\nWhat does philosopher Julian Baggini suggest governments do in a recently\npublished article?\n第53题题干\nMake use of advanced technologies to improve people's lives.\n第53题，D\nMental health programs cannot be executed without GDP growth.\n第54题，A\nPsychological interventions are conducive to people's wellbeing.\n第54题，B\nPoor mental health is detrimental to a nation's economic system.\n第54题，C\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  84 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nhappiness A 2\nn. 幸福\n本篇11 次 · 真题 53 句\nmental B 1\nadj. 精神的\n本篇9 次 · 真题 120 句\neconomic B 2\nadj. 经济的\n本篇8 次 · 真题 167 句\ncitizen B 1\nn. 公民\n本篇8 次 · 真题 41 句\ngrowth B 1\nn. 增长\n本篇6 次 · 真题 104 句\nfocus B 1\nn. 重点\n本篇4 次 · 真题 200 句\npriority B 2\nn. 优先事项\n本篇4 次 · 真题 39 句\nsustainable B 2\nadj. 可持续的\n本篇4 次 · 真题 32 句\neconomy B 1\nn. 经济\n本篇3 次 · 真题 102 句\naccess B 1\nn. 进入\n本篇3 次 · 真题 101 句\nmeasure B 1\nv. 测量\n本篇3 次 · 真题 100 句\nwellbeing B 2\nn. 幸福;安康\n本篇3 次 · 真题 43 句\nbenefit B 1\nn. 好处\n本篇2 次 · 真题 244 句\nbehavior B 1\nn. 行为\n本篇2 次 · 真题 171 句\nreduce B 1\nv. 减少，降低（数量、大小、程度等）\n本篇2 次 · 真题 138 句\nview A 2\nn. 观点，看法\n本篇2 次 · 真题 134 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nresource B 1\nn. 资源\n本篇2 次 · 真题 119 句\ndemand B 1\nv. 坚决要求\n本篇2 次 · 真题 92 句\nconcern B 1\nv. 涉及\n本篇2 次 · 真题 88 句\npromote B 2\nv. 促进\n本篇2 次 · 真题 82 句\nrecently A 2\nadv. 最近\n本篇2 次 · 真题 76 句\nenable B 1\nv. 使能够\n本篇2 次 · 真题 68 句\nthinking A 2\nn. 思考\n本篇2 次 · 真题 68 句\nproductivity B 2\nn. 生产率\n本篇2 次 · 真题 58 句\ninequality B 2\nn. 不平等\n本篇2 次 · 真题 50 句\nappeal B 2\nv. 呼吁\n本篇2 次 · 真题 48 句\npsychological B 2\nadj. 心理的\n本篇2 次 · 真题 39 句\nintervention C 1\nn. 干预\n本篇2 次 · 真题 32 句\nvital B 2\nadj. 极其重要的，必不可少的\n本篇2 次 · 真题 29 句\ndetrimental C 1\nadj. 有害的\n本篇2 次 · 真题 19 句\nindicator B 2\nn. 指示物;指示信号\n本篇2 次 · 真题 18 句\nprosperity C 1\nn. 繁荣\n本篇2 次 · 真题 16 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nphilosopher B 2\nn. 哲学家\n本篇2 次 · 真题 14 句\nimpose B 2\nv. 强制实行\n本篇2 次 · 真题 13 句\nauthor A 2\nn. 作者\n本篇1 次 · 真题 2",
+       "衔接": "第3句承接第2句的工程\n第2句末出现工程全名，第3句 这是一项……宏大水利工程 的「这」直接用 It 承接，避免重复整个\n工程名，已在 finalSentence 用 It is... 处理，读起来自然。\n第4、5句用 it 回指工程避免重复\n第4句下半与第5句主语都是「工程」，不必每句重写 the project，改用 it 承接（第4句后半 it is\nexpected、第5句可用 the project 一次后续用 it），既显衔接又免重复，符合英文少重复名词的\n习惯。\n第5句成果间补 while 显伴随\n第5句 同时也极大地改善了 的「同时也」点明后续成果与主成果是并行伴随关系，英文补 while +\ndoing 把这层「在提供水的同时还带来……」的逻辑显化，比单纯 and 罗列更连贯。\n逐句解析\n一整段连排中文、无段落标记无题号——把它切成一句句翻译单元本身就是解题动作，句前 N. 为逐句解析自切的\n句序号（非考卷题号），与卷面中文逐字对应。",
+       "主旨": "客观介绍南水北调工程\n全段是一篇典型的中国国情/重大工程介绍说明文，开篇 自古以来,中国的水资源北缺南丰,分布极不\n均衡 摆事实，随后客观陈述工程的目的、规模、线路与成效。语体是中性、客观的事实陈述，不带\n个人情感，这正是六级汉译英最常见的「中国文化/社会/经济介绍」题材。",
+       "时态": "一般现在时\n全篇主体是对工程现状与客观事实的陈述（它是什么工程、分几条线、惠及多少人），故主时态用\n一般现在时。但本篇内嵌明确的历史与时间节点：工程于2002年开工建设 是过去发生的动作，\n用一般过去时；自2014年通水以来,工程向北方调水累计已超500亿立方米 含「自……以来 + 累\n计」，是延续到现在的结果，用现在完成时。即「以现在时为锚，叙述具体动作时按时间节点\n偏离」。",
+       "译法": "南水北调工程\n原文已直接给出官方英译 南水北调工程(the South-to-North Water Diversion Project)，括号里\n就是约定俗成的官方译名，照抄即可：the South-to-North Water Diversion Project。全篇再次\n提到时统一用 the project 承接，不得另造译法。\n水利工程\n这是一项跨区域配置水资源的宏大水利工程 中「水利工程」是文化/专业负载词，统一译为 water\nconservancy project（或 water diversion project）；本篇因前句已点名工程，此处可直接用 a\nmassive cross-regional water diversion project 承接，避免与专名重复。",
+       "主干": "⽔资源 + 分布 + 不均衡（主语策略：原句主语）\n中文主语是「水资源」，谓语核心是「分布……不均衡」。立骨架：China's water resources are\nunevenly distributed。中国的水资源……分布极不均衡 提为主干，「北缺南丰」作为分布不均衡\n的具体说明降级处理。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n主语是 中国政府（the Chinese government），谓语「实施」译 launched / implemented，\n宾语是工程。骨架：The Chinese government launched the South-to-North Water\nDiversion Project。\n典型的 A is B 判断句。主语「这」指代上句的工程，译 It；系动词 is；表语是「宏大水利工程」。\n骨架：It is a massive water conservancy project。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n这是一句多动词的长流水句，但核心主谓只有一个：主语 工程（the project），核心谓语是 于\n2002年开工建设（began construction in 2002）。其余「历经……」「分为……」「总长……」\n「惠及……」全是围绕工程的附加信息，须降级，不能全提成并列谓语。\n主语仍是 工程（the project，可用 it 承接）。这句有多个并列动作：「调水超500亿立方米」\n「提供水资源」「改善生态环境」「促进发展」。可让「调水」作主干谓语，后三个「提供/改善/\n促进」处理成并列谓语或分词结果状语。骨架：the project has diverted over 50 billion cubic\nmeters of water。",
+       "降级": "北缺南丰降级为分词/介词结构\n北缺南丰 是对「分布不均衡」的进一步说明，不要照中文用 and 平铺成 the north lacks and the\nsouth is rich。可降级成 with 独立结构作伴随状语：with the north short of water and the\nsouth abundant in it；自古以来 译为句首时间状语 Since ancient times。\n为了有效解决北方严重缺水问题 降级成 To effectively address the severe water shortage in\nthe north 置于句首作目的状语；专名照抄括号里的官方译名。\n跨区域配置水资源的 是修饰「工程」的长定语：「跨区域」用形容词 cross-regional 前置，「配\n置水资源」用现在分词短语 allocating water resources 后置。译为 a massive cross-regional\nwater conservancy project for allocating water resources，长定语前后分流，不全堆在名\n词前。\n历经数十年的规划与筹备→现在分词短语前置 After decades of planning and preparation；分\n为东、中、西三条线路→过去分词作定语 divided into eastern, central and western routes；总\n长4350公里→with 独立结构 with a total length of 4,350 kilometers；惠及人口将超过4亿→另\n起独立句或定语从句 and is expected to benefit more than 400 million people。四股信息各用\n不同从属结构挂上，避免 and 一路平铺。\n自2014年通水以来→Since the water supply began in 2014 作时间状语前置；为北方地区的人\n民提供了可靠的水资源 与主干并列；同时也极大地改善了这一地区的生态环境,促进了经济的可持\n续健康发展→用现在分词作结果状语 greatly improving the local ecological environment and\npromoting sustainable and healthy economic development，把后两项成果降级成伴随/结\n果，主次分明。",
+       "语法": "时态\n回指全篇基调，陈述客观长期事实，用一般现在时 are distributed；「自古以来」只是强调由来已\n久，不必改成完成时。\n单复数\nwater resources 作「水资源」固定用复数；the north / the south 特指中国的南北方，加定冠词\nthe。\n「实施了」是已完成的具体动作，结合下文 2002 年开工的历史脉络，本句用一般过去时\nlaunched，属对全篇现在时基调的合理偏离。\n用词\n「解决问题」避免一律用 solve，address / tackle the problem 更地道；「严重缺水」译 severe\nwater shortage。\n专名\n工程名照抄原文括号官方译名 the South-to-North Water Diversion Project，首字母大写、不可\n自译。\n回指全篇基调，下定义属客观事实，用一般现在时 is。\n冠词\n首次引入这个工程作为一类事物来定义，用不定冠词 a：a massive project。\n「2002年开工」是过去明确时点，用一般过去时 began；「惠及人口将超过4亿」含「将」，是预\n期，用 is expected to benefit / will benefit，体现一般现在/将来。\n语态\n「分为三条线路」是工程「被」分，用被动 be divided into/is divided into；本篇用过去分词\ndivided 作定语承接。\n数字与单位\n4350 公里写 4,350 kilometers；4 亿写 400 million（不是 4 hundred million，hundred 不加\ns）；线路是三条，routes 用复数。\n「自2014……以来……累计已超」是从过去延续到现在的累积结果，用现在完成时 has diverted；\n后续 provided/providing 与 improving 保持同一时间框架。这是本篇唯一最该用完成时之处，务\n必识别「自……以来 + 已/累计」这一信号。\n主谓一致\n主语 the project 是第三人称单数，完成时助动词用 has（has diverted），不是 have。\n数字与单位\n500 亿 = 50 billion；「立方米」cubic meters 用复数。",
+       "译文": "Since ancient times, China's water resources have been unevenly distributed, with\nwater scarce in the north but abundant in the south.\nDiversion Project)。\ngovernment launched the South-to-North Water Diversion Project.\nwater resources.\n人 口 将 超 过 4亿 。\nDivided into eastern, central and western routes with a total length of 4,350\nkilometers, it is expected to benefit more than 400 million people.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n源 ,同 时 也 极 大 地 改 善 了 这 一 地 区 的 生 态 环 境 ,促 进 了 经 济 的 可 持 续 健 康 发 展 。\nmeters of water to the north, providing reliable water resources for people in the\nregion, while greatly improving the local ecological environment and promoting\nsustainable and healthy economic development.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n英 语 六 级 2025年6月·第3套 · 全卷构成\nPart I 写作 题目解析 →\nPart II 听力 与2025年6月第2套共用 · 题目解析 →\nPart III Section A 完形填空（选词填空） 题目解析 →\nPart III Section B 长篇阅读（信息匹配） 题目解析 →\nPart III Section C (1) 阅读理解（四选一） 题目解析 →\nPart III Section C (2) 阅读理解（四选一） 题目解析 →\nPart IV 汉 译 英 （ 段 落 翻 译 ） 本题\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   }
+  ],
+  "translation": {
+   "title": "Part IV  Translation (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+   "paragraphs": [
+    "自古以来,中国的水资源北缺南丰,分布极不均衡。为了有效解决北方严重缺水问题,中国政府实施了南水北调工程(the South-to-North Water Diversion Project)。这是一项跨区域配置水资源的宏大水利工程。历经数十年的规划与筹备,工程于2002年开工建设,分为东、中、西三条线路,总长4350公里,惠及人口将超过4亿。自2014年通水以来,工程向北方调水累计已超500亿立方米,为北方地区的人民提供了可靠的水资源,同时也极大地改善了这一地区的生态环境,促进了经济的可持续健康发展。"
+   ],
+   "sample": "随着人工智能技术应用的日益普及，人们越来越担忧它可能会对人类的创造力产生负面影响。在我看来，\n这种担忧不无道理，因为过度依赖人工智能会逐渐削弱我们独立思考和创造的能力。\n原因很简单。创造力就像一块肌肉，只有通过主动练习才会变强。当我们一键让人工智能生成文章、点子\n或解决方案时，我们恰恰跳过了那段激发原创思维的艰难摸索。以我自己的经历为例。上学期，每当作业"
+  },
+  "listening_title": "Part II  Listening Comprehension (30 minutes)",
+  "reading_title": "Part III  Reading Comprehension (40 minutes)",
+  "reading_section": "C",
+  "reading_directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A) , B) , C) and D) . You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+  "label": "2025年6月 · 第3套",
+  "level": "cet6",
+  "levelLabel": "六级",
+  "listening_shared": "本套听力与2025年6月 · 第1套共用同一音频，题目与解析一致"
+ },
+ {
+  "id": "2024-12-1",
+  "title": "",
+  "writing": {
+   "title": "Part I  Writing (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “To increase the likelihood of success, one should set realistic goals and work persistently towards them.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.You should copy the sentence given in quotes at the beginning of your essay.",
+   "opening": "To increase the likelihood of success, one should set realistic goals and work persistently towards them.",
+   "minWords": 150,
+   "maxWords": 200,
+   "sample": "写作无唯一标准答案，以下为达标示范\nTo increase the likelihood of success, one should set realistic goals and work persistently towards them. This\nstatement reveals a simple truth: ambition alone means little unless it is anchored to attainable targets and\nsustained effort.\nA realistic goal keeps us moving instead of despairing. If a beginner runner vows to finish a marathon next\nweek, failure is almost certain, and disappointment soon kills motivation. However, by aiming first at three\nkilometres, then five, and finally the full distance, the runner sets goals within reach and steadily raises the bar.\nEach small victory fuels the next.\nYet reasonable goals mean nothing without persistence. My cousin, who dreamed of passing CET-6, did not\nexpect overnight fluency. She fixed a modest daily plan of thirty new words and one reading passage, and she\nstuck to it for months. As a result, she cleared the exam comfortably.\nIn this way, pairing sensible targets with steady work transforms a distant dream into a series of achievable\nsteps. That is the surest road to success.\n【参考译文】\n为了提高成功的可能性，人应当设定现实的目标，并持续地朝目标努力。这句话揭示了一个简单的道理：\n仅有雄心并无多大意义，除非把它锚定在够得着的目标和持之以恒的努力之上。"
+  },
+  "listening": [
+   {
+    "from": 1,
+    "to": 4,
+    "intro": "Questions 1 to 4 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 1,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Preparing for a job interview."
+       },
+       {
+        "letter": "B",
+        "text": "Writing a work report together."
+       },
+       {
+        "letter": "C",
+        "text": "Going through a couple of issues the company faces."
+       },
+       {
+        "letter": "D",
+        "text": "Discussing the woman's annual performance review."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What are the speakers most probably doing?",
+       "翻译": "说话者最有可能在做什么?",
+       "定位": "OK then, this here is your yearly performance review. You've been with the company for 3\nyears and under my direct supervision for the past 12 months.\n那好，这是你的年度绩效评估。你在公司已经三年，过去十二个月在我的直接管理之下。",
+       "信号": "开头场景定调句。对话第一句 this here is your yearly performance review 就开门见山点\n出场合，是典型的“开头定调”信号：主旨情境题的答案往往就埋在第一句对场合的交代里。",
+       "替换": "this here is your yearly performance review ↔\nDiscussing the woman's annual performance review\nyearly等于annual",
+       "排除": "A) 未提及\n录音是上司给在职三年的下属做评估，全程没有应聘、招人的内容，Preparing for a job\ninterview. 凭“职场”联想硬套，属未提及。\nB) 原词陷阱\n录音里 report 是指已经写好的评估报告(Your report is mostly good)，男方说 the report\nis yours to take，并非两人“一起写报告”。Writing a work report together. 盗用了原词\nreport 却把“一起过报告”偷换成“一起写报告”。\n借⽤原⽂：Your report is mostly good\nC) 原词陷阱\n男方确实说了 there are a couple of issues we must discuss，但那只是这次绩效面谈的\n一部分(后半段才谈问题)，并非两人整体“只在过几个公司问题”。Going through a couple\nof issues the company faces. 盗用 a couple of issues 把局部当成了全局，且 issues 是\n关于“她”的，不是“公司面临的问题”。\n借⽤原⽂：there are a couple of issues we must discuss"
+      }
+     },
+     {
+      "no": 2,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The overall culture of the company."
+       },
+       {
+        "letter": "B",
+        "text": "The instruction from her supervisor."
+       },
+       {
+        "letter": "C",
+        "text": "The honesty of the manager."
+       },
+       {
+        "letter": "D",
+        "text": "The recognition of her merits."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the woman say she appreciates?",
+       "翻译": "女士说她欣赏什么?",
+       "定位": "Thank you. I appreciate the recognition.\n谢谢，我很感激这份认可。",
+       "信号": "被问者的直接应答。男方刚夸完她勤奋、有分析力、令公司满意，女方紧接着应答 I\nappreciate the recognition，这句“道谢 + appreciate”正是与题干 appreciate 直接对应\n的应答句，信号极明确。",
+       "替换": "I appreciate the recognition ↔ The recognition of her merits.\n认可即对优点的认可",
+       "排除": "A) 未提及\nThe overall culture of the company. 录音从未谈“公司文化”，只是借 company 一词(男方\n多次提 the company)制造“职场”联想，属未提及。\nB) 原词陷阱\nThe instruction from her supervisor. 借男方自称 supervisor(under my direct\nsupervision)制造干扰，但女方感激的是“认可”而非“上级的指示”，盗用 supervision 一词\n答非所问。\n借⽤原⽂：under my direct supervision\nC) 偷换概念\nThe honesty of the manager. 中“经理诚实”录音并未作为她感激的内容提及；女方后文虽\n说 to be perfectly honest，但那是她自述坦率，与“感激经理诚实”无关，属偷换概念。\n借⽤原⽂：to be perfectly honest"
+      }
+     },
+     {
+      "no": 3,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Her inadequate language proficiency."
+       },
+       {
+        "letter": "B",
+        "text": "Her inability to interact with colleagues properly."
+       },
+       {
+        "letter": "C",
+        "text": "Her inappropriate behavior at company meetings."
+       },
+       {
+        "letter": "D",
+        "text": "Her simplistic approach to dealing with others."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What has given rise to some complaints about the woman?",
+       "翻译": "什么引发了一些关于女士的投诉?",
+       "定位": "This leads me to the not-so-good part. This mostly centers around one behavioral aspect—\nyour ability to work with others.\n这就引到不太好的部分了。它主要集中在一个行为方面——你与他人合作的能力。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "转折后才是落点。男方用 the not-so-good part 把话题从表扬转向批评，这是明确的转向\n信号；转折之后点出的 your ability to work with others 才是抱怨的真正所指，前半的表\n扬都是铺垫。",
+       "替换": "your ability to work with others ↔ Her inability to interact with colleagues properly.\n合作能力即与同事互动",
+       "排除": "A) 偷换概念\nHer inadequate language proficiency. 录音从未说她“语言能力不足”；抱怨针对的是\ncommunication style(沟通方式)，与“语言水平”是两回事，属偷换概念。\n借⽤原⽂：complaints raised about your communication style\nC) 原词陷阱\nHer inappropriate behavior at company meetings. 盗用了 meetings(女方说 we\nalready had like three meetings about this)，但 meetings 是“就此事开过的三次会”，不\n是“她开会时行为不当”。抱怨的内容是沟通方式，与开会表现无关。\n借⽤原⽂：we already had like three meetings about this\nD) 张冠李戴\nHer simplistic approach to dealing with others. 借第6段女方自评报告 it's a little\nsimplistic perhaps 里的 simplistic 一词制造干扰，但那句是她评价“这份评估”有点简单，\n与“她待人方式简单”无关，张冠李戴。\n借⽤原⽂：it's a little simplistic perhaps"
+      }
+     },
+     {
+      "no": 4,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "To avoid offending the recipients."
+       },
+       {
+        "letter": "B",
+        "text": "To show her unique writing style."
+       },
+       {
+        "letter": "C",
+        "text": "To save time."
+       },
+       {
+        "letter": "D",
+        "text": "To be frank."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "Why doesn't the woman like to write long emails?",
+       "翻译": "女士为什么不喜欢写长邮件?",
+       "定位": "I don't like to write long emails, because, frankly, I think they're a waste of time. Conciseness\nis efficiency.\n我不喜欢写长邮件，因为说实话，我觉得那是浪费时间。简洁就是效率。",
+       "信号": "因果because直给原因。她说 I don't like to write long emails, because… I think they're\na waste of time，because 之后就是她亲口给出的理由——“浪费时间”，因果信号直白，\n是最干净的答案句。",
+       "替换": "I think they're a waste of time ↔ To save time.\n不浪费时间即省时间\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 答非所问\nTo avoid offending the recipients. 盗用她说的 it was never my intention to offend\nanyone，但“无意冒犯”是她对抱怨的辩解，不是她“不写长邮件”的原因。她不写长邮件的理\n由明确是“浪费时间”，A 答非所问。\n借⽤原⽂：it was never my intention to offend anyone\nB) 未提及\nTo show her unique writing style. 录音从未说她不写长邮件是为“展示独特文风”，纯属凭\n“写邮件”话题臆造，属未提及。\nD) 原词陷阱\nTo be frank. 盗用她话里的 frankly(frankly, I think they're a waste of time) 与 to be\nperfectly honest，但 frankly 只是她说话的口吻插入语，不是“不写长邮件”的目的。真正原\n因在 frankly 之后的 a waste of time，D 把语气词错当成了动机。\n借⽤原⽂：frankly, I think they're a waste of time\n1 M: So tell me, why do you wish to study medicine?\nM：那么请告诉我，你为什么想学医？\n2 W: I've always wanted to be a doctor. I come from a small town where healthcare was never the best.\nAnd I think that had a profound effect on me. As a child, I remember thinking how great it would be to\nserve the community and cure people!\nW：我一直都想成为一名医生。我来自一个医疗条件始终不太好的小镇。我觉得这对我产生了深远的影\n响。小时候，我记得自己常常想，要是能服务社区、治愈病人，那该多好啊！\n3 M: What other people or events in your life have shaped your interest in becoming a doctor?\nM：你生活中的其他哪些人或哪些事情促使你产生了成为医生的兴趣？\n4 W: Well, that's hard to say. I would certainly say my parents have been a key factor. They always\npushed me to study hard. And I certainly wouldn't be here without their support. I guess I was also\nimmensely fortunate to have good teachers and friends around me. At the end of the day, I've always\nbeen surrounded by a positive environment conducive to my working hard and pursuing my dreams.\nW：这个很难说。我当然会说，我的父母是一个关键因素。他们总是督促我努力学习。要不是他们的支\n持，我肯定不会坐在这里。我想，我也非常幸运，身边有优秀的老师和朋友。总的来说，我一直处在一个\n积极向上的环境中，这个环境促使我努力学习、追逐梦想。\n5 M: Is there any medical branch that you would like to specialize in?\nM：你有没有想专攻的医学分支？\n6 W: I haven't decided yet. It's still early days. However, if I had to say, internal medicine.\nW：我还没决定。现在还早。不过，如果一定要说的话，我想选内科。\n7 M: Why internal medicine?\nM：为什么是内科？\nQuestions 5 to 8 are based on the conversation you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n8 W: I know it's no picnic. But I find it the most intriguing, because it covers so much and ties\ntogether so many other specialties.\nW：我知道这可不是件轻松的事。但我觉得内科最有意思，因为它涉及的范围很广，还把许多其他专科联\n系在了一起。\n9 M: Thank you. Now I'd like to address your academic history and projected grades. We like to think\nof ourselves as a prestigious institution with a highly competitive and promising student body. As you\nknow, to get into our programmes, you need at least 85% score in the entrance exam. Do you think you\ncan attain this?\nM：谢谢。现在我想谈谈你的学业经历和预期成绩。我们愿意把自己看作一所享有盛誉的院校，拥有一批\n竞争力强、前途光明的学生。你知道，要进入我们的课程，入学考试至少要考到85%。你觉得自己能达到\n这个分数吗？\n10 W: I think so. Yes.\nW：我想可以。是的。\n11 M: I'm looking at your school grades now and I'll be honest. It's a bit of a mixed bag. You do get\ntop grades here and there, but you are not very… Shall we say \"consistent\"? I see no problem in\nmaking you a conditional offer, but consider yourself warned, our entrance exam is, to use your own\nwords, no picnic.\nM：我现在正在看你的在校成绩，我直说吧，情况有好有坏。你有些科目成绩确实很优秀，但你并不是\n很……怎么说呢，“稳定”？我不介意有条件地录取你，但你要做好心理准备，我们的入学考试，用你自己\n的话说，可不是件轻松的事。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 8,
+    "intro": "Questions 5 to 8 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 5,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Provide medical service to the community."
+       },
+       {
+        "letter": "B",
+        "text": "Make healthcare in her hometown the best."
+       },
+       {
+        "letter": "C",
+        "text": "Obtain a doctoral degree in internal medicine."
+       },
+       {
+        "letter": "D",
+        "text": "Have a profound impact on people around her."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the woman say she has always wanted to do since childhood?",
+       "翻译": "女士说她从童年起就一直想做什么?",
+       "定位": "As a child, I remember thinking how great it would be to serve the community and\ncure people!\n小时候，我就记得自己在想：能服务社区、治病救人该有多好啊！",
+       "信号": "As a child 提示童年愿望。信号是时间状语 As a child——它直接对应题干的 since\nchildhood，把\"从小的愿望\"标了出来；紧跟其后的 to serve the community and cure\npeople 就是她从小想做的事。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "serve the community ↔ Provide medical service to the community\nserve=provide service\ncure people ↔ medical service\ncure people 概括为 medical service",
+       "排除": "B) 原词陷阱\nB 用了录音里 I come from a small town where healthcare was never the best 中的\nhealthcare 与\"家乡\"概念，但录音说的是\"家乡医疗从来不算好\"，她的愿望是去服务，并没\n有说要\"把家乡医疗变成最好\"。这是把原词拼成一个原文没说的目标。\n借⽤原⽂：I come from a small town where healthcare was never the best\nC) 未提及\nC 说\"拿内科博士学位\"，但录音里她只说想当医生、想专攻内科，从没提过\"博士学位\"。这\n是把后文的 internal medicine 嫁接到一个没出现过的\"读博\"目标上。\nD) 与原文相反\nD\"对身边人产生深远影响\"借了录音 that had a profound effect on me 的 profound\neffect，但原文是\"家乡医疗状况对她产生了深远影响\"——是别的事影响\"她\"，不是她要去\n影响别人。方向被调了个个儿。\n借⽤原⽂：that had a profound effect on me"
+      }
+     },
+     {
+      "no": 6,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They have constantly urged her to study hard."
+       },
+       {
+        "letter": "B",
+        "text": "They have worked hard to finance her education."
+       },
+       {
+        "letter": "C",
+        "text": "They have tried to create a positive learning environment."
+       },
+       {
+        "letter": "D",
+        "text": "They have pursued the family's dreams together with her."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What do we learn about the woman's parents from the conversation?",
+       "翻译": "从对话中我们对女士的父母了解到什么?",
+       "定位": "I would certainly say my parents have been a key factor. They always pushed me to\nstudy hard.\n我肯定会说，我父母是关键因素。他们总是督促我努力学习。",
+       "信号": "被问者应答里的 my parents。信号是被问者直接点名 my parents have been a key\nfactor——对话题答案落在回答方，她一提到 parents，下一句 They always pushed me\nto study hard 就是关于父母的核心信息。",
+       "替换": "always pushed me to study hard ↔ constantly urged her to study hard\npushed=urged，always=constantly\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 偷换概念\nB\"努力挣钱供她读书\"利用了录音 I certainly wouldn't be here without their support 里\n的 support，但 support 只是泛指\"支持\"，录音从未说是\"经济上出钱（finance）\"。这是\n把一个泛词坐实成具体的金钱资助。\n借⽤原⽂：I certainly wouldn't be here without their support\nC) 张冠李戴\nC\"营造积极学习环境\"盗用了录音 a positive environment conducive to my working\nhard，但说这环境的是\"老师、朋友等她周围的人\"带来的，原文并没把\"营造环境\"安在父母\n头上。这是张冠李戴。\n借⽤原⽂：surrounded by a positive environment conducive to my working hard\nD) 未提及\nD 说父母\"和她一起追求家庭梦想\"，录音只说追梦是\"她自己的\"（pursuing my\ndreams），并无父母与她\"共同追梦\"之说。属凭空添加。"
+      }
+     },
+     {
+      "no": 7,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is a key medical branch conducive to realizing her dreams."
+       },
+       {
+        "letter": "B",
+        "text": "It connects many other specialties with its broad coverage."
+       },
+       {
+        "letter": "C",
+        "text": "It has a long history in the man's prestigious institution."
+       },
+       {
+        "letter": "D",
+        "text": "It is a medical branch both of her parents specialize in."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "Why does the woman say she wants to choose internal medicine as her specialty?",
+       "翻译": "女士为什么说她想选择内科学作为专业?",
+       "定位": "But I find it the most intriguing, because it covers so much and ties together so many\nother specialties.\n但我觉得它最有意思，因为它覆盖面很广，又把许多其他专科串联在一起。",
+       "信号": "because 领出真正理由。信号是因果连词 because——它后面 it covers so much and\nties together so many other specialties 才是她选内科的真正原因；before because 的\nmost intriguing 只是感受，理由在 because 之后。",
+       "替换": "it covers so much ↔ its broad coverage\ncovers so much=broad coverage\nties together so many other specialties ↔ connects many other specialties\nties together=connects\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nA\"有助于实现她的梦想\"里的 dreams 确在录音别处出现过（pursuing my dreams），但\n她解释\"为何选内科\"时给的理由是\"覆盖广、连专科\"，从未说内科\"有助于实现梦想\"。这是\n把别处的词搬来当本题理由。\n借⽤原⽂：pursuing my dreams\nC) 原词陷阱\nC 说内科\"在这所名校历史悠久\"，录音里 prestigious institution（名校）确出现过，但谈\n的是\"学校的声望与竞争\"，根本没说内科\"历史悠久\"。把名校话题硬接到\"内科有历史\"上。\n借⽤原⽂：prestigious institution\nD) 未提及\nD\"父母都专攻这一科\"，录音里父母只\"督促她学习\"，从没说过父母是医生、更没说专攻内\n科。这是把 parents 与 internal medicine 两个真词强行拼成一个假关系。"
+      }
+     },
+     {
+      "no": 8,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Problematic."
+       },
+       {
+        "letter": "B",
+        "text": "Competitive."
+       },
+       {
+        "letter": "C",
+        "text": "Inconsistent."
+       },
+       {
+        "letter": "D",
+        "text": "Trustworthy."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "How does the man describe the woman's school grades?",
+       "翻译": "男士如何描述女士的学校成绩?",
+       "定位": "You do get top grades here and there, but you are not very… Shall we say \"consistent\"?\n你确实这儿那儿拿过一些顶尖成绩，但你不太……怎么说呢，\"稳定\"？",
+       "信号": "转折 but 后才是真评价。信号是转折词 but——but 之前的 You do get top grades 是先\n扬，but 之后 you are not very… consistent 才是男方真正的评价：成绩不够稳定。态度题\n的落点在转折后。",
+       "替换": "you are not very… Shall we say \"consistent\"? ↔ Inconsistent\nnot consistent=inconsistent\na bit of a mixed bag ↔ Inconsistent\nmixed bag=时好时坏=inconsistent\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear two passages. At the end of each passage, you will hear three\nor four questions. Both the passage and the questions will be spoken only once. After you hear a\nquestion, you must choose the best answer from the four choices marked A), B), C) and D). Then mark\nthe corresponding letter on Answer Sheet 1 with a single line through the centre.",
+       "排除": "A) 原词陷阱\nA\"有问题的\"借了录音 I see no problem in making you a conditional offer 里的\nproblem，但那句说的是\"给你有条件录取没问题\"，是对\"录取\"说的，不是评价成绩\"有问\n题\"。盗了 problem 却换了对象。\n借⽤原⽂：I see no problem in making you a conditional offer\nB) 张冠李戴\nB\"有竞争力的\"盗用录音 a highly competitive and promising student body 的\ncompetitive，但那是男方夸\"本校生源竞争激烈\"，与\"她的成绩\"无关。张冠李戴到了成绩\n头上。\n借⽤原⽂：a highly competitive and promising student body\nD) 与原文相反\nD\"可信赖的\"是褒义，但男方对成绩的整体态度是负面的（mixed bag、not consistent、\nwarned），方向完全相反。把先扬后抑听成了纯表扬。\n借⽤原⽂：consider yourself warned\nSection B\n1 Logging into your email account can sometimes feel like trying to hack into the Pentagon. If you\nfollow all of the guidelines, you need to use a different password for every one of your accounts; use an\nincomprehensible variety of letters, numbers, and symbols; sign up for two-step verification; and change\nevery password every time one of them is compromised. More often than not, you then have to choose\nphotos that include a street sign, as this apparently provides solid evidence to your computer that you\nare, in fact, a human being.\n登录电子邮箱账户有时感觉就像试图入侵五角大楼。如果遵循所有指南，你需要为每个账户使用不同的密\n码；使用由字母、数字和符号组成的令人难以理解的组合；注册两步验证；并且每当其中一个密码遭到泄\n露时，就更改所有密码。更常见的是，接下来你还必须选择包含街道标志的照片，因为这显然能向电脑提\n供确凿证据，证明你确实是人类。\n2 It's no small wonder most of us forget our passwords more often than our keys. Now a new peer-\nreviewed study by researchers at Aalto University in Finland is attempting to figure out why we forget\nour passwords in order to help put an end to this frustrating phenomenon. Their findings suggest that\nhow likely you are to remember your password has less to do with the password itself and more to do\nwith how often you anticipate using it. Which is to say: you are far more likely to remember a\ncomplicated password if you know you'll frequently be using it to log into an account than you are to\nremember a simple password for an account that you don't expect to log into very often. The researchers\nQuestions 9 to 11 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nadvise websites to include more of an incentive for users to log in more often in order to help them\nremember their secret codes.\n难怪我们大多数人忘记密码的次数比忘记钥匙的次数还多。如今，芬兰阿尔托大学的研究人员开展了一项\n新的同行评议研究，试图弄清我们为何会忘记密码，以帮助终结这一令人沮丧的现象。他们的研究结果表\n明，你记住密码的可能性有多大，与密码本身的关系较小，而更多地取决于你预期使用它的频率。也就是\n说，如果你知道自己会经常使用一个复杂密码登录某个账户，那么你记住它的可能性要远高于记住一个简\n单密码的可能性，后者所对应的账户是你预计不会经常登录的。研究人员建议网站为用户更频繁登录提供\n更多激励，以帮助他们记住自己的密码。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "intro": "Questions 9 to 11 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 9,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "To prevent hackers from cracking our secret codes."
+       },
+       {
+        "letter": "B",
+        "text": "To show that all the guidelines are being followed."
+       },
+       {
+        "letter": "C",
+        "text": "To provide evidence that passwords are forgotten."
+       },
+       {
+        "letter": "D",
+        "text": "To convince our computer that we are human."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "Why do we often have to choose photos that include a street sign to log into our\nemail accounts?",
+       "翻译": "为什么我们在登录电子邮件账户时经常需要选择包含街道标志的照片?",
+       "定位": "More often than not, you then have to choose photos that include a street sign, as this\napparently provides solid evidence to your computer that you are, in fact, a human being.\n你往往还得去选那些含有街道标志的照片，因为这显然能向你的电脑提供确凿的证据，证明\n你其实是一个人类。",
+       "信号": "原因信号 as 引出真意。答案就在 as this apparently provides solid evidence to your\ncomputer that you are, in fact, a human being 里的 as 之后——as 在这里是『因为』，\n专门交代前面『选含街道标志照片』这个动作的目的，是典型的原因信号。",
+       "替换": "provides solid evidence to your computer that you are, in fact, a human being ↔\nTo convince our computer that we are human\n提供证据=使信服，同义改写\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\n选项里的 hackers 让人联想原文开头 hack into the Pentagon，但那只是开篇打比方说登\n录难，与『选街道标志照片是为了什么』无关，属听到 hack 就想选的原词陷阱。\n借⽤原⽂：trying to hack into the Pentagon\nB) 原词陷阱\nall the guidelines are being followed 借用原文 If you follow all of the guidelines，但\n原文那句是在罗列守规则有多麻烦，并非解释选照片的目的，词对了、对应错了。\n借⽤原⽂：If you follow all of the guidelines\nC) 未提及\npasswords are forgotten 把后文『人会忘密码』这个话题硬塞进本题，但选照片是为了证\n明你是人，跟『提供忘记密码的证据』毫无关系，原文也没这么说。"
+      }
+     },
+     {
+      "no": 10,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Put an end to the hacking phenomenon."
+       },
+       {
+        "letter": "B",
+        "text": "Help people remember their passwords."
+       },
+       {
+        "letter": "C",
+        "text": "Reduce the intricacy of the password itself."
+       },
+       {
+        "letter": "D",
+        "text": "Explain the need for different email accounts."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do researchers at a university in Finland aim to do in their new study?",
+       "翻译": "芬兰一所大学的研究人员在他们的新研究中旨在做什么?",
+       "定位": "Now a new peer-reviewed study by researchers at Aalto University in Finland is\nattempting to figure out why we forget our passwords in order to help put an end to this\nfrustrating phenomenon.\n如今，芬兰阿尔托大学研究者开展的一项新的同行评审研究，正试图弄清我们为什么会忘记\n密码，以期帮助终结这一令人沮丧的现象。",
+       "信号": "目的信号 in order to help。研究者的真正目标由 in order to help put an end to this\nfrustrating phenomenon 中的 in order to 引出——in order to 是直白的目的信号，它后\n面才是研究的最终意图。",
+       "替换": "help put an end to this frustrating phenomenon ↔ Help people remember their passwords\n代词 this 指回忘密码，概括等值\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nPut an end to the hacking phenomenon 直接搬原文 put an end to this frustrating\nphenomenon 的 put an end to，却把对象偷换成 hacking（黑客）；原文要终结的是\n『忘密码』这一令人沮丧的现象，不是黑客现象。\n借⽤原⽂：in order to help put an end to this frustrating phenomenon\nC) 原词陷阱\nReduce the intricacy of the password itself 借了原文反复出现的 the password itself，\n但研究的发现是『记不记得住与密码本身关系不大』，从未说要降低密码复杂度，是把原词\n拼成原文没有的目标。\n借⽤原⽂：less to do with the password itself\nD) 原词陷阱\nExplain the need for different email accounts 让人想到原文 a different password for\nevery one of your accounts，但那是开篇讲守规则的麻烦，与芬兰研究的目标无关，\naccounts 这个词被挪用来骗选。\n借⽤原⽂：a different password for every one of your accounts"
+      }
+     },
+     {
+      "no": 11,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Innovate technologies to ensure the safety of users' accounts."
+       },
+       {
+        "letter": "B",
+        "text": "Provide incentives for the application of creative passwords."
+       },
+       {
+        "letter": "C",
+        "text": "Explore the possibility of using simpler secret codes."
+       },
+       {
+        "letter": "D",
+        "text": "Take steps to encourage users to log in more often."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What do the researchers advise websites to do at the end of the passage?",
+       "翻译": "研究人员在文章末尾建议网站做什么?",
+       "定位": "The researchers advise websites to include more of an incentive for users to log in more often\nin order to help them remember their secret codes.\n研究者建议网站多设置一些激励，促使用户更频繁地登录，以帮助他们记住自己的密码。",
+       "信号": "建议信号 advise 直接给出对策。答案由 The researchers advise websites to include\nmore of an incentive for users to log in more often 里的 advise 直接引出——advise\n是建议信号，它后面 websites to... 的内容就是研究者给出的对策。",
+       "替换": "include more of an incentive for users to log in more often ↔\nTake steps to encourage users to log in more often\n设激励=采取措施鼓励，同义改写\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 过度推断\nInnovate technologies to ensure the safety of users' accounts 蹭全篇的安全 /\naccounts 话题，但研究者的建议是加登录激励，从未让网站去『创新技术保障账户安\n全』，是凭话题耳熟编出的拔高项。\nB) 原词陷阱\nProvide incentives for the application of creative passwords 直接搬原文 include more\nof an incentive 的 incentive，最易骗『听到 incentive 就选』，但原文是为『更常登录』\n设激励，不是为『使用创意密码』，对象被偷换了。\n借⽤原⽂：include more of an incentive for users to log in more often\nC) 原词陷阱\nExplore the possibility of using simpler secret codes 借了原文结尾的 secret codes，但\n原文那句是说激励的目的（帮人记住密码），研究者并没建议用更简单的密码，词对、意思\n不对。\n借⽤原⽂：help them remember their secret codes\n1 Four years ago, Jenny Weiner was in a fitness slump. She wanted to improve her physical and mental\nhealth. However, her workouts lacked intensity without a proper training programme to follow. When she\nwent to the gym, her daily ritual predominantly involved easy exercise options like jogging; she avoided\nmore formidable exercises like lifting weights. A personal trainer who might push her was out of the\nquestion. The extravagant cost was just unaffordable. She then discovered the fitness phone app\nSlimmeretics. To use the app, you first input your profile about your previous training experiences and\npreferences, as well as your desired goals. A virtual coach then uses that information to suggest a\npersonalised training regime. After the workout, the app's artificial intelligence software system gives\nfeedback from Ms. Weiner and its other 53 million users around the world to adjust future training\nsessions. Now Ms. Weiner finds the workouts exciting. This is because no two are ever the same. As a\nresult, the app has helped her to lose more than 25 kilograms. The app's mathematical approach can\narrange a more meticulous workout schedule. This has led to optimal results. However, some experts\nthink that apps cannot replace human personal trainers. An app cannot understand human behavior. It\nwill not comprehend that there are competing interests outside of health and fitness. Additionally, a\nhuman trainer can add compassion to the workout. He can also make exercise fun and sustainable.\nTrainers can monitor whether a person is doing exercises correctly. This can safeguard against injuries.\nAn app cannot perceive such subtleties.\n四年前，Jenny Weiner 的身体状况正处于低谷。她希望改善自己的身心健康。然而，由于没有适当的训\n练计划可供遵循，她的锻炼缺乏强度。她去健身房时，每天的锻炼主要都选择慢跑之类的轻松项目；而像\n举重这样更具挑战性的运动，她则避而远之。请一位能够督促她的私人教练更是不可能的事，因为高昂的\n费用实在负担不起。后来，她发现了健身手机应用 Slimmeretics。要使用这款应用，首先需要输入个人\n资料，包括以往的训练经历和偏好，以及期望达到的目标。随后，虚拟教练会利用这些信息为用户制定个\n性化的训练方案。锻炼结束后，这款应用的人工智能软件系统会根据 Weiner 女士以及全球其他5300万\nQuestions 12 to 15 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n名用户的反馈，调整未来的训练安排。如今，Weiner 女士觉得锻炼很令人兴奋。这是因为每次锻炼都不\n尽相同。因此，这款应用帮助她减重超过25公斤。该应用采用数学方法，可以安排更加细致周密的锻炼计\n划，从而取得最佳效果。然而，一些专家认为，应用程序无法取代人类私人教练。应用程序无法理解人类\n行为，也无法明白除了健康和健身之外，人们还会面临其他相互竞争的需求。此外，人类教练可以在锻炼\n中融入关怀，也能让运动变得有趣且可持续。教练可以监督一个人是否正确完成动作，从而防止受伤。应\n用程序无法察觉这些细微之处。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "intro": "Questions 12 to 15 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 12,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Her work no longer interested her."
+       },
+       {
+        "letter": "B",
+        "text": "Her training app did not fit her."
+       },
+       {
+        "letter": "C",
+        "text": "Her fitness fell into a slump."
+       },
+       {
+        "letter": "D",
+        "text": "Her business deteriorated."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What was the problem Jenny Weiner encountered four years ago?",
+       "翻译": "四年前Jenny Weiner遇到了什么问题?",
+       "定位": "Four years ago, Jenny Weiner was in a fitness slump.\n四年前，珍妮·韦纳的健身状态陷入了低谷。",
+       "信号": "开篇点题句 + 与题干 four years ago 时间对齐。录音开头 Four years ago, Jenny\nWeiner was in a fitness slump. 的时间状语 four years ago 与题干完全对齐，是篇章开篇\n交代背景的点题句，承载本题答案。",
+       "替换": "in a fitness slump ↔ Her fitness fell into a slump.\n同词换句式：介词短语改写成主谓句，核心词 fitness slump 不变",
+       "排除": "A) 未提及\nHer work no longer interested her. 说的是 \"工作不再有趣\"，但录音通篇只谈健身、训练\napp，从未提及她的 work 或兴趣转变，属凭常识脑补的未提及项。\nB) 原词陷阱\nHer training app did not fit her. 借用了原文反复出现的 training 与 app，可录音里 She\nthen discovered the fitness phone app Slimmeretics. 表明 app 是她发现后用来解决问\n题的工具，并非四年前遇到的问题本身，听到 app 就选正中圈套。\n借⽤原⽂：She then discovered the fitness phone app Slimmeretics.\nD) 偷换概念\nHer business deteriorated. 把 \"健身低谷\" 偷换成 \"生意变差\"，business 与原文 fitness\nslump 词形相近、都是 \"某事变糟\" 的格局，但录音谈的是身体健身状态而非商业，方向被\n悄悄换掉。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 13,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Help users keep track of their fitness levels."
+       },
+       {
+        "letter": "B",
+        "text": "Design personalised training programmes."
+       },
+       {
+        "letter": "C",
+        "text": "Strengthen ties among users worldwide."
+       },
+       {
+        "letter": "D",
+        "text": "Select well-qualified human coaches."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What can the fitness phone app Slimmeretics do according to the passage?",
+       "翻译": "根据文章,健身手机应用程序Slimmeretics能做什么?",
+       "定位": "A virtual coach then uses that information to suggest a personalised training regime.\n随后一个虚拟教练会利用这些信息，推荐一套个性化的训练方案。",
+       "信号": "功能描述句：suggest 引出 app 提供的核心服务。A virtual coach then uses that\ninformation to suggest a personalised training regime. 用 suggest（推荐/给出）这一\n动作直接交代了 app 的核心功能——量身定制训练方案，是承载本题答案的功能描述句。",
+       "替换": "suggest a personalised training regime ↔ Design personalised training programmes.\n近义词替换：suggest→Design、regime→programmes，personalised 原样保留",
+       "排除": "A) 原词陷阱\nHelp users keep track of their fitness levels. 看似贴合 app 的智能形象，且原文确有\ngives feedback 与 adjust future training sessions 这类近似 \"追踪/调整\" 的表述，但原文\n说的是据反馈调整训练，从未说帮用户 \"记录健身水平\"，是借相近语境编出的功能。\n借⽤原⽂：the app's artificial intelligence software system gives feedback\nC) 原词陷阱\nStrengthen ties among users worldwide. 借用了原文 its other 53 million users around\nthe world 里 \"全球用户\" 的字眼，可原文只是说 app 收集这些用户的反馈来优化训练，根\n本没提让用户彼此 \"加强联系\"，听到 worldwide users 就选会掉坑。\n借⽤原⽂：its other 53 million users around the world\nD) 原词陷阱\nSelect well-qualified human coaches. 借用原文反复出现的 human personal\ntrainers/coach，可原文明说 app 配的是 A virtual coach（虚拟教练），并非 app 去挑选\n真人教练；末尾还有专家称 apps cannot replace human personal trainers，方向恰相\n反。\n借⽤原⽂：A virtual coach then uses that information\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 14,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are never repeated."
+       },
+       {
+        "letter": "B",
+        "text": "They help enrich her life."
+       },
+       {
+        "letter": "C",
+        "text": "They are of no extreme intensity."
+       },
+       {
+        "letter": "D",
+        "text": "They keep her focused on her goal."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "Why does the passage say Jenny Weiner now finds the workouts exciting?",
+       "翻译": "文章为什么说Jenny Weiner现在觉得锻炼令人兴奋?",
+       "定位": "Now Ms. Weiner finds the workouts exciting. This is because no two are ever the same.\n如今韦纳女士觉得训练很有意思。这是因为没有任何两次训练是相同的。",
+       "信号": "因果信号 This is because 紧跟其后的句子即原因。原文先说她觉得训练有趣，紧接 This is\nbecause no two are ever the same. 用因果信号 This is because 引出原因——没有两次\n训练是一样的，正是本题答案落点。",
+       "替换": "no two are ever the same ↔ They are never repeated.\n肯否结构转换：\"没有两次相同\" = \"从不重复\"，意思等值",
+       "排除": "B) 答非所问\nThey help enrich her life. 听来正面、也像 app 的好处，但题问的是 \"为何觉得训练\nexciting\"，原文给的原因明确是 no two are ever the same，而非 \"丰富生活\"；该项答的\n是别的问题。\nC) 原词陷阱\nThey are of no extreme intensity. 借用了原文 her workouts lacked intensity 中的\nintensity，可那句讲的是四年前训练缺乏强度的旧问题，与 \"现在为何觉得有趣\" 无关，听\n到 intensity 就选即中招。\n借⽤原⽂：her workouts lacked intensity\nD) 原词陷阱\nThey keep her focused on her goal. 借用原文 your desired goals 里的 goal，可原文谈\ngoal 只是说输入资料时填写目标，并未把 \"专注目标\" 说成她觉得训练有趣的原因，原因仍\n是 no two are ever the same。\n借⽤原⽂：your desired goals"
+      }
+     },
+     {
+      "no": 15,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They will not be able to take the place of human personal trainers."
+       },
+       {
+        "letter": "B",
+        "text": "They will not be able to comprehend some of the profiles users put in."
+       },
+       {
+        "letter": "C",
+        "text": "They cannot lead to optimal results with their mathematical approach."
+       },
+       {
+        "letter": "D",
+        "text": "They cannot match humans in arranging meticulous workout schedules."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What do some experts think of fitness apps like Slimmeretics?",
+       "翻译": "一些专家如何看待像Slimmeretics这样的健身应用程序?",
+       "定位": "However, some experts think that apps cannot replace human personal trainers.\n然而，一些专家认为这些 app 无法取代真人私人教练。",
+       "信号": "转折 However + 评价主体 some experts 直接表态。原文前面一直夸 app 效果好，\nHowever, some experts think that apps cannot replace human personal trainers. 用\n转折 However 转向、并由评价主体 some experts 直陈观点，转折后才是本题真意。",
+       "替换": "apps cannot replace human personal trainers ↔\nThey will not be able to take the place of human personal trainers.\n近义短语替换：replace = take the place of，human personal trainers 原样保留",
+       "排除": "B) 原词陷阱\nThey will not be able to comprehend some of the profiles users put in. 借用了原文 It\nwill not comprehend that there are competing interests 的 comprehend，以及输入环\n节的 profile，可原文说 app 不能理解的是 \"人类行为/相互竞争的利益\"，而非看不懂用户\n填的 profiles，对象被偷换。\n借⽤原⽂：It will not comprehend that there are competing interests outside of health and fitness.\nC) 与原文相反\nThey cannot lead to optimal results with their mathematical approach. 盗用了原文\nmathematical approach 与 optimal results，可原文是正面说 The app's mathematical\napproach can arrange a more meticulous workout schedule. This has led to optimal\nresults.——数学方法\"能\"带来最优结果，选项加了 cannot 把极性反了。\n借⽤原⽂：The app's mathematical approach can arrange a more meticulous workout schedule.\nThis has led to optimal results.\nD) 与原文相反\nThey cannot match humans in arranging meticulous workout schedules. 借用原文\nmeticulous workout schedule，可原文是正面称 The app's mathematical approach\ncan arrange a more meticulous workout schedule.——app 能编排更精细的计划，并非\n说它在这点上不如真人，方向相反。\n借⽤原⽂：The app's mathematical approach can arrange a more meticulous workout schedule.\nSection C\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nanswer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer\nSheet 1 with a single line through the centre.\n1 All societies are held together by seven universal moral rules, which include deferring to superiors and\nrespecting the property of others, Oxford University has concluded. Although many cultures are moving\ntowards more liberal, less hierarchical organizations, the new research suggests that traditional power\nstructures and basic values of charity and brotherhood are the cornerstones of successful societies.\n牛津大学得出结论，所有社会都由七条普遍的道德规则维系在一起，其中包括服从上级和尊重他人财产。\n尽管许多文化正朝着更加自由、等级制度更弱的组织形式发展，但这项新研究表明，传统的权力结构以及\n慈善和兄弟情谊等基本价值观，才是成功社会的基石。\n2 The huge study of 60 different cultures around the world found that all communities operate under\nseven basic moral codes. Those universal rules are: help your family, help your group, return favors, be\nbrave, defer to superiors, divide resources fairly, and respect the property of others. The character traits\nheld for every kind of community, be they traditional hunter gatherers or advanced civilizations, helping\nto uphold civilized society and foster social cooperation, researchers found. \"Everyone everywhere shares\na common moral code,\" said Dr. Oliver Scott Curry, lead author and senior researcher at Oxford. \"These\nseven moral rules appear to be universal across cultures, because people face the same social problems.\nEven if some of these traits look right-wing or conservative, for example, deferring to authority, left-\nwing people will still have a group loyalty and deference to someone or something. This shows there\nreally is more that unites us than divides us.\"\n这项针对世界各地60种不同文化的大规模研究发现，所有群体都遵循七项基本的道德准则。这些普遍规则\n是：帮助家人，帮助群体，回报他人的帮助，勇敢，服从上级，公平分配资源，以及尊重他人的财产。研\n究人员发现，无论是传统的狩猎采集者群体，还是先进文明，各类社会都重视这些品格；这些品格有助于\n维护文明社会并促进社会合作。“每个地方的每个人都拥有共同的道德准则，”牛津大学首席作者兼高级研\n究员奥利弗·斯科特·柯里博士说，“这七条道德规则之所以在不同文化中都具有普遍性，是因为人们面临着\n相同的社会问题。即便其中一些品格看起来属于右翼或保守立场，例如服从权威，左翼人士仍然会表现出\n对某个群体的忠诚，以及对某个人或某种事物的服从。这表明，真正将我们联结在一起的因素多于分裂我\n们的因素。”\n3 The study published in Current Anthropology is the largest and most comprehensive and widespread\nsurvey of morals ever conducted and aimed to find out whether different societies had different versions\nof morality. The team accessed the world's best archives to analyze accounts from more than 600 sources\nof 60 societies around the world. They found that the seven rules were considered morally good in all\nsocieties and were observed across all continents, religions and politics. However, some communities\nvalued certain rules more highly than others. Dr. Curry hopes that this research helps to promote mutual\nunderstanding between people of different cultures and appreciation of what we have in common and\nhow and why we differ. Co-author professor Harvey Whitehouse said social scientists should now set\nabout testing the theory in the field, rather than relying on old data. \"This study was based on historical\ndescriptions of cultures around the world,\" he said. \"These descriptions were made independent of and\nQuestions 16 to 18 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nprior to the theory we're testing. In future, if social scientists are serious about testing theories of\nmorality, they will need to gather new data, more systematically, out in the field.\"\n这项发表于《当代人类学》的研究，是迄今"
+      }
+     }
+    ]
+   },
+   {
+    "from": 16,
+    "to": 18,
+    "intro": "Questions 16 to 18 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 16,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "All societies are built upon the cornerstones of basic values."
+       },
+       {
+        "letter": "B",
+        "text": "Everyone everywhere demonstrates seven character traits."
+       },
+       {
+        "letter": "C",
+        "text": "All societies are kept together by seven basic moral rules."
+       },
+       {
+        "letter": "D",
+        "text": "Everyone everywhere shares a universal moral standard."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What do we learn from the conclusion of the Oxford University researchers?",
+       "翻译": "我们从牛津大学研究人员的结论中了解到什么？",
+       "定位": "All societies are held together by seven universal moral rules, which include deferring to\nsuperiors and respecting the property of others, Oxford University has concluded.\n牛津大学得出结论：所有社会都靠七条普世道德规则维系在一起，其中包括服从尊长、尊重\n他人财物。",
+       "信号": "结论标志词 concluded。句末的 Oxford University has concluded 是明确的结论信号，\n加之这句出现在篇章开头点题处，正是篇章独白把核心论点摆在开头的典型位置，听到\nconcluded 就该锁定这句是答案句。",
+       "替换": "All societies are held together by seven universal moral rules ↔\nAll societies are kept together by seven basic moral rules\nheld together 同义改写为 kept together\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nAll societies are built upon the cornerstones of basic values. 把第一段后文的 basic\nvalues of charity and brotherhood are the cornerstones of successful societies 的原\n词 cornerstones、basic values 搬了过来，但那句讲的是成功社会的基石，并非研究的总\n结论本身，听到熟词就选会落进这个陷阱。\n借⽤原⽂：basic values of charity and brotherhood are the cornerstones of successful societies\nB) 偷换概念\nEveryone everywhere demonstrates seven character traits. 借了原文出现过的 seven\n和第二段的 The character traits held for every kind of community，但研究的结论说的\n是七条道德规则（rules），而非七种性格特质，把 rules 偷换成 character traits 就跑偏\n了。\n借⽤原⽂：The character traits held for every kind of community\nD) 偷换概念\nEveryone everywhere shares a universal moral standard. 用了第二段 Everyone\neverywhere shares a common moral code 的熟悉句式，但原文说的是共享一套七条规则\n的道德准则（code），D 把它笼统说成 a universal moral standard，丢掉了结论里七条\n规则这一核心，不如 C 精确对应题干问的结论。\n借⽤原⽂：Everyone everywhere shares a common moral code"
+      }
+     },
+     {
+      "no": 17,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Ascertain whether deferring to authority was confined to right-wing people."
+       },
+       {
+        "letter": "B",
+        "text": "Find out whether different societies had different versions of morality."
+       },
+       {
+        "letter": "C",
+        "text": "Make clear whether all societies faced the same moral issues."
+       },
+       {
+        "letter": "D",
+        "text": "Find out whether left-wing people still had a group loyalty."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What did the new study by Oxford researchers aim to do?",
+       "翻译": "牛津研究人员的新研究旨在做什么？",
+       "定位": "The study published in Current Anthropology is the largest and most comprehensive and\nwidespread survey of morals ever conducted and aimed to find out whether different societies\nhad different versions of morality.\n这项发表于《当代人类学》的研究是有史以来规模最大、最全面、覆盖最广的道德调查，旨\n在弄清不同社会是否有不同版本的道德观。",
+       "信号": "意图标志 aimed to find out。句中的 aimed to find out whether different societies\nhad different versions of morality 用 aimed to 直陈研究目的，这是目的题最直接的信\n号，听到 aimed to 即可锁定。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "aimed to find out whether different societies had different versions of morality ↔\nFind out whether different societies had different versions of morality\n近乎原句，仅去掉 aimed to",
+       "排除": "A) 原词陷阱\nAscertain whether deferring to authority was confined to right-wing people. 把第二\n段 Dr. Curry 那句里的 deferring to authority 和 right-wing 原词搬来，但那是他举例说明\n规则的普世性，并非这项研究本身要弄清的目标，听到熟词就选会被带偏。\n借⽤原⽂：deferring to authority\nC) 偷换概念\nMake clear whether all societies faced the same moral issues. 听上去和研究目的沾\n边，但原文目的是查不同社会是否有不同版本的道德，C 反向说成所有社会是否面对相同道\n德问题，方向被改了。\n借⽤原⽂：whether different societies had different versions of morality\nD) 原词陷阱\nFind out whether left-wing people still had a group loyalty. 借了第二段 left-wing\npeople will still have a group loyalty 的原话，但那是 Dr. Curry 论证规则普世性的例子，\n不是研究要查明的目标，属典型的盗用原句却答非所问。\n借⽤原⽂：left-wing people will still have a group loyalty"
+      }
+     },
+     {
+      "no": 18,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Make independent descriptions of cultures around the world."
+       },
+       {
+        "letter": "B",
+        "text": "Strive to understand the basic differences between peoples."
+       },
+       {
+        "letter": "C",
+        "text": "Appreciate the foundational value of the existing data."
+       },
+       {
+        "letter": "D",
+        "text": "Carry out systematic field studies to gather new data."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does Harvey Whitehouse think social scientists should do to theories of morality?",
+       "翻译": "Harvey Whitehouse认为社会科学家应该如何对待道德理论？",
+       "定位": "In future, if social scientists are serious about testing theories of morality, they will need to\ngather new data, more systematically, out in the field.\n今后，社会科学家若真要检验道德理论，就需要更系统地到实地去采集新数据。",
+       "信号": "建议信号 will need to + 转折 rather than。Whitehouse 先说 should now set about\ntesting the theory in the field, rather than relying on old data，再用 they will need\nto gather new data, more systematically, out in the field 点明做法；need to 是建议信\n号，rather than relying on old data 则用对比把落点推向新数据。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "gather new data, more systematically, out in the field ↔\nCarry out systematic field studies to gather new data.\nsystematically 名词化、out in the field 转为 field studies",
+       "排除": "A) 原词陷阱\nMake independent descriptions of cultures around the world. 搬了原文 These\ndescriptions were made independent of and prior to the theory we're testing 的原词\nindependent、descriptions，但那是在说本研究所依据的旧资料的来历，不是\nWhitehouse 主张今后该做的事，时间方向相反。\n借⽤原⽂：These descriptions were made independent of and prior to the theory we're testing\nB) 张冠李戴\nStrive to understand the basic differences between peoples. 借了第三段 Dr. Curry 那\n句 appreciation of what we have in common and how and why we differ 的差异话\n题，但那是 Curry 的期望，且题干问的是 Whitehouse 的主张，张冠李戴又跑了题。\n借⽤原⽂：appreciation of what we have in common and how and why we differ\nC) 与原文相反\nAppreciate the foundational value of the existing data. 里的 existing data 恰是\nWhitehouse 用 rather than relying on old data 明确否定的对象，他主张采集新数据，C\n取了被否定的旧数据一侧，方向反了。\n借⽤原⽂：rather than relying on old data\n1 When it comes to food, color is money. Food companies know that better color gives better prices, so\nthey ensure that their products are attractive in color to bolster earnings. Oranges, for example, have to\nmeet specific color standards. And oranges are just the beginning. There are color standards for foods\nincluding French fries, tomatoes, pumpkins, olives, honey and cherries.\n说到食品，颜色就是金钱。食品公司深知，颜色越好，价格就越高，因此它们会确保产品的色泽具有吸引\n力，以增加收益。例如，橙子必须符合特定的色泽标准。而橙子还只是开始。包括炸薯条、西红柿、南\n瓜、橄榄、蜂蜜和樱桃在内的食品，都有相应的色泽标准。\n2 The attention to color is for good reason. For all the talk of the tongue, our eyes really might be the\nmost important part of the eating experience. A great number of our brain functions are dedicated to\nprocessing vision, while only a percent or two is given over to taste faculties, and the result is that color\nactually changes how we taste food.\n人们之所以如此重视颜色，是有充分理由的。尽管人们总是在谈论舌头，但我们的眼睛实际上可能是饮食\n体验中最重要的部分。我们大脑的大量功能都用于处理视觉信息，而分配给味觉功能的只有百分之一或百\n分之二，其结果是，颜色确实会改变我们品尝食物时的感受。\n3 Scientists have demonstrated many times the importance of color to taste. In a 1980s study, for\nexample, test participants were asked to name the flavor of the beverage they were drinking without\nbeing able to see that beverage. Only one in five was able to identify it as orange. But when they were\nQuestions 19 to 21 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nallowed to see what they were drinking which was orange in color, each of them identified the orange\nflavor. And when a drink that was lime flavor was colored orange, nearly half of respondents identified\nthe flavor of the beverage as orange. None made that mistake when the beverage was green in color.\nWhat's happening when someone fails to identify the flavor of a beverage they can't see or that has an\nabnormal color? Is it that participants can't discern what the flavor is, and so rely on visual cues? Or\ndoes color actually change the experience of taste? The key to these questions is the effect of color on\nexpectation. The brain makes predictions using color. These predictions rely on expectations that come\nfrom experience. Research shows that we're all born liking sweet things and desire to eat them, but we\naren't born knowing what the sweet things we crave look like. So we need to learn this over time. The\nbrain gets information from the environment. And we learn, for example, that fruits go from green and\nsour to red and ripe and sweet. Thus, if we see a green berry, we equate its color with a sour taste, and\njust looking at a red fruit will activate our expectations that it will taste sweet and delicious.\n科学家多次证明了颜色对味觉的重要性。例如，在20世纪80年代的一项研究中，实验参与者被要求说出\n所饮用饮料的味道，但他们无法看到饮料本身。只有五分之一的人能够辨认出那是橙子味。然而，当他们\n可以看到自己所饮用的饮料，而饮料呈橙色时，每个人都辨认出了橙子味。当一杯青柠味饮料被染成橙色\n时，近一半的受访者将饮料的味道辨认为橙子味。而当饮料呈绿色时，没有人犯这样的错误。当一个人无\n法辨认出自己看不见的饮料，或颜色异常的饮料的味道时，究竟发生了什么？是因为参与者无法分辨出它\n是什么味道，所以依赖视觉线索吗？还是颜色确实改变了味觉体验？这些问题的关键在于颜色对预期的影\n响。大脑会利用颜色作出预测，而这些预测依赖于来自经验的预期。研究表明，我们生来就喜欢甜食，也\n渴望食用甜食，但我们并不是天生就知道自己渴望的甜食看起来是什么样子。因此，我们需要随着时间的\n推移逐渐学会这一点。大脑从环境中获取信息。例如，我们会了解到，水果会从绿色、酸涩变成红色、成\n熟和甜美。因此，如果我们看到一颗绿色的浆果，就会将其颜色与酸味联系起来；而仅仅看到一个红色的\n水果，就会激活我们对其味道甜美可口的预期。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 19,
+    "to": 21,
+    "intro": "Questions 19 to 21 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 19,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They might be the most important part of our eating experience."
+       },
+       {
+        "letter": "B",
+        "text": "They can activate our brain functions in a most direct fashion."
+       },
+       {
+        "letter": "C",
+        "text": "They can be viewed as the windows to our soul."
+       },
+       {
+        "letter": "D",
+        "text": "They could mislead us in more ways than one."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the speaker say about our eyes?",
+       "翻译": "讲话者关于我们的眼睛说了什么?",
+       "定位": "For all the talk of the tongue, our eyes really might be the most important part of the\neating experience.\n尽管人们老在谈论舌头（的味觉），我们的眼睛或许才真正是吃这件事里最重要的部分。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "让步 For all… + 强调 really might。信号是句首让步结构 For all the talk of the tongue\n（\"尽管都在说舌头\"）后面才抛出真正主张，再加 our eyes really might be the most\nimportant part 里的 \"really\" 加重语气——让步之后、被强调的那句才是说话人的落点，\n正是答案句。",
+       "替换": "our eyes really might be the most important part of the eating experience ↔\nThey might be the most important part of our eating experience.\n近乎原句、They 替 our eyes",
+       "排除": "B) 偷换概念\nB 盗用了第 2 段原词 brain functions。原文说 A great number of our brain functions\nare dedicated to processing vision——是 \"很多脑功能用于处理视觉\"，主语是脑功能、\n用来佐证 eyes 重要；B 把它倒过来说成 \"眼睛激活脑功能\"，还加了原文没有的 \"in a most\ndirect fashion\"，是偷换概念，且没回答 \"说话人对 eyes 的核心论断\"。\n借⽤原⽂：A great number of our brain functions are dedicated to processing vision\nC) 未提及\nC 借用了关于眼睛的常见俗语 \"心灵的窗户\"，听着像常识、最易顺口选中，但整篇录音只把\n眼睛和 \"eating experience（吃的体验）\" 挂钩，从未说眼睛是 \"心灵的窗户\"，属原文未提\n及，凭常识选它就中招。\nD) 与原文相反\nD 说眼睛会 mislead us（误导我们），是贬义。但答案句对眼睛是高度肯定——our eyes\nreally might be the most important part of the eating experience，说话人在抬高眼睛\n而非贬低。D 的态度与原文相反，故排除。\n借⽤原⽂：our eyes really might be the most important part of the eating experience"
+      }
+     },
+     {
+      "no": 20,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It attracts food companies' growing attention."
+       },
+       {
+        "letter": "B",
+        "text": "It adversely impacts one's eating experience."
+       },
+       {
+        "letter": "C",
+        "text": "It invariably determines how food sells."
+       },
+       {
+        "letter": "D",
+        "text": "It changes the way people taste food."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does color actually do according to this lecture?",
+       "翻译": "根据这次讲座,颜色实际上起什么作用?",
+       "定位": "And the result is that color actually changes how we taste food.\n其结果就是，颜色实际上改变了我们品尝食物的方式。",
+       "信号": "结果词 the result is + actually。信号是因果收束词 the result is that（\"其结果是\"）领出\n全段结论，又叠加 color actually changes how we taste food 里的 \"actually\"，与题干\n\"actually do\" 直接呼应——结果句 + actually 强调，这就是答案句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "color actually changes how we taste food ↔ It changes the way people taste food.\nhow we taste = the way people taste",
+       "排除": "A) 答非所问\nA 盗用第 1 段背景里的 \"food companies\"。原文确说 Food companies know that\nbetter color gives better prices，但那是讲公司在意颜色的背景，不是回答 \"color\nactually do（颜色实际起什么作用）\"；且原文是公司已经关注，A 说 \"growing attention\n（关注在增长）\" 也无依据，属答非所问。\n借⽤原⽂：Food companies know that better color gives better prices\nB) 与原文相反\nB 借 eating experience 这个原文反复出现的词（第 2 段就有 the eating experience），\n却安上 \"adversely impacts（负面影响）\"。原文从头到尾把颜色讲成 \"改变味觉、帮助判\n断\" 的中性甚至有用的作用，从没说颜色 \"负面影响\" 吃的体验，态度相反，排除。\n借⽤原⽂：the most important part of the eating experience\nC) 过度推断\nC 盗用第 1 段 \"color is money / better prices\" 的卖钱话题，推成 It invariably\ndetermines how food sells.。原文只说 better color gives better prices（更好的颜色卖\n更好的价），是 \"有助于\"，C 用绝对词 \"invariably（无一例外地决定）\" 把话说死，超出原\n文，属过度推断。\n借⽤原⽂：better color gives better prices"
+      }
+     },
+     {
+      "no": 21,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Enhance the taste."
+       },
+       {
+        "letter": "B",
+        "text": "Make predictions."
+       },
+       {
+        "letter": "C",
+        "text": "Identify distinct flavors."
+       },
+       {
+        "letter": "D",
+        "text": "Enrich the eating experience."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the brain use color to do?",
+       "翻译": "大脑利用颜色做什么?",
+       "定位": "The brain makes predictions using color.\n大脑利用颜色来做出预测。",
+       "信号": "brain + color 同现的机制句。信号是录音第一次把 The brain 和 using color 放进同一\n句、直接给出动作的机制句 The brain makes predictions using color——题干问 \"大脑用\n颜色做什么\"，正是这句把主语、工具、动作三者一次说全，即答案句。",
+       "替换": "The brain makes predictions using color ↔ Make predictions.\nmakes predictions = Make predictions\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 未提及\nA 说 Enhance the taste.（增强味道），听着像 \"颜色让吃更好\" 的常识，但录音讲的是颜\n色让大脑做预测、形成对甜/酸的预期，从没说颜色 \"增强\" 味道本身，属原文未提及。\nC) 张冠李戴\nC 盗用第 3 段实验里的原词 \"identify the flavor\"。原文 each of them identified the\norange flavor 说的是 \"实验参与者借助看到颜色去辨认味道\"，是讲颜色影响味觉的证据；\n题问的是 \"大脑用颜色做什么\"，答案是 \"做预测\"，C 把实验现象当成大脑机制本身，属张冠\n李戴、答非所问。\n借⽤原⽂：each of them identified the orange flavor\nD) 未提及\nD 说 Enrich the eating experience.（丰富吃的体验），借用了贯穿全篇的 \"eating\nexperience\" 话题词，但原文说大脑用颜色是去 \"做预测、形成味觉预期\"，从没说颜色用来\n\"丰富\" 吃的体验，属原文未提及。\n1 Searching for meaning is something many of us experience throughout our lives. For some, this\nmeaning is religious, some political and some interpersonal. And having a sense of meaning can bring\nus happiness.\n寻找意义是我们许多人一生都会经历的事情。对一些人来说，这种意义是宗教上的；对一些人来说，是政\n治上的；对另一些人来说，则是人际关系方面的。而拥有意义感能够带给我们幸福。\n2 A new study looks at the relationship between meaning and happiness in the context of financial\nresources. Rhea Catapano from the University of Toronto and colleagues find meaning is a far weaker\npredictor of happiness for rich people than poorer people, suggesting economic resources can impact how\nwe experience meaning. The team analysed data from over 500,000 people across 123 countries. The\nfirst study used data from a daily poll of US residents collected between 2013 and 2015. Well-being was\ntracked using measures of positive affect—whether, during the day before they were surveyed,\nparticipants had smiled or laughed a lot or experienced a lot of happiness. Meaning was measured\nthrough a daily \"purpose index\", which explored the extent to which participants felt that they like what\nthey do every day and are motivated to achieve their goals. Finally, income levels were assessed. The\nresults showed that the correlation between meaning and happiness was strongest among those in lower\nincome brackets. But as income levels increased, the correlation became weaker. The second study\nlooked at worldwide data. Happiness was measured using the same questions as in the first study, while\nmeaning was measured using the single question: \"Do you feel your life has an important purpose or\nmeaning?\" Again, the strength of the relationship between meaning and happiness depended on\nparticipants' income: meaning had a greater influence on happiness for those on lower incomes compared\nto those in higher brackets. In the final study, French participants indicated the extent to which they felt\nthey led a purposeful and meaningful life and how much they considered themselves a happy person.\nFinally, rather than using specific income brackets, they placed themselves on a \"social ladder\",\nQuestions 22 to 25 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nrepresenting where they stand in society with regard to wealth, education, and career. The results from\nthe study duplicated those of the first two.\n一项新研究考察了在财务资源背景下意义与幸福之间的关系。多伦多大学的里娅·卡塔帕诺及其同事发现，\n对于富裕人群而言，意义是幸福感的预测因素，其作用远弱于对较贫困人群的作用，这表明经济资源可能\n会影响我们体验意义的方式。研究团队分析了来自123个国家的50多万人的数据。第一项研究使用了2013\n年至2015年间收集的美国居民每日民意调查数据。研究人员通过积极情绪指标追踪幸福感，即调查前一\n天，参与者是否曾多次微笑或大笑，或体验到很强的幸福感。意义感则通过每日的“目标指数”进行测量，\n该指数考察参与者在多大程度上觉得自己喜欢每天所做的事情，并且有动力实现自己的目标。最后，研究\n人员评估了收入水平。结果显示，意义与幸福之间的相关性在收入较低的人群中最强。但随着收入水平提\n高，这种相关性逐渐减弱。第二项研究考察了全球数据。幸福感采用与第一项研究相同的问题进行测量，\n而意义感则通过一个单一问题进行测量：“你是否觉得自己的生活具有重要的目标或意义？”同样，意义与\n幸福之间关系的强弱取决于参与者的收入：与收入较高的人群相比，意义对低收入人群幸福感的影响更\n大。在最后一项研究中，法国参与者表明了自己在多大程度上觉得过着有目标且有意义的生活，以及他们\n在多大程度上认为自己是一个幸福的人。最后，他们没有按照具体收入阶层进行划分，而是将自己置于一\n架“社会阶梯”上，以代表自己在社会中就财富、教育和职业而言所处的位置。该研究的结果与前两项研究\n的结果一致。\n3 So overall, meaning and happiness had a stronger relationship in those with fewer resources than those\nwith more. This might be the case because rich individuals have more access to other sources of\nhappiness—many of which will be external, like lack of stress or community. Thus, a focus on an\ninternal sense of satisfaction, purpose or meaning is less important.\n总的来说，资源较少的人群中，意义与幸福之间的关系比资源较多的人群更强。这可能是因为富裕人士更\n容易获得其他幸福来源，其中许多来源是外部的，例如较少的压力或社区支持。因此，对内在满足感、目\n标感或意义感的关注就没有那么重要了。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 22,
+    "to": 25,
+    "intro": "Questions 22 to 25 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 22,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Social status."
+       },
+       {
+        "letter": "B",
+        "text": "Financial resources."
+       },
+       {
+        "letter": "C",
+        "text": "Meaning."
+       },
+       {
+        "letter": "D",
+        "text": "Happiness."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the speaker say many of us search for throughout our lives?",
+       "翻译": "说话人说我们许多人终其一生都在寻找什么?",
+       "定位": "Searching for meaning is something many of us experience throughout our lives.\n追寻意义，是我们许多人一生中都会经历的事。",
+       "信号": "开篇点题句即答案。录音第一句 Searching for meaning is something many of us\nexperience throughout our lives 与题干 throughout our lives 逐词呼应，是典型的‘开篇\n点题’信号——篇章独白常把核心对象放在第一句领出，这里把 meaning 摆在句首作主语，\n正是答案所在。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "Searching for meaning ↔ Meaning\n动名词短语取其宾语名词",
+       "排除": "D) 原词陷阱\n录音紧接着说 having a sense of meaning can bring us happiness，happiness 在这里\n是‘意义带来的结果’，不是‘人们追寻的东西’。选项 Happiness 盗用了这个刚听到的原词，\n但答非所问——题目问的是 search for 的对象。\n借⽤原⽂：having a sense of meaning can bring us happiness\nB) 原词陷阱\nin the context of financial resources 里 financial resources 是这项研究的考察背景/变\n量，全篇没说它是‘人们一生追寻的东西’。选项 Financial resources 盗用了后文反复出现的\n财富一词来诱选。\n借⽤原⽂：in the context of financial resources\nA) 未提及\nFor some, this meaning is religious, some political and some interpersonal 列举的是\n意义的种类（宗教、政治、人际），通篇并未把 social status（社会地位）说成人们追寻的\n东西，属无中生有。"
+      }
+     },
+     {
+      "no": 23,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Their effect on people's happiness has long been overstated."
+       },
+       {
+        "letter": "B",
+        "text": "Their influence on people's life varies with social contexts."
+       },
+       {
+        "letter": "C",
+        "text": "They can affect people's experience of meaning."
+       },
+       {
+        "letter": "D",
+        "text": "They can ensure people's overall well-being."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What do Rhia Catapano and colleagues find about economic resources?",
+       "翻译": "Rhia Catapano及其同事关于经济资源有什么发现?",
+       "定位": "Rhea Catapano from the University of Toronto and colleagues find meaning is a far weaker\npredictor of happiness for rich people than poorer people, suggesting economic resources can\nimpact how we experience meaning.\n多伦多大学的 Rhea Catapano 及其同事发现，对富人而言，意义对幸福的预测作用远弱于\n穷人，这表明经济资源会影响我们体验意义的方式。",
+       "信号": "find…suggesting 引出结论。录音用 find meaning is a far weaker predictor of\nhappiness…suggesting economic resources can impact how we experience meaning\n把研究结论端出来：动词 find 直接对应题干的 find，而 suggesting 之后那半句正是对‘经\n济资源起什么作用’的定性回答，是结论信号最集中处。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "economic resources can impact how we experience meaning ↔\nThey can affect people's experience of meaning\nimpact=affect 同义替换\neconomic resources ↔ They\n代词回指经济资源",
+       "排除": "D) 偷换概念\n录音说财富影响的是 how we experience meaning（体验意义的方式），并未说它能‘保证\n整体幸福’。选项 They can ensure people's overall well-being 借用了全篇高频词\nhappiness 的近义概念 well-being，还把‘影响’夸大成‘保证（ensure）’，对象与程度都改\n了。\n借⽤原⽂：economic resources can impact how we experience meaning\nA) 未提及\nmeaning is a far weaker predictor of happiness for rich people than poorer people\n谈的是‘穷富之间预测力强弱不同’，从未说‘财富对幸福的影响被长期夸大’。选项 Their\neffect on people's happiness has long been overstated 凭空造出一个‘被夸大’的评价，\n是无中生有，正应了预读对 overstated 这个程度词的预警。\nB) 原词陷阱\n录音说差异取决于 income（收入高低），而非 social contexts（社会环境）。第三项研究\n里虽有 social ladder（社会阶梯）一词，但那是测量财富地位的工具，不是‘随社会环境而\n变’。选项 Their influence on people's life varies with social contexts 盗用了 social 这\n个原词来制造熟悉感。\n借⽤原⽂：they placed themselves on a \"social ladder\""
+      }
+     },
+     {
+      "no": 24,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It used questions totally different from those in their first study."
+       },
+       {
+        "letter": "B",
+        "text": "It focused on the sense of meaning of French participants."
+       },
+       {
+        "letter": "C",
+        "text": "It analysed cases from a daily poll of US residents."
+       },
+       {
+        "letter": "D",
+        "text": "It examined data collected from multiple countries."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What do we learn about Rhia Catapano and colleagues' second study?",
+       "翻译": "关于Rhia Catapano及其同事的第二项研究,我们了解到什么?",
+       "定位": "The second study looked at worldwide data.\n第二项研究考察的是全球范围的数据。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "序数词 second 直接定位。录音用序数词把三项研究串起来：first study…second study…\nfinal study。题干问 second study，就听 The second study looked at worldwide data\n这句——worldwide data（全球数据）是这项研究区别于前后两项的核心特征，序数词是\n最干净的定位信号。",
+       "替换": "worldwide data ↔ data collected from multiple countries\nworldwide=multiple countries",
+       "排除": "C) 张冠李戴\nThe first study used data from a daily poll of US residents 明说‘分析美国居民每日民调’\n的是第一项研究，不是第二项。选项 It analysed cases from a daily poll of US residents\n盗用了 daily poll of US residents 这串原话，但安到了错的研究上。\n借⽤原⽂：The first study used data from a daily poll of US residents\nB) 张冠李戴\nIn the final study, French participants indicated 表明‘聚焦法国被试’的是最终那项研究，\n而非第二项。选项 It focused on the sense of meaning of French participants 盗用\nFrench participants 这一原词，错配到第二项研究上。\n借⽤原⽂：In the final study, French participants indicated\nA) 与原文相反\n录音说第二项研究 Happiness was measured using the same questions as in the first\nstudy，幸福度用的是与第一项‘相同’的问题；选项 It used questions totally different\nfrom those in their first study 恰好把 same（相同）反说成 totally different（全然不\n同），正话反说。\n借⽤原⽂：Happiness was measured using the same questions as in the first study"
+      }
+     },
+     {
+      "no": 25,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They might have more access to external sources of happiness."
+       },
+       {
+        "letter": "B",
+        "text": "They might focus on an individual sense of satisfaction or meaning."
+       },
+       {
+        "letter": "C",
+        "text": "They might be less easily affected by a community's overall feeling."
+       },
+       {
+        "letter": "D",
+        "text": "They might be less adversely impacted by failure to achieve a purpose."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "Why do meaning and happiness have a weaker relationship in those with\nmore resources?",
+       "翻译": "为什么在拥有更多资源的人群中,意义和幸福之间的关系更弱?",
+       "定位": "This might be the case because rich individuals have more access to other sources of\nhappiness—many of which will be external, like lack of stress or community.\n之所以如此，可能是因为富人能接触到更多其他的幸福来源——其中许多是外部的，比如没\n有压力、或拥有社群。",
+       "信号": "because 引出原因。录音用 This might be the case because rich individuals have\nmore access to other sources of happiness 给出解释，because 是最直接的因果信号，\n其后那句正是‘富人为何关系更弱’的答案；后面 many of which will be external 进一步点\n明这些来源是‘外部的’。",
+       "替换": "rich individuals have more access to other sources of happiness ↔\nThey might have more access to external sources of happiness\nnear-原词复现+补 external",
+       "排除": "B) 原词陷阱\n录音末句 a focus on an internal sense of satisfaction, purpose or meaning is less\nimportant 说‘对内部满足/意义的关注变得不那么重要’，这是‘外部来源多’导致的结果，且\n方向是‘内部变次要’，并非‘富人聚焦内部满足’。选项 They might focus on an individual\nsense of satisfaction or meaning 盗用 internal/satisfaction/meaning 这串原词，却把\n因果与方向都说反了。\n借⽤原⽂：a focus on an internal sense of satisfaction, purpose or meaning is less important\nC) 偷换概念\n录音的 like lack of stress or community 把 community（社群）举例为‘外部幸福来源之\n一’，而选项 They might be less easily affected by a community's overall feeling 把\ncommunity 改造成‘群体的整体情绪’并说富人‘不易受其影响’，与原文‘社群是一种幸福来源’\n完全不是一回事。\n借⽤原⽂：like lack of stress or community\nD) 未提及\n录音通篇没说富人‘较少受目标未达成的负面打击’。选项 They might be less adversely\nimpacted by failure to achieve a purpose 借 purpose 一词（录音里 purpose 多次出\n现）拼出一个原文未提的因果，属无中生有。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nWe'll go through the main points together now.\n第1段，第6句\nIt is evident that you are a hard worker.\n第3段，第2句\nFurthermore, you have strong analytical skills and attention to detail.\n第3段，第4句\nW: Oh, there's no need.\n第8段，第1句\nLook, all I'm going to say is that it was never my intention to offend anyone.\n第12段，第2句\nWhat has given rise to some complaints about the woman?\n第3题题干\nI come from a small town where healthcare was never the best.\n第2段，第2句\nAnd I certainly wouldn't be here without their support.\n第4段，第4句\nAt the end of the day, I've always been surrounded by a positive environment\nconducive to my working hard and pursuing my dreams.\n第4段，第6句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nM: Is there any medical branch that you would like to specialize in?\n第5段，第1句\nWe like to think of ourselves as a prestigious institution with a highly competitive\nand promising student body.\n第9段，第3句\nYou do get top grades here and there, but you are not very… Shall we say\n\"consistent\"?\n第11段，第3句\nMore often than not, you then have to choose photos that include a street sign, as\nthis apparently provides solid evidence to your computer that you are, in fact, a\nhuman being.\n第1段，第3句\nIt's no small wonder most of us forget our passwords more often than our keys.\n第2段，第1句\nNow a new peer-reviewed study by researchers at Aalto University in Finland is\nattempting to figure out why we forget our passwords in order to help put an end\nto this frustrating phenomenon.\n第2段，第2句\nTheir findings suggest that how likely you are to remember your password has less\nto do with the password itself and more to do with how often you anticipate using\nit.\n第2段，第3句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nWhich is to say: you are far more likely to remember a complicated password if\nyou know you'll frequently be using it to log into an account than you are to\nremember a simple password for an account that you don't expect to log into very\noften.\n第2段，第4句\nPut an end to the hacking phenomenon.\n第10题，A\nWhat do the researchers advise websites to do at the end of the passage?\n第11题题干\nA personal trainer who might push her was out of the question.\n第1段，第5句\nThis is because no two are ever the same.\n第1段，第12句\nAs a result, the app has helped her to lose more than 25 kilograms.\n第1段，第13句\nHowever, some experts think that apps cannot replace human personal trainers.\n第1段，第16句\nAdditionally, a human trainer can add compassion to the workout.\n第1段，第19句\nThey will not be able to take the place of human personal trainers.\n第15题，A\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nAll societies are held together by seven universal moral rules, which include\ndeferring to superiors and respecting the property of others, Oxford University has\nconcluded.\n第1段，第1句\nAlthough many cultures are moving towards more liberal, less hierarchical\norganizations, the new research suggests that traditional power structures and\nbasic values of charity and brotherhood are the cornerstones of successful\nsocieties.\n第1段，第2句\nThe character traits held for every kind of community, be they traditional hunter\ngatherers or advanced civilizations, helping to uphold civilized society and foster\nsocial cooperation, researchers found.\n第2段，第3句\nThese seven moral rules appear to be universal across cultures, because people\nface the same social problems.\n第2段，第5句\nThis shows there really is more that unites us than divides us.\n第2段，第7句\nThe study published in Current Anthropology is the largest and most\ncomprehensive and widespread survey of morals ever conducted and aimed to find\nout whether different societies had different versions of morality.\n第3"
+      }
+     }
+    ]
+   }
+  ],
+  "cloze": {
+   "section": "A",
+   "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+   "paragraphs": [
+    "With the rapid progress in the economy, it is natural that people's ideology is bound for change. Being  __26__  is no longer a virtue to some people, and they are not alone in holding this view. Each might have different viewpoints on how to lead one's lifestyle: some prefer simplicity, some love luxuries, some spend  __27__  , some accumulate as much as they can like a country mouse. As I was born poor and in the countryside, the simple rural life seldom loses its  __28__  to me, but as my station changes, I have an opportunity to  __29__  with the newly rich, an experience which has revolutionized my view of lifestyle.",
+    "It is evil or sinful to spend little and to save much, an idea only recently being revealed to me. Actually the whole world is in a  __30__  to borrow and to spend, with the USA leading the trend. The USA is still the richest and most powerful country in the world, but the  __31__  is that they borrow money from us. Though a  __32__  of economics, at least I know that investing with borrowed money will turn the borrower into the  __33__  rather than the decent and kind lender. An apparent case is real estate. Those who are  __34__  and have got loans from the bank become relatively rich by selling their purchased home at a price several folds higher. Even education is not immune from this theory. Many of those poor parents who have the vision to send their children to college have benefited from this investment, even though they have to  __35__  a living. It is reasonable to conclude that spending is praiseworthy, supposing it is not beyond your means."
+   ],
+   "bank": [
+    {
+     "letter": "A",
+     "word": "appeal"
+    },
+    {
+     "letter": "B",
+     "word": "extravagantly"
+    },
+    {
+     "letter": "C",
+     "word": "intrinsically"
+    },
+    {
+     "letter": "D",
+     "word": "irony"
+    },
+    {
+     "letter": "E",
+     "word": "layman"
+    },
+    {
+     "letter": "F",
+     "word": "literally"
+    },
+    {
+     "letter": "G",
+     "word": "majestic"
+    },
+    {
+     "letter": "H",
+     "word": "malicious"
+    },
+    {
+     "letter": "I",
+     "word": "meadow"
+    },
+    {
+     "letter": "J",
+     "word": "mingle"
+    },
+    {
+     "letter": "K",
+     "word": "predator"
+    },
+    {
+     "letter": "L",
+     "word": "rage"
+    },
+    {
+     "letter": "M",
+     "word": "scrape"
+    },
+    {
+     "letter": "N",
+     "word": "shrewd"
+    },
+    {
+     "letter": "O",
+     "word": "thrifty"
+    }
+   ],
+   "blanks": [
+    {
+     "no": 26,
+     "answer": "O",
+     "explain": {
+      "词性槽": "Being ___ 是动名词作主语，空位须填形容词作表语",
+      "依据": "全文主题是「省与花」，被评为美德的正是「节俭」\n结合 overview 与下一段 It is evil or sinful to spend little and to save much，作者反思\n的正是把「节俭/少花多存」当美德这件事；此处需要一个表「节俭」的形容词，thrifty 精\n准对应；它也与第 27 题的 extravagantly 形成全文核心对照。",
+      "竞争词": "G) majestic 「雄伟的」与个人生活态度无关\nmajestic 多用于山河、宫殿等宏伟事物，描述人时也偏「庄严威严」，与「美德/生活习惯」的\n语义场不沾边。\nH) malicious 感情色彩反了——它是贬义\nmalicious 意为「心怀恶意的」，是贬义词；而后文紧跟 a virtue（美德），褒贬色彩冲突，直\n接排除。\nN) shrewd 「精明」更偏处世手腕，且第 34 题更需要它\nshrewd 指头脑精明、会算计，并不直接对应「省钱」这一道德范畴；而且本卷第 34 题 Those\nwho are __(34)__ and have got loans from the bank 在「精明地借贷投资房产」的语境里几\n乎只能由 shrewd 填上，先做易空的策略告诉我们 shrewd 要留给第 34 题。",
+      "易错": "最具迷惑性的错误词是 N) —— shrewd 也是形容词，且常被夸为美德。shrewd 既是形容\n词、又含「精明」这一常被视作褒义的特质，很容易被误填到 Being __(26)__ is no longer\na virtue to some people；防坑点：本卷主旨是「省 vs 花」，第 34 题更需要 shrewd，\n先看全文再回填，节俭（thrifty）才是和「a virtue」「spend little and save much」前后\n呼应的那个。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nthey can like a country mouse."
+     }
+    },
+    {
+     "no": 27,
+     "answer": "B",
+     "explain": {
+      "词性槽": "动词 spend 后缺修饰语，要填副词",
+      "依据": "与前文 luxuries、后文 accumulate 形成对照\n前一分句 some love luxuries 已立「奢华爱好」，下一分句 some accumulate as much\nas they can like a country mouse 立「拼命攒钱」；本空在「花钱方式」的维度上需要一\n个「挥霍地、毫无节制地」的副词，与「攒钱」形成强对比，extravagantly（奢侈地、挥\n霍地）正好对应。",
+      "竞争词": "C) intrinsically 「本质上」与「花钱方式」无关\nintrinsically 描述「事物的内在属性」，搭配 spend 既不构成常见用法，也讲不通「本质地花\n钱」这种意思，与前后并列项的「花钱风格」维度对不上。\nF) literally 「字面意义上」无法与 spend 直接搭出对照\nliterally 用于强调「真的、确确实实」，常修饰带夸张色彩的动词短语，但此处需要的是「花钱\n的程度/方式」对照「攒钱」，literally spend 无法形成对比意义，方向偏离。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 28,
+     "answer": "A",
+     "explain": {
+      "词性槽": "形容词性物主代词 its 后接名词",
+      "依据": "lose one's appeal to sb.＝对某人失去吸引力\nlose one's appeal to sb. 是固定搭配；结合 As I was born poor and in the countryside,\nthe simple rural life seldom loses its __(28)__ to me——「简单的乡村生活对我从未失去\n吸引力」，语义自洽，搭配地道。",
+      "竞争词": "D) irony 「讽刺」与「失去」搭配方向不对\nlose its irony 表「失去讽刺意味」，与「乡村生活对我」之间没有「讽刺」可言，且第 31 题\nthe irony is that... 是高度匹配 irony 的句型，应留给第 31 题。\nE) layman 「外行」是指人，不能作生活的属性\nlayman 指「门外汉」，是描述人的身份名词，不会被「乡村生活」拥有；且第 32 题 a ___ of\neconomics 是典型 a layman of 用法，应留给那里。\nI) meadow 「草地」是具体物，不能被「失去」\nmeadow 是具体名词（草地、牧场），代入 lose its meadow 完全讲不通——乡村生活不会\n「失去它的一块草地」。\nK) predator 「掠夺者」与本句感情色彩冲突\npredator 多含贬义「掠食者/剥削者」，与「乡村生活对我从未失去 ___」这种偏温情的语境冲\n突；且第 33 题 turn the borrower into the ___ rather than the decent and kind lender 明\n显需要它形成对照，应留给第 33 题。\nL) rage 「盛怒/风潮」与「乡村生活对我」不搭\nrage 作名词表「盛怒」或「时尚风潮」，lose its rage 不构成英文常见搭配，且语义与「乡村\n生活的吸引力」无关；第 30 题 in a rage to do 的固定结构更需要它。"
+     }
+    },
+    {
+     "no": 29,
+     "answer": "J",
+     "explain": {
+      "词性槽": "have an opportunity to ___ 中 to 后接动词原形",
+      "依据": "mingle with sb. 是「与人交往」的固定搭配\nmingle with the newly rich 即「与新富阶层打交道」，正是作者所说的 an experience\nwhich has revolutionized my view of lifestyle.——能改变其生活观的，只有「亲身接\n触」这件事，语义、搭配双双契合。",
+      "竞争词": "M) scrape scrape 不与 with sb. 搭配「交往」\nscrape 作动词意为「刮、擦、勉强凑集」，常见搭配是 scrape by/along/a living，并不存在\nscrape with sb. 表示与人交往的用法；而且第 35 题 they have to __(35)__ a living 恰好是\nscrape a living 的经典搭配，先做易空策略提示要把 M 留给第 35 题。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nthe trend."
+     }
+    },
+    {
+     "no": 30,
+     "answer": "L",
+     "explain": {
+      "词性槽": "be in a ___ to do sth. 中 a 后接名词",
+      "依据": "in a rage to do＝狂热地、风靡地做某事\nrage 作名词除「盛怒」外，常指「时尚、风靡一时的事物」；in a rage to borrow and to\nspend 即「世界都疯狂地借钱、花钱」，与后文 with the USA leading the trend（trend\n也是同义复现）完全呼应。",
+      "竞争词": "I) meadow 「草地」与「全世界都在借钱花钱」毫无关联\nmeadow 是具体名词且语义场完全脱节，代入后 in a meadow to borrow 不成句，立即排除。",
+      "易错": "最具迷惑性的错误词是 I) —— meadow 看似与 borrow/spend 无关却最容易被排除得太\n晚。in a meadow 听上去像「在一片草地上」，部分考生扫到 the whole world is in a ___\n时可能短暂迷惑；防坑点：be in a ___ to do sth. 是固定结构，后接表「热潮/狂热」的抽\n象名词，meadow 不在此类，看 to do 这条线就能立排。"
+     }
+    },
+    {
+     "no": 31,
+     "answer": "D",
+     "explain": {
+      "词性槽": "定冠词 the 后＋is 前，须是名词作主语",
+      "依据": "「最强最富却向别人借钱」恰是反讽\n前一句 The USA is still the richest and most powerful country in the world，紧接 but\nthe irony is that they borrow money from us——「最富最强反而要向我们借钱」正是\n「反讽」最典型的用法；the irony is that... 也是英语固定句型。",
+      "竞争词": "E) layman 「外行」无法承担 the ___ is that... 的语义\nthe layman is that... 不成立，layman 是指人，无法被引出「事实」的句型使用。\nI) meadow 「草地」与 borrow money 无关\nmeadow 是具体名词，与「美国借钱」的话题完全脱节，语义不接。\nK) predator 「掠夺者」做主语后接 is that 不通\npredator 也是指人/动物的名词，the predator is that they borrow money from us 在意思上\n不通，且第 33 题 turn the borrower into the ___ 才是它的归宿。\nL) rage 「盛怒/风潮」不能承担 the ___ is that... 的「事实/反差」语义\nthe rage is that... 不构成英文中表达「事实/反讽」的句型；且第 30 题 in a rage to do 的固定\n结构更需要它。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 32,
+     "answer": "E",
+     "explain": {
+      "词性槽": "Though a ___ of economics 是名词性短语作让步状语",
+      "依据": "a layman of economics＝经济学外行\n作者紧接说 at least I know that investing with borrowed money will turn the\nborrower into...——「虽是外行，但至少懂得……」，前后形成「让步＋让步内的肯定」逻\n辑；layman of 是「某领域的外行」的常见说法。",
+      "竞争词": "I) meadow 「草地」不能修饰人的身份\nmeadow 不指人，与 Though I am a meadow of economics 完全不通，词义层面就排除。\nK) predator 「掠夺者」与作者自谦语气冲突\npredator 多用于贬义的「掠食者/掠夺者」，且后文紧跟 at least I know that... 这种「自谦但仍\n有见识」的口吻，搭配 predator 在语气和语义上都冲突；且第 33 题更需要它。\nL) rage 「盛怒/风潮」不能描述人在某学科的身份\nrage 作名词不指人，a rage of economics 不构成「某学科的人」这种用法；第 30 题 in a\nrage to do 才是它的归宿。\nand kind lender."
+     }
+    },
+    {
+     "no": 33,
+     "answer": "K",
+     "explain": {
+      "词性槽": "turn A into the ___ rather than the decent and kind lender 中 the 后名词",
+      "依据": "predator vs. lender＝掠夺者 vs. 仁慈的放贷人\nthe decent and kind lender 是「正派善良的放贷人」，与之对照、且语义反向的恰是\npredator（掠夺者/剥削者）；句意：「借钱投资会把借款人变成掠夺者，而非正派的放贷\n人」，与作者「借钱投资可致富」的论点完全一致。",
+      "竞争词": "I) meadow 「草地」无法与「放贷人」并列对照\nmeadow 是具体名词，rather than 两端必须同类，meadow 与 lender 不同类，直接排除。\nL) rage 「盛怒」也不指人，无法与 lender 同类并列\nrage 作名词指「盛怒」或「风潮」，不指人，与 lender 不同类，无法承担 rather than 两端的\n对照；且第 30 题 in a rage to do 才是它的归宿。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\ntheir purchased home at a price several folds higher."
+     }
+    },
+    {
+     "no": 34,
+     "answer": "N",
+     "explain": {
+      "词性槽": "Those who are ___ and have got loans 中 are 后＋and 并列谓语，空位须为形容词",
+      "依据": "「精明」恰好描述会借贷投资房产致富的人\nshrewd 意为「精明的、有眼光的」，与下文 have got loans from the bank become\nrelatively rich by selling their purchased home at a price several folds higher. 描述的\n「从银行贷款 → 倒卖房产 → 致富」的精明操作完全契合。",
+      "竞争词": "G) majestic 「雄伟」不能形容人的投资能力\nmajestic 多用于山川、宫殿等宏伟事物，做表语形容人时偏「庄严威严」，与「会贷款投资房\n产」的精明操作无关。\nH) malicious 贬义「恶意」与「合法投资致富」语境冲突\nmalicious 是「怀有恶意的」，但本句并未对借贷投资者作道德谴责，只是陈述「精明者→致\n富」的因果，贬义色彩不合适。"
+     }
+    },
+    {
+     "no": 35,
+     "answer": "M",
+     "explain": {
+      "词性槽": "they have to ___ a living 中 to 后接动词原形带宾语",
+      "依据": "scrape a living＝勉强糊口的固定搭配\n上下文 Many of those poor parents who have the vision to send their children to\ncollege have benefited from this investment, even though they have to __(35)__ a\nliving. 说穷父母为送孩子上大学不惜「勉强糊口」，scrape a living 是六级常考的固定搭\n配，含义完全契合「贫困到只够维持生活」的语境。\nWORD BANK · 词库分类表\n15 个 候 选 词  · 词 性 与 词 义\n选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。\n下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干\n扰词。\nA ) appeal 名词 动词\nn. 吸引力；呼吁；v. 有吸引力，呼吁\n用于第 28 空\nB ) extravagantly 副词\nadv. 奢侈地，挥霍地\n用于第 27 空\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nC ) intrinsically 副词\nadv. 本质上，内在地\n干扰词 · 未选用\nD ) irony 名词\nn. 讽刺，反讽；具有讽刺意味的事\n用于第 31 空\nE ) layman 名词\nn. 外行，门外汉\n用于第 32 空\nF ) literally 副词\nadv. 字面上地；确实地\n干扰词 · 未选用\nG ) majestic 形容词\nadj. 雄伟的，庄严的\n干扰词 · 未选用\nH ) malicious 形容词\nadj. 恶意的，怀有恶意的\n干扰词 · 未选用\nI ) meadow 名词\nn. 草地，牧场\n干扰词 · 未选用\nJ ) mingle 动词\nv. 混合，交往，相互结识\n用于第 29 空\nK ) predator 名词\nn. 捕食者；掠夺者，剥削者\n用于第 33 空\nL ) rage 名词 动词\nn. 盛怒；时尚，风靡一时的事物（in a rage to\ndo = 急切地、狂热地）；v. 发怒\n用于第 30 空\nM ) scrape 动词 名词\nv. 刮，擦；勉强凑集（scrape a living = 勉强\n糊口）\n用于第 35 空\nN ) shrewd 形容词\nadj. 精明的，机敏的\n用于第 34 空\nO ) thrifty 形容词\nadj. 节俭的，节约的\n用于第 26 空\n全文主旨\n作者从亲历出发反思「省与花」的生活观\n全文以作者从节俭乡村出身、到接触新富阶层后观念翻转为主线，讨论「省钱是不是美德」\n「借钱投资能否致富」「教育投入也是借贷消费的一种」等议题。开篇 With the rapid\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nprogress in the economy, it is natural that people's ideology is bound for change. 已定调——\n经济变迁带动观念变迁；第二段进一步提出 It is evil or sinful to spend little and to save much,\nan idea only recently being revealed to me.，把「花钱可贵、超出能力之外才不可取」立为\n结论。\nDISTRACTORS · 干扰词复盘\n这  5 个 词 始 终 没 被 任 何 空 选 用\n词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该\n填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。\nC ) intrinsically 最像第 27 题答案\nintrinsically 是副词，与 some spend __(27)__ 的副词槽对得上，词形也长得「学术」很迷惑；但\n「本质上花钱」语义讲不通，与并列项 luxuries / accumulate 的「花钱方式」维度对不上，识破点\n在「与左右邻居是否同维度对照」。\nF ) literally 也最像第 27 题答案\nliterally 是副词且使用率高，扫一眼也能塞进 some spend ___，但它强调「真的、确实」，无法与\naccumulate 形成「奢/俭」的对照，识破点同样是「同维度对照」。\nG ) majestic 最像第 26 或 34 题答案\nmajestic 是形容词，扫词性时可能误塞进 Being majestic 或 Those who are majestic；识破点：它\n形容「宏伟/庄严」，与「节俭」「投资精明」这两个语义场都不沾。\nH ) malicious 最像第 34 题答案\nmalicious 是形容词，能塞进 Those who are malicious；但它是贬义「恶意」，而 34 题语境只是中\n性描述「贷款投资致富」，未做道德谴责，识破点在感情色彩与上下文是否一致。\nI ) meadow 最像第 28 或 30 题答案\nmeadow 与 rural life、countryside 等乡村词同语义场，最易被误塞进 the simple rural life seldom\nloses its __(28)__ to me；识破点：lose its meadow 完全不构成英文搭配，且 meadow 是具体名\n词，无法与「失去对我的某种属性」组合。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nSENTENCE INSIGHTS · 句子精讲\n6 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nWith the rapid progress in the economy, it is natural that people's ideology is\nbound for change.\n第1段，第1句\nIt is evil or sinful to spend little and to save much, an idea only recently being\nrevealed to me.\n第2段，第1句\nActually the whole world is in a rage to borrow and to spend, with the USA leading\nthe trend.\n第2段，第2句\nThough a layman of economics, at least I know that investing with borrowed\nmoney will turn the borrower into the predator rather than the decent and kind\nlender.\n第2段，第4句\nEven education is not immune from this theory.\n第2段，第7句\nMany of those poor parents who have the vision to send their children to college\nhave benefited from this investment, even though they have to scrape a living.\n第2段，第8句\nHIGH-FREQUENCY · 真题高频词\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\n本 篇 出 现 的  38 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇英文短文中出现，又是 英语六级 历年真题的高频词（在该考试真题中\n出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看\n该词的释义、音标、词形与真题例句。\nview A 2\nn. 观点，看法\n本篇2 次 · 真题 134 句\nlifestyle B 1\nn. 生活方式\n本篇2 次 · 真题 43 句\nbenefit B 1\nn. 好处\n本篇1 次 · 真题 244 句\nactually A 2\nadv. 实际上，事实上（用于纠正或补充信息）\n本篇1 次 · 真题 182 句\nopportunity B 1\nn. 机会\n本篇1 次 · 真题 115 句\neconomy B 1\nn. 经济\n本篇1 次 · 真题 102 句\nleast A 2\ndet. 最少的\n本篇1 次 · 真题 98 句\ncase A 2\nn. 情况\n本篇1 次 · 真题 97 句\nrecently A 2\nadv. 最近\n本篇1 次 · 真题 76 句\ntrend B 1\nn. 趋势\n本篇1 次 · 真题 63 句\ntheory B 1\nn. 理论\n本篇1 次 · 真题 55 句\nreveal B 2\nv. 揭示\n本篇1 次 · 真题 54 句\npowerful B 1\nadj. 强大的\n本篇1 次 · 真题 50 句\nappeal B 2\nv. 呼吁\n本篇1 次 · 真题 48 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\ninvest B 2\nv. 投资（金钱、时间等以期获得回报）\n本篇1 次 · 真题 45 句\nspending A 2\nn. 开支\n本篇1 次 · 真题 41 句\ninvestment B 1\nn. 投资\n本篇1 次 · 真题 39 句\nloan B 1\nn. 贷款\n本篇1 次 · 真题 37 句\nrelatively B 2\nadv. 相对地\n本篇1 次 · 真题 37 句\nmeans A 2\nn. 方法\n本篇1 次 · 真题 35 句\nrural B 1\nadj. 乡村的，农村的\n本篇1 次 · 真题 35 句\nconclude B 2\nv. 断定;推断出\n本篇1 次 · 真题 30 句\nvision B 2\nn. 视力\n本篇1 次 · 真题 28 句\neconomics B 2\nn. "
+     }
+    }
+   ]
+  },
+  "long": {
+   "section": "B",
+   "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "On a small fruit farm near the Straits of Malacca, Lim Kok Ann is down to just one tree growing kedondong, a crunchy, sour berry that Malaysians mostly use in pickles(腌菜) and salads. \"It's not very well-known,\" says the 45-year-old, who is instead focusing on longan(龙眼) berries and pineapples, which have bigger markets. \"We have to grow what is profitable,\" he says."
+    },
+    {
+     "letter": "B",
+     "text": "But less than an hour away in the Malaysian countryside, inside three giant, silver domes, scientists are trying to change the future of food. They're pushing the boundaries of what humans eat by growing and processing so-called \"alternative\" crops—such as kedondong. At the headquarters of global research centre Crops For the Future (CFF) this particular under-used fruit has been turned into a sugar-free juice, high in vitamin C and getting top marks in sensory evaluations. \"Anything you see here is a forgotten crop,\" says Sayed Azam-Ali of the abundant plants weaving through the gardens of CFF outside Malaysia's capital Kuala Lumpur."
+    },
+    {
+     "letter": "C",
+     "text": "Prof Azam-Ali explains that just four crops—wheat, maize, rice and soybean—provide two-thirds of the world's food supply. \"We're dependent on these four,\" he says. \"But actually there're 7,000 crops we've been farming for thousands of years. We ignore all of those.\" Researchers are trying to unlock the potential of these ignored crops—plants they describe as forgotten, under-used or \"alternative\" as they are displaced by increasingly uniform diets fuelled by processed ingredients from the major crops."
+    },
+    {
+     "letter": "D",
+     "text": "It's a timely quest. The food sector is already responsible for nearly a third of global greenhouse gas emissions. By 2050 it estimates the world must produce 50% more food to feed the projected global population of 10 billion. Meeting this demand without contributing to climate change calls for urgent solutions."
+    },
+    {
+     "letter": "E",
+     "text": "Forgotten crops hold key answers. By investing in neglected local plants, countries can reduce their reliance on imported crops and their carbon-heavy supply chains. Bringing back the variety of crops humans once ate also boosts food security at a time warming climates threaten existing crops. On top of that forgotten crops are among the most climate-resilient(具有气候韧性的) and nutritious, argues Azam-Ali. His summary is plain: \"Dietary diversification is critical to the future of humanity.\""
+    },
+    {
+     "letter": "F",
+     "text": "Food security experts agree. \"There is no food insecurity in the world, there is food ignorance,\" says Cecilia Tortajada, a senior research fellow at the Institute of Water Policy at the National University of Singapore. \"Whenever we have native crops we tend to disregard them as if they were not valuable but they are,\" she adds."
+    },
+    {
+     "letter": "G",
+     "text": "Azam-Ali knows that scepticism firsthand. He came across alternative crops in the 1980s through the work of women farmers he met in Niger. The then-PhD student remembers marvelling at the crops they grew in their backyards, without the benefits of technology, to feed their families when the big crops failed. He saw a tremendous opportunity to build alternative food systems. But \"the resistance was enormous,\" he recalls."
+    },
+    {
+     "letter": "H",
+     "text": "Undeterred, he ploughed on. Project after project helped prove these crops were viable in different environments as alternatives to the staple ones. But the question of whether these crops would be marketable remained. \"That's the critical thing,\" he says. In one of the centre's domes, food technologist Tan Xinlin uses powdered moringa(辣木) leaves in place of some wheat flour to bake a cake lower in gluten(谷胶) and higher in nutrients. Tan's job is to create recipes with these still-unfamiliar ingredients that will appeal to both local and international tastes. In recent years she has used some of the forgotten crops grown at CFF, such as moringa and bambara groundnut, to make everything from instant soup to Indian snacks. \"I try to modernise forgotten crops instead of using old recipes.\" says Tan, who is also a trained chef. It's a strategy to appeal to the world's growing middle classes who are increasingly turning to the fast and processed food industries. It's also a way to help counter perceptions of local crops as \"old or poor people's food\" or as inferior \"women's crops\", adds Tan."
+    },
+    {
+     "letter": "I",
+     "text": "The roots of these connotations about local foods can run deep. The bambara groundnut, a protein-rich native crop of sub-Saharan Africa that is also grown in parts of southeast Asia, can trace its marginalisation to colonial rule. \"African women who grew bambara groundnut were actually punished for growing it,\" says Azam-Ali. \"Colonial powers said you can't grow that because there's no oil. We can't get a market for it.\" But today the bambara murukku is one of CFF's best reviewed foods and they are aiming to get it into grocery stores, pointing to the success of crops like quinoa to potential investors. Some 30 years ago, quinoa was virtually unheard of outside its native mountains in Bolivia and Peru. Today the nutritious grain is found on the menus of lavish restaurants across the world."
+    },
+    {
+     "letter": "J",
+     "text": "Measuring crops by nutrition instead of yield is at the heart of the forgotten foods enterprise. Ever since the \"green revolution\" of the 1960s, high-yielding crops have dominated modern agriculture. That was in part a crucial response to devastating famines at a time when the world needed to increase its food supply. Today \"nutrition is becoming a time bomb\", says Azam-Ali, as growing carbon dioxide levels strip crops of their minerals. Instead of bio-fortifying major crops we should be investing in those forgotten crops that are already more nutritious, he asserts."
+    },
+    {
+     "letter": "K",
+     "text": "In the bowels of CFF's third dome, lab manager Gomathy Sethuraman opens a window into the centre's \"crown jewels\", revealing vines of winged beans growing under a bright yellow light. It's one of multiple chambers where scientists are studying the impact of higher temperatures and carbon dioxide levels on the nutritional make-up of alternative crops. This research is \"the game changer\", says Azam-Ali, ensuring that \"future crops\" are also the healthiest ones in warmer climates."
+    },
+    {
+     "letter": "L",
+     "text": "There is a growing global momentum around forgotten foods, says Danielle Nierenberg, president of Food Tank, a US-based think tank. Other than CFF, which bills itself as the world's first research centre dedicated solely to under-utilised crops, there are other key groups championing agricultural diversity including Crop Trust, Slow Food, Icrisat and Bioversity International. Add to that more middle-income consumers searching for nutritious foods and others eager to try the unprocessed foods their grandparents once ate, she says."
+    },
+    {
+     "letter": "M",
+     "text": "But the rising interest in forgotten foods in some quarters is overtaken by the global spread of Western-style diets heavy in sugar, fat and processed foods in others."
+    },
+    {
+     "letter": "N",
+     "text": "A key obstacle to promoting fading local crops in Malaysia, for example, is \"the obsession with imported products\", says Jenifer Kuah, co-founder of a restaurant that champions locally-sourced food in an affluent suburb of Kuala Lumpur. Customers at Sitka, regarded as a pioneer in the country's small farm-to-table dining scene, still seek foreign ingredients as a \"status symbol\", she says."
+    },
+    {
+     "letter": "O",
+     "text": "The argument for forgotten foods feels intuitive. Some analysts say it is in fact inevitable. \"Climate change is going to mean almost certainly tastes are going to be forced to change,\" says Tim Lang, professor of food policy at City, University of London. We \"have to get used to eating other crops\" as yields of staple crops fall, he says."
+    }
+   ],
+   "statements": [
+    {
+     "no": 36,
+     "stem": "According to a senior researcher, we will have secure food supply if we rid ourselves of ignorance about native crops.",
+     "options": [],
+     "answer": "F",
+     "explain": {
+      "锚点": "无知/native crops + senior researcher",
+      "定位": "\"There is no food insecurity in the world, there is food ignorance,\" says Cecilia Tortajada, a\nsenior research fellow at the Institute of Water Policy at the National University of Singapore.\n\"Whenever we have native crops we tend to disregard them as if they were not valuable but\nthey are,\" she adds.\n「世界上不存在食物不安全，只存在食物无知，」 新加坡国立大学水政策研究所的资深研究\n员 Cecilia Tortajada 说。 「只要有本土作物，我们就倾向于无视它们，仿佛它们没有价\n值，但它们其实有价值，」 她补充说。",
+      "改写": "a senior researcher ↔\na senior research fellow at the Institute of Water Policy at the National University of Singapore\n身份同位替换\nwe will have secure food supply if we rid ourselves of ignorance about native crops ↔\nThere is no food insecurity in the world, there is food ignorance\n否定对比 → 肯定因果重述\nnative crops ↔ native crops\n原词复现\n世 界 上 大 部 分 粮 食 供 应 来 自 数 千 种 已 种 植 了 几 个 世 纪 的 作 物 中 的 极 少 数 作 物 。"
+     }
+    },
+    {
+     "no": 37,
+     "stem": "Most of the world's food supply comes from a tiny number out of thousands of crops that have been grown for centuries.",
+     "options": [],
+     "answer": "C",
+     "explain": {
+      "锚点": "「a tiny number out of thousands」 的数量对比\n为该国小型农场到餐桌餐饮领域的先驱，但那里的顾客仍然把外国食材当作“身份地位的象征”而加以\n追求。\nO) The argument for forgotten foods feels intuitive. Some analysts say it is in fact inevitable. \"Climate\nchange is going to mean almost certainly tastes are going to be forced to change,\" says Tim Lang,\nprofessor of food policy at City, University of London. We \"have to get used to eating other crops\"\nas yields of staple crops fall, he says.\n支持被遗忘食物的论据直观易懂。一些分析人士认为，这实际上是不可避免的。“气候变化几乎肯定会\n迫使人们改变口味。”伦敦大学城市学院食品政策教授 Tim Lang 说道。他说，随着主食作物的产量下\n降，我们“必须习惯食用其他作物”。\nabout native crops.\ngrown for centuries.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "Prof Azam-Ali explains that just four crops—wheat, maize, rice and soybean—provide two-\nthirds of the world's food supply. \"We're dependent on these four,\" he says. \"But actually\nthere're 7,000 crops we've been farming for thousands of years. We ignore all of those.\"\nAzam-Ali 教授解释说，仅仅小麦、玉米、稻米和大豆这四种作物就提供了全世界三分之二\n的食物供应。 「我们依赖这四种作物，」 他说， 「但其实我们已经种植了几千年的作物有\n7000 种，我们对其他全都视而不见。」",
+      "改写": "Most of the world's food supply ↔ two-thirds of the world's food supply\n分数 → 模糊量词\na tiny number out of thousands of crops ↔ just four crops\n具体小数 → 模糊小量词\nthat have been grown for centuries ↔ we've been farming for thousands of years\n时间跨度的上下位",
+      "辨邻": "D By 2050 it estimates the world must produce 50% more food to feed the\nprojected global population of 10 billion 讲的是 「未来要多生产多少」，而非\n「现在四种作物占多少」。\nBy 2050 it estimates the world must produce 50% more food\n当 主 要 作 物 歉 收 时 ,一 些 非 洲 女 性 农 民 在 自 家 后 院 种 植 当 地 作 物 以 为 家 人 提 供 食 物 。"
+     }
+    },
+    {
+     "no": 38,
+     "stem": "To provide their family with food when the staple crops failed, some African women farmers grew local crops in their backyards.",
+     "options": [],
+     "answer": "G",
+     "explain": {
+      "锚点": "African women + backyards + 主粮失败",
+      "定位": "He came across alternative crops in the 1980s through the work of women farmers he met in\nNiger. The then-PhD student remembers marvelling at the crops they grew in their backyards,\nwithout the benefits of technology, to feed their families when the big crops failed.\n他在 1980 年代通过在尼日尔遇到的妇女农人的工作接触到了替代作物。这位当时还在读博\n的学生回忆，对她们在自家后院、不借助科技、在主要作物失败时种来养家的作物，他充满\n惊叹。",
+      "改写": "African women farmers ↔ women farmers he met in Niger\n上位地理替换\ngrew local crops in their backyards ↔ the crops they grew in their backyards\n原词复现\nTo provide their family with food when the staple crops failed ↔\nto feed their families when the big crops failed\n同义动词与上下位词替换\nlocal crops in their backyards.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "辨邻": "I African women who grew bambara groundnut were actually punished for\ngrowing it 涉及的是 「殖民惩罚导致边缘化」 ，与 when the staple crops failed 这\n一动机条件无关。\nAfrican women who grew bambara groundnut were actually punished for growing it\n自 上 世 纪 绿 色 革 命 以 来 ,高 产 作 物 在 现 代 农 业 中 占 据 主 导 地 位 。"
+     }
+    },
+    {
+     "no": 39,
+     "stem": "High-yielding crops have occupied a dominant position in modern agriculture since the green revolution in the last century.",
+     "options": [],
+     "answer": "J",
+     "explain": {
+      "锚点": "high-yielding + green revolution + last century",
+      "定位": "Ever since the \"green revolution\" of the 1960s, high-yielding crops have dominated\nmodern agriculture.\n自 1960 年代的 「绿色革命」 以来，高产作物一直主导着现代农业。",
+      "改写": "High-yielding crops ↔ high-yielding crops\n原词复现\nhave occupied a dominant position in modern agriculture ↔ have dominated modern agriculture\n动词与同源名词短语的等值替换\nsince the green revolution in the last century ↔ Ever since the \"green revolution\" of the 1960s\n具体年代 → 上位时间段\n种 植 替 代 作 物 被 证 明 在 各 种 环 境 中 是 可 行 的 ,但 关 键 问 题 是 它 们 是 否 有 市 场 。"
+     }
+    },
+    {
+     "no": 40,
+     "stem": "Growing alternative crops proved feasible in a variety of environments, but the critical question was whether they would be marketable.",
+     "options": [],
+     "answer": "H",
+     "explain": {
+      "锚点": "「feasible in various environments」 + 「marketable」",
+      "定位": "Project after project helped prove these crops were viable in different environments\nas alternatives to the staple ones. But the question of whether these crops would be\nmarketable remained.\n一个又一个项目帮助证明这些作物在不同环境中作为主粮的替代品是可行的。但它们是否能\n被市场接受这个问题仍然存在。\nrevolution in the last century.\nwhether they would be marketable.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "Growing alternative crops proved feasible in a variety of environments ↔\nProject after project helped prove these crops were viable in different environments as\nalternatives to the staple ones\n形容词同义 + 名词同义\nbut the critical question was whether they would be marketable ↔\nBut the question of whether these crops would be marketable remained\n转折结构 + 关键词复现",
+      "辨邻": "E By investing in neglected local plants, countries can reduce their reliance on\nimported crops 是 「投资带来的好处」 的论述，没有 marketable 这一关键评估\n维度。\nBy investing in neglected local plants, countries can reduce their reliance on imported crops and\ntheir carbon-heavy supply chains\n据 一 位 教 授 称 ,当 主 要 作 物 的 产 量 下 降 时 ,我 们 将 不 得 不 适 应 食 用 来 自 替 代 作 物 的 食 物 。"
+     }
+    },
+    {
+     "no": 41,
+     "stem": "According to a professor, when the yields of staple crops fall, we will have to adapt to eating foods from alternative crops.",
+     "options": [],
+     "answer": "O",
+     "explain": {
+      "锚点": "professor + 主粮减产 + 改吃替代作物",
+      "定位": "We \"have to get used to eating other crops\" as yields of staple crops fall, he says.\n他说，随着主粮作物的产量下降，我们 「必须习惯吃别的作物」 。",
+      "改写": "According to a professor ↔ Tim Lang, professor of food policy at City, University of London\n身份具体化\nwhen the yields of staple crops fall ↔ as yields of staple crops fall\n连词同义替换\nwe will have to adapt to eating foods from alternative crops ↔\nhave to get used to eating other crops\n动词短语同义 + 名词同义",
+      "辨邻": "E warming climates threaten existing crops 后跟的是 「Bringing back the\nvariety」 的主动倡议，而非 will have to adapt to eating 这种 「不得不适应」 的被\n动结论。\nBringing back the variety of crops humans once ate also boosts food security at a time warming\nclimates threaten existing crops\n必 须 采 取 紧 急 措 施 为 预 计 的 世 界 人 口 提 供 粮 食 ,同 时 不 加 剧 气 候 问 题 。"
+     }
+    },
+    {
+     "no": 42,
+     "stem": "Urgent measures have to be taken to provide food for the projected world population without aggravating the climate.",
+     "options": [],
+     "answer": "D",
+     "explain": {
+      "锚点": "projected world population + 不加剧气候",
+      "定位": "By 2050 it estimates the world must produce 50% more food to feed the projected global\npopulation of 10 billion. Meeting this demand without contributing to climate change calls for\nurgent solutions.\n据估计，到 2050 年，全世界必须多生产 50% 的食物，才能养活预计达到 100 亿的全球人\n口。在不加剧气候变化的前提下满足这一需求，需要紧急的解决方案。",
+      "改写": "Urgent measures have to be taken ↔ calls for urgent solutions\n「呼吁紧急方案」 与 「必须采取紧急措施」 等值\nprovide food for the projected world population ↔\nto feed the projected global population of 10 billion\n动词同义 + 形容词原词复现\nwithout aggravating the climate ↔ without contributing to climate change\n动词短语近义改写",
+      "辨邻": "E Dietary diversification is critical to the future of humanity 是宣言式总结，缺\nprojected world population 与 Urgent measures 这两个具体要素。\nDietary diversification is critical to the future of humanity\n殖 民 统 治 通 过 惩 罚 种 植 本 土 作 物 的 非 洲 人 使 这 些 作 物 边 缘 化 。"
+     }
+    },
+    {
+     "no": 43,
+     "stem": "Colonial rule marginalised local crops by punishing Africans who grew them.",
+     "options": [],
+     "answer": "I",
+     "explain": {
+      "锚点": "Colonial rule + punishing Africans + 种植",
+      "定位": "\"African women who grew bambara groundnut were actually punished for growing it,\" says\nAzam-Ali. \"Colonial powers said you can't grow that because there's no oil. We can't get a\nmarket for it.\"\n「种植 bambara 花生的非洲妇女实际上因为种植它而受到惩罚，」 Azam-Ali 说。 「殖民\n列强说，你们不能种它，因为它不产油，我们没法给它打开市场。」",
+      "改写": "Colonial rule ↔ Colonial powers\n近义名词替换\nmarginalised local crops ↔ can trace its marginalisation to colonial rule\n动词与同根名词的等值\nby punishing Africans who grew them ↔\nAfrican women who grew bambara groundnut were actually punished for growing it\n主动 → 被动 + 上下位人群\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "辨邻": "G the crops they grew in their backyards … to feed their families when the big\ncrops failed 描述的是 「主动求生式种植」 ，与 punishing Africans who grew\nthem 这一 「被惩罚」 的因果链相反。\nthe crops they grew in their backyards, without the benefits of technology, to feed their families\nwhen the big crops failed\n随 着 现 有 作 物 受 到 全 球 变 暖 的 威 胁 ,我 们 可 以 通 过 恢 复 许 多 被 遗 忘 的 粮 食 作 物 来 增 加 粮 食 安 全 。"
+     }
+    },
+    {
+     "no": 44,
+     "stem": "As existing crops are endangered by global warming, we can increase food security by bringing back the many forgotten food crops.",
+     "options": [],
+     "answer": "E",
+     "explain": {
+      "锚点": "全球变暖威胁现有作物 + 恢复被遗忘作物",
+      "定位": "Bringing back the variety of crops humans once ate also boosts food security at a time\nwarming climates threaten existing crops.\n在气候变暖威胁现有作物之际，恢复人类曾经食用的多样化作物，也能提升食物安全。",
+      "改写": "As existing crops are endangered by global warming ↔\nat a time warming climates threaten existing crops\n条件连词与谓语同义替换\nwe can increase food security ↔ boosts food security\n动词同义替换\nby bringing back the many forgotten food crops ↔\nBringing back the variety of crops humans once ate\n近义名词替换",
+      "辨邻": "D Meeting this demand without contributing to climate change calls for urgent\nsolutions 提出问题，但没有 bringing back 这一具体对策。\nMeeting this demand without contributing to climate change calls for urgent solutions\nO have to get used to eating other crops 与 we can increase food security by\nbringing back the many forgotten food crops 在方向（被动适应 vs 主动恢复）与\n结论（习惯口味 vs 食物安全）上都不同。\nhave to get used to eating other crops\n研 究 人 员 正 在 试 图 找 出 更 高 的 温 度 和 二 氧 化 碳 水 平 如 何 影 响 替 代 作 物 的 营 养 成 分 。"
+     }
+    },
+    {
+     "no": 45,
+     "stem": "Researchers are trying to find out how higher temperatures and CO₂ levels affect the nutritional composition of alternative crops.",
+     "options": [],
+     "answer": "K",
+     "explain": {
+      "锚点": "higher temperatures + CO₂ + nutritional composition\nthe many forgotten food crops.\ncomposition of alternative crops.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "It's one of multiple chambers where scientists are studying the impact of higher temperatures\nand carbon dioxide levels on the nutritional make-up of alternative crops.\n这是多个生长室之一，科学家们在那里研究更高温度与二氧化碳浓度对替代作物营养构成的\n影响。",
+      "改写": "higher temperatures and CO₂ levels ↔ higher temperatures and carbon dioxide levels\n化学式与全称等值\nthe nutritional composition of alternative crops ↔ the nutritional make-up of alternative crops\n近义名词替换\nfind out how … affect … ↔ studying the impact of … on …\n句式重构",
+      "辨邻": "J growing carbon dioxide levels strip crops of their minerals 是结论式判断，与\nResearchers are trying to find out 这一研究行为不同。\ngrowing carbon dioxide levels strip crops of their minerals\nPARAGRAPH MAP · 段落主旨图\n15 个 段 落 各 讲 了 什 么\n逐段一句主旨 + 该段最具区分度的「信息指纹」，是逐句回扫定位的工作台。\nA 马来西亚一位水果农 Lim Kok Ann 因为市场小，只剩一棵 kedondong 树，转而种植\n市场更大的 longan 和菠萝；用一个真实农户的取舍引出 「被遗忘作物」 的困境。\n信息指纹  农户姓名与 kedondong 取舍\nB 在马来西亚乡村的三个银色穹顶里，全球研究中心 Crops For the Future (CFF) 把像\nkedondong 这样的 「替代」 作物加工成无糖果汁；引出 「被遗忘作物」 这一核心概\n念与 CFF。\n信息指纹  CFF 总部与无糖果汁\nC Azam-Ali 教授指出 just four crops—wheat, maize, rice and soybean—provide two-\nthirds of the world's food supply，而人类种植了几千年的 7,000 crops 大多被忽视。\n信息指纹  四种作物供两/三与七千种作物\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nD 食品行业排放占全球温室气体近三分之一，到 2050 年要给 10 billion 人口多生产 50%\n食物，且不能加剧气候变化，因此 calls for urgent solutions。\n信息指纹  2050 年百亿人口与紧急解决方案\nE 在气候变暖威胁现有作物时，恢复 「被遗忘作物」 的多样性可以减少对进口作物的依\n赖、并 boosts food security；Azam-Ali 总结 Dietary diversification is critical to the\nfuture of humanity。\n信息指纹  气候变暖威胁下用多样性提升食物安全\nF 食品安全专家 Cecilia Tortajada 提出 There is no food insecurity in the world, there is\nfood ignorance，认为人们对本土作物的无视才是问题。\n信息指纹  无知论与 Cecilia Tortajada\nG Azam-Ali 1980 年代在尼日尔看到 women farmers 在 backyards 种植替代作物，to\nfeed their families when the big crops failed，由此看到另立食物系统的机会。\n信息指纹  尼日尔后院妇女与主粮失败\nH Project after project helped prove these crops were viable in different environments\nas alternatives to the staple ones，但 the question of whether these crops would be\nmarketable remained；并介绍食品技术员 Tan Xinlin 用 moringa 替代部分小麦粉做蛋\n糕、把陌生原料 「现代化」 以打开市场。\n信息指纹  可行性已证而市场化存疑 + Tan Xinlin 配方\nI bambara groundnut 在非洲被边缘化要追溯到殖民统治：African women who grew\nbambara groundnut were actually punished for growing it；今天它是 CFF 评价最好\n的食品之一，并以 quinoa 为可借鉴的成功例子。\n信息指纹  殖民惩罚种植非洲妇女与 quinoa 案例\nJ Ever since the \"green revolution\" of the 1960s, high-yielding crops have dominated\nmodern agriculture，但现在 「营养正在成为定时炸弹」，应该投资本就更营养的被\n遗忘作物。\n信息指纹  1960 年代绿色革命与高产作物主导\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nK 在 CFF 第三个穹顶里，科学家在多个生长室研究 the impact of higher temperatures\nand carbon dioxide levels on the nutritional make-up of alternative crops，确保 「未\n来作物」 在更暖气候下仍最健康。\n信息指纹  高温与 CO₂ 对替代作物营养构成的研究\nL Food Tank 主席 Danielle Nierenberg 指出 「被遗忘食物」 正形成全球势头，CFF 之外\n还有 Crop Trust、Slow Food、Icrisat 和 Bioversity International 等组织。\n信息指纹  全球势头与多家智库点名\nM 尽管一些地方对被遗忘食物兴趣上升，但 the global spread of Western-style diets\nheavy in sugar, fat and processed foods 在更多地方仍占上风。\n信息指纹  西式饮食扩散压过被遗忘食物兴趣\nN 在马来西亚，推广本土作物的关键障碍是 the obsession with imported products；\nSitka 餐厅联合创始人 Jenifer Kuah 说顾客仍把外国食材当 status symbol。\n信息指纹  对进口产品的痴迷与 Sitka 餐厅\nO 城市大学伦敦食品政策教授 Tim Lang 认为气候变化将逼迫口味改变，We \"have to\nget used to eating other crops\" as yields of staple crops fall。\n信息指纹  Tim Lang 教授与主粮减产逼变口味\nSENTENCE INSIGHTS · 句子精讲\n25 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\n\"It's not very well-known,\" says the 45-year-old, who is instead focusing on\nlongan(⻰眼) berries and pineapples, which have bigger markets.\nA段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAt the headquarters of global research centre Crops For the Future (CFF) this\nparticular under-used fruit has been turned into a sugar-free juice, high in vitamin\nC and getting top marks in sensory evaluations.\nB段，第3句\nProf Azam-Ali explains that just four crops—wheat, maize, rice and soybean—\nprovide two-thirds of the world's food supply.\nC段，第1句\n\"We're dependent on these four,\" he says.\nC段，第2句\nResearchers are trying to unlock the potential of these ignored crops—plants they\ndescribe as forgotten, under-used or \"alternative\" as they are displaced by\nincreasingly uniform diets fuelled by processed ingredients from the major crops.\nC段，第4句\nThe food sector is already responsible for nearly a third of global greenhouse gas\nemissions.\nD段，第2句\nMeeting this demand without contributing to climate change calls for urgent\nsolutions.\nD段，第4句\nOn top of that forgotten crops are among the most climate-resilient(具有⽓候韧性\n的) and nutritious, argues Azam-Ali.\nE段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\n\"Whenever we have native crops we tend to disregard them as if they were not\nvaluable but they are,\" she adds.\nF段，第3句\nHe came across alternative crops in the 1980s through the work of women farmers\nhe met in Niger.\nG段，第2句\nBut the question of whether these crops would be marketable remained.\nH段，第3句\nIn one of the centre's domes, food technologist Tan Xinl"
+     }
+    }
+   ],
+   "title_parts": [
+    "Are Forgotten Crops the Future of Food?"
+   ]
+  },
+  "reading": [
+   {
+    "title": "Passage One",
+    "paragraphs": [
+     "Imagine you're an alien sent to Earth to document the behaviour of the mammals inhabiting the planet. You stumble into a movie theatre that's showing the latest Hollywood horror film.",
+     "Several dozen humans are gathered together in a dark, undecorated room. They're all staring at a rectangular area on which patterns of light change rapidly.",
+     "They are clearly in a state of high arousal. Their heart rate is elevated, they occasionally glance around nervously, and they sometimes jump collectively in their seats, and emit high-pitched warning calls.",
+     "Eventually, the lights come up and the rectangular screen goes black. The humans stand up and leave the room, chatting and laughing, and showing signs of pleasure.",
+     "Why do these humans voluntarily expose themselves to what appears to be a deeply unpleasant experience? And why do they react so strongly to those patterns of light on a screen?",
+     "I am fascinated with the paradox of horror—the strange fact that many people seek out scary entertainment.",
+     "I think the answer to the puzzle lies in human nature.",
+     "My research suggests that we humans evolved to find pleasure in situations that allow us to experience negative emotions in a safe context. You can see these elements of horror in children's games. Take hide-and-seek for example, which is a simulation of a predator-prey interaction. The kid hides and the adult pretends to be a predator, searching for the child while howling like a dangerous beast.",
+     "This simulation gives the child crucial information about how to avoid becoming prey, and children tend to find that kind of activity deeply satisfying, presumably because it gives them a safe experience of a potentially catastrophic scenario.",
+     "They find it pleasurable, and pleasure is evolution's way of motivating us toward adaptive behaviour.",
+     "Horror is pleasurable to many people because it lets us play with negative emotions and develop coping strategies. We learn what it feels like to be truly afraid, and we learn how to handle negative emotion.",
+     "How, then, does horror work? My research suggests that horror works by exploiting an ancient set of biological defence mechanisms—an evolved fear system, which we share with other animals. But humans are uniquely imaginative, and we use our evolved imagination to travel into virtual worlds that are full of danger.",
+     "There are good reasons for watching a horror film, even if you're not a loyal horror fan. If you make it through the film in one piece, you'll probably experience a strong sense of mastery, a sense that you were able to make it through an appalling experience. Anyway, watching a horror film makes you better at handling your own fear, and who knows when that will become critically relevant?"
+    ],
+    "questions": [
+     {
+      "no": 46,
+      "stem": "The alien finds the audience in the movie theatre clearly in a state of ______.",
+      "options": [
+       {
+        "letter": "A",
+        "text": "total mindfulness"
+       },
+       {
+        "letter": "B",
+        "text": "extreme excitement"
+       },
+       {
+        "letter": "C",
+        "text": "spiritual elevation"
+       },
+       {
+        "letter": "D",
+        "text": "intense curiosity"
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "The alien finds the audience in the movie theatre clearly in a state of ______ 问的是外\n星人眼中观众的客观状态，无 infer/imply/mainly 等抽象信号，是单点事实细节。",
+       "拆句": "Q46 句子主干是 The alien finds the audience ... in a state of ______，find sb. in a state\nof ... 是「发现某人处于某种状态」的复合宾语结构；clearly 修饰整个判断，强调状态显而\n易见；in the movie theatre 是 audience 的后置定语，无陷阱。",
+       "定位": "They are clearly in a state of high arousal. Their heart rate is elevated, they occasionally\nglance around nervously, and they sometimes jump collectively in their seats, and emit high-\npitched warning calls.\n他们显然处于一种高度唤起的状态。心率加快，偶尔紧张地四下张望，时不时在座位上一齐\n惊跳，并发出尖叫般的警示声。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 与原文相反\ntotal mindfulness 指「完全的正念/平静专注」，与 high arousal 描绘的生理躁动完全\n相反。\nB) ✓ 正确\nhigh arousal ↔ extreme excitement\nTheir heart rate is elevated ... jump collectively ... emit high-pitched warning calls ↔\nextreme excitement\n预判语义「高度兴奋」与 extreme excitement 在程度词 extreme=high、情绪词\nexcitement=arousal 两个维度上完全对位。\nC) 无中生有\nspiritual elevation 指「精神升华」，原文只描写心率 elevated 这种生理升高，未提及\n任何精神层面的升华。\nD) 偷换概念\nintense curiosity 把状态偷换成「强烈好奇」；但原文是因恐怖剧情引发的恐惧式高唤\n起，不是认知性好奇。\n根 据 作 者 的 研 究 ,为 什 么 许 多 人 会 寻 求 恐 怖 娱 乐 ?\nA) 他们获得了克服现实生活中恐怖的经验。 B) 他们在经历模拟的恐怖体验中找到乐趣。\nC) 他们从儿时的捉迷藏游戏中学到了其中的刺激感。\nD) 他们进化出了在逃离危及生命的情境中获得快乐的能力。"
+      }
+     },
+     {
+      "no": 47,
+      "stem": "Why do many people seek out scary entertainment, according to the author's research?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They gain experience in overcoming horror in real life."
+       },
+       {
+        "letter": "B",
+        "text": "They find joy in going through simulated horrible experiences."
+       },
+       {
+        "letter": "C",
+        "text": "They have learned from hide-and-seek as kids the thrill involved."
+       },
+       {
+        "letter": "D",
+        "text": "They have evolved to gain pleasure in escaping life-threatening situations."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "according to the author's research 把答案限制为作者研究中的一个具体结论，问的是事\n实层面的原因而非整体主旨，属细节题。",
+       "拆句": "Q47 主句 Why do many people seek out scary entertainment 是标准 Why 一般疑问\n句；according to the author's research 是插入语，提示信源限定；seek out 是「主动去\n寻找」，与原文 voluntarily expose / seek out 同义，注意主动义。",
+       "定位": "My research suggests that we humans evolved to find pleasure in situations that allow us to\nexperience negative emotions in a safe context.\n我的研究表明，人类在进化中学会了在能让我们于安全语境下体验负面情绪的情景中获得\n快感。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 偷换概念\nThey gain experience in overcoming horror in real life 把「安全语境的模拟体验」\n偷换成「现实生活中克服恐怖」，与原文 safe context 矛盾。\nB) ✓ 正确\nfind pleasure ↔ find joy\nexperience negative emotions in a safe context ↔\ngoing through simulated horrible experiences\nThey find joy in going through simulated horrible experiences 两端都吻合预\n判：joy=pleasure、simulated horrible experiences=negative emotions in a\nsafe context。\nC) 以偏概全\nThey have learned from hide-and-seek as kids the thrill involved 拿一个例证 hide-\nand-seek 当原因，又把 pleasure 改成 thrill；hide-and-seek 是论据而非原因，本身\n不能解释成年人为何看恐怖片。\nD) 偷换概念\nThey have evolved to gain pleasure in escaping life-threatening situations 把「在\n安全语境下体验负面情绪」偷换成「在逃离致命威胁中获得快感」——原文是模拟、非\n真威胁；evolved、pleasure 借词制造伪等值。\n孩 子 们 从 捉 迷 藏 中 学 到 了 什 么 ?\nA) 如何避免成为攻击者的猎物。 B) 如何模拟捕食者与猎物的互动。\nC) 如何防止自己犯下灾难性错误。 D) 如何将危险场景转变为安全场景。"
+      }
+     },
+     {
+      "no": 48,
+      "stem": "What do children learn from hide-and-seek?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "How to avoid falling prey to an attacker."
+       },
+       {
+        "letter": "B",
+        "text": "How to simulate a predator-prey interaction."
+       },
+       {
+        "letter": "C",
+        "text": "How to keep themselves from catastrophic errors."
+       },
+       {
+        "letter": "D",
+        "text": "How to turn a dangerous scenario into a safe one."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What do children learn from hide-and-seek 问的是一个可在原文一句话里找到的具体收\n获，属典型细节题。",
+       "拆句": "Q48 主干 What do children learn from hide-and-seek 是标准 wh- 疑问；learn from 是\n「从……中学到」，要求原文有相应的因果或收获句，无陷阱。",
+       "定位": "This simulation gives the child crucial information about how to avoid becoming prey, and\nchildren tend to find that kind of activity deeply satisfying, presumably because it gives them\na safe experience of a potentially catastrophic scenario.\n这种模拟向孩子提供了关于「如何避免成为猎物」的关键信息，孩子往往觉得这种活动极其\n令人满足，大概是因为它让他们在安全条件下体验了一种潜在的灾难性情境。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) ✓ 正确\nhow to avoid becoming prey ↔ How to avoid falling prey to an attacker\nThe kid hides and the adult pretends to be a predator ↔ an attacker\nHow to avoid falling prey to an attacker 是预判的近乎逐字改写，avoid 对 avoid、\nfalling prey 对 becoming prey、attacker 对 predator。\nB) 答非所问\nHow to simulate a predator-prey interaction 学的是「如何模拟捕食情境」，但原文\n说「这场模拟（this simulation）」是大人创造的，孩子从中学到的是避险知识，而不\n是模拟技巧本身。\nC) 无中生有\nHow to keep themselves from catastrophic errors 凭空造出「灾难性错误」一说；\n原文只有 catastrophic scenario「灾难性情境」，且讨论的是体验该情境而非「避免\n错误」。\nD) 偷换概念\nHow to turn a dangerous scenario into a safe one 把原文「在安全条件下体验潜在\n的灾难性情境」偷换成「把危险情境变安全」——原文的 safe 是体验时的环境条件，并\n非孩子把危险情境改造成了安全情境。\n为 什 么 恐 怖 对 许 多 人 来 说 是 令 人 满 足 的 ?\nA) 它让他们想起一套古老的生物防御机制。 B) 它激发他们的想象力进入危险的虚拟世界。\nC) 它让他们学习恐惧的感觉以及如何应对恐惧。\nD) 它激活了他们进化而来的恐惧系统和独特的幻想能力。"
+      }
+     },
+     {
+      "no": 49,
+      "stem": "Why is horror gratifying to many people?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It reminds them of an ancient set of biological defence mechanisms."
+       },
+       {
+        "letter": "B",
+        "text": "It triggers their imagination to travel into dangerous virtual worlds."
+       },
+       {
+        "letter": "C",
+        "text": "It allows them to learn what fear feels like and how to tackle it."
+       },
+       {
+        "letter": "D",
+        "text": "It activates their evolved fear system and their unique fantasy."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "Why is horror gratifying to many people 问的是可在一句原文中找到的因果细节，作者\n给出明确的 because 句，非整体主旨。",
+       "拆句": "Q49 主干 Why is horror gratifying to many people 是 be + adj. 的因果疑问句；\ngratifying 是现在分词作表语，等同 pleasing，要在原文找其同义表达 pleasurable，无结\n构陷阱。",
+       "定位": "Horror is pleasurable to many people because it lets us play with negative emotions and\ndevelop coping strategies. We learn what it feels like to be truly afraid, and we learn how to\nhandle negative emotion.\n对许多人而言，恐怖之所以令人愉悦，是因为它让我们演练负面情绪并发展出应对策略。我\n们由此了解真正害怕的感觉，也学会如何处理负面情绪。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 偷换概念\nIt reminds them of an ancient set of biological defence mechanisms 把「让我们演\n练负面情绪」偷换成「让我们想起远古防御机制」——原文是「利用」(exploiting) 防\n御机制，而不是「使我们回忆起」。\nB) 答非所问\nIt triggers their imagination to travel into dangerous virtual worlds 描述的是恐怖\n如何作用（机制），而非「为什么令人满足」（原因）；机制 vs 原因不同问，且 P12\n的话题是 how，不是 why。\nC) ✓ 正确\nWe learn what it feels like to be truly afraid ↔ learn what fear feels like\ndevelop coping strategies ... learn how to handle negative emotion ↔ how to tackle it\nlearn what fear feels like and how to tackle it 用并列结构同时覆盖预判的两层「体\n验」和「应对」，是原文最完整的同义改写。\nD) 答非所问\nIt activates their evolved fear system and their unique fantasy 是把 P12 机制段的\n两个核心要素「evolved fear system」与「imagination」拼起来，依旧回答的是「机\n制」而非「为什么令人满足」。\n如 果 一 个 人 毫 发 无 损 地 看 完 一 部 恐 怖 电 影 ,他 们 会 体 验 到 什 么 ?\nA) 强烈的明确相关感。 B) 深刻的幸运感。 C) 深刻的强烈解脱感。 D) 强烈的掌控感。"
+      }
+     },
+     {
+      "no": 50,
+      "stem": "What will one experience if they watch a horror film through without being hurt?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "A strong sense of clear relevance."
+       },
+       {
+        "letter": "B",
+        "text": "A profound sense of good fortune."
+       },
+       {
+        "letter": "C",
+        "text": "A profound sense of intense relief."
+       },
+       {
+        "letter": "D",
+        "text": "A strong sense of being in control."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What will one experience 询问的是一段可被定位的具体心理体验，原文末段以 you'll\nprobably experience 直接给出，按细节题处理。",
+       "拆句": "Q50 主干 What will one experience 是宾语前置的 wh- 疑问；if they watch a horror\nfilm through without being hurt 是条件状语从句，through 是副词「自始至终」，\nwithout being hurt 是被动动名词作伴随状语；they 指代 one，无指代陷阱。",
+       "定位": "If you make it through the film in one piece, you'll probably experience a strong sense of\nmastery, a sense that you were able to make it through an appalling experience.\n如果你能毫发无损地撑过这部电影，你大概会体验到一种强烈的掌控感——一种自己能挺过\n令人毛骨悚然之体验的胜任感。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 偷换概念\nA strong sense of clear relevance 摘取原文末句 critically relevant 中 relevant 的衍\n生形态，把后置的 critically relevant 偷换为 clear relevance；原文是说「处理恐惧的\n能力未来可能会变得至关重要」，并非「看完后体验到清晰的相关感」。\nB) 无中生有\nA profound sense of good fortune 描述「幸运感」，原文从未提及；作者强调的是因\n撑过而获得的胜任感，而非「庆幸自己运气好」。\nC) 无中生有\nA profound sense of intense relief 描述「释然感」，原文没有任何「relief/放松」语\n义；mastery 强调的是控场，而非紧张消退。\nD) ✓ 正确\na strong sense of mastery ↔ A strong sense of being in control\na sense that you were able to make it through an appalling experience ↔ being in control\nstrong sense of 对原文原词，mastery 与 being in control 是同义场最佳对应，D 字\n面命中预判。\nSENTENCE INSIGHTS · 句子精讲\n16 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nImagine you're an alien sent to Earth to document the behaviour of the mammals\ninhabiting the planet.\n第1段，第1句\nYou stumble into a movie theatre that's showing the latest Hollywood horror film.\n第1段，第2句\nThey're all staring at a rectangular area on which patterns of light change rapidly.\n第2段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nEventually, the lights come up and the rectangular screen goes black.\n第4段，第1句\nThe humans stand up and leave the room, chatting and laughing, and showing\nsigns of pleasure.\n第4段，第2句\nMy research suggests that we humans evolved to find pleasure in situations that\nallow us to experience negative emotions in a safe context.\n第8段，第1句\nTake hide-and-seek for example, which is a simulation of a predator-prey\ninteraction.\n第8段，第3句\nThe kid hides and the adult pretends to be a predator, searching for the child while\nhowling like a dangerous beast.\n第8段，第4句\nWe learn what it feels like to be truly afraid, and we learn how to handle negative\nemotion.\n第11段，第2句\nHow, then, does horror work?\n第12段，第1句\nMy research suggests that horror works by exploiting an ancient set of biological\ndefence mechanisms—an evolved fear system, which we share with other animals.\n第12段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nBut humans are uniquely imaginative, and we use our evolved imagination to\ntravel into virtual worlds that are full of danger.\n第12段，第3句\nThere are good reasons for watching a horror film, even if you're not a loyal horror\nfan.\n第13段，第1句\nAnyway, watching a horror film makes you better at handling your own fear, and\nwho knows when that will become critically relevant?\n第13段，第3句\nThey find joy in going through simulated horrible experiences.\n第47题，B\nIt reminds them of an ancient set of biological defence mechanisms.\n第49题，A\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  68 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\nhorror B 2\nn. 恐惧\n本篇12 次 · 真题 11 句\nnegative B 1\nadj. 否定的\n本篇3 次 · 真题 132 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nsystem A 2\nn. 系统\n本篇2 次 · 真题 176 句\ngain B 1\nv. 获得;赢得\n本篇2 次 · 真题 96 句\nseek B 1\nv. 寻找\n本篇2 次 · 真题 70 句\ninteraction B 2\nn. 相互作用\n本篇2 次 · 真题 53 句\npattern B 1\nn. 模式\n本篇2 次 · 真题 46 句\nclearly A 2\nadv. 清楚地，明白地\n本篇2 次 · 真题 32 句\nhandle A 2\nv. 处理\n本篇2 次 · 真题 32 句\nevolve B 2\nv. 逐渐发展;进化\n本篇2 次 · 真题 26 句\nvirtual B 2\nadj. 虚拟的（计算机生成的）\n本篇2 次 · 真题 19 句\nbiological B 2\nadj. 生物的\n本篇2 次 · 真题 18 句\nentertainment B 1\nn. 娱乐活动\n本篇2 次 · 真题 16 句\nimagination B 1\nn. 想象力\n本篇2 次 · 真题 16 句\nscenario B 2\nn. 可能发生的情况\n本篇2 次 · 真题 16 句\nsimulation B 2\nn. 模拟;仿真\n本篇2 次 · 真题 16 句\nalien B 2\nadj. 外国的\n本篇2 次 · 真题 14 句\nmechanism B 2\nn. 机制\n本篇2 次 · 真题 12 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\ncatastrophic C 1\nadj. 灾难性的\n本篇2 次 · 真题 11 句\nprey B 2\nn. 猎物\n本篇2 次 · 真题 11 句\nscary A 2\nadj. 令人害怕的\n本篇2 次 · 真题 11 句\nprofound C 1\nadj. 深刻的\n本篇2 次 · 真题 9 句\nauthor A 2\nn. 作者\n本篇1 次 · 真题 264 句\ntend B 1\nv. 倾向于，往往会\n本篇1 次 · 真题 170 句\nrate A 2\nn. 速度\n本篇1 次 · 真题 121 句\naccording B 1\nprep. 根据\n本篇1 次 · 真题 96 句\nstrategy B 2\nn. 策略\n本篇1 次 · 真题 63 句\nunique B 2\nadj. 独特的\n本篇1 次 · 真题 54 句\naudience A 2\nn. 观众\n本篇1 次 · 真题 52 句\nsign A 1\nn. 标志\n本篇1 次 · 真题 49 句\ncritical B 2\nadj. 批评的\n本篇1 次 · 真题 42 句\nrelevant B 2\nadj. 相关的\n本篇1 次 · 真题 38 句\nmotivate B 2\nv. 激励\n本篇1 次 · 真题 33 句\ncontext B 2\nn. （事情发生的）背景、环境\n本篇1 次 · 真题 32 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\neventually B 1\nadv. 最终\n本篇1 次 · 真题 32 句\ngather B 1\nv. 聚集，集合\n本篇1 次 · 真题 31 句\nexpose B 2\nv. 使暴露\n本篇1 次 · 真题 30 句\nrapidly B 1\nadv. 迅速地\n本篇1 次 · 真题 28 句\ntruly B 1\nadv. 真正地\n本篇1 次 · 真题 28 句\nelement B 1\nn. 要素\n本篇1 次 · 真题 24 句\nescape A 2\nv. 逃跑;逃脱\n本篇1 次 · 真题 24 句\npotentially B 2\nadv. 可能地\n本篇1 次 · 真题 23 句\nstron"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Passage Two",
+    "paragraphs": [
+     "An awakening has been taking place in the physical world against the beauty model that has been dictated to us for years. But in the digital arena, social media determines what is considered beautiful.",
+     "The two opposing struggles are taking place in parallel. In the physical world, the struggle goes against the underlying pressure exerted on women to conform to an unrealistic beauty ideal. As part of the struggle, various media outlets have presented women whose bodies don't correspond to the so-called ideal. All those women who had previously been excluded from the covers of magazines, television series and the public agenda, have become \"legitimate\". At the same time, a group of influencers have begun to upload to social media photos of themselves without makeup, and even photos in which they highlight supposed flaws.",
+     "Technology has reshaped our beauty ideal and is doing a great job communicating that message to the masses. One of the bizarre legacies of the past decade is the popularity of the \"cyborg look\", which illustrates what Americans will look like in 2050.",
+     "The cyborg look spread rapidly. Today, however, the Instagram face has become the new beauty ideal.",
+     "The internalization of accepted beauty norms is much more effective when there is active involvement in the learning process. The active involvement of users is reflected in the gamified(游戏化的) interaction offered by the social media platforms—the ability to like, write a comment, compare, share.",
+     "Once the desired beauty ideal has been internalized, users are given tools or features to change their appearance to suit the accepted beauty ideal such as editing the image, choosing the ideal filter, the right background.",
+     "A survey conducted in the United States revealed that more than 50% filter the images before posting them. And you will not be surprised to hear that the majority of them are women. One of the significant consequences of obsessive filtering is the emerging tendency to treat oneself as an object to be observed and valued, in the same way another person observes and judges from the side.",
+     "The effect of the filters is already far beyond amiable amusement. The filters and the entire game played on the networks affect the mental health of the users. According to a study, apps like Instagram, Snapchat and FaceTune allow users to achieve a level of perfection that was previously only observed in beauty magazines.",
+     "Even though humanity has always cherished beauty, in the last decade our obsession with looks has reached an unprecedented peak. The time spent on social media creates an urge to achieve an impossible beauty ideal so powerful that the only thing that can fix it is not cosmetic intervention, but mental health care."
+    ],
+    "questions": [
+     {
+      "no": 51,
+      "stem": "What do we learn about beauty in the digital arena?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It dictates the taste of digital media."
+       },
+       {
+        "letter": "B",
+        "text": "It has been in the making for years."
+       },
+       {
+        "letter": "C",
+        "text": "It has ushered in a new awakening."
+       },
+       {
+        "letter": "D",
+        "text": "It is defined by social media."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "题干 What do we learn about beauty in the digital arena 是问\"关于 X 我们了解到什\n么\",指向原文对 X 的客观陈述。",
+       "拆句": "Q51 是一个简单的 wh-疑问句,主干 What do we learn (about X),about 短语作 learn 的\n状语,整句无从句、无否定,无理解陷阱。",
+       "定位": "But in the digital arena, social media determines what is considered beautiful.\n但在数字领域,是社交媒体决定了什么才被认为是美的。",
+       "选项": "A) 与原文相反\nIt dictates the taste of digital media 让\"美\"反过来去 dictate digital media,原文是\nsocial media 在 determine beauty,主客被掉换。\nB) 张冠李戴\nIt has been in the making for years 谈的是\"已经酝酿多年\",原文只说 dictated to us\nfor years 的是\"physical world 的旧美标准\",并非 beauty in the digital arena 本身。\nC) 张冠李戴\nIt has ushered in a new awakening 说\"数字领域的美开启了新觉醒\",但原文 An\nawakening has been taking place in the physical world 明确把觉醒放在 physical\nworld,而非 digital arena。\nD) ✓ 正确\nsocial media determines what is considered beautiful ↔ It is defined by social media\nIt is defined by social media 几乎就是预判句\"美由社交媒体决定\"的英文被动版,正中定\n位句 social media determines what is considered beautiful 的核心信息。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n文 章 关 于 现 实 世 界 中 的 美 说 了 什 么 ?\nA) 女性承受着持续的压力以跟上美的模板。 B) 女性被鼓励追求一种从未存在过的美的理想。\nC) 一场斗争正在进行,旨在消除女性顺应荒谬美的理想的压力。\nD) 媒体机构已开始将不化妆的时尚女性作为美的模板呈现。"
+      }
+     },
+     {
+      "no": 52,
+      "stem": "What does the passage say about beauty in the physical world?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Women are under constant pressure to keep up with beauty models."
+       },
+       {
+        "letter": "B",
+        "text": "Women are encouraged to pursue a beauty ideal that has never existed."
+       },
+       {
+        "letter": "C",
+        "text": "A fight is going on to remove pressure on women to conform to an absurd beauty ideal."
+       },
+       {
+        "letter": "D",
+        "text": "Media outlets have begun to present as beauty models trendy women without any makeup."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What does the passage say about beauty in the physical world 直接问\"文章对 X 怎么\n说\",取的是原文事实陈述。",
+       "拆句": "Q52 主干 What does the passage say (about X),about 短语后置作 say 的状语,无从句、\n无否定,理解无障碍。",
+       "定位": "In the physical world, the struggle goes against the underlying pressure exerted on women to\nconform to an unrealistic beauty ideal.\n在现实世界里,这场斗争所反对的是施加在女性身上、要求她们顺从一种不切实际的美标准的\n潜在压力。",
+       "选项": "A) 与原文相反\nWomen are under constant pressure to keep up with beauty models 强调女性\"持\n续被施压\",方向恰好与原文的\"对抗这种压力\"相反,文章重点在抗争,而非顺从。\nB) 无中生有\nWomen are encouraged to pursue a beauty ideal that has never existed 中的\nencouraged to pursue 在原文找不到对应——原文谈的是被施压,而非被鼓励;\"never\nexisted\"也并非原文 unrealistic 的等值表达。\nC) ✓ 正确\nthe struggle goes against the underlying pressure exerted on women to conform to an unrealistic\nbeauty ideal\n↔ A fight is going on to remove pressure on women to conform to an absurd beauty ideal\nA fight is going on to remove pressure on women to conform to an absurd\nbeauty ideal 把\"正在进行抗争\"+\"对象是施加在女性身上的、要她们顺从荒谬美标准的\n压力\"两层全保留,正是预判内容。\nD) 偷换概念\nMedia outlets have begun to present as beauty models trendy women without\nany makeup 把媒体改变形象人选(那些\"不符合所谓理想身材\"的女性)与 influencers 不\n化妆自拍混在一起,且原文是 influencers 上传素颜照,不是 media outlets 把\"时尚的不\n化妆女性\"包装成 beauty models。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n从 文 章 中 我 们 对 Instagram脸 了 解 到 什 么 ?\nA) 它现在被视为新的美的理想。 B) 它是2050年大多数女性将追求的目标。\nC) 它在社交媒体上被广泛讨论。 D) 它是终极美的完美例证。"
+      }
+     },
+     {
+      "no": 53,
+      "stem": "What do we learn from the passage about the Instagram face?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is now regarded as the new beauty ideal."
+       },
+       {
+        "letter": "B",
+        "text": "It is what most women will go after in 2050."
+       },
+       {
+        "letter": "C",
+        "text": "It is being much talked about on social media."
+       },
+       {
+        "letter": "D",
+        "text": "It is a perfect illustration of the ultimate beauty."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What do we learn from the passage about the Instagram face 仍是问对 X 这一具体对\n象的客观陈述。",
+       "拆句": "Q53 主干 What do we learn (from the passage) (about X),两个介词短语都作状语,无从\n句、无陷阱。",
+       "定位": "Today, however, the Instagram face has become the new beauty ideal.\n然而,如今 Instagram face 已经成为新的美标准。",
+       "选项": "A) ✓ 正确\nthe Instagram face has become the new beauty ideal ↔\nIt is now regarded as the new beauty ideal\nIt is now regarded as the new beauty ideal 几乎是定位句的字面同义改写,锁定\n即可。\nB) 张冠李戴\nIt is what most women will go after in 2050 把\"2050\"这个时间安在 Instagram face\n头上,而 the popularity of the cyborg look, which illustrates what Americans will\nlook like in 2050 里 2050 描述的是 cyborg look,而非 Instagram face。\nC) 无中生有\nIt is being much talked about on social media 加入了\"正在被大量讨论\"这层意思,原\n文只说它\"成了新美标准\",并未提及讨论度。\nD) 过度推断\nIt is a perfect illustration of the ultimate beauty 用 perfect 与 ultimate 两个最高程\n度词,原文只说 the new beauty ideal,既无\"完美\"也无\"终极\"。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n过 度 滤 镜 导 致 了 什 么 ?\nA) 许多女性努力达到一种不可能的完美水平。\nB) 一种将网络上进行的整个游戏转化为对自己有利的冲动。\nC) 一种将自己的身体视为观察和评判对象的倾向。\nD) 越来越多的女性在上传图像前对其进行滤镜处理。"
+      }
+     },
+     {
+      "no": 54,
+      "stem": "What has obsessive filtering resulted in?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "A good many women striving to reach an impossible level of perfection."
+       },
+       {
+        "letter": "B",
+        "text": "An urge to turn the entire game played on the network to one's advantage."
+       },
+       {
+        "letter": "C",
+        "text": "A tendency to regard one's body as an object of observation and judgment."
+       },
+       {
+        "letter": "D",
+        "text": "An increasing number of women filtering their images before uploading them."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What has obsessive filtering resulted in 问的是某行为带来的具体后果,在原文中必有对应\n陈述。",
+       "拆句": "Q54 是简单 wh-疑问句,现在完成时 has resulted in 强调动作的延续后果,主语 obsessive\nfiltering 是名词化结构,理解上把它读作\"反复地过度滤镜化\"即可。",
+       "定位": "One of the significant consequences of obsessive filtering is the emerging tendency to treat\noneself as an object to be observed and valued, in the same way another person observes and\njudges from the side.\n过度滤镜化的一个显著后果是,人们正在出现一种倾向:把自己当作一个被观察、被评价的客\n体,就好像旁人从一旁观察并评判一样。",
+       "选项": "A) 张冠李戴\nA good many women striving to reach an impossible level of perfection\n中\"impossible level of perfection\"是 P8 与 P9 关于滤镜带来的整体后果,不是 P7 这句\n关于 obsessive filtering 的 consequence。\nB) 无中生有\nAn urge to turn the entire game played on the network to one's advantage 的\"为\n己所用\"是原文完全没有的概念,只是借用了 the entire game played on the networks\n的字面壳。\nC) ✓ 正确\nthe emerging tendency to treat oneself as an object to be observed and valued ↔\nA tendency to regard one's body as an object of observation and judgment\nA tendency to regard one's body as an object of observation and judgment 把\"被\n观察与被评价的客体\"这层意思以名词化方式呈现,与预判完全一致。\nD) 答非所问\nAn increasing number of women filtering their images before uploading them 描\n述的就是 obsessive filtering 这一行为本身(原因),而非 resulted in 所问的后果。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n作 者 在 文 章 结 尾 想 强 调 关 于 美 国 人 对 外 表 痴 迷 的 什 么 ?\nA) 整容手术应该让大众更容易获得。 B) 应该引入心理干预以减轻这种痴迷。\nC) 他们在社交媒体上花费的时间应该受到严格控制。 D) 其根本原因应该被细致地检查和分析。"
+      }
+     },
+     {
+      "no": 55,
+      "stem": "What does the author want to emphasize at the end of the passage regarding Americans' obsession with looks?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Cosmetic surgery should be made more accessible to the masses."
+       },
+       {
+        "letter": "B",
+        "text": "Psychological intervention should be introduced to alleviate it."
+       },
+       {
+        "letter": "C",
+        "text": "Their time spent on social media should be strictly controlled."
+       },
+       {
+        "letter": "D",
+        "text": "Its root cause should be meticulously examined and analyzed."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What does the author want to emphasize at the end of the passage 关心的是作者\"想\n强调什么\",指向作者的主观倾向与建议。",
+       "拆句": "Q55 主干 What does the author want to emphasize,后接 at the end of the\npassage(位置状语)和 regarding X(关于 X 的话题状语),两段状语只是补充语境,核心动词\n是 emphasize。",
+       "选项": "A) 与原文相反\nCosmetic surgery should be made more accessible to the masses 主张更易获得整\n容,但原文 not cosmetic intervention 已经明确排除\"美容干预\"。\nB) ✓ 正确\nthe only thing that can fix it is not cosmetic intervention, but mental health care ↔\nPsychological intervention should be introduced to alleviate it\ncosmetic intervention ↔ Psychological intervention\nPsychological intervention should be introduced to alleviate it 把作者真正强调的\nmental health care 改成同义表达 psychological intervention,正中作者立场。\nC) 过度推断\nTheir time spent on social media should be strictly controlled 提出严格控制使用时\n间,而原文 The time spent on social media creates an urge… 只把\"花在社媒的时\n间\"作为成因列出,并未呼吁去 strictly control 它。\nD) 无中生有\nIts root cause should be meticulously examined and analyzed 主张\"细致检查与分\n析其根本原因\",但原文只给方案(mental health care),并未呼吁去\"分析根因\"。\nSENTENCE INSIGHTS · 句子精讲\n17 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nwith looks?\nA) Cosmetic surgery should be made more accessible to the masses.\nB) Psychological intervention should be introduced to alleviate it.\nC) Their time spent on social media should be strictly controlled.\nD) Its root cause should be meticulously examined and analyzed.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAn awakening has been taking place in the physical world against the beauty\nmodel that has been dictated to us for years.\n第1段，第1句\nThe two opposing struggles are taking place in parallel.\n第2段，第1句\nAs part of the struggle, various media outlets have presented women whose bodies\ndon't correspond to the so-called ideal.\n第2段，第3句\nAll those women who had previously been excluded from the covers of magazines,\ntelevision series and the public agenda, have become \"legitimate\".\n第2段，第4句\nAt the same time, a group of influencers have begun to upload to social media\nphotos of themselves without makeup, and even photos in which they highlight\nsupposed flaws.\n第2段，第5句\nA survey conducted in the United States revealed that more than 50% filter the\nimages before posting them.\n第7段，第1句\nOne of the significant consequences of obsessive filtering is the emerging tendency\nto treat oneself as an object to be observed and valued, in the same way another\nperson observes and judges from the side.\n第7段，第3句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAccording to a study, apps like Instagram, Snapchat and FaceTune allow users to\nachieve a level of perfection that was previously only observed in beauty\nmagazines.\n第8段，第3句\nEven though humanity has always cherished beauty, in the last decade our\nobsession with looks has reached an unprecedented peak.\n第9段，第1句\nThe time spent on social media creates an urge to achieve an impossible beauty\nideal so powerful that the only thing that can fix it is not cosmetic intervention,\nbut mental health care.\n第9段，第2句\nIt has ushered in a new awakening.\n第51题，C\nWomen are under constant pressure to keep up with beauty models.\n第52题，A\nA fight is going on to remove pressure on women to conform to an absurd beauty\nideal.\n第52题，C\nMedia outlets have begun to present as beauty models trendy women without any\nmakeup.\n第52题，D\nIt is now regarded as the new beauty ideal.\n第53题，A\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nWhat has obsessive filtering resulted in?\n第54题题干\nTheir time spent on social media should be strictly controlled.\n第55题，C\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  87 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\nbeauty A 2\nn. 美\n本篇18 次 · 真题 53 句\nideal B 2\nadj. 理想的\n本篇11 次 · 真题 38 句\nmedium B 1\nadj. 中等的\n本篇10 次 · 真题 98 句\nfilter B 1\nn. 过滤器\n本篇5 次 · 真题 13 句\nuser A 2\nn. 使用者\n本篇4 次 · 真题 42 句\nphysical B 1\nadj. 身体的\n本篇3 次 · 真题 91 句\ndigital B 1\nadj. 数字的\n本篇3 次 · 真题 72 句\nimage A 2\nn. 形象，印象\n本篇3 次 · 真题 57 句\npressure B 1\nn. 心理压力\n本篇3 次 · 真题 57 句\nstruggle B 1\nv. 奋斗\n本篇3 次 · 真题 54 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nobserve B 2\nv. 观察;注意到\n本篇3 次 · 真题 48 句\ndecade B 1\nn. 十年\n本篇2 次 · 真题 120 句\nmental B 1\nadj. 精神的\n本篇2 次 · 真题 120 句\nnetwork B 1\nn. 网络\n本篇2 次 · 真题 53 句\nmass B 1\nn. 大量\n本篇2 次 · 真题 44 句\nentire B 1\nadj. 整个的\n本篇2 次 · 真题 34 句\nintervention C 1\nn. 干预\n本篇2 次 · 真题 32 句\npreviously B 1\nadv. 以前，先前（指过去某个时间）\n本篇2 次 · 真题 31 句\nurge B 2\nv. 敦促\n本篇2 次 · 真题 27 句\ntendency B 2\nn. 倾向\n本篇2 次 · 真题 24 句\ninvolvement B 2\nn. 参与\n本篇2 次 · 真题 15 句\noutlet B 2\nn. 商店\n本篇2 次 · 真题 12 句\nobsession C 1\nn. 痴迷\n本篇2 次 · 真题 10 句\nperfection B 2\nn. 完美\n本篇2 次 · 真题 10 句\nauthor A 2\nn. 作者\n",
+       "衔接": "句1到句2：靠时间逻辑自然承接\n句1说这是项重大成就，句2讲它是怎么研制出来的，是「评价→过程」的展开。句2用 Through\nunremitting efforts 开头，自然接续，无需额外关联词；但要确保句2主语 the developers / the\nBeidou system 与句1的 the Beidou Navigation Satellite System 指向一致、专名写法统一。\n句3与句2、句4：用代词与重复名词权衡\n句2、句3、句4都以「北斗系统」开头，若每句都写 the Beidou system 会显重复。可在句4等处\n改用 It 承接：It has been widely recognized internationally...，靠代词指代避免同一名词连续三\n次出现，让整篇读起来更连贯不啰嗦。\n句3到句4：递进，可补关联\n句3讲国内多领域应用，句4讲国际上获认可、向他国提供服务，是从国内到国际的递进。可在句4\n句首用 Today / Now 或 Moreover 显出时间与递进推进 北斗系统现在已经在国际上，让信息流从\n「国内应用」顺到「国际拓展」。\n逐句解析\n一整段连排中文、无段落标记无题号——把它切成一句句翻译单元本身就是解题动作，句前 N. 为逐句解析自切的\n句序号（非考卷题号），与卷面中文逐字对应。",
+       "主旨": "客观介绍北斗系统的科技成就\n这一整段是对一项国家级科技成果的客观介绍，开篇即定性 北斗(Beidou)卫星导航系统的成功研制\n是中国自改革开放以来取得的一项重大科技成就，随后讲它的研制过程、应用领域与国际地位。语\n体是说明性、客观陈述的「成就介绍」，不是讲一个一次性发生在过去某天的故事，而是陈述一个\n已建成并持续起作用的系统的现状，这直接决定了全篇以现在时为主、含已完成动作处用完成时。",
+       "时态": "一般现在时\n全篇主体是在客观陈述北斗系统「是什么、用在哪、地位如何」的现状与事实，如 北斗系统已广泛\n应用于交通运输、灾害救援、天气预报、公共安全等诸多领域、北斗系统现在已经在国际上得到广\n泛认可，描述持续存在的事实与现状用一般现在时最稳；只有讲「已经攻克难题、已经实现」这类\n已完成的动作时，才局部偏离为现在完成时。",
+       "译法": "北斗卫星导航系统\n北斗(Beidou)卫星导航系统：原文已给出官方英文名 Beidou，全篇统一译作 the Beidou\nNavigation Satellite System（首次出现给全称，之后可简称 the Beidou system / it）。专名\n「北斗」直接采用原文给定的约定俗成译名 Beidou，绝不自创拼写，全篇只用这一种写法。\n改革开放\n改革开放：这是中国特色政策的固定译法，统一译作 the reform and opening-up，属约定俗成的\n官方译名，不要逐字直译成 reform and open-door 之类。\n全球卫星导航系统\n全球卫星导航系统：意译为 global satellite navigation system，与北斗的全称用词保持一致（都\n用 satellite navigation system），避免同一概念前后换词。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）",
+       "主干": "研制成功是⼀项成就（A is B）（主语策略：原句主语）\n中文已有明确主语 北斗(Beidou)卫星导航系统的成功研制，这是一个「A 是 B」的判断句，主干就\n是「研制成功 is 重大科技成就」。主语 The successful development of the Beidou Navigation\nSatellite System，谓语 is，表语 a major scientific and technological achievement。把「研\n制」名词化为 development 作主语核心，比硬塞一个动词更地道。\n这一长句中文有两个不同主语，不能硬塞进一句。先按主语切成两个英文主干：前半 研发人员……\n攻克了一系列技术难题，主语 the developers，谓语 overcame，宾语 a series of technical\nproblems；后半 北斗系统最终实现了全球覆盖和高精度定位，主语 the Beidou system，谓语\nhas achieved，宾语 global coverage and high-precision positioning。\n中文「北斗系统已广泛应用于……」中，北斗系统是「被应用」的对象而非施动者，北斗系统已广\n泛应用于 译成被动最自然：主语 the Beidou system，谓语 has been widely applied / used，\n状语 in many fields。主干即 the Beidou system has been widely applied in many fields。\n本句主语只有一个 北斗系统，后面挂两个动作。前一动作 得到广泛认可 是被动，译 has been\nwidely recognized；后一动作 开始为……提供优质服务 是主动，译 has begun to provide / is\nproviding。主语 the Beidou system 共享，两谓语用 and 并列：the Beidou system has been\nwidely recognized ... and has begun to provide ...。",
+       "降级": "时间状语降级为介词短语\n主干之外的修饰成分按英文形合习惯下挂：自改革开放以来 降级为介词短语 since the reform\nand opening-up 作时间状语；中国……取得的 这层「谁取得的」用过去分词短语 achieved by\nChina 作后置定语贴在 achievement 后面；重大科技 作前置定语 major scientific and\ntechnological。全句重构为：主干 + 后置定语 + 时间状语，不照中文语序平铺。\n经过不懈努力 降级为介词短语 through unremitting efforts 作方式状语，不另起谓语；使中国成\n为世界上少数几个……国家之一 是前面「实现定位」带来的结果，用现在分词短语 making China\none of the few countries... 作结果状语，避免再起一个 and made 的平行句；独立拥有全球卫星\n导航系统的 这层定语用现在分词 independently possessing a global satellite navigation\nsystem 后置修饰 countries。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n交通运输、灾害救援、天气预报、公共安全等诸多领域 是一串并列名词加「等诸多领域」。重构为\nin many fields such as transportation, disaster relief, weather forecasting and public safety\n——用 many fields such as... 统领，列举项之间逗号、最后一项前 and，「等」由 such as（表\n举例非穷举）涵盖，不必再加 etc.，否则与 such as 语义重复。\n本句结构较简单，主要把 为越来越多的国家和地区 降级为介词短语 for an increasing number of\ncountries and regions 作 provide 的对象状语；在国际上 用 internationally 副词或 around the\nworld 状语下挂。主体是「主语 + 两并列谓语 + 各自的介词短语」，无需再起从句。",
+       "语法": "时态\n主干判断句陈述一个事实（这件事是一项成就），回指全篇基调用一般现在时 is，不要用过去时\nwas。\n冠词\n表语 a major ... achievement 表示「一项」成就，可数名词单数前加不定冠词 a；专名 the\nBeidou Navigation Satellite System 特指唯一系统，用定冠词 the。\n搭配\n「科技成就」译 scientific and technological achievement；「改革开放」固定搭配 the reform\nand opening-up，opening-up 带连字符且不可漏 the。\n「攻克了」是过去完成的努力，用一般过去时 overcame；「最终实现了……」强调已达成且效果\n延续至今，用现在完成时 has achieved，比 achieved 更能体现「已建成、现仍有效」，与全篇现\n在时基调相容。\n单复数\n「一系列技术难题」不止一个，technical problems 用复数；「少数几个……国家之一」one of\nthe few countries 中 countries 必须复数（one of + 复数名词）。\n主谓一致\nmaking China one of the few countries 的逻辑主语是前面整件事，分词形式不变；若改写成定\n语从句须用 which makes（单数）。\n搭配\n「攻克技术难题」overcome technical problems / difficulties；「全球覆盖」global\ncoverage；「高精度定位」high-precision positioning（precision 作定语带连字符）。\n用被动 has been applied，施动者（人/国家）不重要，省略 by 短语，符合英文「应用于」的常\n规表达。\n时态\n「已广泛应用」表示已经实现且持续至今的状态，用现在完成时 has been applied，呼应全篇现\n在时基调。\n单复数\n「诸多领域」fields 用复数；列举的各领域 transportation、disaster relief、weather\nforecasting、public safety 多为不可数或专有概念，不加复数也不加冠词。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n「现在已经……得到认可」用现在完成时 has been recognized；「开始……提供」也用现在完成时\nhas begun to provide 或一般现在时 is now providing，强调当下持续的状态，呼应全篇现在时\n基调。\n语态\n「得到认可」是被动 has been recognized（系统被国际社会认可）；「提供服务」是主动\nprovide，两个谓语语态不同，需各自判断，不要一刀切。\n单复数\nan increasing number of 后接复数 countries and regions；number of 短语虽含 number，整\n体作主语时谓语随 number 用单数，但此处作宾语不涉及谓语一致。",
+       "译文": "The successful development of the Beidou Navigation Satellite System is a major\nscientific and technological achievement made by China since the reform and\nopening-up.\n中 国 成 为 世 界 上 少 数 几 个 独 立 拥 有 全 球 卫 星 导 航 系 统 的 国 家 之 一 。\nproblems, and the Beidou system has finally achieved global coverage and high-\nprecision positioning, making China one of the few countries in the world that\nindependently possess a global satellite navigation system.\ndisaster relief, weather forecasting and public safety.\nto provide high-quality services for an increasing number of countries and regions.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n英 语 六 级 2024年12月·第1套 · 全卷构成\nPart I 写作 题目解析 →\nPart II 听力 题目解析 →\nPart III Section A 完形填空（选词填空） 题目解析 →\nPart III Section B 长篇阅读（信息匹配） 题目解析 →\nPart III Section C (1) 阅读理解（四选一） 题目解析 →\nPart III Section C (2) 阅读理解（四选一） 题目解析 →\nPart IV 汉 译 英 （ 段 落 翻 译 ） 本题\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   }
+  ],
+  "translation": {
+   "title": "Part IV  Translation (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+   "paragraphs": [
+    "北斗(Beidou)卫星导航系统的成功研制是中国自改革开放以来取得的一项重大科技成就。研发人员经过不懈努力,攻克了一系列技术难题,北斗系统最终实现了全球覆盖和高精度定位,使中国成为世界上少数几个独立拥有全球卫星导航系统的国家之一。北斗系统已广泛应用于交通运输、灾害救援、天气预报、公共安全等诸多领域。北斗系统现在已经在国际上得到广泛认可,开始为越来越多的国家和地区提供优质服务。"
+   ],
+   "sample": "为了提高成功的可能性，人应当设定现实的目标，并持续地朝目标努力。这句话揭示了一个简单的道理：\n仅有雄心并无多大意义，除非把它锚定在够得着的目标和持之以恒的努力之上。"
+  },
+  "listening_title": "Part II  Listening Comprehension (30 minutes)",
+  "listening_directions": {
+   "A": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+   "B": "Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+   "C": "Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+  },
+  "reading_title": "Part III  Reading Comprehension (40 minutes)",
+  "reading_section": "C",
+  "reading_directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+  "label": "2024年12月 · 第1套",
+  "level": "cet6",
+  "levelLabel": "六级"
+ },
+ {
+  "id": "2024-12-2",
+  "title": "",
+  "writing": {
+   "title": "Part I  Writing (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays, more and more students have realized the importance of self-discipline in their personal growth.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.You should copy the sentence given in quotes at the beginning of your essay.",
+   "opening": "Nowadays, more and more students have realized the importance of self-discipline in their personal growth.",
+   "minWords": 150,
+   "maxWords": 200,
+   "sample": "写作无唯一标准答案，以下为达标示范\nNowadays, more and more students have realized the importance of self-discipline in their personal growth. In\nan age flooded with short videos and endless distractions, the ability to control oneself has become the very\nfoundation of academic success and character building.\nA vivid example is my roommate Li Ming. When we entered university, he set himself a firm rule: no phone\nbefore finishing the day's study plan. While others drifted from one game to another, his steady self-\nmanagement allowed him to master a difficult programming course and win a national scholarship. His\nexperience convinced me that talent alone rarely decides how far a person goes; it is perseverance and daily\nself-control that truly shape our future.\nTherefore, I firmly believe that cultivating self-discipline deserves our full attention. Rather than blaming the\nenvironment for our failures, we should learn to say no to temptations and stick to our own plans. Only by\nmastering ourselves can we grow into the people we truly wish to become.\n【参考译文】\n如今，越来越多的学生认识到自律在个人成长中的重要性。在一个充斥着短视频和无尽干扰的时代，管住\n自己的能力已经成为学业成功和品格养成的根基。\n一个鲜活的例子是我的室友李明。刚上大学时，他给自己定下一条铁律：当天的学习计划没完成，绝不碰\n手机。当别人从一个游戏刷到另一个游戏时，他稳定的自我管理让他攻克了一门很难的编程课，并拿到了"
+  },
+  "listening": [
+   {
+    "from": 1,
+    "to": 4,
+    "intro": "Questions 1 to 4 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 1,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Changing his major."
+       },
+       {
+        "letter": "B",
+        "text": "His family situation."
+       },
+       {
+        "letter": "C",
+        "text": "Revising his graduation thesis."
+       },
+       {
+        "letter": "D",
+        "text": "His passion for Art History."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What did the man want to discuss with the woman?",
+       "翻译": "男士想和女士讨论什么?",
+       "定位": "Well, to get right down to it, I'm having second thoughts about my major.\n嗯，直说吧，我对自己的专业起了动摇 / 想重新考虑了。",
+       "信号": "开门见山引出语。to get right down to it（直奔主题地说）是典型的点题信号，紧跟其后\n的 I'm having second thoughts about my major 就是他要谈的核心，这正是开篇定主话\n题的落点。",
+       "替换": "having second thoughts about my major ↔ Changing his major.\n动摇=想换",
+       "排除": "B) 原词陷阱\n录音确有 With my family situation getting more complicated，但家庭状况只是促使他\n动摇的背景诱因，不是他『想讨论』的主题；听到原词 family situation 就选会上当。\n借⽤原⽂：With my family situation getting more complicated\nC) 原词陷阱\nthesis（毕业论文）确实在后文 thesis is due by the end of this year 被提到，但那是讲他\n没时间的论据，与他开头要谈的『换专业』无关，更没说要 revise（修改）论文。\n借⽤原⽂：thesis is due by the end of this year\nD) 与原文相反\npassion for Art History 出自女方回忆 how passionate you are about the Art History\nprogramme，那是男生过去的热爱；他现在恰恰是要放弃，方向相反，不是他想讨论的\n事。\n借⽤原⽂：how passionate you are about the Art History programme"
+      }
+     },
+     {
+      "no": 2,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "He doesn't think it legitimate to depend on his father."
+       },
+       {
+        "letter": "B",
+        "text": "He thinks his financial situation has now changed."
+       },
+       {
+        "letter": "C",
+        "text": "He doesn't think it will provide him with a living."
+       },
+       {
+        "letter": "D",
+        "text": "He thinks it nourishes the financially secure only."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "Why does the man want to give up Art History?",
+       "翻译": "男士为什么想放弃艺术史?",
+       "定位": "Art History nourishes my soul, but does nothing to put food on my plate.\n艺术史滋养我的灵魂，却完全没法让我糊口 / 养活自己。",
+       "信号": "转折 but 后是真意。but does nothing to put food on my plate 中的 but 是关键信号：\n前半 nourishes my soul 是让步，转折之后才是他放弃的真正理由——这门专业养不活自\n己。转折后才是落点。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "does nothing to put food on my plate ↔ He doesn't think it will provide him with a living.\n糊口=谋生",
+       "排除": "A) 原词陷阱\n录音出现过 My father's current financial situation 和别处的 legitimate，但他从没说\n『依赖父亲不正当』；这是把不同句的原词拼成一个似是而非的理由。\n借⽤原⽂：My father's current financial situation has helped me realize\nB) 张冠李戴\nMy father's current financial situation 是『父亲的』经济状况让他醒悟，并非『他自己的\n经济状况变了』；选项把主语和含义都改了。\n借⽤原⽂：My father's current financial situation has helped me realize\nD) 偷换概念\nnourishes 确实念到了，但原文是 Art History nourishes my soul——艺术史滋养灵魂是\n他舍不得它的地方，不是放弃的理由；选项把它说成『只滋养经济无虞者』，纯属歪曲。\n借⽤原⽂：Art History nourishes my soul"
+      }
+     },
+     {
+      "no": 3,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Try his best to socialize and build a network in the art industry."
+       },
+       {
+        "letter": "B",
+        "text": "Seek financially viable employment opportunities after graduation."
+       },
+       {
+        "letter": "C",
+        "text": "Investigate all possible ways to become a celebrity in the art world."
+       },
+       {
+        "letter": "D",
+        "text": "Strike a balance between intellectual pursuits and financial security."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the woman advise the man to do?",
+       "翻译": "女士建议男士做什么?",
+       "定位": "if your heart is set on working in the art industry, you need to be more assertive and start\ntalking with people. Networking is key if you want to become a celebrity in the world of\nmuseums and galleries.\n如果你一心想在艺术行业工作，就得更主动些，开始去和人交谈。如果你想成为博物馆和画\n廊界的名人，建立人脉至关重要。",
+       "信号": "建议句 you need to / is key。you need to be more assertive and start talking with\npeople 用 you need to 直接发出建议，Networking is key 又以『…至关重要』强调要点\n——这两处劝告语气正是建议题的答案信号。",
+       "替换": "start talking with people ↔ Try his best to socialize and build a network in the art industry.\n和人交谈=社交\nNetworking is key ↔ build a network in the art industry\nnetworking=build a network\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 张冠李戴\nfinancially viable employment 是男方在 a more financially viable employment\nopportunity is not necessarily a bad thing 说的想法，不是女方的建议；女方反而劝他坚\n持艺术行业。\n借⽤原⽂：a more financially viable employment opportunity is not necessarily a bad thing\nC) 偷换概念\n录音里 become a celebrity in the world of museums and galleries 是『成名』这一目\n标，女方建议的手段是建人脉；选项把它说成『研究怎样成名』，把目标当成了建议的动\n作。\n借⽤原⽂：become a celebrity in the world of museums and galleries\nD) 未提及\nStrike a balance between intellectual pursuits and financial security. 听上去最稳妥，\n但女方通篇没说『要在理想与现实间平衡』，她是明确劝他坚持艺术、去建人脉；这是录音\n没提及的折中说法。"
+      }
+     },
+     {
+      "no": 4,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Money."
+       },
+       {
+        "letter": "B",
+        "text": "Time."
+       },
+       {
+        "letter": "C",
+        "text": "Determination."
+       },
+       {
+        "letter": "D",
+        "text": "Optimism."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the man say he really lacks right now?",
+       "翻译": "男士说他现在真正缺少什么?",
+       "定位": "Time is a very precious commodity right now. My social life does not exist. I can barely keep\nup with my studies and thesis is due by the end of this year. When can I find time to research\njobs when I have so much to do as it is?\n时间现在是非常稀缺的东西。我根本没有社交生活，连学业都快跟不上，论文今年底就要\n交。我本就忙得不可开交，哪还能挤出时间去找工作？",
+       "信号": "稀缺信号 precious / barely。Time is a very precious commodity right now 中的\nprecious（珍贵稀缺）直接点出匮乏，后面 I can barely keep up 和 When can I find\ntime 反复诉说时间不够——这一连串稀缺信号都指向时间。",
+       "替换": "Time is a very precious commodity right now ↔ Time.\n稀缺=缺乏\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 答非所问\n金钱话题（financial、food on my plate）出现在前文谈放弃专业时，但他在被问『缺什\n么』的这段里抱怨的是时间不是钱；把别处的 money 话题搬过来就答偏了。\n借⽤原⽂：does nothing to put food on my plate\nC) 未提及 录音没说他缺决心；他缺的是时间，决心与原文无对应。\nD) 原词陷阱\n女方说过 Now is the optimum time，optimum（最佳的）与 optimism（乐观）形近易\n混，但这是女方的话、且讲的是『最佳时机』，与他缺什么无关。\n借⽤原⽂：Now is the optimum time to put forth your best effort\n1 M: Have you decided yet what your end-of-semester business project will be on?\nM：你决定好学期末的商业项目要做什么了吗？\n2 W: Yes. How about you?\nW：决定了。你呢？\n3 M: Yes. Go on. You go first.\nM：我也决定了。你先说吧。\n4 W: I am going to do it about beef.\nW：我打算做牛肉方面的项目。\n5 M: Beef?\nM：牛肉？\n6 W: Yeah, beef. I'm going to design a business case study for a cow farm that supplies beef for the\ndomestic market.\nW：对，牛肉。我打算为一家向国内市场供应牛肉的养牛场设计一份商业案例研究。\n7 M: Well, that sounds very interesting and original. Wherever did you get that idea?\nM：听起来确实很有意思，也很有新意。你到底是怎么想到这个点子的？\n8 W: I don't know. It just came to me, I guess. But think about it. Beef consumption has been rising\nstrongly over the past 20 years. As the economy continues to grow, consumer demand is expected to\ncontinue to increase for the foreseeable future. And currently, most of the beef is imported, which brings\nwith it added fees. So why not raise cattle here?\nW：我也不知道。我想大概就是突然想到的吧。不过你想想，过去20年来，牛肉消费量一直在大幅增长。\n随着经济持续发展，预计在可预见的未来，消费者的需求还会继续增加。而且目前大部分牛肉都是进口\n的，这还会带来额外的费用。所以，我们为什么不在这里养牛呢？\n9 M: Of course. Makes perfect sense. There's plenty of land out west. So, if done right, it should be\nvery profitable to raise our own cattle.\nM：当然可以。完全说得通。西部有的是土地。所以，只要经营得当，自己养牛应该会非常赚钱。\nQuestions 5 to 8 are based on the conversation you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n10 W: Exactly.\nW：没错。\n11 M: Seriously, that sounds like a great idea. You should genuinely look into it once we get\nour degrees.\nM：说真的，这听起来是个很棒的主意。等我们拿到学位后，你确实应该好好研究一下。\n12 W: Thanks. So, your turn now. What are you doing your case study on?\nW：谢谢。现在轮到你了。你的案例研究要做什么？\n13 M: I was thinking about a car wash, but it now seems like such a boring notion after hearing your\nbrilliant idea.\nM：我原本在考虑洗车店，但听了你这个绝妙的主意后，我的想法现在显得太无聊了。\n14 W: That's cool. I could see that working. After all, there's plenty of cars about and those aren't going\naway any time soon. While many people don't care how their car looks, many other people do. You got\nyourself a vast and continual market.\nW：这想法不错。我觉得能行。毕竟，车很多，而且短期内也不会减少。虽然很多人不在乎自己的车看起\n来怎么样，但也有很多人在乎。这样一来，你就拥有了一个庞大而持续的市场。\n15 M: Right. So the idea is a large self-cleaning car wash, but I mean really big and well-outfitted like\nthey have in America. I was thinking of having it cater to high-end consumers in large cities. It could\ncharge a profitable markup by offering just a bit more technical equipment and professional service\nthan competitors.\nM：对。所以我的想法是开一家大型自助洗车店，不过要像美国那种真正规模很大、设备齐全的洗车店。\n我考虑让它面向大城市里的高端消费者。只要比竞争对手多提供一些技术设备和专业服务，就可以收取有\n利可图的溢价。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 8,
+    "intro": "Questions 5 to 8 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 5,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Their decision on investigating beef consumption."
+       },
+       {
+        "letter": "B",
+        "text": "Their original ideas about the domestic market."
+       },
+       {
+        "letter": "C",
+        "text": "Their different approaches to a case study."
+       },
+       {
+        "letter": "D",
+        "text": "Their end-of-semester business projects."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What are the speakers mainly talking about in the conversation?",
+       "翻译": "对话中说话者主要在谈论什么?",
+       "定位": "M: Have you decided yet what your end-of-semester business project will be on?\n男：你定下来期末商业项目要做什么了吗？\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "首句点题且全程围绕。开头第一句 what your end-of-semester business project will be\non 就点出话题，之后两人轮流介绍各自的 project（女的牛肉、男的洗车），话题从头贯到\n尾——主旨就靠\"开头点题 + 全程不离\"判定，这句点题句就是主旨的锚。",
+       "替换": "end-of-semester business project ↔ Their end-of-semester business projects\n几乎原词照搬",
+       "排除": "A) 原词陷阱\nTheir decision on investigating beef consumption 盗用了录音里 Beef consumption\nhas been rising strongly 的 beef consumption，但那只是女方项目内的一个论据，既\n非\"两人\"共谈、也非全程主旨，以偏概全。\n借⽤原⽂：Beef consumption has been rising strongly over the past 20 years\nB) 原词陷阱\nTheir original ideas about the domestic market 借了 the domestic market 的原词，但\n对话主谈的是\"做什么项目\"，domestic market 只是女方方案里的一个限定，不能代表整\n段。\n借⽤原⽂：supplies beef for the domestic market\nC) 过度推断\nTheir different approaches to a case study 听上去合理，因为两人确实各做 case\nstudy，但录音中两人是\"各做各的不同生意\"，并没有讨论\"做案例的不同方法\"，\napproaches 是无中生有。\n借⽤原⽂：What are you doing your case study on?"
+      }
+     },
+     {
+      "no": 6,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Expanding farmland out west."
+       },
+       {
+        "letter": "B",
+        "text": "Importing most of the beef."
+       },
+       {
+        "letter": "C",
+        "text": "Raising cattle domestically."
+       },
+       {
+        "letter": "D",
+        "text": "Continuing to boost economic growth."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the man say makes perfect sense?",
+       "翻译": "男士说什么非常合理?",
+       "定位": "M: Of course. Makes perfect sense. There's plenty of land out west. So, if done right, it\nshould be very profitable to raise our own cattle.\n男：当然。完全说得通。西部有大片土地。所以，只要做得对，自己养牛应该很赚钱。",
+       "信号": "题干原词 makes perfect sense。录音里 Makes perfect sense 与题干同词出现，紧跟其\n后的 to raise our own cattle 就是男方认可的做法——题干的关键短语在原文复现处，答\n案就在它周围。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "to raise our own cattle ↔ Raising cattle domestically\nour own=domestically",
+       "排除": "A) 原词陷阱\nExpanding farmland out west 盗用了男方 plenty of land out west 的 land out west，\n但他是用\"西部有地\"来论证自养可行，并非主张\"扩张西部农田\"，答非所问。\n借⽤原⽂：There's plenty of land out west\nB) 与原文相反\nImporting most of the beef 借了女方 most of the beef is imported 的原词，但\nimported 在录音里是\"现状的弊端、要被自养取代\"的对象，绝不是 makes sense 的对象，\n取的恰是反面。\n借⽤原⽂：most of the beef is imported, which brings with it added fees\nD) 原词陷阱\nContinuing to boost economic growth 盗用了 the economy continues to grow 的\neconomy/grow，但经济增长在录音里是\"需求会涨\"的大背景，男方认可的是\"自养\"这个做\n法，不是\"继续推动经济增长\"。\n借⽤原⽂：As the economy continues to grow, consumer demand is expected to continue\nto increase"
+      }
+     },
+     {
+      "no": 7,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Technical equipment."
+       },
+       {
+        "letter": "B",
+        "text": "Business consultancy."
+       },
+       {
+        "letter": "C",
+        "text": "Beef."
+       },
+       {
+        "letter": "D",
+        "text": "Carwashing."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "Why does the man believe he has a vast and continual market?",
+       "翻译": "为什么男士相信他拥有一个广阔且持续的市场?",
+       "定位": "W: That's cool. I could see that working. After all, there's plenty of cars about and those aren't\ngoing away any time soon. While many people don't care how their car looks, many other\npeople do. You got yourself a vast and continual market.\n女：这挺好。我看行得通。毕竟到处都是车，而且短期内不会消失。虽然很多人不在乎自己\n的车好不好看，但也有很多人在乎。你有了一个庞大又持续的市场。",
+       "信号": "题干原句 vast and continual market 的上文。录音 You got yourself a vast and\ncontinual market 与题干同句，它前面 there's plenty of cars about 给出原因，而这整段\n是在评价男方的\"洗车\"项目——理由句紧贴结论句。",
+       "替换": "I was thinking about a car wash ↔ Carwashing\ncar wash=Carwashing\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nTechnical equipment 盗用了后文 a bit more technical equipment 的原词，但那是男方\n靠它\"加价\"的卖点，不是\"市场大\"的对象，答非所问。\n借⽤原⽂：offering just a bit more technical equipment and professional service\nB) 未提及\nBusiness consultancy 在录音里完全没出现，两人谈的是牛肉和洗车两门生意，没有\"商业\n咨询\"这一项，纯属无中生有。\nC) 张冠李戴\nBeef 盗用女方项目里的核心词，但\"vast and continual market\"那句明明针对男方的洗车\n说的，把牛肉安到\"男方的大市场\"上是张冠李戴。\n借⽤原⽂：I'm going to design a business case study for a cow farm that supplies beef"
+      }
+     },
+     {
+      "no": 8,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Car owners of all walks of life."
+       },
+       {
+        "letter": "B",
+        "text": "High-end customers in big cities."
+       },
+       {
+        "letter": "C",
+        "text": "Consumers craving for professional service."
+       },
+       {
+        "letter": "D",
+        "text": "Well-off dealers seeking a profitable markup."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "Who would the man's imagined business cater to?",
+       "翻译": "男士设想的业务将面向哪些人?",
+       "定位": "I was thinking of having it cater to high-end consumers in large cities. It could charge a\nprofitable markup by offering just a bit more technical equipment and professional service\nthan competitors.\n男：我本想让它面向大城市的高端消费者。靠比对手多提供一点技术设备和专业服务，就能\n收取可观的利润加价。",
+       "信号": "cater to 直接领出受众。录音 cater to high-end consumers in large cities 里 cater to\n与题干同词，它后面紧跟的\"高端消费者、在大城市\"就是面向的人群——指向受众的动词后\n那一串就是答案。",
+       "替换": "high-end consumers in large cities ↔ High-end customers in big cities\n近义词逐一对应\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear two passages. At the end of each passage, you will hear three\nor four questions. Both the passage and the questions will be spoken only once. After you hear a\nquestion, you must choose the best answer from the four choices marked A), B), C) and D). Then mark\nthe corresponding letter on Answer Sheet 1 with a single line through the centre.",
+       "排除": "A) 与原文相反\nCar owners of all walks of life 用了 car（与洗车相关）勾人，但男方限定的是\"高端、大\n城市\"的窄众，of all walks of life（各行各业）把范围扩成了所有人，与原文相反。\n借⽤原⽂：cater to high-end consumers in large cities\nC) 原词陷阱\nConsumers craving for professional service 盗用了 professional service 的原词，但专\n业服务是男方\"提供\"的卖点，而非他面向的客户特征，答非所问。\n借⽤原⽂：offering just a bit more technical equipment and professional service\nD) 张冠李戴\nWell-off dealers seeking a profitable markup 盗用了 a profitable markup 的原词，但\nmarkup（加价获利）是男方\"自己\"要做的事，不是他面向的客户；把商家行为安成客户身\n份，张冠李戴。\n借⽤原⽂：It could charge a profitable markup\nSection B\n1 Increased television time for young children has long been linked with poorer progress in some areas\nof development. One possible way to counter those negative effects is talking while watching the screen.\nAs a new study suggests, the more parents engaged in conversation with preschoolers during TV time,\nthe more likely those children were to have higher curiosity levels when they reached kindergarten. This\nwas particularly true for children with socioeconomic disadvantages.\n长期以来，幼儿看电视时间增加一直与其在某些发展领域进步较差有关。抵消这些负面影响的一种可能方\n式是在观看屏幕时进行交谈。一项新研究表明，父母在电视时间与学龄前儿童进行的对话越多，这些儿童\n进入幼儿园时表现出较高好奇心水平的可能性就越大。对于处于社会经济劣势的儿童而言，这一点尤其\n明显。\n2 \"Our findings reinforce the importance of parent conversation to promote early childhood development\nand curiosity,\" said lead author Prachi Shah at University of Michigan Health C.S. Mott Children's\nHospital. Researchers assessed hours of daily television exposure and frequency of parent-screen-time\nconversation among 1,500 preschoolers, and then measured early childhood curiosity in kindergarten. The\nstudy specifically focused on curiosity levels, which are associated with enhanced learning and higher\nacademic achievement in reading and math at kindergarten, and behavioral-developmental benefits,\nespecially for children from families with lower socioeconomic status. While many young children are\nnow growing up with digital media exposure through mobile devices like tablets and phones, television\nQuestions 9 to 11 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nremains a dominant screen activity, accounting for 72% of all screen time. TVs are in 98% of all homes,\nkeeping television exposure a relevant developmental context in young children.\n密歇根大学健康中心C.S.莫特儿童医院的首席作者普拉奇·沙阿说：“我们的研究结果进一步证明，父母的\n对话对于促进幼儿早期发展和好奇心十分重要。”研究人员评估了1500名学龄前儿童每天接触电视的时\n长，以及父母在屏幕使用期间与孩子交谈的频率，随后测量了这些儿童进入幼儿园时的早期好奇心。该研\n究特别关注好奇心水平，因为好奇心与幼儿园阶段更强的学习能力、更高的阅读和数学学业成就，以及行\n为和发展方面的益处相关，尤其是对来自社会经济地位较低家庭的儿童而言。如今，许多幼儿通过平板电\n脑和手机等移动设备接触数字媒体，但电视仍然是主要的屏幕活动，占全部屏幕使用时间的72%。所有家\n庭中有98%拥有电视，这使电视接触仍然是幼儿发展中一个重要的环境因素。\n3 Excessive media exposure, including television, can displace exploratory activities such as play and\nparent-child interactions, which are believed to be key to cultivating curiosity in kids. \"Our findings\nsuggest the importance of parents finding opportunities to foster conversational exchanges in daily\nroutines with their young children—including while watching television,\" Shah said.\n过度接触媒体，包括看电视，可能会挤占游戏和亲子互动等探索性活动，而这些活动被认为是培养儿童好\n奇心的关键。沙阿说：“我们的研究结果表明，父母应当在日常生活中寻找机会与幼儿进行对话交流，包\n括在观看电视时进行交流。”"
+      }
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "intro": "Questions 9 to 11 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 9,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Parents' talking with them during TV time raises their curiosity levels."
+       },
+       {
+        "letter": "B",
+        "text": "Their daily television exposure cuts parent-child conversation time."
+       },
+       {
+        "letter": "C",
+        "text": "The more TV they watch the poorer their progress in development."
+       },
+       {
+        "letter": "D",
+        "text": "Their socioeconomic levels impact their academic achievement."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What do we learn from a new study about young children?",
+       "翻译": "我们从一项关于幼儿的新研究中了解到什么?",
+       "定位": "As a new study suggests, the more parents engaged in conversation with preschoolers during\nTV time, the more likely those children were to have higher curiosity levels when they\nreached kindergarten.\n正如一项新研究所示，家长在看电视时与学龄前儿童交谈得越多，这些孩子上幼儿园时拥有\n更高好奇心水平的可能性就越大。",
+       "信号": "研究结论标志语 a new study suggests。录音用 As a new study suggests 这个明确的\n结论引出语点题，紧跟其后的 the more… the more… 句式正是新研究的核心结论，听到\nstudy suggests 就该锁定其后那句为答案句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "the more parents engaged in conversation with preschoolers during TV time, the more likely those\nchildren were to have higher curiosity levels\n↔ Parents' talking with them during TV time raises their curiosity levels\nthe more…the more 改写为 raises\nengaged in conversation with preschoolers during TV time ↔ talking with them during TV time\nengaged in conversation = talking",
+       "排除": "B) 原词陷阱\nB 借用了录音第二段念到的 daily television exposure 这个原词，编出看电视会减少亲子对\n话时间的说法，但录音从未说看电视削减对话，反而强调看电视时家长要多陪聊，属于听到\n原词就想选的原词陷阱。\n借⽤原⽂：Researchers assessed hours of daily television exposure and frequency of parent-\nscreen-time conversation\nC) 答非所问\nC 用了录音开头 poorer progress in some areas of development 的原词，说成看得越多\n发展越差的递进因果，但录音只说看电视时间增多长期与发展较差相关联，是个背景前提、\n并非本研究的新发现，新发现是陪聊提升好奇心，故 C 答非所问。\n借⽤原⽂：Increased television time for young children has long been linked with poorer progress\nin some areas of development.\nD) 偷换概念\nD 借用录音里的 socioeconomic disadvantages 一词，说成经济水平影响学业成就，但录\n音只把社会经济弱势作为陪聊效果尤其明显的人群补充，并未把它当作研究的主结论，属于\n把次要信息偷换成主结论。\n借⽤原⽂：This was particularly true for children with socioeconomic disadvantages."
+      }
+     },
+     {
+      "no": 10,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Kids' enhanced learning."
+       },
+       {
+        "letter": "B",
+        "text": "Kids' curiosity levels."
+       },
+       {
+        "letter": "C",
+        "text": "Kids' reading and math."
+       },
+       {
+        "letter": "D",
+        "text": "Kids' behavioral development."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What did Prachi Shah's study specifically focus on?",
+       "翻译": "Prachi Shah的研究具体关注什么?",
+       "定位": "The study specifically focused on curiosity levels, which are associated with enhanced\nlearning and higher academic achievement in reading and math at kindergarten, and\nbehavioral-developmental benefits.\n这项研究特别聚焦于好奇心水平，好奇心与幼儿园阶段更强的学习能力、更高的读写与数学\n学业成就，以及行为发展方面的益处相关联。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "限定词 specifically focused on 直接点聚焦点。录音 The study specifically focused on\ncuriosity levels 里 specifically focused on 把研究范围明确收窄到 curiosity levels 这一\n项，限定词后紧跟的对象就是答案句的核心，听到 focused on 就锁定其后的名词。",
+       "替换": "The study specifically focused on curiosity levels ↔ Kids' curiosity levels\ncuriosity levels 原概念被前置 Kids'",
+       "排除": "A) 原词陷阱\nA 用了录音里的原词 enhanced learning，但这是好奇心 associated with（相关联）的好\n处之一，出现在 which 引导的延伸部分，而非研究 focused on 的对象，听到原词就选会落\n入这个陷阱。\n借⽤原⽂：which are associated with enhanced learning and higher academic achievement in\nreading and math\nC) 原词陷阱\nC 照搬录音原词 reading and math，但 reading and math 是好奇心相关联的学业成就领\n域，属于延伸好处，不是研究聚焦的对象，同样是听到具体学科词就想选的原词陷阱。\n借⽤原⽂：higher academic achievement in reading and math at kindergarten\nD) 原词陷阱\nD 取自录音原词 behavioral-developmental benefits，但这同样是好奇心带来的益处之\n一，与 enhanced learning、reading and math 并列在延伸部分，并非研究 focused on\n的对象，属原词陷阱。\n借⽤原⽂：and behavioral-developmental benefits, especially for children from families with lower\nsocioeconomic status"
+      }
+     },
+     {
+      "no": 11,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It can hinder kids from getting on with their peers."
+       },
+       {
+        "letter": "B",
+        "text": "It can cut into kids' time on exploratory activities."
+       },
+       {
+        "letter": "C",
+        "text": "It can arouse kids' interest in how people interact in real life."
+       },
+       {
+        "letter": "D",
+        "text": "It can widen the gap between kids from different economic statuses."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the passage say about excessive media exposure?",
+       "翻译": "文章关于过度接触媒体说了什么?",
+       "定位": "Excessive media exposure, including television, can displace exploratory activities such\nas play and parent-child interactions, which are believed to be key to cultivating curiosity\nin kids.\n包括电视在内的过度媒体接触，会挤占诸如游戏和亲子互动这样的探索性活动，而这些活动\n被认为是培养孩子好奇心的关键。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "主体加负面谓语 can displace。录音第三段开头 Excessive media exposure, including\ntelevision, can displace exploratory activities 中，主体 excessive media exposure 后\n紧跟负面谓语 can displace（挤占），这就是直接回答其后果的答案句，听到题目主体原词\n加一个动词就锁定该句。",
+       "替换": "can displace exploratory activities such as play and parent-child interactions ↔\ncut into kids' time on exploratory activities\ndisplace 改写为 cut into time",
+       "排除": "A) 未提及\nA 说过度媒体接触会妨碍孩子与同伴相处（get on with their peers），但录音通篇只说挤\n占游戏和亲子互动，从未提到与同伴相处或交友受阻，属录音根本没说的内容。\nC) 与原文相反\nC 说能激发孩子对真实人际互动的兴趣，是正面后果，而录音 can displace exploratory\nactivities such as play and parent-child interactions 借用了 interactions 这个原词却把\n方向说反了：原文是挤占亲子互动这一负面结果，C 却说成激发兴趣，方向完全相反。\n借⽤原⽂：can displace exploratory activities such as play and parent-child interactions\nD) 原词陷阱\nD 借用了录音里反复出现的社会经济地位概念（lower socioeconomic status），说成会拉\n大不同经济地位孩子间的差距，但录音从未说过度媒体接触会扩大经济差距，只把经济弱势\n作为陪聊受益尤其明显的人群，属于听到熟悉术语就想选的原词陷阱。\n借⽤原⽂：especially for children from families with lower socioeconomic status\n1 Humans are aspirational goal-seeking beings. Each of us, according to research, has an inborn drive to\nacquire. The \"dark side\" of this drive to acquire is being mindlessly driven to possess more and more\n\"things\" and to socially compare our \"stuff\" with all the stuff other people have in their lives. So the\nquestion is, how do we ensure we tap into our drive to acquire in positive ways that will benefit our\nwell-being?\n人类是有抱负、追求目标的存在。研究表明，我们每个人天生都具有获取的驱动力。这种获取驱动力的\n“阴暗面”，在于不假思索地驱使自己拥有越来越多的“东西”，并将自己的“财物”与他人生活中拥有的一切\n进行社会比较。因此，问题在于，我们该如何确保以积极的方式运用这种获取驱动力，从而增进自身的幸\n福感？\n2 One way is to become more intentionally aspirational. To be intentionally aspirational includes\nconsciously aspiring to be the person you need to be to succeed in your professional and personal life. It\nalso includes consciously aspiring to acquire things in your life that will positively impact your sense of\nwell-being. If you're not consciously, mindfully and intentionally harnessing this inborn drive to acquire,\nyou might be mindlessly pursuing all the wrong things.\n一种方法是更加有意识地树立抱负。有意识地树立抱负，包括自觉追求成为一个能够在职业生活和个人生\n活中取得成功所需要成为的人。这也包括自觉追求获得生活中那些能够积极影响你幸福感的事物。如果\nQuestions 12 to 15 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n你没有有意识、专注而明确地驾驭这种与生俱来的获取驱动力，就可能会在不假思索地追求所有错误的\n事物。\n3 While your intentional aspirational goals will include pursuit of acquiring things that will increase your\nsense of well-being, they ought to also include goals to help other people in your various life roles. Your\nintentional aspirational goals will also include striving to be your personal best—a person of \"good\"\ncharacter, integrity, and trustworthiness.\n虽然你有意识树立的抱负目标会包括追求获得能够提升幸福感的事物，但这些目标也应包括在你所承担的\n各种生活角色中帮助他人的目标。你有意识树立的抱负目标还应包括努力做到最好的自己，成为一个具有\n“良好”品格、正直而值得信赖的人。\n4 Think about this from a practical, rather than theoretical viewpoint. If you're not pursuing intentional\naspirational goals, you have nothing to strive for. If you have nothing to strive for, you're putting\nyourself in the dangerous position of simply drifting through life, and you will not be able to experience,\nlive and enjoy all that life has to offer.\n请从实际而非理论的角度思考这一点。如果你没有追求有意识树立的抱负目标，就没有任何目标可供努\n力。如果你没有任何目标可供努力，就会使自己处于一种危险境地，只是在生活中随波逐流，也就无法体\n验、生活并享受人生所能提供的一切。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "intro": "Questions 12 to 15 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 12,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Exerting ourselves too hard in order to attain our life's goals."
+       },
+       {
+        "letter": "B",
+        "text": "Being possessed with a single thought of professional success."
+       },
+       {
+        "letter": "C",
+        "text": "Trying every means to beat others in terms of personal aspirations."
+       },
+       {
+        "letter": "D",
+        "text": "Being mindlessly driven to possess more and more material things."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What is the dark side of our inborn drive to acquire?",
+       "翻译": "我们与生俱来的获取欲望的阴暗面是什么?",
+       "定位": "The \"dark side\" of this drive to acquire is being mindlessly driven to possess more and more\n\"things\" and to socially compare our \"stuff\" with all the stuff other people have in their lives.\n这种获取欲的\"阴暗面\"就是：被盲目地驱使着去占有越来越多的\"东西\"，并把自己的\"物\n品\"和别人生活里拥有的所有物品作社会性比较。",
+       "信号": "题干原词在原文复现。原文 The \"dark side\" of this drive to acquire is 和题干用了同样的\ndark side、drive to acquire，是\"原词定位\"信号——听到题干念到的词，原文这一句就是\n答案句。",
+       "替换": "being mindlessly driven to possess more and more \"things\" ↔\nBeing mindlessly driven to possess more and more material things\nthings 具体化为 material things\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 未提及\nExerting ourselves too hard in order to attain our life's goals. 谈\"为目标过度用力\"，但\n原文 dark side 指的是盲目占有物质，并非\"努力过头\"，属未提及。\nB) 原词陷阱\nBeing possessed with a single thought of professional success. 借了原文后文出现的\nsuccess（succeed in your professional and personal life）来诱选，但那处讲的是\"有意\n识地追求成功\"的正面建议，不是 dark side。\n借⽤原⽂：succeed in your professional and personal life\nC) 过度推断\nTrying every means to beat others in terms of personal aspirations. 说\"想方设法胜过\n别人\"，原文谈的是\"和别人比较自己的物品\"（compare），并非\"击败别人\"，把 compare\n夸大成 beat。\n借⽤原⽂：socially compare our \"stuff\" with all the stuff other people have"
+      }
+     },
+     {
+      "no": 13,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "We might isolate ourselves from our fellow beings."
+       },
+       {
+        "letter": "B",
+        "text": "We might acquire an incorrect sense of well-being."
+       },
+       {
+        "letter": "C",
+        "text": "We might end up pursuing all the wrong things."
+       },
+       {
+        "letter": "D",
+        "text": "We might make a mess of our personal lives."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What might happen if we do not harness our inborn drive to acquire?",
+       "翻译": "如果我们不驾驭与生俱来的获取欲望,可能会发生什么?",
+       "定位": "If you're not consciously, mindfully and intentionally harnessing this inborn drive to acquire,\nyou might be mindlessly pursuing all the wrong things.\n如果你不是有意识地、用心地、有目的地去驾驭这种与生俱来的获取欲，你可能就会盲目地\n去追求一切错误的东西。",
+       "信号": "条件句 If…you might 的结果半句。原文 If you're not...harnessing this inborn drive to\nacquire, you might be... 是 If…you might 结构，转折点在逗号后——后半句才是\"会发生\n什么\"的落点。",
+       "替换": "you might be mindlessly pursuing all the wrong things ↔\nWe might end up pursuing all the wrong things\nyou 换 We、加 end up 不改义\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 未提及\nWe might isolate ourselves from our fellow beings. 说\"把自己和同类隔离\"，原文从未\n讲会孤立自己，属凭常识脑补的未提及项。\nB) 原词陷阱\nWe might acquire an incorrect sense of well-being. 借了原文高频词 well-being 来诱\n选，但原文 well-being 都用在\"如何正向利用获取欲、提升幸福感\"，并非\"不驾驭就会得到\n错误的幸福感\"。\n借⽤原⽂：benefit our well-being\nD) 原词陷阱\nWe might make a mess of our personal lives. 借 personal（原文有 personal life）造\n出\"搞砸私人生活\"的后果，但原文只说会\"追错东西\"，没说生活会一团糟。\n借⽤原⽂：succeed in your professional and personal life"
+      }
+     },
+     {
+      "no": 14,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They should be based on solid theoretical concepts."
+       },
+       {
+        "letter": "B",
+        "text": "They should take personal interests into account."
+       },
+       {
+        "letter": "C",
+        "text": "They should include goals to help other people."
+       },
+       {
+        "letter": "D",
+        "text": "They should increase our sense of worthiness."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the passage say about our intentional aspirational goals?",
+       "翻译": "文章关于我们有意的抱负目标说了什么?",
+       "定位": "While your intentional aspirational goals will include pursuit of acquiring things that will\nincrease your sense of well-being, they ought to also include goals to help other people in\nyour various life roles.\n虽然你那些有意识的人生目标会包含\"去获取能提升幸福感的东西\"这一追求，但它们还应当\n包含\"在你各种人生角色中去帮助他人\"的目标。",
+       "信号": "让步 While + ought to also 的递进落点。原文 While...will include..., they ought to\nalso include goals to help other people 用 While 让步开头、真正主张在 ought to also\n之后——递进\"还应当\"处才是落点。",
+       "替换": "they ought to also include goals to help other people ↔\nThey should include goals to help other people\nought to=should，其余照搬\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 与原文相反\nThey should be based on solid theoretical concepts. 借了原文 theoretical 一词，但原\n文是叫你\"从实践而非理论角度看\"（practical, rather than theoretical），态度恰好相反。\n借⽤原⽂：from a practical, rather than theoretical viewpoint\nB) 偷换概念\nThey should take personal interests into account. 说\"应考虑个人兴趣\"，原文谈的是\npersonal best、personal life，从没说 goals 要照顾\"个人兴趣\"，属偷换。\n借⽤原⽂：striving to be your personal best\nD) 原词陷阱\nThey should increase our sense of worthiness. 仿照原文 increase your sense of well-\nbeing 的句式，把 well-being 换成 worthiness（价值感），但那句讲的是\"获取能提升幸\n福感的东西\"，且不是本题问的\"还应当包含什么\"的落点。\n借⽤原⽂：increase your sense of well-being"
+      }
+     },
+     {
+      "no": 15,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Drifting through life aimlessly."
+       },
+       {
+        "letter": "B",
+        "text": "Giving up the chance to fulfill yourself."
+       },
+       {
+        "letter": "C",
+        "text": "Abandoning all that life has to offer."
+       },
+       {
+        "letter": "D",
+        "text": "Spoiling your character and integrity."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What will you end up doing without pursuing intentional aspirational goals?",
+       "翻译": "如果不追求有意的抱负目标,你最终会做什么?",
+       "定位": "If you have nothing to strive for, you're putting yourself in the dangerous position of simply\ndrifting through life, and you will not be able to experience, live and enjoy all that life has\nto offer.\n如果你没有什么可为之奋斗的，你就把自己置于一个危险的境地——只是漫无目的地随波逐\n流地过一生，而且你将无法去体验、去活出、去享受生活所能给予的一切。",
+       "信号": "文末 dangerous position 的警示结论。原文 you're putting yourself in the dangerous\nposition of simply drifting through life 用 dangerous 加重语气点出\"危险结局\"，是文末\n收束的警示落点。",
+       "替换": "simply drifting through life ↔ Drifting through life aimlessly\nsimply=aimlessly 同义改写\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear three recordings of lectures or talks followed by three or four\nquestions. The recordings will be played only once. After you hear a question, you must choose the best\nanswer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer\nSheet 1 with a single line through the centre.",
+       "排除": "B) 未提及\nGiving up the chance to fulfill yourself. 说\"放弃自我实现的机会\"，原文文末讲的是\"漂泊\n度日、无法享受生活\"，并未提到\"放弃自我实现\"，属未提及。\nC) 原词陷阱\nAbandoning all that life has to offer. 直接借了原文 all that life has to offer 来诱选，但\n原文是说你\"将无法享受 all that life has to offer\"，是\"无法享受\"而非主动\"abandon（抛\n弃）\"，意思错位。\n借⽤原⽂：enjoy all that life has to offer\nD) 张冠李戴\nSpoiling your character and integrity. 借了第 3 段 character, integrity, and\ntrustworthiness 的词，但那处讲的是\"目标应包含做有品格的人\"这一正面主张，不是\"不追\n目标会毁品格\"的结局，张冠李戴到本题。\n借⽤原⽂：a person of \"good\" character, integrity, and trustworthiness\nSection C\n1 It's revision time for exams and dissertations. The pressure is on, so you want all the help you can\nget to aid your memory and raise your grades. As a nutrition expert, I want to say that eating well\ncan make a real difference to your revision regime—so what brain-boosting food and drink would\nI recommend?\n现在是准备考试和论文的复习阶段。压力很大，因此你希望得到一切可能的帮助来增强记忆力、提高成\n绩。作为一名营养专家，我想说，吃得健康能让你的复习安排产生显著不同，那么我会推荐哪些能增强大\n脑功能的食物和饮品呢？\n2 Coffee can have numerous benefits. However, while coffee may make you more alert, individuals can\nbuild up a tolerance, meaning this is short-lived. Coffee can also increase blood sugar and eventually\ncause lack of focus and energy. It's also worth noting that people react differently to coffee. Some people\ncan drink it at midnight and go straight to sleep, whereas others get feelings of anxiety after a small\namount. Also remember that coffee from a coffee shop may be stronger than coffee made at home. So\nstop drinking coffee by 2 pm and have a maximum of 2 cups of coffee a day, but be aware of your\nown reaction to it.\n咖啡有许多益处。然而，虽然咖啡可能会让你更加警觉，但人们会逐渐产生耐受性，这意味着这种效果是\n短暂的。咖啡还会升高血糖，最终导致注意力和精力不足。同样值得注意的是，人们对咖啡的反应各不相\n同。有些人可以在午夜喝咖啡后直接入睡，而另一些人只喝少量咖啡就会感到焦虑。还要记住，咖啡店的\nQuestions 16 to 18 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n咖啡可能比家里冲的咖啡浓。因此，下午两点后就不要再喝咖啡了，每天最多喝两杯，但要留意自己对咖\n啡的反应。\n3 Whole grain foods will ward off hunger. Examples include porridge and whole wheat bread.\nCombining whole grain foods with protein will help keep your blood sugar levels balanced, which is\nessential for mood and concentration. Berries and nuts are a convenient and nutritious snack. Blueberries,\nlike many dark colored fruits and vegetables, can slow down brain damage and age-related decline.\nFrozen berries are also a good choice. They are usually cheap, last longer and don't lose their nutrients\nwhen frozen. But flavored and coated nuts are less healthy as they contain added oil, salt, and sugar.\n全谷物食品可以防止饥饿。例子包括粥和全麦面包。将全谷物食品与蛋白质搭配食用，有助于保持血糖水\n平平衡，而这对情绪和注意力至关重要。浆果和坚果是方便又有营养的零食。蓝莓和许多深色水果、蔬菜\n一样，可以减缓大脑损伤和与年龄相关的衰退。冷冻浆果也是不错的选择。它们通常价格便宜、保存时间\n更长，而且冷冻后不会损失营养成分。但调味坚果和裹层坚果不那么健康，因为其中含有额外添加的油、\n盐和糖。\n4 Doctors often recommend taking vitamin supplements to top up on the nutrients you need. But I\nwould say food should always come before supplements and the key to getting as many nutrients as\npossible is to eat a varied diet with lots of different colors such as frozen berries and dark green\nvegetables. It's better to get everything you need from food and drink. For example, oranges contain not\nonly vitamin C which boosts the immune system, but also fiber and other components that you can't get\npackaged together in a tablet.\n医生经常建议服用维生素补充剂，以补充你所需的营养物质。但我认为，食物始终应该优先于补充剂，而\n获得尽可能多营养的关键，是食用包含多种不同颜色食物的多样化饮食，例如冷冻浆果和深绿色蔬菜。最\n好从食物和饮品中获取你所需要的一切。例如，橙子不仅含有能增强免疫系统的维生素C，还含有纤维和\n其他无法在一片药片中同时获得的成分。\n5 Don't forget to drink a proper amount of water, which can boost attention by almost 25 percent and\ncan elevate your mood as well.\n别忘了饮用适量的水，这可以将注意力提高近25%，也能改善你的情绪。\n6 Finally, don't skip meals. Eating regularly will help keep blood sugar balanced and feed the brain with\nthe fuel it needs.\n最后，不要不吃饭。规律进食有助于保持血糖平衡，并为大脑提供所需的能量。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 16,
+    "to": 18,
+    "intro": "Questions 16 to 18 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 16,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Grade-raising ways and means."
+       },
+       {
+        "letter": "B",
+        "text": "Pressure-alleviating exercise."
+       },
+       {
+        "letter": "C",
+        "text": "Revision-conducting approaches."
+       },
+       {
+        "letter": "D",
+        "text": "Brain-boosting food and drink."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the speaker recommend in this talk?",
+       "翻译": "演讲者在这次讲话中推荐了什么?",
+       "定位": "As a nutrition expert, I want to say that eating well can make a real difference to your revision\nregime—so what brain-boosting food and drink would I recommend?\n作为一名营养专家,我想说吃得好能给你的复习状态带来实实在在的改善——那么我会推荐\n哪些健脑的食物和饮品呢?",
+       "信号": "开头自问句直接抛出主题 recommend。讲解者用一句自问 what brain-boosting\nfood and drink would I recommend? 直接亮出全篇主题,recommend 一词与题干\nrecommend 对应,这种开头的点题自问句就是主旨题的答案信号,后面整篇都在回答这个\n问题。",
+       "替换": "what brain-boosting food and drink would I recommend? ↔ Brain-boosting food and drink.\n原文设问中的 brain-boosting food and drink 与选项几乎同形,且后文全篇兑现",
+       "排除": "A) 原词陷阱\n开头 raise your grades 念到了提高分数,A 项 Grade-raising ways and means. 就盗这个\ngrades 来诱选。但提分只是吃得好带来的结果,全篇真正推荐的是健脑食物饮品,A 把手段说\n成了提分本身,答非所问。\n借⽤原⽂：raise your grades\nB) 原词陷阱\n开头 The pressure is on 提到了压力,B 项 Pressure-alleviating exercise. 盗用压力概念并\n改成运动来诱选。但全篇没讲任何运动,讲的全是吃喝,B 既偏离主题又凭空加了运动。\n借⽤原⽂：The pressure is on\nC) 原词陷阱\n开头 It's revision time 与 your revision regime 多次念到 revision,C 项 Revision-\nconducting approaches. 就盗这个 revision 来诱选。但 revision 只是讲话的背景场景,讲\n解者推荐的是辅助复习的饮食,而非怎么开展复习,C 偷换了主题。\n借⽤原⽂：your revision regime"
+      }
+     },
+     {
+      "no": 17,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Buying it from coffee shops."
+       },
+       {
+        "letter": "B",
+        "text": "Building up a tolerance of it."
+       },
+       {
+        "letter": "C",
+        "text": "Drinking it after 2 pm."
+       },
+       {
+        "letter": "D",
+        "text": "Consuming it with sugar."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the speaker warn against coffee?",
+       "翻译": "演讲者对咖啡提出了什么警告?",
+       "定位": "So stop drinking coffee by 2 pm and have a maximum of 2 cups of coffee a day, but be aware\nof your own reaction to it.\n所以下午两点之后就别再喝咖啡了,每天最多喝两杯,但要留意你自己对它的反应。",
+       "信号": "建议句 stop drinking coffee by 2 pm 是直接劝阻信号。讲解者用祈使式建议句 stop\ndrinking coffee by 2 pm,stop…by 是直接劝阻的口吻,正对应题干 warn against(警告别\n做)。这种带 stop/avoid/be aware 的建议句就是细节题里该避免做法的答案信号。",
+       "替换": "stop drinking coffee by 2 pm ↔ Drinking it after 2 pm.\nstop…by 2 pm 等于警告 after 2 pm 别喝,肯否定与时间对照转换",
+       "排除": "A) 原词陷阱\n原文 coffee from a coffee shop may be stronger than coffee made at home 念到了\ncoffee shop,A 项 Buying it from coffee shops. 就盗这个原词来诱选。但原文只是提醒咖\n啡店的咖啡可能更浓,是一句提示,并没把从咖啡店买列为该警告避免的事,答非所问。\n借⽤原⽂：coffee from a coffee shop may be stronger than coffee made at home\nB) 原词陷阱\n原文 individuals can build up a tolerance 念到了 build up a tolerance,B 项 Building\nup a tolerance of it. 直接照搬这个短语来诱选。但原文说的是人会产生耐受、导致提神效\n果短暂,这是在解释咖啡的局限,并不是警告你别去建立耐受(耐受也不是人主动做的事),属答\n非所问。\n借⽤原⽂：individuals can build up a tolerance\nD) 原词陷阱\n原文 Coffee can also increase blood sugar 念到了 sugar,D 项 Consuming it with\nsugar. 就盗这个 sugar 来诱选。但原文说的是咖啡会升高血糖,根本没说要警告别就着糖喝\n咖啡,D 是把 sugar 这个词嫁接到一个原文没说过的做法上,属未提及。\n借⽤原⽂：Coffee can also increase blood sugar"
+      }
+     },
+     {
+      "no": 18,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "By taking varied vitamin supplements."
+       },
+       {
+        "letter": "B",
+        "text": "By consuming a rich variety of foods."
+       },
+       {
+        "letter": "C",
+        "text": "By eating both oranges and frozen berries."
+       },
+       {
+        "letter": "D",
+        "text": "By getting components packaged in tablets."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "How can we get sufficient nutrients according to the speaker?",
+       "翻译": "根据演讲者所说,我们如何获得充足的营养?",
+       "定位": "But I would say food should always come before supplements and the key to getting as many\nnutrients as possible is to eat a varied diet with lots of different colors such as frozen berries\nand dark green vegetables.\n但我要说,食物应当永远优先于补充剂,而尽可能多获取营养的关键,在于吃多样化、颜色丰富\n的饮食,比如冷冻莓果和深绿色蔬菜。",
+       "信号": "转折 But + the key 双重信号点明真正途径。讲解者先承认医生常推荐补充剂,随即用 But I\nwould say food should always come before supplements 转折表态,再用 the key to\ngetting as many nutrients as possible is to eat a varied diet 直接给出关键。转折 But\n之后才是真意、加上 the key is 的强调,是细节表态题最硬的答案信号。",
+       "替换": "eat a varied diet with lots of different colors ↔ By consuming a rich variety of foods.\nvaried diet 等于 a rich variety of foods,eat 等于 consuming\nfood should always come before supplements ↔ By consuming a rich variety of foods.\n食物优先于补充剂,正指向靠食物而非补充剂获取营养",
+       "排除": "A) 与原文相反\n原文 Doctors often recommend taking vitamin supplements 念到了 vitamin\nsupplements,A 项 By taking varied vitamin supplements. 就盗这个原词来诱选。但那是\n医生常推荐、被讲解者用 But 转折否定的做法,他明说 food should always come before\nsupplements,故靠补充剂正是被驳斥的途径,与原文相反。\n借⽤原⽂：Doctors often recommend taking vitamin supplements\nC) 原词陷阱\n原文 such as frozen berries 与 oranges contain not only vitamin C 念到了 frozen\nberries 和 oranges,C 项 By eating both oranges and frozen berries. 就把这两个例子拼\n起来诱选。但原文只是用它们举例说明多样饮食,获取营养的途径是吃多样食物,不是单吃这\n两样,C 把举例当成了答案,以偏概全。\n借⽤原⽂：such as frozen berries and dark green vegetables\nD) 与原文相反\n原文 components that you can't get packaged together in a tablet 念到了 packaged\n和 tablet,D 项 By getting components packaged in tablets. 就盗这两个词诱选。但原文\n带 can't,说的是有些成分你没法靠一颗药片打包获得,意思与 D 完全相反,听漏了 can't 就会\n误选。\n借⽤原⽂：components that you can't get packaged together in a tablet\n1 The late Swedish academic Hans Rosling has identified a worrying trend: not only do many people\nacross advanced economies have no idea that the world is becoming a much better place, but they\nQuestions 19 to 21 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nactually even think the opposite. This is no wonder, when the news focuses on reporting catastrophes,\nterrorist attacks, wars, and famines.\n已故瑞典学者汉斯·罗斯林发现了一个令人担忧的趋势：不仅许多发达经济体中的人们根本不知道世界正在\n变得越来越美好，实际上他们甚至认为情况恰恰相反。当新闻集中报道灾难、恐怖袭击、战争和饥荒时，\n这也就不足为奇了。\n2 Who wants to hear about the fact that every day some 200,000 people around the world are lifted\nabove the $2-a-day poverty line? Or that more than 300,000 people get access to electricity and clean\nwater for the first time every day? These stories in people in low-income countries simply don't make\nfor exciting news coverage. But, as Rosling pointed out in his book Factfulness, it's important to put all\nthe bad news in perspective.\n谁愿意听到这样的事实：世界各地每天约有20万人脱离每日2美元的贫困线？或者每天有超过30万人首次\n用上电并获得清洁饮用水？这些关于低收入国家民众的故事，确实难以成为令人兴奋的新闻报道内容。但\n是，正如罗斯林在他的《事实》一书中指出的那样，重要的是要把所有坏消息放在整体背景下加以看待。\n3 While it is true that globalization has put some downward pressure on middle-class wages in advanced\neconomies in recent decades, it has also helped lift hundreds of millions of people above the global\npoverty line. If we really care about global welfare, globalization is the only way forward to ensure that\neconomic prosperity is shared among all countries and not only a select few advanced economies.\n诚然，近几十年来，全球化对发达经济体中产阶级的工资造成了一定的下行压力，但它也帮助数亿人脱离\n了全球贫困线。如果我们确实关心全球福祉，那么全球化就是确保经济繁荣惠及所有国家，而不仅仅是少\n数发达经济体的唯一前进道路。\n4 While some people glorify the past, one of the big facts of economic history is that until quite\nrecently a significant part of the world population has lived under quite miserable conditions—and this\nhas been true throughout most of human history.\n虽然有些人美化过去，但经济史的一大事实是，直到相当晚近的时候，世界人口中仍有相当一部分生活在\n十分悲惨的条件下，而这在绝大部分人类历史时期一直如此。\n5 While there were many long-lasting ups and downs, like the Great Depression or the recent Great\nRecession, the constancy of the long-run growth rate is actually quite miraculous. Low-income countries,\nincluding China and India, have been growing at a significantly faster pace in recent decades and\nare quickly catching up to the West. A 10% growth rate over a prolonged period means that income\nlevels double roughly every seven years. It is obviously good news if prosperity is more shared across\nthe globe.\n尽管长期以来经历了许多持续时间较长的起伏，例如大萧条或近期的大衰退，但长期增长率的稳定性实际\n上相当不可思议。包括中国和印度在内的低收入国家，近几十年来一直以明显更快的速度增长，并且正在\n迅速追赶西方。长期保持10%的增长率，意味着收入水平大约每七年翻一番。如果繁荣能够在全球范围内\n得到更广泛的共享，这显然是个好消息。\n6 While inequality within countries has gone up as a result of globalization, global inequality has been\non a steady downward trend for several decades. This is mostly a result of the improvement of hundreds\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nof millions of people's living standards. In fact, for the first time ever since the Industrial Revolution,\nabout half of the global population can be considered middle class.\n虽然全球化导致各国内部的不平等程度上升，但几十年来，全球不平等一直呈稳步下降趋势。这主要是数\n亿人的生活水平得到改善的结果。事实上，这是自工业革命以来，全球人口中约有一半首次可以被视为中\n产阶级。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 19,
+    "to": 21,
+    "intro": "Questions 19 to 21 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 19,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Many people across advanced economies think the world is going from bad to worse."
+       },
+       {
+        "letter": "B",
+        "text": "The news focuses on reporting catastrophes that occur across the world."
+       },
+       {
+        "letter": "C",
+        "text": "A significant part of the world is experiencing another great recession."
+       },
+       {
+        "letter": "D",
+        "text": "Many people have no idea of those living under miserable conditions."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What is the worrying trend the late Swedish academic has identified?",
+       "翻译": "这位已故的瑞典学者发现了什么令人担忧的趋势?",
+       "定位": "The late Swedish academic Hans Rosling has identified a worrying trend: not only do many\npeople across advanced economies have no idea that the world is becoming a much better\nplace, but they actually even think the opposite.\n已故瑞典学者汉斯·罗斯林发现了一个令人担忧的趋势：发达经济体里许多人不仅不知道世界\n正在变得好得多，反而恰恰认为情况相反（即觉得世界在变糟）。",
+       "信号": "冒号后直接给出趋势内容。讲者用 has identified a worrying trend: 点题，冒号本身就是\n答案信号——冒号后那句就是“趋势”的具体内容。再加 not only do many people…but\nthey actually even think the opposite 的 not only…but 递进，把“以为世界在变糟”这层\n意思推到最强，正是答案落点。",
+       "替换": "they actually even think the opposite ↔ the world is going from bad to worse\n“想法恰恰相反”=“觉得世界越来越糟”\nmany people across advanced economies ↔ Many people across advanced economies\n主语原样对应\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 原词陷阱\n录音确实说了 the news focuses on reporting catastrophes，但那是讲者解释“为什么人\n们会有这种错觉”的原因，不是题干问的“那个令人担忧的趋势本身”。听到 catastrophes 原\n词就选 B，正中圈套。\n借⽤原⽂：the news focuses on reporting catastrophes\nC) 原词陷阱\n录音第 5 段才出现 the recent Great Recession，且是作为长期增长中的一次起落被一笔带\n过，根本不是第 1 段“令人担忧的趋势”。选项 another great recession 借这个眼熟术语骗\n人，与本题答案句无关。\n借⽤原⽂：the recent Great Recession\nD) 张冠李戴\nmiserable conditions 出现在第 4 段 has lived under quite miserable conditions，讲的\n是“历史上很大一部分人曾生活悲惨”，不是“人们没意识到有人过得悲惨”。选项 Many\npeople have no idea of those living under miserable conditions 把第 1 段的 have no\nidea 和第 4 段的 miserable conditions 拼接嫁接，张冠李戴。\n借⽤原⽂：has lived under quite miserable conditions"
+      }
+     },
+     {
+      "no": 20,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It has experienced ups and downs like any other historical trend."
+       },
+       {
+        "letter": "B",
+        "text": "It is hailed as a miracle by both economists and ordinary people."
+       },
+       {
+        "letter": "C",
+        "text": "It is the only way for all countries to share economic prosperity."
+       },
+       {
+        "letter": "D",
+        "text": "It has given more and more countries a rare chance to thrive."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the speaker say about globalization?",
+       "翻译": "说话者对全球化有何看法?",
+       "定位": "If we really care about global welfare, globalization is the only way forward to ensure\nthat economic prosperity is shared among all countries and not only a select few\nadvanced economies.\n如果我们真正关心全球福祉，全球化就是确保经济繁荣由所有国家共享、而不只是少数发达\n经济体独享的唯一前进之路。",
+       "信号": "判断句 globalization is the only way。讲者用 globalization is the only way forward\n直接给全球化下定性判断，is the only way 这种“主语＋系动词＋定性”的结构就是答案信\n号。再加后半句 economic prosperity is shared among all countries 点明它指向“让所有\n国家共享繁荣”，与选项口径吻合。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "globalization is the only way forward ↔ It is the only way\nthe only way 原义对应\neconomic prosperity is shared among all countries ↔\nfor all countries to share economic prosperity\n主被动转换的等值改写",
+       "排除": "A) 张冠李戴\nups and downs 出现在第 5 段 there were many long-lasting ups and downs，讲的是\n长期增长率有起落，对象是 growth rate，不是题干问的 globalization。选项 It has\nexperienced ups and downs like any other historical trend 张冠李戴。\n借⽤原⽂：there were many long-lasting ups and downs\nB) 原词陷阱\n录音第 5 段说 the constancy of the long-run growth rate is actually quite\nmiraculous，被称为奇迹的是“长期增长率的恒定”，不是全球化，且没有 economists and\nordinary people 一起称颂之说。选项 hailed as a miracle by both economists and\nordinary people 既错对象又无中生有添加了称颂主体。\n借⽤原⽂：the constancy of the long-run growth rate is actually quite miraculous\nD) 偷换概念\n原文说的是 globalization 让繁荣由 all countries（所有国家）共享，是范围最大的表述；\n选项 more and more countries 把‘所有’偷偷缩成‘越来越多’，范围被改小，与讲者口径不\n符。\n借⽤原⽂：shared among all countries"
+      }
+     },
+     {
+      "no": 21,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Their fortunes may take a downturn."
+       },
+       {
+        "letter": "B",
+        "text": "They can be classified as middle class."
+       },
+       {
+        "letter": "C",
+        "text": "Their living standards have been deteriorating."
+       },
+       {
+        "letter": "D",
+        "text": "They are experiencing a radical transformation."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do we learn about half of the global population?",
+       "翻译": "关于全球一半人口我们了解到什么?",
+       "定位": "In fact, for the first time ever since the Industrial Revolution, about half of the global\npopulation can be considered middle class.\n事实上，自工业革命以来第一次，大约一半的全球人口可以被视为中产阶级。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "群体定性句 half…can be considered middle class。末段用 about half of the global\npopulation can be considered middle class 给这群人直接下结论，主语正是题干的 half\nof the global population，谓语 can be considered middle class 就是答案信号。开头的\nIn fact 起强调收束作用，提示这是讲者要落下的结论。",
+       "替换": "can be considered middle class ↔ can be classified as middle class\nconsidered=classified 的同义替换\nabout half of the global population ↔ They\nThey 回指题干群体",
+       "排除": "A) 与原文相反\n录音第 6 段说全球不平等 on a steady downward trend、这群人的 living standards 在\nimprovement，整体是向好的；选项 Their fortunes may take a downturn 说他们境况会\n下行，方向与原文相反。\n借⽤原⽂：global inequality has been on a steady downward trend\nC) 与原文相反\n录音说 the improvement of hundreds of millions of people's living standards——\nliving standards 是在改善；选项 Their living standards have been deteriorating 盗用\nliving standards 原词却把方向反成 deteriorating（恶化），正负颠倒。\n借⽤原⽂：the improvement of hundreds of millions of people's living standards\nD) 未提及\n录音对这群人只说“可被视为中产”“生活水平改善”，从未说他们正经历 radical\ntransformation（剧变）。选项 They are experiencing a radical transformation 是录音\n里没有的说法，无中生有。\n1 We all know that the sense of smell is powerful. The delicious scent of bread, for example, can act\nlike a time machine. One sniff can bring back a memory from many years ago. Indeed, scent particles,\nin general, can revive memories that have been long forgotten. But why do smells sometimes trigger\npowerful memories, especially emotional ones? The short answer is that the brain regions that handle\nsmells, memories and emotions are linked.\n我们都知道，嗅觉的力量十分强大。例如，面包的诱人香气就像一台时光机。闻一下，就能唤回许多年前\n的一段记忆。事实上，气味分子通常能够唤醒那些早已被遗忘的记忆。但为什么气味有时会触发强烈的记\n忆，尤其是情感记忆呢？简而言之，负责处理气味、记忆和情感的大脑区域彼此相连。\n2 A scent is a chemical particle that floats in through the nose and into the region of the brain\nresponsible for smell, where the sensation is first processed into a form that the brain can read. Brain\ncells then carry that information to the area of the brain where emotions are processed, and then to an\nadjacent area of the brain where learning and memory formation take place.\n气味是一种化学微粒，它经由鼻腔飘入大脑中负责嗅觉的区域，在那里，这种感觉首先被处理成大脑能够\n读取的形式。随后，脑细胞将这些信息传递到负责处理情感的大脑区域，再传递到相邻的、负责学习和记\nQuestions 22 to 25 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n忆形成的大脑区域。\n3 Scents are the only sensations that travel such a direct path to the emotional and memory centers of\nthe brain. That results in an intimate connection between emotions, memories and scents, which is why\nmemories triggered by scents are experienced as more emotional than those triggered by sight or sound.\n气味是唯一能够沿着如此直接的路径到达大脑情感中枢和记忆中枢的感觉。这就形成了情感、记忆和气味\n之间的密切联系，也正因如此，气味触发的记忆往往比视觉或听觉触发的记忆更具情感色彩。\n4 Let's take a closer look at how those memories are activated. Usually, when a person smells\nsomething that's connected to a meaningful event in their past, they'll first have an emotional response to\nthe sensation and then a memory might follow. But sometimes, the memory doesn't come to the surface.\nThe person might feel the emotion of something that happened in the past but won't remember what they\nexperienced. What causes this baffling phenomenon? The explanation is context. Imagine this scenario—a\nperson is walking down the street smelling a scent that they first encountered decades ago, which\nactivates an emotional response. If the person had first come across that smell in a very different\ncontext, it will be much more difficult to recover the associated memory, because the brain uses the\ncontext to give meaning to the information and find that memory.\n让我们更仔细地看看这些记忆是如何被激活的。通常，当一个人闻到某种与过去某个重要事件有关的气味\n时，他首先会对这种感觉产生情绪反应，随后记忆可能会浮现出来。但有时，记忆并不会浮现。这个人可\n能会感受到过去发生的某件事所带来的情绪，却想不起自己当时经历了什么。是什么导致了这种令人困惑\n的现象？答案在于情境。想象这样一个场景：一个人走在街上，闻到一种他几十年前第一次接触到的气\n味，这激活了他的情绪反应。如果这个人当初是在一个截然不同的情境中第一次闻到这种气味的，那么他\n就会更难回忆起与之相关的记忆，因为大脑会利用情境赋予信息意义，并找出那段记忆。\n5 The special nature of memories brought back by scents notwithstanding, they have the same\ndrawbacks as other memories. They aren't always accurate, and they can change over time. In fact, each\ntime we remember something, that memory can become distorted. But, because of the strong emotional\nassociations these memories evoke, people who remember something due to a scent are often convinced\nthat the memories are accurate, even when they aren't.\n尽管气味唤回的记忆具有特殊性，但它们也存在与其他记忆相同的缺陷。它们并不总是准确的，而且会随\n着时间发生变化。事实上，每当我们回忆某件事时，那段记忆都有可能被扭曲。但是，由于这些记忆唤起\n了强烈的情感联系，那些因某种气味而回忆起某件事的人往往坚信自己的记忆是准确的，即使事实并非\n如此。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 22,
+    "to": 25,
+    "intro": "Questions 22 to 25 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 22,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Why smells can activate emotional memories."
+       },
+       {
+        "letter": "B",
+        "text": "How powerful the sense of smell can become."
+       },
+       {
+        "letter": "C",
+        "text": "How scent particles revive memories forgotten."
+       },
+       {
+        "letter": "D",
+        "text": "Why the scent of bread has a strong mental impact."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What question does the speaker try to answer in this talk?",
+       "翻译": "演讲者在这次讲话中试图回答什么问题?",
+       "定位": "But why do smells sometimes trigger powerful memories, especially emotional ones? The\nshort answer is that the brain regions that handle smells, memories and emotions are linked.\n可是，为什么气味有时会唤起强烈的记忆，尤其是带情绪的记忆呢？简短的答案是：大脑中\n处理气味、记忆和情绪的区域是相互连接的。",
+       "信号": "转折 But + 自问 + The short answer 收束。第一段先铺垫嗅觉很强，随后用 But why\ndo smells sometimes trigger powerful memories, especially emotional ones? 这个\nBut 引出的设问亮出全文要答的问题，再用 The short answer is 直接给答案；\"转折后自问\n+ 点明答案\"正是篇章主问题的落点信号。",
+       "替换": "why do smells sometimes trigger powerful memories, especially emotional ones ↔\nWhy smells can activate emotional memories.\ntrigger=activate、emotional memories 同指",
+       "排除": "B) 原词陷阱\nHow powerful the sense of smell can become. 借了开头 the sense of smell is\npowerful 的 powerful，但那只是第一句的引子铺垫，不是全文要回答的问题；全文问的\n是\"为什么\"而非\"嗅觉有多强\"，范围被放大了。\n借⽤原⽂：We all know that the sense of smell is powerful.\nC) 原词陷阱\nHow scent particles revive memories forgotten. 几乎照搬录音 scent particles, in\ngeneral, can revive memories that have been long forgotten，但这句只是引向主问题\n前的过渡陈述、是\"已知现象\"，不是讲者要解答的那个\"为什么\"，属答非所问。\n借⽤原⽂：scent particles, in general, can revive memories that have been long forgotten\nD) 原词陷阱\nWhy the scent of bread has a strong mental impact. 抓住开头举的 The delicious\nscent of bread 这个例子，但面包只是说明\"气味像时光机\"的一个例证，全文并非专讲面\n包，以偏概全。\n借⽤原⽂：The delicious scent of bread, for example, can act like a time machine."
+      }
+     },
+     {
+      "no": 23,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The brain cells' processing of memories experienced as strongly emotional."
+       },
+       {
+        "letter": "B",
+        "text": "The activation of the brain's emotion processing area by chemical particles."
+       },
+       {
+        "letter": "C",
+        "text": "The interaction between chemical particles and the brain cells responsible for smell."
+       },
+       {
+        "letter": "D",
+        "text": "The sensations of scents going directly to the brain's emotional and memory centers."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What is said to result in an intimate connection between emotions, memories\nand scents?",
+       "翻译": "据说什么导致了情感、记忆和气味之间的密切联系?",
+       "定位": "Scents are the only sensations that travel such a direct path to the emotional and memory\ncenters of the brain. That results in an intimate connection between emotions, memories\nand scents.\n气味是唯一一种沿如此直接的通路抵达大脑情绪中枢和记忆中枢的感觉。正是这一点造成了\n情绪、记忆与气味之间的紧密联系。",
+       "信号": "因果指代 That results in 回指前句。录音用 That results in an intimate connection 中\n的 That 回指紧挨的前一句 Scents are the only sensations that travel such a direct\npath to the emotional and memory centers of the brain；\"That results in\"是明确的因\n果信号，That 指向的那句就是原因，即答案。",
+       "替换": "Scents are the only sensations that travel such a direct path to the emotional and memory centers of\nthe brain\n↔ The sensations of scents going directly to the brain's emotional and memory centers.\ntravel a direct path = going directly",
+       "排除": "A) 原词陷阱\nThe brain cells' processing of memories experienced as strongly emotional. 借了第二\n段 Brain cells then carry that information 的 brain cells，但那是讲气味信息在脑内传递\n的中间步骤，且\"脑细胞处理被强烈情绪体验的记忆\"是生造的说法，并非\"造成紧密联系\"的\n原因。\n借⽤原⽂：Brain cells then carry that information to the area of the brain where emotions\nare processed\nB) 原词陷阱\nThe activation of the brain's emotion processing area by chemical particles. 借了 the\narea of the brain where emotions are processed 和 a chemical particle，但这是描述气\n味信息传到情绪区的过程，不是\"唯一直达通路造成紧密联系\"这个被点名的原因，属答非所\n问。\n借⽤原⽂：A scent is a chemical particle that floats in through the nose\nC) 原词陷阱\nThe interaction between chemical particles and the brain cells responsible for smell.\n把 a chemical particle 与 the region of the brain responsible for smell 的词拼成\"化学\n粒子与嗅觉脑细胞互动\"，录音并未说二者\"互动\"造成紧密联系，是生造关系。\n借⽤原⽂：the region of the brain responsible for smell, where the sensation is first processed\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 24,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Imagination."
+       },
+       {
+        "letter": "B",
+        "text": "Association."
+       },
+       {
+        "letter": "C",
+        "text": "Experience."
+       },
+       {
+        "letter": "D",
+        "text": "Context."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the brain use to give meaning to information and find a memory?",
+       "翻译": "大脑使用什么来赋予信息意义并找到记忆?",
+       "定位": "If the person had first come across that smell in a very different context, it will be much more\ndifficult to recover the associated memory, because the brain uses the context to give meaning\nto the information and find that memory.\n如果那个人当初是在一个很不一样的情景中第一次接触到这种气味，那么要找回与之相关的\n记忆就会困难得多，因为大脑要靠情景来赋予信息意义、并找到那段记忆。",
+       "信号": "因果 because + 题干原话照应。答案就在 because the brain uses the context to give\nmeaning to the information and find that memory，because 引出原因，且这句与题干\ngive meaning to information and find a memory 几乎一字不差，紧挨 uses 的宾语\ncontext 即为答案。",
+       "替换": "the brain uses the context to give meaning to the information and find that memory ↔ Context.\n原文 the context 直接对应选项 Context",
+       "排除": "A) 未提及\nImagination. 在全文没有任何对应，纯属为凑四项而设的无关词，凭\"嗅觉勾起想象\"的联想\n去选会落空。\nB) 原词陷阱\nAssociation. 借了 the associated memory 里的 associated，但那里 associated 只是修\n饰 memory（相关的记忆），并非大脑\"用来\"赋义的东西，混淆了修饰成分与答案宾语。\n借⽤原⽂：it will be much more difficult to recover the associated memory\nC) 答非所问\nExperience. 很贴合\"嗅觉唤起过往经历\"的常识印象，录音也用过 encountered /\nexperienced 类近义表达，但讲\"赋予意义、找回记忆\"时点名的是 context 不是\nexperience，是常识诱饵。\n借⽤原⽂：a person smells something that's connected to a meaningful event in their past\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 25,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Inaccuracy and alterability."
+       },
+       {
+        "letter": "B",
+        "text": "Susceptibility to polar interpretations."
+       },
+       {
+        "letter": "C",
+        "text": "Being personal and individualistic."
+       },
+       {
+        "letter": "D",
+        "text": "Being dependent on relevant scenarios."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What drawback do memories of scents share with other memories?",
+       "翻译": "气味的记忆与其他记忆有什么共同的缺陷?",
+       "定位": "The special nature of memories brought back by scents notwithstanding, they have the same\ndrawbacks as other memories. They aren't always accurate, and they can change over time.\n尽管气味唤回的记忆有其特殊性，它们却和其他记忆有着同样的缺点。它们并不总是准确，\n而且会随时间发生改变。",
+       "信号": "让步 notwithstanding 转到 the same drawbacks。末段用 notwithstanding（尽管）\n作让步转折，明确转到 they have the same drawbacks as other memories，紧跟一句把\n缺点摊开：They aren't always accurate, and they can change over time；让步转折后\n的这句就是答案句。",
+       "替换": "They aren't always accurate ↔ Inaccuracy and alterability.\naren't always accurate = Inaccuracy\nthey can change over time ↔ alterability\ncan change over time = alterability",
+       "排除": "B) 过度推断\nSusceptibility to polar interpretations. 像是从 that memory can become distorted 和\nconvinced that the memories are accurate, even when they aren't 引申出的\"易被两极\n解读\"，但录音说的是\"会失真、人却深信准确\"，并没有\"被正反两极解释\"之意，属过度推\n断。\n借⽤原⽂：each time we remember something, that memory can become distorted\nC) 未提及\nBeing personal and individualistic. 符合\"每人气味记忆不同\"的常识，但录音此处讲的\n是\"与其他记忆共有的缺点\"，\"私人化\"既非录音点名的缺点，也不是\"共有\"的特征，与题干\nshare with other memories 相悖。\nD) 张冠李戴\nBeing dependent on relevant scenarios. 把第四段讲的 The explanation is context. 那\n类\"依赖情景\"内容搬到这里，但那是讲\"为何有时想不起记忆\"，不是末段所说的\"共有缺\n点\"，张冠李戴。\n借⽤原⽂：because the brain uses the context to give meaning to the information\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nSENTENCE INSIGHTS · 句子精讲\n59 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nYou said on the phone you had something you needed to discuss with me?\n第1段，第3句\nWith my family situation getting more complicated and the end of my university\neducation nearing, persisting with Art History just doesn't seem the right choice.\n第2段，第2句\nW: Alan, in the last 3 years, I have heard nothing but how passionate you are\nabout the Art History programme.\n第3段，第1句\nM: My father's current financial situation has helped me realize that a more\nfinancially viable employment opportunity is not necessarily a bad thing.\n第4段，第1句\nHave you gone to those places of business to investigate whether any legitimate\npositions might be available for someone with your background?\n第5段，第2句\nW: Look, Alan, if your heart is set on working in the art industry, you need to be\nmore assertive and start talking with people.\n第7段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nI can barely keep up with my studies and thesis is due by the end of this year.\n第8段，第3句\nWhen can I find time to research jobs when I have so much to do as it is?\n第8段，第4句\nM: I will take what you said into consideration.\n第10段，第1句\nWhy does the man want to give up Art History?\n第2题题干\nHe doesn't think it legitimate to depend on his father.\n第2题，A\nHe doesn't think it will provide him with a living.\n第2题，C\nSo, if done right, it should be very profitable to raise our own cattle.\n第9段，第4句\nYou should genuinely look into it once we get our degrees.\n第11段，第2句\nAfter all, there's plenty of cars about and those aren't going away any time soon.\n第14段，第3句\nWhile many people don't care how their car looks, many other people do.\n第14段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nI was thinking of having it cater to high-end consumers in large cities.\n第15段，第3句\nAs a new study suggests, the more parents engaged in conversation with\npreschoolers during TV time, the more likely those children were to have higher\ncuriosity levels when they reached kindergarten.\n第1段，第3句\nThe study specifically focused on curiosity levels, which are associated with\nenhanced learning and higher academic achievement in reading and math at\nkindergarten, and behavioral-developmental benefits, especially for children from\nfamilies with lower socioeconomic status.\n第2段，第3句\nWhile many young children are now growing up with digital media exposure\nthrough mobile devices like tablets and phones, television remains a dominant\nscreen activity, accounting for 72% of all screen time.\n第2段，第4句\nExcessive media exposure, including television, can displace exploratory activities\nsuch as play and parent-child interactions, which are believed to be key to\ncultivating curiosity in kids.\n第3段，第1句\nThe more TV they watch the poorer their progress in development.\n第9题，C\nIt can hinder kids from getting on with their peers.\n第11题，A\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nThe \"dark side\" of this drive to acquire is being mindlessly driven to possess more\nand more \"things\" and to socially compare our \"stuff\" with all the stuff other\npeople have in their lives.\n第1段，第3句\nSo the question is, how do we ensure we tap into our drive to acquire in positive\nways that will benefit our well-being?\n第1段，第4句\nIf you're not consciously, mindfully and intentionally harnessing this inborn drive\nto acquire, you might be mindlessly pursuing all the wrong things.\n第2段，第4句\nWhile your intentional aspirational goals will include pursuit of acquiring things\nthat will increase your sense of well-being, they ought to also include goals to help\nother people in your various life roles.\n第3段，第1句\nThink about this from a practical, rather than theoretical viewpoint.\n第4段，第1句\nIf you're not pursuing intentional aspir"
+      }
+     }
+    ]
+   }
+  ],
+  "cloze": {
+   "section": "A",
+   "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+   "paragraphs": [
+    "Ever been talking about something important with someone you care about and found the discussion frustrating instead of fruitful? Negative energy can then cast a  __26__  over your efforts to build a shared understanding.",
+    "In fact collaborative problem-solving conversations require skills. Strong listening skills are essential. Sprinkling in positivity via appreciation,  __27__  smiles, and warm comments helps. So does the essential ability to keep your emotional tone in the calm zone. If the tone of a dialogue heats up and anger erupts, the dialogue  __28__  from collaborative to adversarial, and progress is likely to come to an immediate  __29__  .",
+    "In addition, effective dialogue generally has another important characteristic: symmetry.",
+    "Symmetry in dialogue refers to the balance of how much each partner talks. Are you each getting equal airtime? When one participant does most of the talking, this asymmetry or lack of balance tends to become annoying to one or both of you. The silent partner  __30__  tires of only listening, while the talker can feel  __31__  . Usually, both would prefer more equal give and take.",
+    "Different rates of speech and levels of voice volume can  __32__  symmetry as well. The faster or louder partner can easily begin taking up more airtime. The slower-talking or softer-voiced one can have trouble getting the floor.",
+    "Conversations also lose balance when one partner's opinions count more than the other's. One person's input may carry more sway because their style of expression is more  __33__  . One viewpoint may tend to get lost because it is expressed more  __34__  .",
+    "If either partner fairly consistently  __35__  or evaporates, modifying the pattern will be helpful. The dialogue will feel more productive, and at the same time, the relationship overall is likely to feel more positive."
+   ],
+   "bank": [
+    {
+     "letter": "A",
+     "word": "affectionate"
+    },
+    {
+     "letter": "B",
+     "word": "approximately"
+    },
+    {
+     "letter": "C",
+     "word": "elapses"
+    },
+    {
+     "letter": "D",
+     "word": "erode"
+    },
+    {
+     "letter": "E",
+     "word": "flattered"
+    },
+    {
+     "letter": "F",
+     "word": "flips"
+    },
+    {
+     "letter": "G",
+     "word": "halt"
+    },
+    {
+     "letter": "H",
+     "word": "overburdened"
+    },
+    {
+     "letter": "I",
+     "word": "predominates"
+    },
+    {
+     "letter": "J",
+     "word": "propagate"
+    },
+    {
+     "letter": "K",
+     "word": "scenario"
+    },
+    {
+     "letter": "L",
+     "word": "shadow"
+    },
+    {
+     "letter": "M",
+     "word": "tentatively"
+    },
+    {
+     "letter": "N",
+     "word": "typically"
+    },
+    {
+     "letter": "O",
+     "word": "vigorous"
+    }
+   ],
+   "blanks": [
+    {
+     "no": 26,
+     "answer": "L",
+     "explain": {
+      "词性槽": "「cast a ___ over」固定搭配，宾语位 → 名词",
+      "依据": "cast a shadow over——投下阴影的固定隐喻\nshadow 与 cast ... over 构成 cast a shadow over（给某事投下阴霾），形象表达\nNegative energy（消极情绪）笼罩 efforts to build a shared understanding（构建共识\n的努力），地道贴切。",
+      "竞争词": "K) scenario cast a scenario 不成话\nscenario 表「设想情景」，英语中没有 cast a scenario over 的用法；且消极情绪「投下一个情\n景」逻辑也不通。"
+     }
+    },
+    {
+     "no": 27,
+     "answer": "A",
+     "explain": {
+      "词性槽": "并列名词前的修饰位 → 形容词",
+      "依据": "亲切的微笑，与 warm comments 同色\naffectionate 意为「亲切、充满感情的」，修饰 smiles 是高频搭配（affectionate\nsmile/look），与并列项 warm comments 共同构成积极正能量信号，正切「Sprinkling\nin positivity」主旨。",
+      "竞争词": "E) flattered 对象错位：人才会 flattered，微笑本身不会\nflattered 描述「（人）受宠若惊的」，修饰 smiles 语义不通——是「人对微笑感到受宠若\n惊」，而非「flattered smiles」。\nH) overburdened 感情色彩相反\noverburdened 意为「负担过重的」，是消极色，与「Sprinkling in positivity」整段正向氛围\n冲突。\nO) vigorous 搭配不当：强烈的微笑不地道\nvigorous 意为「强有力的、激烈的」，常修饰 exercise/debate，不修饰 smiles；且与温柔的\nwarm comments 不同色。此处先留作下文 33 题候选。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 28,
+     "answer": "F",
+     "explain": {
+      "词性槽": "主句缺谓语，单数主语 → 动词单三",
+      "依据": "flip from X to Y——突然翻转\nflips 表「（状态）突然翻转」，正好对应 from collaborative to adversarial（从协作翻成\n对抗）；与上文 anger erupts（怒气爆发）的「突变」语气吻合。",
+      "竞争词": "C) elapses elapse 只用于「时间流逝」\nelapses 仅与 time/hours/days 搭配表「时间过去」，不接 from...to... 表对话「转变」。\nI) predominates 「占主导」无 from...to... 用法\npredominates 意为「占上风」，是状态而非转变，搭配 from...to... 语义不通。留作 35 题\n候选。"
+     }
+    },
+    {
+     "no": 29,
+     "answer": "G",
+     "explain": {
+      "词性槽": "「come to a/an ___」固定搭配，宾语位 → 名词",
+      "依据": "come to a halt——立即中止的惯用表达\nhalt 与 come to 构成英语高频搭配 come to a halt（戛然而止）。前文说「dialogue flips\nfrom collaborative to adversarial」，对话转入对抗后，「progress is likely to come to\nan immediate halt」逻辑顺畅。",
+      "竞争词": "K) scenario 「come to a scenario」搭配不存在\nscenario 意为「设想情景」，英语里没有 come to a scenario 这种用法；且 scenario 强调\n「场景设想」，与「progress（进展）」的归宿不搭。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 30,
+     "answer": "N",
+     "explain": {
+      "词性槽": "主谓之间插入副词修饰动词",
+      "依据": "陈述常态规律 → 通常\n本段在讲「不对称话量带来的常见后果」，是一个一般性规律陈述；typically 正好表示「通\n常情况下沉默的一方听久了会厌倦」，与下半句 while the talker can feel __(31)__ 的常态\n描述对仗。",
+      "竞争词": "B) approximately 「大约」用于数量，不修饰动词常态\napproximately 主要用于数字/数量前（approximately 100 people），不用在主谓之间表\n频度。\nM) tentatively 「试探地」与「厌倦」逻辑不搭\ntentatively 表「犹豫地、试探地」，搭 tires of listening 语义不通——人不会「试探地厌\n倦」。留作 34 题候选。"
+     }
+    },
+    {
+     "no": 31,
+     "answer": "H",
+     "explain": {
+      "词性槽": "feel 后接表语 → 形容词",
+      "依据": "讲个不停的人会感到「负担过重」\n上半句 The silent partner __(30)__ tires of only listening, 是沉默方的负面感受；while 形\n成对照，话多方一直独挑话题，自然 overburdened（不堪重负）——与下句 Usually,\nboth would prefer more equal give and take. 「希望更对等」呼应。",
+      "竞争词": "E) flattered 感情色彩反了：受宠若惊与抱怨不对\nflattered 是积极感受「受宠若惊」，但下句明确说「双方都希望更对等的 give and take」，说\n明话多方是不满，色彩相反。\nO) vigorous vigorous 不修饰「感觉」\nvigorous 修饰人或活动表「精力充沛」，但 feel vigorous 与上下文「话题不平衡的烦恼」不\n搭。留作 33 题候选。",
+      "易错": "最具迷惑性的错误词是 E) —— feel 后形容词位 → 容易误选 flattered。词性匹配、又似乎\n「话多的一方受人追捧」逻辑也讲得通，极具迷惑性。防坑：往下读一句 Usually, both\nwould prefer more equal give and take.——既然双方都希望更对等，说明话多方也在抱\n怨，必为负面感受，overburdened 才对。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 32,
+     "answer": "D",
+     "explain": {
+      "词性槽": "情态动词 can 后接动词原形",
+      "依据": "侵蚀对称——负向破坏\nerode 表「逐渐侵蚀、削弱」，宾语 symmetry 正好被「侵蚀」；下文 The faster or\nlouder partner can easily begin taking up more airtime. 印证：语速/音量差异会逐渐打\n破平衡。",
+      "竞争词": "J) propagate 「传播对称」方向反了\npropagate 意为「传播、繁殖」，是正向扩散，与本段「打破对称」的负向逻辑相反。"
+     }
+    },
+    {
+     "no": 33,
+     "answer": "O",
+     "explain": {
+      "词性槽": "more + 空 — 形容词比较级位",
+      "依据": "更铿锵有力的表达风格\nvigorous 修饰 style of expression 表「铿锵有力、强势」，与 One person's input may\ncarry more sway（更具影响力）形成因果——表达风格更有力，因此话语权更大。",
+      "竞争词": "E) flattered 受宠若惊的表达不通\nflattered 描述人的情绪「受宠若惊」，不能修饰 style of expression；且语义与「话语权更\n大」无因果关联。"
+     }
+    },
+    {
+     "no": 34,
+     "answer": "M",
+     "explain": {
+      "词性槽": "more + 空，修饰动词 expressed → 副词",
+      "依据": "试探性地表达 → 容易被忽视\ntentatively 表「试探性地、犹豫地」，与上文 vigorous（强有力）形成鲜明对照：一\n方表达强势，另一方表达试探——所以 One viewpoint may tend to get lost（观点被\n忽视）。",
+      "竞争词": "B) approximately approximately 用于数量，不修饰表达方式\napproximately 表「大约、近似」，搭配数字/数量；说话「大约地表达」不通，也无法解释观\n点为何「被忽视」。",
+      "易错": "最具迷惑性的错误词是 B) —— 副词位 → 容易误选 approximately。看到 more + 空就抓\n副词，approximately 是副词没错，但它只搭数字。防坑：把 expressed more\napproximately 整句读出来——「更近似地表达」逻辑上无法解释「观点被忽视」，反义对\n照才合理，tentatively 才是答案。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 35,
+     "answer": "I",
+     "explain": {
+      "词性槽": "if 从句缺谓语，单数主语 → 动词单三",
+      "依据": "占主导 vs 隐没——本段对照的两极\npredominates 表「占主导、压过另一方」，与并列项 evaporates（消失、隐没）正好是\n一对反义对照：一方持续占上风、另一方消失，呼应前文「话量不对称」的整体主题。\nWORD BANK · 词库分类表\n15 个 候 选 词  · 词 性 与 词 义\n选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。\n下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干\n扰词。\nA ) affectionate 形容词\n充满深情的、亲切的\n用于第 27 空\nB ) approximately 副词\n大约、近似地\n干扰词 · 未选用\nC ) elapses 动词\n（时间）流逝、过去\n干扰词 · 未选用\nD ) erode 动词\n侵蚀、削弱\n用于第 32 空\nE ) flattered 形容词 动词\n受宠若惊的；奉承（过去式/过去分词）\n干扰词 · 未选用\nF ) flips 动词\n翻转、突然转变\n用于第 28 空\nG ) halt 名词 动词\n停止、中止\n用于第 29 空\nH ) overburdened 形容词 动词\n负担过重的；使负担过重\n用于第 31 空\nI ) predominates 动词\n占主导、占上风\n用于第 35 空\nJ ) propagate 动词\n传播、繁殖\n干扰词 · 未选用\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nK ) scenario 名词\n设想情景、剧情\n干扰词 · 未选用\nL ) shadow 名词 动词\n阴影、阴霾\n用于第 26 空\nM ) tentatively 副词\n试探性地、犹豫地\n用于第 34 空\nN ) typically 副词\n通常、典型地\n用于第 30 空\nO ) vigorous 形容词\n强有力的、铿锵有力的\n用于第 33 空\n全文主旨\n高效对话的关键：积极情绪与对称平衡\n全文围绕「协作型对话」展开：开篇点出消极情绪会让重要谈话「事倍功半」（Negative\nenergy can then cast a __(26)__ over your efforts to build a shared understanding.），接着强\n调倾听、积极语气与「对称（symmetry）」（effective dialogue generally has another\nimportant characteristic: symmetry.）——即话语量、语速、音量、观点权重的平衡，否则关系\n会被侵蚀。\nDISTRACTORS · 干扰词复盘\n这  5 个 词 始 终 没 被 任 何 空 选 用\n词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该\n填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。\nB ) approximately 最像 34 题，但只搭数字，不修饰表达方式\n副词位、又「更…地表达」一看似乎沾边，但 approximately 只用在数字/数量前；一句话识破——\n能不能接数字？不能就排除。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nC ) elapses 最像 28 题，但 elapse 只跟时间\n28 题动词位看似 C/F/I 都能填，但 elapses 只与 time/hours 搭配；主语是 the dialogue，立刻\n排除。\nE ) flattered 最像 31 题或 33 题，但感情色彩与对象都错\n31 题 feel + 形容词位很容易误选「受宠若惊」，但下句 Usually, both would prefer more equal\ngive and take. 明示是负面感受；33 题修饰 style of expression 也不通。一句话识破：flattered 是\n「人受宠」，不修饰风格、且色彩偏正。\nJ ) propagate 最像 32 题，但方向相反\n32 题 can + 动词位若不看方向，propagate（传播）看似能填，但本段在讲「破坏对称」，方向反\n了；一句话识破：先判段落是正向还是负向。\nK ) scenario 最像 26 或 29 题的名词位，但搭配不存在\n26、29 题都是 a + 名词 + over/to 的搭配框架，scenario 形似名词、又「负面情景」看似沾边，但\ncast a scenario over / come to a scenario 都不是英语固定搭配；一句话识破：搭配查不到就排除。\nSENTENCE INSIGHTS · 句子精讲\n5 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nSo does the essential ability to keep your emotional tone in the calm zone.\n第2段，第4句\nIn addition, effective dialogue generally has another important characteristic:\nsymmetry.\n第3段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nSymmetry in dialogue refers to the balance of how much each partner talks.\n第4段，第1句\nThe faster or louder partner can easily begin taking up more airtime.\n第5段，第2句\nThe dialogue will feel more productive, and at the same time, the relationship\noverall is likely to feel more positive.\n第7段，第2句\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  47 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇英文短文中出现，又是 英语六级 历年真题的高频词（在该考试真题中\n出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看\n该词的释义、音标、词形与真题例句。\npartner B 1\nn. 伴侣\n本篇5 次 · 真题 39 句\nbalance B 1\nn. 平衡\n本篇3 次 · 真题 49 句\nlikely A 2\nadj. 很可能的\n本篇2 次 · 真题 228 句\ntend B 1\nv. 倾向于，往往会\n本篇2 次 · 真题 170 句\nessential B 1\nadj. 必不可少的\n本篇2 次 · 真题 55 句\nequal A 2\nadj. 相等的\n本篇2 次 · 真题 23 句\ncollaborative C 1\nadj. 合作的\n本篇2 次 · 真题 17 句\ntone B 1\nn. 语气，口气\n本篇2 次 · 真题 17 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nrelationship B 1\nn. 关系\n本篇1 次 · 真题 168 句\npositive B 1\nadj. 积极的\n本篇1 次 · 真题 144 句\nnegative B 1\nadj. 否定的\n本篇1 次 · 真题 132 句\nrate A 2\nn. 速度\n本篇1 次 · 真题 121 句\neffective B 1\nadj. 有效的，起作用的\n本篇1 次 · 真题 94 句\nparticipant B 2\nn. 参与者\n本篇1 次 · 真题 91 句\nlack B 1\nv. 缺少\n本篇1 次 · 真题 89 句\nunderstanding B 1\nn. 理解;领悟\n本篇1 次 · 真题 84 句\neasily A 2\nadv. 容易地\n本篇1 次 · 真题 65 句\ngenerally B 1\nadv. 通常，一般地\n本篇1 次 · 真题 60 句\noverall B 1\nadj. 总体的\n本篇1 次 · 真题 58 句\nemotional B 1\nadj. 情绪的\n本篇1 次 · 真题 52 句\npattern B 1\nn. 模式\n本篇1 次 · 真题 46 句\nstyle A 2\nn. 方式\n本篇1 次 · 真题 44 句\naddition A 2\nn. 增加\n本篇1 次 · 真题 41 句\nopinion A 2\nn. 观点\n本篇1 次 · 真题 37 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\ncharacteristic B 2\nn. 特征\n本篇1 次 · 真题 36 句\nimmediate B 2\nadj. 立即的，即刻的\n本篇1 次 · 真题 29 句\ncomment B 1\nn. 评论\n本篇1 次 · 真题 28 句\nexpression B 1\nn. 表达\n本篇1 次 · 真题 27 句\ntypically B 1\nadv. 通常，一般\n本篇1 次 · 真题 26 句\nproductive B 2\nadj. 富有成效的\n本篇1 次 · 真题 23 句\ncalm B 1\nadj. 平静的\n本篇1 次 · 真题 21 句\nvolume B 1\nn. 音量\n本篇1 次 · 真题 21 句\nfairly B 1\nadv. 相当\n本篇1 次 · 真题 20 句\nzone B 1\nn. 区域\n本篇1 次 · 真题 19 句\nconsistently B 2\nadv. 始终如一地\n本篇1 次 · 真题 16 句\ninput B 1\nn. 输入的信息、数据\n本篇1 次 · 真题 15 句\nanger B 1\nn. 愤怒\n本篇1 次 · 真题 13 句\nappreciation B 2\nn. 感激\n本篇1 次 · 真题 12 句\nerode C 1\nv. 侵蚀，腐蚀（土壤、岩石等）\n本篇1 次 · 真题 12 句\nhalt B 2\nv. 停止\n本"
+     }
+    }
+   ]
+  },
+  "long": {
+   "section": "B",
+   "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "Blue moons, rose moons, supermoons. For some reason all the websites seem to think you really want to know all about these moons. \"Catch This Weekend's AMAZING SUPERMOON,\" one headline will announce. \"The Supermoon Isn't Actually A Big Deal And You're All Ruining Astronomy,\" another will complain."
+    },
+    {
+     "letter": "B",
+     "text": "The latest example is the super blood wolf moon eclipse which sounds like the name of an emotional song I would have performed a modern dance routine to in 9th grade, but is, in fact, an astronomical event set to occur on January 20. As we'll explain below, there is nothing truly mysterious or otherwise special about this moon, and it will not look like a bloody wolf head in the sky or anything wild like that. We get these super lunar events by smashing together all the qualifiers we've historically used to keep track of full moons throughout the year, and in the age of the internet we can get a little too enthusiastic."
+    },
+    {
+     "letter": "C",
+     "text": "Consider this your go-to resource for all moon-gazing news. Here's what you need to know about the latest lunar event."
+    },
+    {
+     "letter": "D",
+     "text": "Look, it's okay if you don't know. There are probably loads of folks who walk around pretending they totally know why that thing in the sky seems to get bigger and smaller at regular intervals but who totally do not."
+    },
+    {
+     "letter": "E",
+     "text": "The moon orbits Earth, and it's tidally locked—that means it always shows us the same face, instead of spinning around like our planet does. That's why you can always see the man on the moon (or the moon rabbit, depending on your cultural preferences) even as it spins around us. But while the moon is big and bright in the sky when it's full, that's only because it's reflecting light from the sun. But the moon is always moving, so it's getting hit with sunlight at different angles. It's invisible to us during the new moon, because our satellite is parked right between us and the sun; the so-called dark side of the moon is lit up like Las Vegas, but the side we can see is in shadow. A full moon happens when the earth is right between the sun and the moon, so sunlight hits the part we can see. And all the other phases are just the transition from one of those extremes to the other."
+    },
+    {
+     "letter": "F",
+     "text": "The moon isn't always exactly the same distance from Earth, because its orbit isn't perfectly circular. We call the closest point perigee(近地点), and the most distant point is apogee(远地点). 2018's closest perigee and most distant apogee both happened in January, and the difference was about 30,000 miles."
+    },
+    {
+     "letter": "G",
+     "text": "The reason you care about this ordinary change in distance is that it turns a moon super. When a full moon happens close to perigee, it's going to look a bit bigger. Honestly, the difference is not that profound, but if you're in a position to photograph the supermoon next to something that shows the slight increase in scale, it can look pretty cool. January's super blood wolf moon eclipse is super because the date lines up with the closest the moon will get to us during January, but the moon won't actually be at its closest for the year until February's supermoon, which you can expect plenty of undue excitement over."
+    },
+    {
+     "letter": "H",
+     "text": "Blood moons only occur during total lunar eclipses (which can happen a few times a year in any given location). When the moon slips through our shadow, we give it a reddish coloring. The moon can also look orange whenever it's rising or setting, or if it hangs low in the horizon all night—the light bouncing off of it has to travel through a thicker atmosphere there, which scatters more blue light away. But you'll probably only see that deep, sinister red during an eclipse."
+    },
+    {
+     "letter": "I",
+     "text": "A lot of headlines about moons are just ridiculous (you do not need to be particularly excited about a blue moon, it just looks like a regular full moon), but you should definitely roll out of bed to look at a blood moon if one is going to be visible in your region, even though they're just lunar eclipses and not evidence of bloody battles between the sky gods."
+    },
+    {
+     "letter": "J",
+     "text": "In March of 2018, we had our second \"blue moon\" of the year, to much acclaim. And while that's not necessarily special in an oh-gosh-get-out-and-look-at-it way, it's certainly special: a blue moon is a nickname for when two full moons fall in the same calendar month, and we hadn't previously had two in one year since 1999. We won't have it happen again until 2037. Astronomer David Chapman explained that this is merely a peculiarity of our calendar; once we stopped doing things based on the moon and started trying to follow the sun and the seasons, we stopped having one reliable full moon per month. The moon cycle is 29.53 days long on average, so in most months we still end up with a single new moon and a single full one. But every once in a while, one month steals a full moon from another. In 2018 (and in 1999, and again in 2037) both January and March stacked full moons on the first and last nights of the month, leaving February in the dark."
+    },
+    {
+     "letter": "K",
+     "text": "Getting two blue moons a year is rare, but we have individual blue moons every few years. Also, fun fact: not actually blue. A moon can indeed take on a moody blue color, but this only happens when particles of just the right size disperse through the sky—and it has nothing to do with the moon's status as \"blue\". Big clouds of ash from volcanic eruptions or fires can do the trick, but it doesn't happen often, and the stars would certainly have to align for two such rare instances to occur at once."
+    },
+    {
+     "letter": "L",
+     "text": "You may have heard that the super special second blue moon of 2018 was also a Paschal moon. This is true! That just means it was the first full moon of spring, which is often used to determine the date of Easter Sunday. All of this is just calendar nonsense and we refuse to go into it further."
+    },
+    {
+     "letter": "M",
+     "text": "Sometimes you'll see a headline that promises a moon with so many qualifiers it makes your head spin. A super blue blood worm moon, perhaps? Or a super blood wolf moon? Lots of websites will tell you that \"wolf moon\" is the traditional name of the first full moon of the year in \"Native American\" cultures, which is kind of a weird thing to claim given that there are 573 registered Tribal Nations in the US alone today, not to mention historically. The idea that hungry, howling wolves were such a universal constant in January that all of North America with its different cultures, geographies, and languages spontaneously came up with the same nickname is illogical."
+    },
+    {
+     "letter": "N",
+     "text": "Many cultures have traditional names for the full moon in a given month or season, so there's quite a list to draw from if you're trying to really juice up a story on a slightly-bigger-than-average view of the moon. But these are all based on human calendars and activities and folklore; you will not go outside and see a pink moon in April, though I wish it were so."
+    }
+   ],
+   "statements": [
+    {
+     "no": 36,
+     "stem": "We cannot see the moon at times when it is positioned right between the earth and the sun.",
+     "options": [],
+     "answer": "E",
+     "explain": {
+      "锚点": "月亮卡在地日之间不可见\ndoesn't happen often, and the stars would certainly have to align for two such rare instances to occur\nat once.\n一年中出现两次蓝月很罕见，但我们每隔几年还是会遇到一次蓝月。此外，还有一个有趣的事实：它\n其实并不是蓝色的。月亮确实可能呈现出忧郁的蓝色，但这只有在大小恰到好处的颗粒散布在天空中\n时才会发生，而且这与月亮被称为“蓝月”毫无关系。火山喷发或火灾产生的大量火山灰可以造成这种\n效果，但这种情况并不常见，而要让两次如此罕见的现象同时发生，当然还得碰上极其难得的巧合。\nL) You may have heard that the super special second blue moon of 2018 was also a Paschal moon. This\nis true! That just means it was the first full moon of spring, which is often used to determine the\ndate of Easter Sunday. All of this is just calendar nonsense and we refuse to go into it further.\n你可能听说过，2018年那次超级特别的第二次蓝月同时也是复活节月。这是真的！这只意味着它是春\n季的第一个满月，人们通常会用它来确定复活节星期日的日期。这一切都只是日历方面的胡闹，我们\n拒绝再进一步讨论。\nM) Sometimes you'll see a headline that promises a moon with so many qualifiers it makes your head\nspin. A super blue blood worm moon, perhaps? Or a super blood wolf moon? Lots of websites will\ntell you that \"wolf moon\" is the traditional name of the first full moon of the year in \"Native\nAmerican\" cultures, which is kind of a weird thing to claim given that there are 573 registered\nTribal Nations in the US alone today, not to mention historically. The idea that hungry, howling\nwolves were such a universal constant in January that all of North America with its different\ncultures, geographies, and languages spontaneously came up with the same nickname is illogical.\n有时你会看到这样的标题：它给月亮加上了如此多的限定词，足以让你头晕目眩。比如“超级蓝色血月\n蠕虫月”？或者“超级血狼月”？许多网站会告诉你，“狼月”是“美洲原住民”文化中对一年中第一次满月\n的传统称呼。鉴于仅美国如今就有573个登记在册的部落民族，更不用说历史上的情况了，这种说法\n多少有些奇怪。认为饥饿并嚎叫的狼在1月如此普遍，以至于整个北美洲不同的文化、地理环境和语\n言都自发地创造出了同一个昵称，这种想法并不合乎逻辑。\nN) Many cultures have traditional names for the full moon in a given month or season, so there's quite\na list to draw from if you're trying to really juice up a story on a slightly-bigger-than-average view\nof the moon. But these are all based on human calendars and activities and folklore; you will not go\noutside and see a pink moon in April, though I wish it were so.\n许多文化都为特定月份或季节的满月保留着传统名称，所以如果你想为一轮比平均大小略大的月亮大\n肆渲染一番故事，可以从中列出很长的清单。但这些名称全都建立在人类的日历、活动和民间传说之\n上；你不会在4月走到户外就看到一轮粉红月，尽管我真希望那是真的。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "It's invisible to us during the new moon, because our satellite is parked right between us and\nthe sun; the so-called dark side of the moon is lit up like Las Vegas, but the side we can see is\nin shadow.\n新月时月亮对我们是不可见的，因为我们的卫星正停在我们和太阳之间；月球所谓的“暗面”\n被照得像拉斯维加斯一样亮，而我们能看到的那一面则处在阴影中。",
+      "改写": "We cannot see the moon ↔ It's invisible to us\n看不见 = 不可见\nwhen it is positioned right between the earth and the sun ↔\nour satellite is parked right between us and the sun\n位于=停在，月=卫星\n火 山 爆 发 可 能 导 致 月 球 呈 现 出 忧 郁 的 蓝 色 。"
+     }
+    },
+    {
+     "no": 37,
+     "stem": "Volcanic eruptions may cause the moon to assume a moody blue color.",
+     "options": [],
+     "answer": "K",
+     "explain": {
+      "锚点": "火山喷发与忧郁蓝色月亮",
+      "定位": "A moon can indeed take on a moody blue color, but this only happens when particles of just\nthe right size disperse through the sky—and it has nothing to do with the moon's status as\n\"blue\". Big clouds of ash from volcanic eruptions or fires can do the trick, but it doesn't\nhappen often, and the stars would certainly have to align for two such rare instances to occur\nat once.\n月亮确实可以呈现一种忧郁的蓝色，但这种情况只发生在合适尺寸的颗粒在天空中扩散的时\n候——和月亮的“蓝月”身份毫无关系。火山爆发或火灾产生的大片灰云能做到这一点，但这\n种情况并不常发生，要两件如此罕见的事同时出现真得天时地利人和。",
+      "改写": "Volcanic eruptions ↔ Big clouds of ash from volcanic eruptions or fires\n术语原样复现\nmay cause the moon to assume a moody blue color ↔ can do the trick\n动词短语承接前句指代\n二 月 份 出 现 超 级 月 亮 时 ,月 球 将 距 离 地 球 最 近 。"
+     }
+    },
+    {
+     "no": 38,
+     "stem": "The moon will be closest to the earth when the supermoon occurs in February.",
+     "options": [],
+     "answer": "G",
+     "explain": {
+      "锚点": "2 月超级月亮最近地球\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "January's super blood wolf moon eclipse is super because the date lines up with the closest\nthe moon will get to us during January, but the moon won't actually be at its closest for the\nyear until February's supermoon, which you can expect plenty of undue excitement over.\n1 月的超级血狼月食之所以“超级”，是因为日期对上了月亮在 1 月里离我们最近的时刻，但\n月亮要到 2 月的超级月亮时才真正达到全年最近的距离，到时你又能预期一波过度的兴奋。",
+      "改写": "The moon will be closest to the earth ↔ the moon won't actually be at its closest for the year\nnot until=才 的逻辑反转\nwhen the supermoon occurs in February ↔ February's supermoon\n名词所属结构 → 时间从句",
+      "辨邻": "F F 段 2018's closest perigee and most distant apogee both happened in January\n把最近距离锁在 1 月，与陈述句要的“2 月最近”恰好相反；F 段是话题相邻段（都讲距\n离），但并没有承载本句信息。\n2018's closest perigee and most distant apogee both happened in January\n超 级 血 狼 月 并 无 任 何 异 常 之 处 ,它 不 会 与 血 淋 淋 的 狼 头 有 任 何 相 似 之 处 。"
+     }
+    },
+    {
+     "no": 39,
+     "stem": "There is nothing unusual about the super blood wolf moon, which will bear no resemblance to a bloody wolf head.",
+     "options": [],
+     "answer": "B",
+     "explain": {
+      "锚点": "超级血狼月与血淋狼头",
+      "定位": "As we'll explain below, there is nothing truly mysterious or otherwise special about this\nmoon, and it will not look like a bloody wolf head in the sky or anything wild like that.\n我们下面会解释，关于这个月亮其实没有任何真正神秘或特别之处，它也不会在天上看起来\n像一个血淋淋的狼头或别的什么疯狂的样子。",
+      "改写": "There is nothing unusual about the super blood wolf moon ↔\nthere is nothing truly mysterious or otherwise special about this moon\nunusual=mysterious or special\nwhich will bear no resemblance to a bloody wolf head ↔\nit will not look like a bloody wolf head in the sky\nbear no resemblance to=will not look like\n当 从 月 球 反 射 的 光 线 穿 过 比 平 常 更 厚 的 大 气 层 时 ,月 球 将 呈 现 橙 色 。"
+     }
+    },
+    {
+     "no": 40,
+     "stem": "The moon will appear orange when the light reflecting from it travels through an atmosphere thicker than usual.",
+     "options": [],
+     "answer": "H",
+     "explain": {
+      "锚点": "更厚大气与橙色月亮\nbloody wolf head.\nthan usual.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "The moon can also look orange whenever it's rising or setting, or if it hangs low in the\nhorizon all night—the light bouncing off of it has to travel through a thicker atmosphere\nthere, which scatters more blue light away.\n月亮在升起或落下时，或者整夜挂在地平线附近时，也会看上去呈橙色——因为从它反射出\n去的光必须穿过那里更厚的大气层，而较厚的大气层会把更多的蓝光散射掉。",
+      "改写": "The moon will appear orange ↔ The moon can also look orange\nappear=look\nwhen the light reflecting from it travels through an atmosphere thicker than usual ↔\nthe light bouncing off of it has to travel through a thicker atmosphere there\nreflecting=bouncing off, thicker than usual=thicker\n声 称 狼 月 这 个 名 称 起 源 于 美 洲 印 第 安 人 的 文 化 是 不 合 逻 辑 的 。"
+     }
+    },
+    {
+     "no": 41,
+     "stem": "It is contrary to logic to claim the name of wolf moon originates from the cultures of American Indians.",
+     "options": [],
+     "answer": "M",
+     "explain": {
+      "锚点": "狼月名字源自美洲印第安",
+      "定位": "Lots of websites will tell you that \"wolf moon\" is the traditional name of the first full moon of\nthe year in \"Native American\" cultures, which is kind of a weird thing to claim given that\nthere are 573 registered Tribal Nations in the US alone today, not to mention historically. The\nidea that hungry, howling wolves were such a universal constant in January that all of North\nAmerica with its different cultures, geographies, and languages spontaneously came up with\nthe same nickname is illogical.\n很多网站会告诉你“狼月”是“美洲原住民”文化中一年第一次满月的传统名字，但这种说法挺\n奇怪——光今日美国就有 573 个注册部落，更别提历史上的部落了。“饥饿、嗥叫的狼”在 1\n月是这样一种放之北美而皆准的常量，以至于不同文化、地理、语言的整个北美都自发想出\n同一昵称——这种说法不合逻辑。",
+      "改写": "It is contrary to logic to claim ↔ is illogical\ncontrary to logic=illogical\nthe name of wolf moon originates from the cultures of American Indians ↔\n“wolf moon” is the traditional name of the first full moon of the year in “Native American”\ncultures\nAmerican Indians = Native American\n由 于 月 球 的 轨 道 不 是 百 分 之 百 的 圆 形 ,它 与 地 球 的 距 离 会 发 生 变 化 。"
+     }
+    },
+    {
+     "no": 42,
+     "stem": "As the moon's orbit is not a hundred-percent circle, its distance from the earth changes.",
+     "options": [],
+     "answer": "F",
+     "explain": {
+      "锚点": "月亮轨道非完美圆形\nIndians.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "The moon isn't always exactly the same distance from Earth, because its orbit isn't\nperfectly circular.\n月亮和地球的距离并不总是一模一样，因为它的轨道并非完全是圆形。",
+      "改写": "the moon's orbit is not a hundred-percent circle ↔ its orbit isn't perfectly circular\nhundred-percent=perfectly\nits distance from the earth changes ↔\nThe moon isn't always exactly the same distance from Earth\n距离变化 = 距离不总相同\n在 不 同 文 化 中 ,特 定 月 份 或 季 节 的 满 月 会 有 特 定 的 名 称 。"
+     }
+    },
+    {
+     "no": 43,
+     "stem": "A full moon in a given month or season gets a specific name in different cultures.",
+     "options": [],
+     "answer": "N",
+     "explain": {
+      "锚点": "不同文化给某月满月起名",
+      "定位": "Many cultures have traditional names for the full moon in a given month or season, so there's\nquite a list to draw from if you're trying to really juice up a story on a slightly-bigger-than-\naverage view of the moon.\n许多文化对特定月份或季节的满月都有传统名字，所以如果你想给一篇关于“略大于平均”的\n月亮观感的报道加点料，可选的名字相当多。",
+      "改写": "A full moon in a given month or season ↔ the full moon in a given month or season\n限定结构原样复现\ngets a specific name in different cultures ↔ Many cultures have traditional names for\n主谓换序的等价改写",
+      "辨邻": "M M 段 wolf moon 是单一例子的反例，并非总括“许多文化对某月/某季满月起名”这条\n事实；总括段是 N。\n“wolf moon” is the traditional name of the first full moon of the year in “Native American” cultures\n很 可 能 有 很 多 人 对 月 球 为 何 看 起 来 会 定 期 改 变 大 小 一 无 所 知 ,却 表 现 得 好 像 他 们 知 道 。"
+     }
+    },
+    {
+     "no": 44,
+     "stem": "There are likely lots of people who know absolutely nothing about why the moon appears to change its size regularly but act like they know.",
+     "options": [],
+     "answer": "D",
+     "explain": {
+      "锚点": "假装懂月相变化",
+      "定位": "There are probably loads of folks who walk around pretending they totally know why that\nthing in the sky seems to get bigger and smaller at regular intervals but who totally do not.\n可能有一大堆人到处走来走去，假装自己完全知道天上那玩意儿为什么看上去会有规律地变\n大变小，但其实完全不知道。\nits size regularly but act like they know.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "lots of people who know absolutely nothing ↔\nloads of folks who walk around pretending they totally know...but who totally do not\nlots=loads, people=folks\nwhy the moon appears to change its size regularly ↔\nwhy that thing in the sky seems to get bigger and smaller at regular intervals\nthe moon=that thing in the sky\nact like they know ↔ pretending they totally know\nact like=pretend",
+      "辨邻": "E E 段是科学解释段，回答“月相为何变化”，但本句要的是 act like they know 这条人物\n画像——E 段没有装懂者的描写。\nAnd all the other phases are just the transition from one of those extremes to the other\n当 同 一 个 月 内 出 现 两 次 满 月 时 ,它 被 称 为 蓝 月 亮 。"
+     }
+    },
+    {
+     "no": 45,
+     "stem": "When a full moon appears twice in the same month, it is nicknamed a blue moon.",
+     "options": [],
+     "answer": "J",
+     "explain": {
+      "锚点": "一月两次满月叫蓝月",
+      "定位": "And while that's not necessarily special in an oh-gosh-get-out-and-look-at-it way, it's\ncertainly special: a blue moon is a nickname for when two full moons fall in the same\ncalendar month, and we hadn't previously had two in one year since 1999.\n尽管这并不属于“哦天哪赶紧出门看”那种特别，但它确实算特别：蓝月是给“同一个日历月里\n出现两次满月”这种情况起的昵称，而我们上一次在一年里出现两次蓝月还是 1999 年。",
+      "改写": "When a full moon appears twice in the same month ↔\nwhen two full moons fall in the same calendar month\n数词分布的等价改写\nit is nicknamed a blue moon ↔ a blue moon is a nickname for\n定义方向反转",
+      "辨邻": "K K 段 not actually blue 与 moody blue color 都谈“蓝月颜色”，并不给“蓝月”的命名定\n义；定义段是 J。\nAlso, fun fact: not actually blue\nPARAGRAPH MAP · 段落主旨图\n14 个 段 落 各 讲 了 什 么\n逐段一句主旨 + 该段最具区分度的「信息指纹」，是逐句回扫定位的工作台。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nA 开篇用调侃口吻列举各种月亮名号，吐槽网络媒体热衷炒作 Blue moons, rose moons,\nsupermoons，并并列两种相反的标题论调，引出全文要讨论的对象——网上流传的各\n种“月亮事件”。\n信息指纹  媒体炒作的反差标题\nB 点出全文核心对象——1 月 20 日的“超级血狼月食”，并明确说它没有任何神秘特别之\n处，也不会像血淋淋的狼头 it will not look like a bloody wolf head in the sky。\n信息指纹  1 月 20 日的超级血狼月食\nC 一句过渡，宣称本文是“赏月新闻一站式资源”，承上启下，无实质信息。\n信息指纹  一站式资源的过渡句\nD 承认有“一大堆人”其实根本不知道月亮为何看上去周期性变大变小 that thing in the\nsky seems to get bigger and smaller at regular intervals，却假装自己懂。\n信息指纹  假装懂月相变化的人\nE 讲月相成因：月亮被潮汐锁定永远展示同一面；新月时月亮处在我们和太阳之间 our\nsatellite is parked right between us and the sun 所以看不见；满月时地球处在中间，\n我们能看到被照亮的那面。\n信息指纹  新月时月亮卡在地日之间\nF 解释月地距离会变：因为月亮轨道不是完美圆形 its orbit isn't perfectly circular，所以\n有近地点（perigee）和远地点（apogee），2018 年这两个极值相差约 3 万英里。\n信息指纹  近地点 perigee 与远地点 apogee\nG 说明为什么这个距离变化值得关心——它把满月变成“超级月亮”：满月发生在\n近地点附近时看起来更大；本月血狼月食“超级”是因日期对上 1 月最近距，但\n全年最近要等 2 月 the moon won't actually be at its closest for the year until\nFebruary's supermoon。\n信息指纹  2 月才是全年最近的超级月亮\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nH 讲血月与月亮变橙：血月只在月全食时出现，月亮滑过地球阴影时被染红；月亮升落\n或贴近地平线时也会显橙色，因为反射光要穿过更厚的大气层 the light bouncing off\nof it has to travel through a thicker atmosphere there，散射掉更多蓝光。\n信息指纹  更厚大气层造成的橙色月亮\nI 评论性段：大多数关于月亮的标题都很可笑，但血月真值得看一眼；它只是月食而已\nthey're just lunar eclipses，不是天神间血战的征兆。\n信息指纹  血月只是月食，值得起床看\nJ 讲 2018 年的第二次“蓝月”：蓝月 = 同一日历月内出现两次满月的昵称 a blue moon is\na nickname for when two full moons fall in the same calendar month；上一次一年两\n次蓝月是 1999 年，下一次要等 2037 年；并解释月历与月相周期不同步的成因。\n信息指纹  蓝月 = 同月两次满月的昵称\nK 讲“蓝月”其实不蓝：月亮真要呈现忧郁的蓝色，得靠合适尺寸的颗粒在天空中扩散\n——火山爆发或火灾产生的大片灰云能做到这事 Big clouds of ash from volcanic\neruptions or fires can do the trick，但很罕见。\n信息指纹  火山灰让月亮真变蓝\nL 顺带提“复活节满月（Paschal moon）”——就是春天的第一次满月，常用来定复活节\n日期；作者表态拒绝深入这套“日历瞎扯”。\n信息指纹  Paschal moon 与复活节\nM 吐槽“狼月”叫法：网站说“wolf moon”是美洲原住民传统名，但全美光今日就有 573 个\n注册部落 there are 573 registered Tribal Nations in the US alone today，文化、地\n理、语言各异，却同时想出同一昵称——不合逻辑 is illogical。\n信息指纹  狼月叫法源自美洲原住民的逻辑漏洞\nN 总结：许多文化都给特定月份或季节的满月起了传统名字 Many cultures have\ntraditional names for the full moon in a given month or season；但这些都基于人类\n历法、活动和民俗，不会真去看到“粉红月亮”。\n信息指纹  各文化给特定月份满月的传统名\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nSENTENCE INSIGHTS · 句子精讲\n25 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nThe latest example is the super blood wolf moon eclipse which sounds like the\nname of an emotional song I would have performed a modern dance routine to in\n9th grade, but is, in fact, an astronomical event set to occur on January 20.\nB段，第1句\nThere are probably loads of folks who walk around pretending they totally know\nwhy that thing in the sky seems to get bigger and smaller at regular intervals but\nwho totally do not.\nD段，第2句\nThe moon orbits Earth, and it's tidally locked—that means it always shows us the\nsame face, instead of spinning around like our planet does.\nE段，第1句\nThat's why you can always see the man on the moon (or the moon rabbit,\ndepending on your cultural preferences) even as it spins around us.\nE段，第2句\nBut the moon is always moving, so it's getting hit with sunlight at different angles.\nE段，第4句\nIt's invisible to us during the new moon, because our satellite is parked right\nbetween us and the sun; the so-called dark side of the moon is lit up like Las\nVegas, but the side we can see is in shadow.\nE段，第5句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nA full moon happens when the earth is right between the sun and the moon, so\nsunlight hits the part we can see.\nE段，第6句\nThe reason you care about this ordinary change in distance is that it turns a moon\nsuper.\nG段，第1句\nJanuary's super blood wolf moon eclipse is super because the date lines up with\nthe closest the moon will get to us during January, but the moon won't actually be\nat its closest for the year until February's supermoon, which you can expect plenty\nof undue excitement over.\nG段，第4句\nA lot of headlines about moons are just ridiculous (you do not need to be\nparticularly excited about a blue moon, it just looks like a regular full moon), but\nyou should definitely roll out of bed to look at a blood moon if one is going to be\nvisible in your region, even though they're just lunar eclipses and not evidence of\nbloody battles between the sky gods.\nI段，第1句\nAnd while that's not"
+     }
+    }
+   ],
+   "title_parts": [
+    "What Is a Super Blood Wolf Moon?"
+   ]
+  },
+  "reading": [
+   {
+    "title": "Passage One",
+    "paragraphs": [
+     "With population increases and global urbanisation ever accelerating, much attention is focused on the sustainability of our cities and scarce attention is paid to the countryside.",
+     "Rural life is associated with closely-knit communities, sense of belonging, and a simple, tranquil life. Yet whilst some or all of these elements exist in the countryside, so do conservatism and a lack of employment opportunities. And it is mostly due to the latter that rural communities are suffering. Attracted by the improved economics of urban areas, country-dwellers across the world are moving out, contributing to the excessive crowdedness of densely populated cities, and leaving the countryside in desolation.",
+     "So how can the countryside ensure its survival among these changes; or should it at all? Due to both the distance between residences and facilities and often intermittent public transport, those living in the countryside are heavier automobile users. Rural dwellers also use more energy maintaining their mostly detached buildings. We may be piled up like boxes in the city, but this brings energy efficiency that the countryside cannot match. Rural energy requirements result in higher carbon emissions per person than in the city, so it is actually irresponsible to endorse such a lifestyle choice.",
+     "Protecting the countryside is a hot topic. Those who have made their fortunes in the city often buy second homes in the countryside, visiting intermittently for a sample of a supposedly simple life. The side-effect of this is that house prices are pushed up due to increased demand, leaving them unaffordable for local people. A solution has yet to be found for this challenge, for market forces are further forcing residents out of the countryside. For those who believe in rural preservation, this is deplorable.",
+     "Whilst an idealised view of the countryside is common, the reality is that rural life has continuously evolved. Industrialisation brought an increase in divisions of labour, changing social links between rural people. The internet has introduced once foreign cultures into the countryside. Improved travel connections and affordability have made the world more accessible, creating a \"global village\". Considering these changes, surely an evolving countryside is inevitable.",
+     "Perhaps the countryside should also prepare itself for massive population increases in the future. With cities across the world growing rapidly, how will the current urban generation respond to the inevitable social changes of mass urbanisation? Will the longing for a simpler life become stronger, fueling a rural renaissance?",
+     "As the world continues to urbanise, the voices calling for rural preservation may well grow louder. But change is inevitable. We know that the world is going to see new cities emerging from the dust and current cities growing into megacities, but the future of the countryside is less clear."
+    ],
+    "questions": [
+     {
+      "no": 46,
+      "stem": "What has become of the rural areas nowadays?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are becoming somewhat deserted."
+       },
+       {
+        "letter": "B",
+        "text": "They are being increasingly urbanised."
+       },
+       {
+        "letter": "C",
+        "text": "They are closely-knit communities."
+       },
+       {
+        "letter": "D",
+        "text": "They are haunted by conservatism."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What has become of the rural areas nowadays? 问的是「现在乡村怎么样了」，要的是\n客观状态描述，不含 infer/suggest/imply。",
+       "拆句": "What has become of the rural areas nowadays? 是常规疑问句，become of 是固定搭\n配，意为「（某事物）变成了什么样、下场如何」，整句直译为「乡村现在变成什么样\n了」，无陷阱。",
+       "定位": "Attracted by the improved economics of urban areas, country-dwellers across the world are\nmoving out, contributing to the excessive crowdedness of densely populated cities, and\nleaving the countryside in desolation.\n受城市改善的经济条件吸引，世界各地的乡村居民正在外迁，加剧了人口稠密城市的过度拥\n挤，并使乡村陷入荒凉。",
+       "选项": "A) ✓ 正确\nleaving the countryside in desolation ↔ They are becoming somewhat deserted.\ncountry-dwellers across the world are moving out ↔ They are becoming somewhat deserted.\nA 把「正在外流→正变得荒凉」浓缩成 becoming somewhat deserted，与预判完全\n一致；somewhat 还为「程度词」留了余地，避免被「过于绝对」反驳。\nB) 与原文相反\n原文讲的是 contributing to the excessive crowdedness of densely populated cities\n——人去了城市，乡村反而空了；选项 They are being increasingly urbanised. 却说\n乡村正被「城市化」，方向完全相反。\nC) 张冠李戴\nRural life is associated with closely-knit communities 说的是乡村生活「被联想为」\n紧密社区，是一种「印象」，并非 nowadays 的现实；选项 They are closely-knit\ncommunities. 把印象当现状。\nD) 以偏概全\nso do conservatism and a lack of employment opportunities 把 conservatism 与\n「就业不足」并列为问题，原文紧接着说 And it is mostly due to the latter that rural\ncommunities are suffering——主因是后者（就业），并非保守主义；D 把次要因素夸\n大为现状。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n作 者 如 何 看 待 农 村 生 活 方 式 ?\nA) 鉴于持续的变化,它不太可能存续下去。 B) 与城市生活方式相比,它的能源效率较低。\nC) 它高度依赖重型汽车。 D) 它是更富裕的人会认可的选择。"
+      }
+     },
+     {
+      "no": 47,
+      "stem": "What does the author think of the rural lifestyle?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is unlikely to survive given the on-going changes."
+       },
+       {
+        "letter": "B",
+        "text": "It is less energy-efficient compared to that in cities."
+       },
+       {
+        "letter": "C",
+        "text": "It is highly dependent upon heavy automobiles."
+       },
+       {
+        "letter": "D",
+        "text": "It is a choice more affluent people will endorse."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What does the author think of the rural lifestyle? 问作者对乡村生活方式的明确观点，\n答案是原文直接写出的评价，并未要求做逻辑推断。",
+       "拆句": "What does the author think of the rural lifestyle? 是固定句型，think of=「对……的看\n法」；直译「作者怎么看乡村生活方式」，无陷阱。",
+       "定位": "We may be piled up like boxes in the city, but this brings energy efficiency that the\ncountryside cannot match. Rural energy requirements result in higher carbon emissions per\nperson than in the city, so it is actually irresponsible to endorse such a lifestyle choice.\n我们在城市里也许像盒子一样堆在一起，但这带来了乡村无法企及的能效。乡村的能耗导致\n人均碳排比城市更高，因此推崇这种生活方式实际上是不负责任的。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 答非所问\nP3 评价乡村生活方式不可取，但并未说它「无法存活」；It is unlikely to survive\ngiven the on-going changes. 借用了 how can the countryside ensure its survival\n里的 survival，却把「能否生存」的话题误植到「作者对生活方式的判断」上。\nB) ✓ 正确\nthis brings energy efficiency that the countryside cannot match ↔\nIt is less energy-efficient compared to that in cities.\nhigher carbon emissions per person than in the city ↔\nIt is less energy-efficient compared to that in cities.\n整段评价的核心证据就是「乡村能效低、碳排高」，B 一字不差地复述了这层比较关\n系，且严格限定在「能效」维度，与预判一致。\nC) 偷换概念\nthose living in the countryside are heavier automobile users 说的是「乡村人是更\n重度的汽车使用者」（使用频率/比例更高），选项 It is highly dependent upon\nheavy automobiles. 把 heavier 移植到 automobiles 之前，变成「依赖重型汽车」，\n偷换了 heavier 的修饰对象。\nD) 与原文相反\n原文 it is actually irresponsible to endorse such a lifestyle choice 直接评价「推崇这\n种生活方式是不负责任的」，作者持反对态度；选项 It is a choice more affluent\npeople will endorse. 不仅没指出作者的反对，反而把「有钱人会推崇」当成结论。\n作 者 如 何 看 待 富 裕 的 城 市 居 民 在 农 村 购 买 第 二 套 住 房 ?\nA) 这必然会破坏传统的农村生活。 B) 这对农村社会稳定产生不利影响。\nC) 这阻碍了农村经济的复兴。 D) 这不利于农村保护。"
+      }
+     },
+     {
+      "no": 48,
+      "stem": "What does the author think of rich urban residents buying a second home in the countryside?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is bound to mar the traditional rural life."
+       },
+       {
+        "letter": "B",
+        "text": "It adversely impacts rural social stability."
+       },
+       {
+        "letter": "C",
+        "text": "It hinders rural economies' revitalisation."
+       },
+       {
+        "letter": "D",
+        "text": "It is detrimental to rural preservation."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What does the author think of rich urban residents buying a second home in the\ncountryside? 问的是作者对这一具体行为的明确评价，答案出现在原文同一段的总结句。",
+       "拆句": "rich urban residents buying a second home in the countryside 中 buying 是现在分词\n作 residents 的后置定语，相当于「买第二套乡村房的城市富人」；定语稍长但不绕。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "定位": "A solution has yet to be found for this challenge, for market forces are further forcing\nresidents out of the countryside. For those who believe in rural preservation, this\nis deplorable.\n这一难题尚无解决方案，因为市场力量正在进一步把居民赶出乡村。对那些信奉乡村保护的\n人而言，这是令人痛心的。",
+       "选项": "A) 无中生有\nP4 谈的是房价与本地居民问题，并未提及 traditional rural life 是否被破坏；考生易把\n第二段提到的「亲密社区/简单生活」的传统印象嫁接到此，但原文未在 P4 谈这一面。\nB) 偷换概念\n原文 house prices are pushed up... leaving them unaffordable for local people 谈\n的是房价与可负担性，并未谈 rural social stability；选项把经济层面问题升格成「社会\n稳定」这种更大的范畴。\nC) 无中生有\nP4 谈的是市场力量与房价，并未提及 rural economies' revitalisation；revitalisation\n这一话题在 P6 rural renaissance 处才隐约出现，与 P4 的论点无关。\nD) ✓ 正确\nFor those who believe in rural preservation, this is deplorable ↔\nIt is detrimental to rural preservation.\nleaving them unaffordable for local people ↔ It is detrimental to rural preservation.\n原文连续给出「房价上涨→本地人买不起→市场力量进一步驱赶居民→对乡村保护者而\n言可悲」四步推理，落脚点正是「对乡村保护不利」；D 既保留了评价的负面性，又精\n准落到 preservation 这个对象上。\n关 于 伴 随 工 业 化 和 技 术 进 步 的 农 村 ,我 们 了 解 到 什 么 ?\nA) 它注定会逐渐改变。 B) 它将呈现一种理想化的生活方式。 C) 它有可能接纳外来文化。\nD) 它将变得日益多元化。"
+      }
+     },
+     {
+      "no": 49,
+      "stem": "What do we learn about the countryside with industrialisation and technological advances?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is destined to change gradually."
+       },
+       {
+        "letter": "B",
+        "text": "It will present an idealised way of life."
+       },
+       {
+        "letter": "C",
+        "text": "It is likely to embrace foreign cultures."
+       },
+       {
+        "letter": "D",
+        "text": "It will become increasingly diversified."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What do we learn about the countryside with industrialisation and technological\nadvances? 问从文中得知什么，答案直接来自原文表述，不要求二步推断。",
+       "拆句": "the countryside with industrialisation and technological advances 中 with 引出伴随状\n语，意为「在工业化与技术进步的影响下」，with 短语作 countryside 的后置修饰，整句\n直译「在工业化与技术进步下，我们对乡村得知什么」。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "定位": "Whilst an idealised view of the countryside is common, the reality is that rural life has\ncontinuously evolved. Industrialisation brought an increase in divisions of labour, changing\nsocial links between rural people. The internet has introduced once foreign cultures into the\ncountryside. Improved travel connections and affordability have made the world more\naccessible, creating a \"global village\". Considering these changes, surely an evolving\ncountryside is inevitable.\n尽管对乡村理想化的印象很常见，现实却是乡村生活一直在持续演变。工业化带来分工增\n加，改变了乡村人之间的社会联系。互联网把曾经陌生的文化带进了乡村。交通改善与可承\n受让世界更触手可及，造就了「地球村」。鉴于这些变化，乡村必然在演变之中。",
+       "选项": "A) ✓ 正确\nsurely an evolving countryside is inevitable ↔ It is destined to change gradually.\nrural life has continuously evolved ↔ It is destined to change gradually.\nP5 段尾既明示必然性（inevitable）又通过 continuously evolved 暗示渐进性，A 把\n这两层语义都包含进 destined to change gradually，与预判完全一致。\nB) 与原文相反\n原文 Whilst an idealised view of the countryside is common, the reality is that\nrural life has continuously evolved 用 whilst 让步、the reality is 转折，明确把「理\n想化乡村」当成被否定的印象；选项 It will present an idealised way of life. 反把它说\n成将要呈现的现实。\nC) 以偏概全\nThe internet has introduced once foreign cultures into the countryside 只是段中\n三件平行例证之一，与「分工」「全球村」共同支撑「乡村必然演变」这一论点；选项\nIt is likely to embrace foreign cultures. 把单一例子当成结论。\nD) 过度推断\ncreating a \"global village\" 强调「世界更可及、变成地球村」，并不等于乡村会「越来\n越多元化」；选项 It will become increasingly diversified. 在「多文化进入」之上多走\n一步，推出 diversified 这个原文未说的结论。\n作 者 如 何 看 待 农 村 与 城 市 相 比 的 未 来 ?\nA) 对于当地人来说,情况会更加艰难。 B) 它将与城市的未来相似。 C) 它不太可能保持静止不变。\nD) 它更不容易设想。"
+      }
+     },
+     {
+      "no": 50,
+      "stem": "What does the author think of the future of the countryside compared with cities?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is going to be harder for the locals."
+       },
+       {
+        "letter": "B",
+        "text": "It is going to resemble that of cities."
+       },
+       {
+        "letter": "C",
+        "text": "It is less likely to stay static."
+       },
+       {
+        "letter": "D",
+        "text": "It is less easy to envisage."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What does the author think of the future of the countryside compared with cities?\n问作者对未来的对比判断，原文末段直接给出明示对比，不需推断。",
+       "拆句": "What does the author think of the future of the countryside compared with cities?\n中 compared with cities 是过去分词短语作 future 的后置定语，意为「与城市相比的乡村\n的未来」；句子结构稍长但语义直白。",
+       "定位": "We know that the world is going to see new cities emerging from the dust and current cities\ngrowing into megacities, but the future of the countryside is less clear.\n我们知道，世界将看到新城从尘土中崛起、现有城市发展为超大型城市，但乡村的未来则不\n那么清晰。",
+       "选项": "A) 无中生有\nP7 未提及 harder for the locals；本地人变难的话题在 P4 leaving them\nunaffordable for local people 出现过，但与「未来对比」无关；选项把跨段细节挪过\n来冒充末段对比的结论。\nB) 与原文相反\n原文 but the future of the countryside is less clear 把乡村未来与城市未来拉开差\n距；选项 It is going to resemble that of cities. 反说「乡村未来会像城市的未来」，把\n对比关系反转为类似关系。\nC) 答非所问\nBut change is inevitable 谈的是变化必然，It is less likely to stay static. 复述这一变\n化必然性；但本题问的是「乡村未来与城市未来相比」这一对比维度，C 答的是「乡村\n是否会变」的另一维度。\nD) ✓ 正确\nbut the future of the countryside is less clear ↔ It is less easy to envisage.\nWe know that the world is going to see new cities emerging from the dust and current cities\ngrowing into megacities\n↔ It is less easy to envisage.\n对比型细节题正确项必须同时保留比较关系与比较内容；D 既保留 less，又把 clear 同\n义置换为 easy to envisage，与预判完全契合。\nSENTENCE INSIGHTS · 句子精讲\n20 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nWith population increases and global urbanisation ever accelerating, much\nattention is focused on the sustainability of our cities and scarce attention is paid\nto the countryside.\n第1段，第1句\nRural life is associated with closely-knit communities, sense of belonging, and a\nsimple, tranquil life.\n第2段，第1句\nYet whilst some or all of these elements exist in the countryside, so do\nconservatism and a lack of employment opportunities.\n第2段，第2句\nAnd it is mostly due to the latter that rural communities are suffering.\n第2段，第3句\nAttracted by the improved economics of urban areas, country-dwellers across the\nworld are moving out, contributing to the excessive crowdedness of densely\npopulated cities, and leaving the countryside in desolation.\n第2段，第4句\nThe side-effect of this is that house prices are pushed up due to increased demand,\nleaving them unaffordable for local people.\n第4段，第3句\nA solution has yet to be found for this challenge, for market forces are further\nforcing residents out of the countryside.\n第4段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nWhilst an idealised view of the countryside is common, the reality is that rural life\nhas continuously evolved.\n第5段，第1句\nImproved travel connections and affordability have made the world more\naccessible, creating a \"global village\".\n第5段，第4句\nConsidering these changes, surely an evolving countryside is inevitable.\n第5段，第5句\nWith cities across the world growing rapidly, how will the current urban\ngeneration respond to the inevitable social changes of mass urbanisation?\n第6段，第2句\nAs the world continues to urbanise, the voices calling for rural preservation may\nwell grow louder.\n第7段，第1句\nWe know that the world is going to see new cities emerging from the dust and\ncurrent cities growing into megacities, but the future of the countryside is less\nclear.\n第7段，第3句\nIt is highly dependent upon heavy automobiles.\n第47题，C\nIt is bound to mar the traditional rural life.\n第48题，A\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nIt is destined to change gradually.\n第49题，A\nIt is likely to embrace foreign cultures.\n第49题，C\nWhat does the author think of the future of the countryside compared with cities?\n第50题题干\nIt is less likely to stay static.\n第50题，C\nIt is less easy to envisage.\n第50题，D\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  90 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\nrural B 1\nadj. 乡村的，农村的\n本篇15 次 · 真题 35 句\nauthor A 2\nn. 作者\n本篇3 次 · 真题 264 句\ndue B 1\nadj. 预期的\n本篇3 次 · 真题 70 句\nurban B 2\nadj. 城市的，都市的\n本篇3 次 · 真题 31 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\npreservation B 2\nn. 保护\n本篇3 次 · 真题 11 句\nlikely A 2\nadj. 很可能的\n本篇2 次 · 真题 228 句\ncommunity A 2\nn. 社区\n本篇2 次 · 真题 163 句\nlocal A 2\nadj. 当地的\n本篇2 次 · 真题 143 句\nglobal B 2\nadj. 全球的\n本篇2 次 · 真题 140 句\nincreasingly B 2\nadv. 越来越;日益;不断增加地\n本篇2 次 · 真题 78 句\ncurrent B 1\nadj. 现在的\n本篇2 次 · 真题 72 句\nmostly B 1\nadv. 主要地\n本篇2 次 · 真题 59 句\nresident B 2\nn. 居民\n本篇2 次 · 真题 50 句\nlifestyle B 1\nn. 生活方式\n本篇2 次 · 真题 43 句\ninevitable B 2\nadj. 必然发生的\n本篇2 次 · 真题 19 句\nendorse C 1\nv. 公开支持、赞同（人或政策）\n本篇2 次 · 真题 11 句\nless A 1\ndet. 较少的\n本篇1 次 · 真题 273 句\nfocus B 1\nn. 重点\n本篇1 次 · 真题 200 句\nimpact B 2\nn. 影响\n本篇1 次 · 真题 185 句\nactually A 2\nadv. 实际上，事实上（用于纠正或补充信息）\n本篇1 次 · 真题 182 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nview A 2\nn. 观点，看法\n本篇1 次 · 真题 134 句\nchallenge B 1\nn. 挑战\n本篇1 次 · 真题 119 句\nopportunity B 1\nn. 机会\n本篇1 次 · 真题 115 句\neconomy B 1\nn. 经济\n本篇1 次 · 真题 102 句\ndemand B 1\nv. 坚决要求\n本篇1 次 · 真题 92 句\nl"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Passage Two",
+    "paragraphs": [
+     "Statements, like \"beauty is in the eye of the beholder(观看者)\", are rarely questioned. They've become so embedded in our consciousness that people think it's absurd to think otherwise. It might be useful, however, to at least push back on this assumption because people evaluate environment, situations, and people aesthetically. We may find that we still believe it is correct, but we may also find that there is a lot more to the situation than you suppose.",
+     "A recent study exploring aesthetic taste was published in Cognition. The results from this study show that people agree very much in their aesthetic evaluation of natural objects, but they disagree more about artifacts, or human-made objects.",
+     "The study found that shared taste was most common for faces and natural landscapes, but least common among works of architecture and art. The hypothesis is the commonly pleasing features, like proportion or symmetry, are at work.",
+     "Preferences for natural scenes might be learned through life experiences. Factors like habitability, safety, and openness might be preferred as people develop. Some of the details of landscapes change, but the basics are more common, e.g., water, open spaces, and signs of care.",
+     "Art and architecture, unlike natural spaces, do not have the same level of exposure. So, people do not have the same level of shared taste.",
+     "It's possible that the lower amount of agreement in the shared taste of artifacts has to do more with elements of style, rather than \"behavioral consequences\".",
+     "All of the consequences seem reasonable (or at least possible), but I think there might be an interesting philosophical conclusion that they did not draw. It seems that there is an objective ground to our aesthetic preferences or evaluations. I am not saying this would mean beauty is completely objective, just that there could possibly be general objective principles at work, i.e., beauty is not simply in the eye of the beholder.",
+     "Nature exhibits some of the universal aesthetic features, such as radiance, in a common way throughout the world. It's not exactly the same everywhere, but it is common. For example, a sunset is similar enough in different places to warrant almost universal appeal.",
+     "Possible universal principles of beauty—such as proportion, fittingness, radiance, and others—are general categories, which allow for a wide array of embodiments. When people get involved in making artifacts in architecture or art, they apply these very general concepts in unique ways. But the way they applied the principle may not have universal appeal.",
+     "This is why it's important to experience diverse cultures and their artifacts because it opens us up to different ways of approaching or constructing beauty. And it is always good to question our assumptions."
+    ],
+    "questions": [
+     {
+      "no": 51,
+      "stem": "What does the passage say about the statement \"beauty is in the eye of the beholder\"?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It has hardly ever been disputed."
+       },
+       {
+        "letter": "B",
+        "text": "It can be interpreted aesthetically."
+       },
+       {
+        "letter": "C",
+        "text": "Many people have found it absurd."
+       },
+       {
+        "letter": "D",
+        "text": "People have long been misled by it."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "题干 What does the passage say about the statement 把范围圈死在那句引语上，要求\n复述作者对它的具体描述，不是推断也不是主旨。",
+       "拆句": "What does the passage say about the statement \"beauty is in the eye of the\nbeholder\"? 主干是 What does the passage say about X，X = the statement \"beauty\nis in the eye of the beholder\"；structure 平铺直叙，无陷阱。",
+       "定位": "Statements, like \"beauty is in the eye of the beholder(观看者)\", are rarely questioned.\n诸如「美在观看者的眼中」这样的说法，几乎从不受到质疑。",
+       "选项": "A) ✓ 正确\nrarely questioned ↔ hardly ever been disputed\n预判「几乎无人质疑」与 hardly ever been disputed 在频率与语义上完全等值，锁\n定 A。\nB) 偷换概念\nIt can be interpreted aesthetically 说「它可被审美地解读」，与原文 rarely\nquestioned 完全无关；作者只说「无人质疑」，没说「可被审美解读」。\nC) 与原文相反\n原文说「人们觉得 absurd to think otherwise」（反着想才荒谬），而 Many people\nhave found it absurd 把「荒谬」直接扣给那句谚语本身，正话反说。\nD) 无中生有\nPeople have long been misled by it 说「人们长期被它误导」，原文只说作者「想\npush back 一下」，并未给该谚语贴「误导」标签。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n最 近 一 项 探 索 审 美 品 味 的 研 究 显 示 了 什 么 ?\nA) 审美品味往往因人而异。 B) 自然美很少被人工美所超越。 C) 人们对人工制品的共识较少。\nD) 人们对什么是赏心悦目的存在普遍共识。"
+      }
+     },
+     {
+      "no": 52,
+      "stem": "What does a recent study exploring aesthetic taste show?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Aesthetic tastes tend to differ from person to person."
+       },
+       {
+        "letter": "B",
+        "text": "Natural beauty is rarely surpassed by artificial beauty."
+       },
+       {
+        "letter": "C",
+        "text": "There is less consensus on objects shaped by human craft."
+       },
+       {
+        "letter": "D",
+        "text": "There is general agreement on what is pleasing to the eye."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What does a recent study exploring aesthetic taste show 问的是一项具体研究 show\n出什么——属于事实复述。",
+       "拆句": "What does a recent study exploring aesthetic taste show? 主干是 What does a study\nshow；exploring aesthetic taste 是 study 的现在分词后置定语，作用是限定哪项研究。\n结构清晰，无陷阱。",
+       "定位": "The results from this study show that people agree very much in their aesthetic evaluation of\nnatural objects, but they disagree more about artifacts, or human-made objects.\n这项研究的结果显示，人们对自然物的审美评价高度一致，但对人造物（即人工制造的物\n品）则分歧更多。",
+       "选项": "A) 以偏概全\nAesthetic tastes tend to differ from person to person 把原文「人造物上分歧」扩大\n成「审美口味本来就因人而异」，丢掉了原文「自然物上一致」这一半。\nB) 偷换概念\nNatural beauty is rarely surpassed by artificial beauty 把研究讲成「自然美几乎不被\n人造美超越」，原文谈的是「评价一致性」，不是「美的优劣比较」。\nC) ✓ 正确\nthey disagree more about artifacts, or human-made objects ↔\nless consensus on objects shaped by human craft\n预判要求选项聚焦「人造物上分歧更多」，less consensus on objects shaped by\nhuman craft 完整对应该语义，锁 C。\nD) 以偏概全\nThere is general agreement on what is pleasing to the eye 只说「人们对什么好看\n普遍一致」，丢掉了原文「对人造物分歧更多」这关键一半，与研究的对比结论不符。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n为 什 么 人 们 对 人 工 制 品 的 审 美 评 价 存 在 差 异 ?\nA) 它们的设计种类繁多。 B) 它们导致不同的行为后果。 C) 它们占用的自然空间比风景少得多。\nD) 它们进入人们视野的频率低于自然空间。"
+      }
+     },
+     {
+      "no": 53,
+      "stem": "Why do people differ in their aesthetic appraisal of artifacts?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They come out in a great variety of designs."
+       },
+       {
+        "letter": "B",
+        "text": "They lead to varying behavioral consequences."
+       },
+       {
+        "letter": "C",
+        "text": "They take up much less natural space than landscapes."
+       },
+       {
+        "letter": "D",
+        "text": "They come into people's view less often than natural spaces."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "Why do people differ in their aesthetic appraisal of artifacts 问的是一项已写明的具体\n原因，不是让你推断作者的言外之意。",
+       "拆句": "Why do people differ in their aesthetic appraisal of artifacts? 一般疑问句结构 Why do\nS V O，differ in 是固定搭配（在某方面有差异）；无陷阱。",
+       "定位": "Art and architecture, unlike natural spaces, do not have the same level of exposure. So,\npeople do not have the same level of shared taste.\n艺术与建筑（不像自然空间）没有同等程度的曝光度。因此，人们对它们的共同审美趣味也\n达不到同样的程度。",
+       "选项": "A) 答非所问\nThey come out in a great variety of designs 谈的是「设计多样」，与原文给出的原\n因 exposure 完全无关；这是 P9 里 a wide array of embodiments 的话被移花接木\n过来。\nB) 与原文相反\nP6 明说差异 has to do more with elements of style, rather than \"behavioral\nconsequences\"——作者用 rather than 否定了 behavioral consequences；They\nlead to varying behavioral consequences 反而把被否定的那一支抬回来当原因。\nC) 无中生有\nThey take up much less natural space than landscapes 说人造物比自然景观「占\n用的自然空间更少」，原文从未做过这种空间面积比较；这是按生活常识替原文补造的\n对比。\nD) ✓ 正确\ndo not have the same level of exposure ↔\ncome into people's view less often than natural spaces\n预判要求「人造物被看到的机会少」，与 come into people's view less often than\nnatural spaces 完全等值，锁 D。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n日 落 的 例 子 说 明 了 自 然 的 什 么 特 点 ?\nA) 它通过灿烂的光辉产生强大的吸引力。 B) 它在世界各地以相似的方式展现美学特征。\nC) 它以广泛的美学特征体现美。 D) 它以多种方式确立了美的原则。"
+      }
+     },
+     {
+      "no": 54,
+      "stem": "What does the example of sunset tell about nature?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It creates a powerful appeal through its brilliant radiance."
+       },
+       {
+        "letter": "B",
+        "text": "It displays aesthetic traits in a similar way the world over."
+       },
+       {
+        "letter": "C",
+        "text": "It embodies beauty with a wide array of aesthetic features."
+       },
+       {
+        "letter": "D",
+        "text": "It establishes the principles of beauty in a number of ways."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What does the example of sunset tell about nature 问的是举这个例子是为了告诉读者\n关于 nature 的什么——典型的「例证目的」考法。",
+       "拆句": "What does the example of sunset tell about nature? 主干 What does X tell about Y；\ntell 在此处意为 reveal / indicate（说明、揭示），不要按字面理解为「告诉某人某事」。",
+       "定位": "Nature exhibits some of the universal aesthetic features, such as radiance, in a common way\nthroughout the world. It's not exactly the same everywhere, but it is common. For example, a\nsunset is similar enough in different places to warrant almost universal appeal.\n自然界以共通的方式在世界各地呈现某些普遍的审美特征（比如光辉）。各处并不完全相\n同，但确实有共通之处。例如，落日在不同地方足够相似，因而几乎能引起普世的吸引力。",
+       "选项": "A) 答非所问\nIt creates a powerful appeal through its brilliant radiance 谈的是「落日靠光辉本身\n创造强烈吸引力」，是 sunset 例子的表层描写，不是例子要说明的论点（共通性）。\nB) ✓ 正确\nNature exhibits some of the universal aesthetic features, such as radiance, in a common way\nthroughout the world\n↔ It displays aesthetic traits in a similar way the world over\n预判要求「自然在全球以共通方式呈现审美特征」，It displays aesthetic traits in a\nsimilar way the world over 与论点句逐项匹配，锁 B。\nC) 张冠李戴\nIt embodies beauty with a wide array of aesthetic features 借用 a wide array of\nembodiments 与 Possible universal principles of beauty 的短语，但 P9 谈的是「美\n的原则允许多样体现」，不是 sunset 例子要说明的内容。\nD) 过度推断\nIt establishes the principles of beauty in a number of ways 把「sunset 例证一种共\n通呈现方式」夸大成「确立了多个美学原则」，原文从未把 sunset 提到「确立原则」的\n高度。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n为 什 么 人 工 制 品 并 不 总 是 具 有 普 遍 吸 引 力 ?\nA) 对其美的欣赏不受客观标准的约束。 B) 美的普遍原则阻止了广泛的体现方式。\nC) 其创作者应用美的原则的方式可能无法取悦所有人。\nD) 其创作者各自以自己偏好的方式诠释美的普遍原则。"
+      }
+     },
+     {
+      "no": 55,
+      "stem": "Why do artifacts not always hold universal appeal?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The appreciation of their beauty is not subject to objective standards."
+       },
+       {
+        "letter": "B",
+        "text": "The universal principle of beauty prevents a wide array of embodiments."
+       },
+       {
+        "letter": "C",
+        "text": "The way their creators apply the principle of beauty may not be pleasing to everybody."
+       },
+       {
+        "letter": "D",
+        "text": "Their creators interpret the universal principle of beauty each in their preferred way."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "Why do artifacts not always hold universal appeal 仍是对已写明原因的复述问法，作者\n已经直接写出「为什么」，不是推断。",
+       "拆句": "Why do artifacts not always hold universal appeal? 否定副词 not always 表示「并非总\n是」（部分否定），不是「从来不」；不要错读成 never。",
+       "定位": "When people get involved in making artifacts in architecture or art, they apply these very\ngeneral concepts in unique ways. But the way they applied the principle may not have\nuniversal appeal.\n当人们投身于建筑或艺术中的人造物创作时，他们以独特的方式运用这些非常宽泛的概念。\n但他们运用原则的方式未必能引起所有人的共鸣。",
+       "选项": "A) 与原文相反\nThe appreciation of their beauty is not subject to objective standards 说「人造物\n之美不受客观标准约束」，但作者在 P7 与 P9 都坚持存在 objective ground /\nPossible universal principles of beauty，A 与作者立场相反。\nB) 与原文相反\nThe universal principle of beauty prevents a wide array of embodiments 说原则\n「阻止」多样体现，原文恰恰说 are general categories, which allow for a wide\narray of embodiments——「允许」多样体现。\nC) ✓ 正确\nthe way they applied the principle may not have universal appeal ↔\nThe way their creators apply the principle of beauty may not be pleasing to everybody\n「运用方式」+「未必人人喜欢」两个语义落点在 The way their creators apply the\nprinciple of beauty may not be pleasing to everybody 都得到对应，锁 C。\nD) 以偏概全\nTheir creators interpret the universal principle of beauty each in their preferred\nway 只说「创作者各自按偏好诠释原则」，并未传达「未必人人喜欢」这层「为何没有\n普遍吸引力」的因果；它只复述了 they apply these very general concepts in\nunique ways 的前半段，丢掉了 But 之后的关键否定。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nSENTENCE INSIGHTS · 句子精讲\n13 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nThey've become so embedded in our consciousness that people think it's absurd to\nthink otherwise.\n第1段，第2句\nSome of the details of landscapes change, but the basics are more common, e.g.,\nwater, open spaces, and signs of care.\n第4段，第3句\nSo, people do not have the same level of shared taste.\n第5段，第2句\nIt's possible that the lower amount of agreement in the shared taste of artifacts has\nto do more with elements of style, rather than \"behavioral consequences\".\n第6段，第1句\nFor example, a sunset is similar enough in different places to warrant almost\nuniversal appeal.\n第8段，第3句\nWhen people get involved in making artifacts in architecture or art, they apply\nthese very general concepts in unique ways.\n第9段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nThis is why it's important to experience diverse cultures and their artifacts because\nit opens us up to different ways of approaching or constructing beauty.\n第10段，第1句\nAnd it is always good to question our assumptions.\n第10段，第2句\nAesthetic tastes tend to differ from person to person.\n第52题，A\nThere is less consensus on objects shaped by human craft.\n第52题，C\nThere is general agreement on what is pleasing to the eye.\n第52题，D\nWhy do people differ in their aesthetic appraisal of artifacts?\n第53题题干\nThey take up much less natural space than landscapes.\n第53题，C\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  72 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nbeauty A 2\nn. 美\n本篇14 次 · 真题 53 句\naesthetic C 1\nadj. 美的\n本篇9 次 · 真题 17 句\nprinciple B 2\nn. 原则，准则\n本篇7 次 · 真题 54 句\nuniversal B 2\nadj. 普遍的\n本篇7 次 · 真题 21 句\nartifact C 1\nn. 人工制品\n本篇6 次 · 真题 14 句\nappeal B 2\nv. 呼吁\n本篇4 次 · 真题 48 句\nobjective B 2\nn. 目标\n本篇4 次 · 真题 19 句\nleast A 2\ndet. 最少的\n本篇3 次 · 真题 98 句\nconsequence B 2\nn. 结果\n本篇3 次 · 真题 66 句\napply A 2\nv. 申请\n本篇3 次 · 真题 63 句\nfeature B 1\nn. 特征\n本篇3 次 · 真题 55 句\narchitecture B 2\nn. 建筑学;建筑设计\n本篇3 次 · 真题 17 句\nlandscape B 1\nn. 风景\n本篇3 次 · 真题 13 句\narray B 2\nn. 数组\n本篇3 次 · 真题 12 句\nexplore B 1\nv. 探索\n本篇2 次 · 真题 52 句\nproportion B 2\nn. 部分\n本篇2 次 · 真题 30 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nrarely B 1\nadv. 很少，难得，不常\n本篇2 次 · 真题 30 句\nstatement B 1\nn. 声明\n本篇2 次 · 真题 30 句\npreference B 2\nn. 偏爱\n本篇2 次 · 真题 29 句\ndiffer B 1\nv. 不同，有区别\n本篇2 次 · 真题 24 句\ninterpret B 2\nv. 解释\n本篇2 次 · 真题 18 句\nassumption B 2\nn. 假定;假设(未经证实就认为是真的事)\n本篇2 次 · 真题 17 句\nshared A 2\nadj. 共享的\n本篇2 次 · 真题 12 句\nevaluation B 2\nn. 评估\n本篇2 次 · 真题 11 句\nabsurd C 1\nadj. 荒谬的\n本篇2 次 · 真题 8 句\ncreator B 2\nn. 创造者\n本篇2 次 · 真题 8 句\nbehavior B 1\nn. 行为\n本篇1 次 · 真题 171 句\ntend B 1\nv. 倾向于，往往会\n本篇1 次 · 真题 170 句\nview A 2\nn. 观点，看法\n本篇1 次 · 真题 134 句\ndesign B 1\nn. 设计\n本篇1 次 · 真题 119 句\nsimply B 1\nadv. 仅仅，只不过\n本篇1 次 · 真题 119 句\nfactor B 1\nn. 因素\n本篇1 次 · 真题 108 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\npublish B 1\nv. 出版，发行（书籍、杂志等）\n本篇1 次 · 真题 94 句\namount A 2\nn. 数量\n本篇1 次 · 真题 84 句\nvariety B 1\nn. 多样化\n本篇1 次 · 真题 66 句\napproach B 1\nv. 靠近，接近（在空间或时间上）\n本篇1 次 · 真题 59 句\nconcept B 2\nn. 概念\n本篇1 次 · 真题 59 句\nunique B 2\nadj. 独特的\n本篇1 次 · 真题 54 句\npowerful B 1\nadj. 强大的\n本篇1 次 · 真题 50 句\nsign A 1\nn. 标志\n本篇1 次 · 真题 49 句\ndetail B 1\nn. 细节\n本篇1 次 · 真题 46 句\nexactly B 1\nadv. 精确地\n本篇1 次 · 真题 46 句\nstyle A 2\nn. 方式\n本篇1 次 · 真题 44 句\ncompletely B 1\nadv. 完全地\n本篇1 次 · 真题 43 句\nestablish B 2\nv. 建立，创立（组织、机构、关系等）\n本篇1 次 · 真题 42 句\ntrait B 2\nn. 特征\n本篇1 次 ",
+       "衔接": "第1→2句:用代词承接避免重复主语\n第1句主语已是 Yangshan Port,第2句若再重复 Yangshan Port 显啰嗦,改用代词 it 承接(After\nnearly two decades of development, it has achieved...),让指代清楚又不重复。\n第2→3句:由\"已自动化\"引出\"靠什么实现\"\n第2句说港口已实现高度自动化,第3句正是解释自动化的手段(数字技术和人工智能),信息上是承接关\n系,顺序保持\"先结果后手段\"即可,无需强加连接词,但可让两句话题(自动化—技术应用)自然衔接。\n第5句内部:转折与递进连词显化\n看上去一片繁忙,现场却见不到人工操作 的\"却\"必须用 but/yet 显化,而且 用 and 显化,否则三分句\n堆在一起读着松散,英文须靠连词把转折、递进这两层逻辑摆出来。\n第6句:用 Yangshan Port 回扣首句收尾\n结尾句重新点出 Yangshan Port(而非一直用 it),与首句的 Yangshan Port 首尾呼应,使整篇结构完\n整、收束有力,读者清楚展望的主体仍是洋山港。\n逐句解析\n一整段连排中文、无段落标记无题号——把它切成一句句翻译单元本身就是解题动作，句前 N. 为逐句解析自切的\n句序号（非考卷题号），与卷面中文逐字对应。",
+       "主旨": "客观介绍洋山港这一深水港\n全段在客观介绍洋山港的地位、技术与运作现状,属\"事物/工程介绍\"类语体。开篇 洋山港\n(Yangshan Port)是上海航运中心的重要组成部分 即用判断句给事物下定义,通篇陈述的都是\"现在\n就是这样\"的事实与现状,语体平实、客观,无情感色彩。",
+       "时态": "一般现在时\n通篇客观介绍洋山港的现状与一贯特征(是什么、能做什么、怎么运作),属对现存事物的事实陈述,故\n全篇以一般现在时为基调。仅 经过近20年的发展,洋山港已实现高度自动化 这类\"已经做成、结果延\n续到现在\"处偏离为现在完成时,洋山港将不断发展 这类对未来的展望偏离为一般将来时。",
+       "译法": "洋山港\n统一译作 Yangshan Port,取约定俗成的官方译名(原文 洋山港(Yangshan Port) 已在括号里给定英\n文),全篇反复出现只用这一种,后文承接时可用代词 it/the port 替换以避免重复。\n深水港\n中国第一个深水港 中的\"深水港\"统一译作 deep-water port,意译;首次出现的\"第一个\"用序数词加\n定冠词 the first deep-water port。\n码头管理系统\n自主研发的码头管理系统 中的\"码头管理系统\"统一译作 terminal management system,意译;\"自\n主研发的\"作前置定语 self-developed / independently developed。\n全球航运中心\n为把上海建成一个全球航运中心 中的\"全球航运中心\"统一译作 global shipping center,与前文 上\n海航运中心 的 shipping center 保持同一核心词,只在前面加 global,确保\"航运中心\"全篇译法一\n致。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n最 大 的 深 水 港 之 一 。",
+       "主干": "洋⼭港 is 三个并列表语（主语策略：原句主语）\n中文已有明确主语 洋山港,谓语是三个并列的判断\"是…,是…,也是…\"。英文主干立成 Yangshan\nPort is...，主语 Yangshan Port,系动词 is,后接三个并列的表语成分,不必拆成三个完整句子重复\n主语。\n主语仍是 洋山港(承上用代词 it 或重复 Yangshan Port 均可),核心动词\"实现\"作谓语,宾语\"高度自动\n化\"。主干立成 it has achieved a high level of automation。句首 经过近20年的发展 不是主干,\n是状语。\n中文主语是\"…的使用\"这一抽象名词短语 数字技术和人工智能的使用,谓语\"减少了\",宾语\"用工成本\n和碳排放\"。主干立成 The use of digital technology and AI has greatly reduced...。\n主语 自主研发的码头管理系统,谓语\"进行远程操控\"的实义是 control(remotely),宾语\"大型设备\"。\n主干立成 The self-developed terminal management system can remotely control large\nequipment。中文\"对…进行操控\"是动词虚化结构,英文直接还原成 control 这个实义动词。\n三个分句共一个话题主语 洋山港(承上可用 the port / it):第一分句 the port looks busy,第二分\n句\"现场见不到人工操作\"是无主句、表存在缺失,转用 There be 否定 no manual operation can\nbe seen / there is no manual operation,第三分句 it can operate around the clock。\n主语 洋山港(可用 Yangshan Port / it),两个动作\"将不断发展\"和\"做出更大贡献\"共此主语。主干立\n成 Yangshan Port will continue to develop and make greater contributions...。",
+       "降级": "三个表语并列降级\n把后两个\"是…\"降级为与第一个表语并列的名词短语,共用一个 is:重要组成部分→an important\npart of...,中国第一个深水港→China's first deep-water port,世界上规模最大的深水港之一→one\nof the largest deep-water ports in the world,三者用逗号加 and 串联,避免照中文重复三遍\nit is。\n经过近20年的发展 降级为介词短语作时间/方式状语:After nearly two decades of development,\n置于句首,主干 it has achieved a high level of automation 紧随其后,不与主干并列成两句。\n主语里\"数字技术和人工智能\"两个名词用 and 并列为 digital technology and artificial\nintelligence(AI);宾语里\"用工成本和碳排放\"两个名词用 and 并列为 labor costs and carbon\nemissions。本句结构简单,主干清晰,无需复杂降级。\n\"自主研发的\"作前置定语 self-developed 修饰 system;在百公里之外 降级为介词短语状语 from\nhundreds of kilometers away;\"远程\"用副词 remotely 修饰 control。三处修饰各就各位,不堆在\n动词前。\n看上去一片繁忙,现场却见不到人工操作 含转折\"却\",用 but/yet 连接:The port looks busy, but no\nmanual operation can be seen on site;而且能够24小时不间断运作 含递进\"而且\",用分号或 and\n接 it can operate around the clock。把意合的三分句重构成显逻辑的英文复句。\n为把上海建成一个全球航运中心 是目的,降级为不定式目的状语 to build Shanghai into a global\nshipping center;它修饰\"做出更大贡献\"。\"做出贡献\"固定搭配 make contributions to...,故整体作\nmake greater contributions to building... 或 ...to develop and make greater contributions to\nbuilding Shanghai into a global shipping center。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）",
+       "语法": "时态\n回指全篇基调用一般现在时 is——陈述洋山港现在的地位这一事实。\n单复数\n世界上规模最大的深水港之一的\"之一\"意味着同类有多个,one of 后必须接复数 deep-water ports,\n主体考生常误写成单数 port。\n冠词\n\"重要组成部分\"是泛指其中一个,用不定冠词 an important part;\"第一个深水港\"有序数词\"第一\",可\n用所有格 China's first... 或定冠词,但 China's 已限定,不再加 the。\n已实现的\"已\"表示动作已完成且结果(高度自动化)延续到现在,偏离全篇基调改用现在完成时 has\nachieved,这是本句区别于其他句的关键。\n用词\n\"高度自动化\"译 a high level of automation 或 highly automated;\"近20年\"用 nearly two\ndecades / nearly 20 years,\"近\"用 nearly/almost,别漏译成 20 years。\n大大减少了的\"了\"表已产生并持续的效果,用现在完成时 has greatly reduced 比一般过去时更\n贴\"技术应用带来的、延续至今的成效\";谓语对单数主语 the use 用 has。\n主谓一致\n主语核心是单数 the use(尽管后面带 of...and...),谓语用单数 has reduced,主体考生易被 and 误导\n用复数 have,务必盯住核心名词 use。\n单复数\n\"成本\"作\"用工成本\"用 costs(多项开支)、\"排放\"用 emissions 习惯用复数,均取复数形式。\n回指全篇基调用一般现在时,\"可以\"译情态动词 can,陈述系统具备的一贯能力。\n单复数\n\"大型设备\"译 large equipment,equipment 是不可数名词,不加 -s、不加 a,主体考生易误写\nequipments;\"百公里\"的\"百\"是约数,用复数 hundreds of kilometers。\n用词\n\"远程操控\"=remote control(名词)或 remotely control(动词 + 副词),本句作谓语用 remotely\ncontrol;\"码头\"在港口语境译 terminal 而非 dock/wharf,与术语表一致。\n现场却见不到人工操作是无施动者的\"见不到\",英文宜用被动 no manual operation can be seen\n或存在句 there is no manual operation on site,而非生硬补 you can't see;这正体现英文被动多\n于汉语。\n时态\n三分句均回指全篇基调用一般现在时(looks / can be seen / can operate),陈述港口的一贯状态与\n能力。\n用词\n\"24小时不间断\"地道译 around the clock 或 24 hours a day without interruption;\"现场\"译 on\nsite;\"人工操作\"译 manual operation,与第4句的自动化呼应。\n将不断发展的\"将\"表未来,偏离全篇基调改用一般将来时 will continue to develop / will keep\ndeveloping,这是全篇唯一展望未来的句子。\n介词搭配\nmake contributions to 的 to 是介词,后须接名词或动名词:to building Shanghai...(building 用动\n名词),主体考生易误把 to 当不定式符号后接动词原形 build,务必用 building。\n单复数\n\"做出更大贡献\"译 make greater contributions(常用复数);\"一个全球航运中心\"泛指,用 a global\nshipping center。",
+       "译文": "Yangshan Port is an important part of the Shanghai shipping center, China's first\ndeep-water port, and one of the largest deep-water ports in the world.\nof automation.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\ncosts and carbon emissions.\nequipment from hundreds of kilometers away.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\noperate around the clock without interruption.\nShanghai into a global shipping center.\n英 语 六 级 2024年12月·第2套 · 全卷构成\nPart I 写作 题目解析 →\nPart II 听力 题目解析 →\nPart III Section A 完形填空（选词填空） 题目解析 →\nPart III Section B 长篇阅读（信息匹配） 题目解析 →\nPart III Section C (1) 阅读理解（四选一） 题目解析 →\nPart III Section C (2) 阅读理解（四选一） 题目解析 →\nPart IV 汉 译 英 （ 段 落 翻 译 ） 本题\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   }
+  ],
+  "translation": {
+   "title": "Part IV  Translation (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+   "paragraphs": [
+    "洋山港(Yangshan Port)是上海航运中心的重要组成部分,是中国第一个深水港,也是世界上规模最大的深水港之一。经过近20年的发展,洋山港已实现高度自动化。数字技术和人工智能的使用大大减少了用工成本和碳排放。自主研发的码头管理系统可以在百公里之外对大型设备进行远程操控。洋山港看上去一片繁忙,现场却见不到人工操作,而且能够24小时不间断运作。洋山港将不断发展,为把上海建成一个全球航运中心做出更大贡献。"
+   ],
+   "sample": "如今，越来越多的学生认识到自律在个人成长中的重要性。在一个充斥着短视频和无尽干扰的时代，管住\n自己的能力已经成为学业成功和品格养成的根基。\n一个鲜活的例子是我的室友李明。刚上大学时，他给自己定下一条铁律：当天的学习计划没完成，绝不碰\n手机。当别人从一个游戏刷到另一个游戏时，他稳定的自我管理让他攻克了一门很难的编程课，并拿到了"
+  },
+  "listening_title": "Part II  Listening Comprehension (30 minutes)",
+  "listening_directions": {
+   "A": "Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+   "B": "Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+   "C": "Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre."
+  },
+  "reading_title": "Part III  Reading Comprehension (40 minutes)",
+  "reading_section": "C",
+  "reading_directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+  "label": "2024年12月 · 第2套",
+  "level": "cet6",
+  "levelLabel": "六级"
+ },
+ {
+  "id": "2024-12-3",
+  "title": "",
+  "writing": {
+   "title": "Part I  Writing (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “College provides a great opportunity for students to explore various possibilities and find the right path for themselves.” You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay.",
+   "opening": "College provides a great opportunity for students to explore various possibilities and find the right path for themselves.",
+   "minWords": 150,
+   "maxWords": 200,
+   "sample": "写作无唯一标准答案，以下为达标示范\nCollege provides a great opportunity for students to explore various possibilities and find the right path for\nthemselves. Unlike the rigid routine of high school, the campus offers a wide range of courses, clubs and\ninternships that allow us to test different interests and gradually discover where our true passion lies.\nTake my own case as an example. When I entered university, I was convinced that I would become an\naccountant, simply because my parents thought it was stable. However, after joining a campus debate club\nand taking an elective in journalism, I realized how much I enjoyed writing and public speaking. That\nsingle semester of trying new things completely reshaped my plan, and I eventually switched my major\nto communication.\nIn my view, such freedom to experiment is exactly what makes college so valuable. Instead of clinging to a\nfixed idea, students should seize every chance to explore, because it is only through trial and error that we can\ntruly find the path that suits us best.\n【参考译文】\n大学为学生提供了探索各种可能、找到适合自己道路的绝佳机会。不同于高中死板的作息，校园提供了丰\n富的课程、社团和实习，让我们得以尝试不同的兴趣，逐渐发现自己真正的热爱所在。\n以我自己为例。刚上大学时，我坚信自己会成为一名会计，只因为父母觉得这份工作稳定。然而，在加入\n校辩论社、选修了一门新闻课之后，我意识到自己是多么热爱写作和公开演讲。那一个学期的种种尝试彻\n底重塑了我的规划，我最终转到了传播学专业。"
+  },
+  "listening": [
+   {
+    "from": 1,
+    "to": 4,
+    "intro": "Questions 1 to 4 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 1,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Preparing for a job interview."
+       },
+       {
+        "letter": "B",
+        "text": "Writing a work report together."
+       },
+       {
+        "letter": "C",
+        "text": "Going through a couple of issues the company faces."
+       },
+       {
+        "letter": "D",
+        "text": "Discussing the woman's annual performance review."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What are the speakers most probably doing?",
+       "翻译": "说话者最有可能在做什么?",
+       "定位": "OK then, this here is your yearly performance review. You've been with the company for 3\nyears and under my direct supervision for the past 12 months.\n那好，这是你的年度绩效评估。你在公司已经三年，过去十二个月在我的直接管理之下。",
+       "信号": "开头场景定调句。对话第一句 this here is your yearly performance review 就开门见山点\n出场合，是典型的“开头定调”信号：主旨情境题的答案往往就埋在第一句对场合的交代里。",
+       "替换": "this here is your yearly performance review ↔\nDiscussing the woman's annual performance review\nyearly等于annual",
+       "排除": "A) 未提及\n录音是上司给在职三年的下属做评估，全程没有应聘、招人的内容，Preparing for a job\ninterview. 凭“职场”联想硬套，属未提及。\nB) 原词陷阱\n录音里 report 是指已经写好的评估报告(Your report is mostly good)，男方说 the report\nis yours to take，并非两人“一起写报告”。Writing a work report together. 盗用了原词\nreport 却把“一起过报告”偷换成“一起写报告”。\n借⽤原⽂：Your report is mostly good\nC) 原词陷阱\n男方确实说了 there are a couple of issues we must discuss，但那只是这次绩效面谈的\n一部分(后半段才谈问题)，并非两人整体“只在过几个公司问题”。Going through a couple\nof issues the company faces. 盗用 a couple of issues 把局部当成了全局，且 issues 是\n关于“她”的，不是“公司面临的问题”。\n借⽤原⽂：there are a couple of issues we must discuss"
+      }
+     },
+     {
+      "no": 2,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "The overall culture of the company."
+       },
+       {
+        "letter": "B",
+        "text": "The instruction from her supervisor."
+       },
+       {
+        "letter": "C",
+        "text": "The honesty of the manager."
+       },
+       {
+        "letter": "D",
+        "text": "The recognition of her merits."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does the woman say she appreciates?",
+       "翻译": "女士说她欣赏什么?",
+       "定位": "Thank you. I appreciate the recognition.\n谢谢，我很感激这份认可。",
+       "信号": "被问者的直接应答。男方刚夸完她勤奋、有分析力、令公司满意，女方紧接着应答 I\nappreciate the recognition，这句“道谢 + appreciate”正是与题干 appreciate 直接对应\n的应答句，信号极明确。",
+       "替换": "I appreciate the recognition ↔ The recognition of her merits.\n认可即对优点的认可",
+       "排除": "A) 未提及\nThe overall culture of the company. 录音从未谈“公司文化”，只是借 company 一词(男方\n多次提 the company)制造“职场”联想，属未提及。\nB) 原词陷阱\nThe instruction from her supervisor. 借男方自称 supervisor(under my direct\nsupervision)制造干扰，但女方感激的是“认可”而非“上级的指示”，盗用 supervision 一词\n答非所问。\n借⽤原⽂：under my direct supervision\nC) 偷换概念\nThe honesty of the manager. 中“经理诚实”录音并未作为她感激的内容提及；女方后文虽\n说 to be perfectly honest，但那是她自述坦率，与“感激经理诚实”无关，属偷换概念。\n借⽤原⽂：to be perfectly honest"
+      }
+     },
+     {
+      "no": 3,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Her inadequate language proficiency."
+       },
+       {
+        "letter": "B",
+        "text": "Her inability to interact with colleagues properly."
+       },
+       {
+        "letter": "C",
+        "text": "Her inappropriate behavior at company meetings."
+       },
+       {
+        "letter": "D",
+        "text": "Her simplistic approach to dealing with others."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What has given rise to some complaints about the woman?",
+       "翻译": "什么引发了一些关于女士的投诉?",
+       "定位": "This leads me to the not-so-good part. This mostly centers around one behavioral aspect—\nyour ability to work with others.\n这就引到不太好的部分了。它主要集中在一个行为方面——你与他人合作的能力。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "转折后才是落点。男方用 the not-so-good part 把话题从表扬转向批评，这是明确的转向\n信号；转折之后点出的 your ability to work with others 才是抱怨的真正所指，前半的表\n扬都是铺垫。",
+       "替换": "your ability to work with others ↔ Her inability to interact with colleagues properly.\n合作能力即与同事互动",
+       "排除": "A) 偷换概念\nHer inadequate language proficiency. 录音从未说她“语言能力不足”；抱怨针对的是\ncommunication style(沟通方式)，与“语言水平”是两回事，属偷换概念。\n借⽤原⽂：complaints raised about your communication style\nC) 原词陷阱\nHer inappropriate behavior at company meetings. 盗用了 meetings(女方说 we\nalready had like three meetings about this)，但 meetings 是“就此事开过的三次会”，不\n是“她开会时行为不当”。抱怨的内容是沟通方式，与开会表现无关。\n借⽤原⽂：we already had like three meetings about this\nD) 张冠李戴\nHer simplistic approach to dealing with others. 借第6段女方自评报告 it's a little\nsimplistic perhaps 里的 simplistic 一词制造干扰，但那句是她评价“这份评估”有点简单，\n与“她待人方式简单”无关，张冠李戴。\n借⽤原⽂：it's a little simplistic perhaps"
+      }
+     },
+     {
+      "no": 4,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "To avoid offending the recipients."
+       },
+       {
+        "letter": "B",
+        "text": "To show her unique writing style."
+       },
+       {
+        "letter": "C",
+        "text": "To save time."
+       },
+       {
+        "letter": "D",
+        "text": "To be frank."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "Why doesn't the woman like to write long emails?",
+       "翻译": "女士为什么不喜欢写长邮件?",
+       "定位": "I don't like to write long emails, because, frankly, I think they're a waste of time. Conciseness\nis efficiency.\n我不喜欢写长邮件，因为说实话，我觉得那是浪费时间。简洁就是效率。",
+       "信号": "因果because直给原因。她说 I don't like to write long emails, because… I think they're\na waste of time，because 之后就是她亲口给出的理由——“浪费时间”，因果信号直白，\n是最干净的答案句。",
+       "替换": "I think they're a waste of time ↔ To save time.\n不浪费时间即省时间\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 答非所问\nTo avoid offending the recipients. 盗用她说的 it was never my intention to offend\nanyone，但“无意冒犯”是她对抱怨的辩解，不是她“不写长邮件”的原因。她不写长邮件的理\n由明确是“浪费时间”，A 答非所问。\n借⽤原⽂：it was never my intention to offend anyone\nB) 未提及\nTo show her unique writing style. 录音从未说她不写长邮件是为“展示独特文风”，纯属凭\n“写邮件”话题臆造，属未提及。\nD) 原词陷阱\nTo be frank. 盗用她话里的 frankly(frankly, I think they're a waste of time) 与 to be\nperfectly honest，但 frankly 只是她说话的口吻插入语，不是“不写长邮件”的目的。真正原\n因在 frankly 之后的 a waste of time，D 把语气词错当成了动机。\n借⽤原⽂：frankly, I think they're a waste of time\n1 M: So tell me, why do you wish to study medicine?\nM：那么请告诉我，你为什么想学医？\n2 W: I've always wanted to be a doctor. I come from a small town where healthcare was never the best.\nAnd I think that had a profound effect on me. As a child, I remember thinking how great it would be to\nserve the community and cure people!\nW：我一直都想成为一名医生。我来自一个医疗条件始终不太好的小镇。我觉得这对我产生了深远的影\n响。小时候，我记得自己常常想，要是能服务社区、治愈病人，那该多好啊！\n3 M: What other people or events in your life have shaped your interest in becoming a doctor?\nM：你生活中的其他哪些人或哪些事情促使你产生了成为医生的兴趣？\n4 W: Well, that's hard to say. I would certainly say my parents have been a key factor. They always\npushed me to study hard. And I certainly wouldn't be here without their support. I guess I was also\nimmensely fortunate to have good teachers and friends around me. At the end of the day, I've always\nbeen surrounded by a positive environment conducive to my working hard and pursuing my dreams.\nW：这个很难说。我当然会说，我的父母是一个关键因素。他们总是督促我努力学习。要不是他们的支\n持，我肯定不会坐在这里。我想，我也非常幸运，身边有优秀的老师和朋友。总的来说，我一直处在一个\n积极向上的环境中，这个环境促使我努力学习、追逐梦想。\n5 M: Is there any medical branch that you would like to specialize in?\nM：你有没有想专攻的医学分支？\n6 W: I haven't decided yet. It's still early days. However, if I had to say, internal medicine.\nW：我还没决定。现在还早。不过，如果一定要说的话，我想选内科。\n7 M: Why internal medicine?\nM：为什么是内科？\nQuestions 5 to 8 are based on the conversation you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n8 W: I know it's no picnic. But I find it the most intriguing, because it covers so much and ties\ntogether so many other specialties.\nW：我知道这可不是件轻松的事。但我觉得内科最有意思，因为它涉及的范围很广，还把许多其他专科联\n系在了一起。\n9 M: Thank you. Now I'd like to address your academic history and projected grades. We like to think\nof ourselves as a prestigious institution with a highly competitive and promising student body. As you\nknow, to get into our programmes, you need at least 85% score in the entrance exam. Do you think you\ncan attain this?\nM：谢谢。现在我想谈谈你的学业经历和预期成绩。我们愿意把自己看作一所享有盛誉的院校，拥有一批\n竞争力强、前途光明的学生。你知道，要进入我们的课程，入学考试至少要考到85%。你觉得自己能达到\n这个分数吗？\n10 W: I think so. Yes.\nW：我想可以。是的。\n11 M: I'm looking at your school grades now and I'll be honest. It's a bit of a mixed bag. You do get\ntop grades here and there, but you are not very… Shall we say \"consistent\"? I see no problem in\nmaking you a conditional offer, but consider yourself warned, our entrance exam is, to use your own\nwords, no picnic.\nM：我现在正在看你的在校成绩，我直说吧，情况有好有坏。你有些科目成绩确实很优秀，但你并不是\n很……怎么说呢，“稳定”？我不介意有条件地录取你，但你要做好心理准备，我们的入学考试，用你自己\n的话说，可不是件轻松的事。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 5,
+    "to": 8,
+    "intro": "Questions 5 to 8 are based on the conversation you have just heard.",
+    "questions": [
+     {
+      "no": 5,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Provide medical service to the community."
+       },
+       {
+        "letter": "B",
+        "text": "Make healthcare in her hometown the best."
+       },
+       {
+        "letter": "C",
+        "text": "Obtain a doctoral degree in internal medicine."
+       },
+       {
+        "letter": "D",
+        "text": "Have a profound impact on people around her."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the woman say she has always wanted to do since childhood?",
+       "翻译": "女士说她从童年起就一直想做什么?",
+       "定位": "As a child, I remember thinking how great it would be to serve the community and\ncure people!\n小时候，我就记得自己在想：能服务社区、治病救人该有多好啊！",
+       "信号": "As a child 提示童年愿望。信号是时间状语 As a child——它直接对应题干的 since\nchildhood，把\"从小的愿望\"标了出来；紧跟其后的 to serve the community and cure\npeople 就是她从小想做的事。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "serve the community ↔ Provide medical service to the community\nserve=provide service\ncure people ↔ medical service\ncure people 概括为 medical service",
+       "排除": "B) 原词陷阱\nB 用了录音里 I come from a small town where healthcare was never the best 中的\nhealthcare 与\"家乡\"概念，但录音说的是\"家乡医疗从来不算好\"，她的愿望是去服务，并没\n有说要\"把家乡医疗变成最好\"。这是把原词拼成一个原文没说的目标。\n借⽤原⽂：I come from a small town where healthcare was never the best\nC) 未提及\nC 说\"拿内科博士学位\"，但录音里她只说想当医生、想专攻内科，从没提过\"博士学位\"。这\n是把后文的 internal medicine 嫁接到一个没出现过的\"读博\"目标上。\nD) 与原文相反\nD\"对身边人产生深远影响\"借了录音 that had a profound effect on me 的 profound\neffect，但原文是\"家乡医疗状况对她产生了深远影响\"——是别的事影响\"她\"，不是她要去\n影响别人。方向被调了个个儿。\n借⽤原⽂：that had a profound effect on me"
+      }
+     },
+     {
+      "no": 6,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They have constantly urged her to study hard."
+       },
+       {
+        "letter": "B",
+        "text": "They have worked hard to finance her education."
+       },
+       {
+        "letter": "C",
+        "text": "They have tried to create a positive learning environment."
+       },
+       {
+        "letter": "D",
+        "text": "They have pursued the family's dreams together with her."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What do we learn about the woman's parents from the conversation?",
+       "翻译": "从对话中我们对女士的父母了解到什么?",
+       "定位": "I would certainly say my parents have been a key factor. They always pushed me to\nstudy hard.\n我肯定会说，我父母是关键因素。他们总是督促我努力学习。",
+       "信号": "被问者应答里的 my parents。信号是被问者直接点名 my parents have been a key\nfactor——对话题答案落在回答方，她一提到 parents，下一句 They always pushed me\nto study hard 就是关于父母的核心信息。",
+       "替换": "always pushed me to study hard ↔ constantly urged her to study hard\npushed=urged，always=constantly\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "B) 偷换概念\nB\"努力挣钱供她读书\"利用了录音 I certainly wouldn't be here without their support 里\n的 support，但 support 只是泛指\"支持\"，录音从未说是\"经济上出钱（finance）\"。这是\n把一个泛词坐实成具体的金钱资助。\n借⽤原⽂：I certainly wouldn't be here without their support\nC) 张冠李戴\nC\"营造积极学习环境\"盗用了录音 a positive environment conducive to my working\nhard，但说这环境的是\"老师、朋友等她周围的人\"带来的，原文并没把\"营造环境\"安在父母\n头上。这是张冠李戴。\n借⽤原⽂：surrounded by a positive environment conducive to my working hard\nD) 未提及\nD 说父母\"和她一起追求家庭梦想\"，录音只说追梦是\"她自己的\"（pursuing my\ndreams），并无父母与她\"共同追梦\"之说。属凭空添加。"
+      }
+     },
+     {
+      "no": 7,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is a key medical branch conducive to realizing her dreams."
+       },
+       {
+        "letter": "B",
+        "text": "It connects many other specialties with its broad coverage."
+       },
+       {
+        "letter": "C",
+        "text": "It has a long history in the man's prestigious institution."
+       },
+       {
+        "letter": "D",
+        "text": "It is a medical branch both of her parents specialize in."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "Why does the woman say she wants to choose internal medicine as her specialty?",
+       "翻译": "女士为什么说她想选择内科学作为专业?",
+       "定位": "But I find it the most intriguing, because it covers so much and ties together so many\nother specialties.\n但我觉得它最有意思，因为它覆盖面很广，又把许多其他专科串联在一起。",
+       "信号": "because 领出真正理由。信号是因果连词 because——它后面 it covers so much and\nties together so many other specialties 才是她选内科的真正原因；before because 的\nmost intriguing 只是感受，理由在 because 之后。",
+       "替换": "it covers so much ↔ its broad coverage\ncovers so much=broad coverage\nties together so many other specialties ↔ connects many other specialties\nties together=connects\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nA\"有助于实现她的梦想\"里的 dreams 确在录音别处出现过（pursuing my dreams），但\n她解释\"为何选内科\"时给的理由是\"覆盖广、连专科\"，从未说内科\"有助于实现梦想\"。这是\n把别处的词搬来当本题理由。\n借⽤原⽂：pursuing my dreams\nC) 原词陷阱\nC 说内科\"在这所名校历史悠久\"，录音里 prestigious institution（名校）确出现过，但谈\n的是\"学校的声望与竞争\"，根本没说内科\"历史悠久\"。把名校话题硬接到\"内科有历史\"上。\n借⽤原⽂：prestigious institution\nD) 未提及\nD\"父母都专攻这一科\"，录音里父母只\"督促她学习\"，从没说过父母是医生、更没说专攻内\n科。这是把 parents 与 internal medicine 两个真词强行拼成一个假关系。"
+      }
+     },
+     {
+      "no": 8,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Problematic."
+       },
+       {
+        "letter": "B",
+        "text": "Competitive."
+       },
+       {
+        "letter": "C",
+        "text": "Inconsistent."
+       },
+       {
+        "letter": "D",
+        "text": "Trustworthy."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "How does the man describe the woman's school grades?",
+       "翻译": "男士如何描述女士的学校成绩?",
+       "定位": "You do get top grades here and there, but you are not very… Shall we say \"consistent\"?\n你确实这儿那儿拿过一些顶尖成绩，但你不太……怎么说呢，\"稳定\"？",
+       "信号": "转折 but 后才是真评价。信号是转折词 but——but 之前的 You do get top grades 是先\n扬，but 之后 you are not very… consistent 才是男方真正的评价：成绩不够稳定。态度题\n的落点在转折后。",
+       "替换": "you are not very… Shall we say \"consistent\"? ↔ Inconsistent\nnot consistent=inconsistent\na bit of a mixed bag ↔ Inconsistent\nmixed bag=时好时坏=inconsistent\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nDirections: In this section, you will hear two passages. At the end of each passage, you will hear three\nor four questions. Both the passage and the questions will be spoken only once. After you hear a\nquestion, you must choose the best answer from the four choices marked A), B), C) and D). Then mark\nthe corresponding letter on Answer Sheet 1 with a single line through the centre.",
+       "排除": "A) 原词陷阱\nA\"有问题的\"借了录音 I see no problem in making you a conditional offer 里的\nproblem，但那句说的是\"给你有条件录取没问题\"，是对\"录取\"说的，不是评价成绩\"有问\n题\"。盗了 problem 却换了对象。\n借⽤原⽂：I see no problem in making you a conditional offer\nB) 张冠李戴\nB\"有竞争力的\"盗用录音 a highly competitive and promising student body 的\ncompetitive，但那是男方夸\"本校生源竞争激烈\"，与\"她的成绩\"无关。张冠李戴到了成绩\n头上。\n借⽤原⽂：a highly competitive and promising student body\nD) 与原文相反\nD\"可信赖的\"是褒义，但男方对成绩的整体态度是负面的（mixed bag、not consistent、\nwarned），方向完全相反。把先扬后抑听成了纯表扬。\n借⽤原⽂：consider yourself warned\nSection B\n1 Logging into your email account can sometimes feel like trying to hack into the Pentagon. If you\nfollow all of the guidelines, you need to use a different password for every one of your accounts; use an\nincomprehensible variety of letters, numbers, and symbols; sign up for two-step verification; and change\nevery password every time one of them is compromised. More often than not, you then have to choose\nphotos that include a street sign, as this apparently provides solid evidence to your computer that you\nare, in fact, a human being.\n登录电子邮箱账户有时感觉就像试图入侵五角大楼。如果遵循所有指南，你需要为每个账户使用不同的密\n码；使用由字母、数字和符号组成的令人难以理解的组合；注册两步验证；并且每当其中一个密码遭到泄\n露时，就更改所有密码。更常见的是，接下来你还必须选择包含街道标志的照片，因为这显然能向电脑提\n供确凿证据，证明你确实是人类。\n2 It's no small wonder most of us forget our passwords more often than our keys. Now a new peer-\nreviewed study by researchers at Aalto University in Finland is attempting to figure out why we forget\nour passwords in order to help put an end to this frustrating phenomenon. Their findings suggest that\nhow likely you are to remember your password has less to do with the password itself and more to do\nwith how often you anticipate using it. Which is to say: you are far more likely to remember a\ncomplicated password if you know you'll frequently be using it to log into an account than you are to\nremember a simple password for an account that you don't expect to log into very often. The researchers\nQuestions 9 to 11 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nadvise websites to include more of an incentive for users to log in more often in order to help them\nremember their secret codes.\n难怪我们大多数人忘记密码的次数比忘记钥匙的次数还多。如今，芬兰阿尔托大学的研究人员开展了一项\n新的同行评议研究，试图弄清我们为何会忘记密码，以帮助终结这一令人沮丧的现象。他们的研究结果表\n明，你记住密码的可能性有多大，与密码本身的关系较小，而更多地取决于你预期使用它的频率。也就是\n说，如果你知道自己会经常使用一个复杂密码登录某个账户，那么你记住它的可能性要远高于记住一个简\n单密码的可能性，后者所对应的账户是你预计不会经常登录的。研究人员建议网站为用户更频繁登录提供\n更多激励，以帮助他们记住自己的密码。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 9,
+    "to": 11,
+    "intro": "Questions 9 to 11 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 9,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "To prevent hackers from cracking our secret codes."
+       },
+       {
+        "letter": "B",
+        "text": "To show that all the guidelines are being followed."
+       },
+       {
+        "letter": "C",
+        "text": "To provide evidence that passwords are forgotten."
+       },
+       {
+        "letter": "D",
+        "text": "To convince our computer that we are human."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "Why do we often have to choose photos that include a street sign to log into our\nemail accounts?",
+       "翻译": "为什么我们在登录电子邮件账户时经常需要选择包含街道标志的照片?",
+       "定位": "More often than not, you then have to choose photos that include a street sign, as this\napparently provides solid evidence to your computer that you are, in fact, a human being.\n你往往还得去选那些含有街道标志的照片，因为这显然能向你的电脑提供确凿的证据，证明\n你其实是一个人类。",
+       "信号": "原因信号 as 引出真意。答案就在 as this apparently provides solid evidence to your\ncomputer that you are, in fact, a human being 里的 as 之后——as 在这里是『因为』，\n专门交代前面『选含街道标志照片』这个动作的目的，是典型的原因信号。",
+       "替换": "provides solid evidence to your computer that you are, in fact, a human being ↔\nTo convince our computer that we are human\n提供证据=使信服，同义改写\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\n选项里的 hackers 让人联想原文开头 hack into the Pentagon，但那只是开篇打比方说登\n录难，与『选街道标志照片是为了什么』无关，属听到 hack 就想选的原词陷阱。\n借⽤原⽂：trying to hack into the Pentagon\nB) 原词陷阱\nall the guidelines are being followed 借用原文 If you follow all of the guidelines，但\n原文那句是在罗列守规则有多麻烦，并非解释选照片的目的，词对了、对应错了。\n借⽤原⽂：If you follow all of the guidelines\nC) 未提及\npasswords are forgotten 把后文『人会忘密码』这个话题硬塞进本题，但选照片是为了证\n明你是人，跟『提供忘记密码的证据』毫无关系，原文也没这么说。"
+      }
+     },
+     {
+      "no": 10,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Put an end to the hacking phenomenon."
+       },
+       {
+        "letter": "B",
+        "text": "Help people remember their passwords."
+       },
+       {
+        "letter": "C",
+        "text": "Reduce the intricacy of the password itself."
+       },
+       {
+        "letter": "D",
+        "text": "Explain the need for different email accounts."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What do researchers at a university in Finland aim to do in their new study?",
+       "翻译": "芬兰一所大学的研究人员在他们的新研究中旨在做什么?",
+       "定位": "Now a new peer-reviewed study by researchers at Aalto University in Finland is\nattempting to figure out why we forget our passwords in order to help put an end to this\nfrustrating phenomenon.\n如今，芬兰阿尔托大学研究者开展的一项新的同行评审研究，正试图弄清我们为什么会忘记\n密码，以期帮助终结这一令人沮丧的现象。",
+       "信号": "目的信号 in order to help。研究者的真正目标由 in order to help put an end to this\nfrustrating phenomenon 中的 in order to 引出——in order to 是直白的目的信号，它后\n面才是研究的最终意图。",
+       "替换": "help put an end to this frustrating phenomenon ↔ Help people remember their passwords\n代词 this 指回忘密码，概括等值\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nPut an end to the hacking phenomenon 直接搬原文 put an end to this frustrating\nphenomenon 的 put an end to，却把对象偷换成 hacking（黑客）；原文要终结的是\n『忘密码』这一令人沮丧的现象，不是黑客现象。\n借⽤原⽂：in order to help put an end to this frustrating phenomenon\nC) 原词陷阱\nReduce the intricacy of the password itself 借了原文反复出现的 the password itself，\n但研究的发现是『记不记得住与密码本身关系不大』，从未说要降低密码复杂度，是把原词\n拼成原文没有的目标。\n借⽤原⽂：less to do with the password itself\nD) 原词陷阱\nExplain the need for different email accounts 让人想到原文 a different password for\nevery one of your accounts，但那是开篇讲守规则的麻烦，与芬兰研究的目标无关，\naccounts 这个词被挪用来骗选。\n借⽤原⽂：a different password for every one of your accounts"
+      }
+     },
+     {
+      "no": 11,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Innovate technologies to ensure the safety of users' accounts."
+       },
+       {
+        "letter": "B",
+        "text": "Provide incentives for the application of creative passwords."
+       },
+       {
+        "letter": "C",
+        "text": "Explore the possibility of using simpler secret codes."
+       },
+       {
+        "letter": "D",
+        "text": "Take steps to encourage users to log in more often."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What do the researchers advise websites to do at the end of the passage?",
+       "翻译": "研究人员在文章末尾建议网站做什么?",
+       "定位": "The researchers advise websites to include more of an incentive for users to log in more often\nin order to help them remember their secret codes.\n研究者建议网站多设置一些激励，促使用户更频繁地登录，以帮助他们记住自己的密码。",
+       "信号": "建议信号 advise 直接给出对策。答案由 The researchers advise websites to include\nmore of an incentive for users to log in more often 里的 advise 直接引出——advise\n是建议信号，它后面 websites to... 的内容就是研究者给出的对策。",
+       "替换": "include more of an incentive for users to log in more often ↔\nTake steps to encourage users to log in more often\n设激励=采取措施鼓励，同义改写\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 过度推断\nInnovate technologies to ensure the safety of users' accounts 蹭全篇的安全 /\naccounts 话题，但研究者的建议是加登录激励，从未让网站去『创新技术保障账户安\n全』，是凭话题耳熟编出的拔高项。\nB) 原词陷阱\nProvide incentives for the application of creative passwords 直接搬原文 include more\nof an incentive 的 incentive，最易骗『听到 incentive 就选』，但原文是为『更常登录』\n设激励，不是为『使用创意密码』，对象被偷换了。\n借⽤原⽂：include more of an incentive for users to log in more often\nC) 原词陷阱\nExplore the possibility of using simpler secret codes 借了原文结尾的 secret codes，但\n原文那句是说激励的目的（帮人记住密码），研究者并没建议用更简单的密码，词对、意思\n不对。\n借⽤原⽂：help them remember their secret codes\n1 Four years ago, Jenny Weiner was in a fitness slump. She wanted to improve her physical and mental\nhealth. However, her workouts lacked intensity without a proper training programme to follow. When she\nwent to the gym, her daily ritual predominantly involved easy exercise options like jogging; she avoided\nmore formidable exercises like lifting weights. A personal trainer who might push her was out of the\nquestion. The extravagant cost was just unaffordable. She then discovered the fitness phone app\nSlimmeretics. To use the app, you first input your profile about your previous training experiences and\npreferences, as well as your desired goals. A virtual coach then uses that information to suggest a\npersonalised training regime. After the workout, the app's artificial intelligence software system gives\nfeedback from Ms. Weiner and its other 53 million users around the world to adjust future training\nsessions. Now Ms. Weiner finds the workouts exciting. This is because no two are ever the same. As a\nresult, the app has helped her to lose more than 25 kilograms. The app's mathematical approach can\narrange a more meticulous workout schedule. This has led to optimal results. However, some experts\nthink that apps cannot replace human personal trainers. An app cannot understand human behavior. It\nwill not comprehend that there are competing interests outside of health and fitness. Additionally, a\nhuman trainer can add compassion to the workout. He can also make exercise fun and sustainable.\nTrainers can monitor whether a person is doing exercises correctly. This can safeguard against injuries.\nAn app cannot perceive such subtleties.\n四年前，Jenny Weiner 的身体状况正处于低谷。她希望改善自己的身心健康。然而，由于没有适当的训\n练计划可供遵循，她的锻炼缺乏强度。她去健身房时，每天的锻炼主要都选择慢跑之类的轻松项目；而像\n举重这样更具挑战性的运动，她则避而远之。请一位能够督促她的私人教练更是不可能的事，因为高昂的\n费用实在负担不起。后来，她发现了健身手机应用 Slimmeretics。要使用这款应用，首先需要输入个人\n资料，包括以往的训练经历和偏好，以及期望达到的目标。随后，虚拟教练会利用这些信息为用户制定个\n性化的训练方案。锻炼结束后，这款应用的人工智能软件系统会根据 Weiner 女士以及全球其他5300万\nQuestions 12 to 15 are based on the passage you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\n名用户的反馈，调整未来的训练安排。如今，Weiner 女士觉得锻炼很令人兴奋。这是因为每次锻炼都不\n尽相同。因此，这款应用帮助她减重超过25公斤。该应用采用数学方法，可以安排更加细致周密的锻炼计\n划，从而取得最佳效果。然而，一些专家认为，应用程序无法取代人类私人教练。应用程序无法理解人类\n行为，也无法明白除了健康和健身之外，人们还会面临其他相互竞争的需求。此外，人类教练可以在锻炼\n中融入关怀，也能让运动变得有趣且可持续。教练可以监督一个人是否正确完成动作，从而防止受伤。应\n用程序无法察觉这些细微之处。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 12,
+    "to": 15,
+    "intro": "Questions 12 to 15 are based on the passage you have just heard.",
+    "questions": [
+     {
+      "no": 12,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Her work no longer interested her."
+       },
+       {
+        "letter": "B",
+        "text": "Her training app did not fit her."
+       },
+       {
+        "letter": "C",
+        "text": "Her fitness fell into a slump."
+       },
+       {
+        "letter": "D",
+        "text": "Her business deteriorated."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What was the problem Jenny Weiner encountered four years ago?",
+       "翻译": "四年前Jenny Weiner遇到了什么问题?",
+       "定位": "Four years ago, Jenny Weiner was in a fitness slump.\n四年前，珍妮·韦纳的健身状态陷入了低谷。",
+       "信号": "开篇点题句 + 与题干 four years ago 时间对齐。录音开头 Four years ago, Jenny\nWeiner was in a fitness slump. 的时间状语 four years ago 与题干完全对齐，是篇章开篇\n交代背景的点题句，承载本题答案。",
+       "替换": "in a fitness slump ↔ Her fitness fell into a slump.\n同词换句式：介词短语改写成主谓句，核心词 fitness slump 不变",
+       "排除": "A) 未提及\nHer work no longer interested her. 说的是 \"工作不再有趣\"，但录音通篇只谈健身、训练\napp，从未提及她的 work 或兴趣转变，属凭常识脑补的未提及项。\nB) 原词陷阱\nHer training app did not fit her. 借用了原文反复出现的 training 与 app，可录音里 She\nthen discovered the fitness phone app Slimmeretics. 表明 app 是她发现后用来解决问\n题的工具，并非四年前遇到的问题本身，听到 app 就选正中圈套。\n借⽤原⽂：She then discovered the fitness phone app Slimmeretics.\nD) 偷换概念\nHer business deteriorated. 把 \"健身低谷\" 偷换成 \"生意变差\"，business 与原文 fitness\nslump 词形相近、都是 \"某事变糟\" 的格局，但录音谈的是身体健身状态而非商业，方向被\n悄悄换掉。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 13,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Help users keep track of their fitness levels."
+       },
+       {
+        "letter": "B",
+        "text": "Design personalised training programmes."
+       },
+       {
+        "letter": "C",
+        "text": "Strengthen ties among users worldwide."
+       },
+       {
+        "letter": "D",
+        "text": "Select well-qualified human coaches."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What can the fitness phone app Slimmeretics do according to the passage?",
+       "翻译": "根据文章,健身手机应用程序Slimmeretics能做什么?",
+       "定位": "A virtual coach then uses that information to suggest a personalised training regime.\n随后一个虚拟教练会利用这些信息，推荐一套个性化的训练方案。",
+       "信号": "功能描述句：suggest 引出 app 提供的核心服务。A virtual coach then uses that\ninformation to suggest a personalised training regime. 用 suggest（推荐/给出）这一\n动作直接交代了 app 的核心功能——量身定制训练方案，是承载本题答案的功能描述句。",
+       "替换": "suggest a personalised training regime ↔ Design personalised training programmes.\n近义词替换：suggest→Design、regime→programmes，personalised 原样保留",
+       "排除": "A) 原词陷阱\nHelp users keep track of their fitness levels. 看似贴合 app 的智能形象，且原文确有\ngives feedback 与 adjust future training sessions 这类近似 \"追踪/调整\" 的表述，但原文\n说的是据反馈调整训练，从未说帮用户 \"记录健身水平\"，是借相近语境编出的功能。\n借⽤原⽂：the app's artificial intelligence software system gives feedback\nC) 原词陷阱\nStrengthen ties among users worldwide. 借用了原文 its other 53 million users around\nthe world 里 \"全球用户\" 的字眼，可原文只是说 app 收集这些用户的反馈来优化训练，根\n本没提让用户彼此 \"加强联系\"，听到 worldwide users 就选会掉坑。\n借⽤原⽂：its other 53 million users around the world\nD) 原词陷阱\nSelect well-qualified human coaches. 借用原文反复出现的 human personal\ntrainers/coach，可原文明说 app 配的是 A virtual coach（虚拟教练），并非 app 去挑选\n真人教练；末尾还有专家称 apps cannot replace human personal trainers，方向恰相\n反。\n借⽤原⽂：A virtual coach then uses that information\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     },
+     {
+      "no": 14,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They are never repeated."
+       },
+       {
+        "letter": "B",
+        "text": "They help enrich her life."
+       },
+       {
+        "letter": "C",
+        "text": "They are of no extreme intensity."
+       },
+       {
+        "letter": "D",
+        "text": "They keep her focused on her goal."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "Why does the passage say Jenny Weiner now finds the workouts exciting?",
+       "翻译": "文章为什么说Jenny Weiner现在觉得锻炼令人兴奋?",
+       "定位": "Now Ms. Weiner finds the workouts exciting. This is because no two are ever the same.\n如今韦纳女士觉得训练很有意思。这是因为没有任何两次训练是相同的。",
+       "信号": "因果信号 This is because 紧跟其后的句子即原因。原文先说她觉得训练有趣，紧接 This is\nbecause no two are ever the same. 用因果信号 This is because 引出原因——没有两次\n训练是一样的，正是本题答案落点。",
+       "替换": "no two are ever the same ↔ They are never repeated.\n肯否结构转换：\"没有两次相同\" = \"从不重复\"，意思等值",
+       "排除": "B) 答非所问\nThey help enrich her life. 听来正面、也像 app 的好处，但题问的是 \"为何觉得训练\nexciting\"，原文给的原因明确是 no two are ever the same，而非 \"丰富生活\"；该项答的\n是别的问题。\nC) 原词陷阱\nThey are of no extreme intensity. 借用了原文 her workouts lacked intensity 中的\nintensity，可那句讲的是四年前训练缺乏强度的旧问题，与 \"现在为何觉得有趣\" 无关，听\n到 intensity 就选即中招。\n借⽤原⽂：her workouts lacked intensity\nD) 原词陷阱\nThey keep her focused on her goal. 借用原文 your desired goals 里的 goal，可原文谈\ngoal 只是说输入资料时填写目标，并未把 \"专注目标\" 说成她觉得训练有趣的原因，原因仍\n是 no two are ever the same。\n借⽤原⽂：your desired goals"
+      }
+     },
+     {
+      "no": 15,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They will not be able to take the place of human personal trainers."
+       },
+       {
+        "letter": "B",
+        "text": "They will not be able to comprehend some of the profiles users put in."
+       },
+       {
+        "letter": "C",
+        "text": "They cannot lead to optimal results with their mathematical approach."
+       },
+       {
+        "letter": "D",
+        "text": "They cannot match humans in arranging meticulous workout schedules."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What do some experts think of fitness apps like Slimmeretics?",
+       "翻译": "一些专家如何看待像Slimmeretics这样的健身应用程序?",
+       "定位": "However, some experts think that apps cannot replace human personal trainers.\n然而，一些专家认为这些 app 无法取代真人私人教练。",
+       "信号": "转折 However + 评价主体 some experts 直接表态。原文前面一直夸 app 效果好，\nHowever, some experts think that apps cannot replace human personal trainers. 用\n转折 However 转向、并由评价主体 some experts 直陈观点，转折后才是本题真意。",
+       "替换": "apps cannot replace human personal trainers ↔\nThey will not be able to take the place of human personal trainers.\n近义短语替换：replace = take the place of，human personal trainers 原样保留",
+       "排除": "B) 原词陷阱\nThey will not be able to comprehend some of the profiles users put in. 借用了原文 It\nwill not comprehend that there are competing interests 的 comprehend，以及输入环\n节的 profile，可原文说 app 不能理解的是 \"人类行为/相互竞争的利益\"，而非看不懂用户\n填的 profiles，对象被偷换。\n借⽤原⽂：It will not comprehend that there are competing interests outside of health and fitness.\nC) 与原文相反\nThey cannot lead to optimal results with their mathematical approach. 盗用了原文\nmathematical approach 与 optimal results，可原文是正面说 The app's mathematical\napproach can arrange a more meticulous workout schedule. This has led to optimal\nresults.——数学方法\"能\"带来最优结果，选项加了 cannot 把极性反了。\n借⽤原⽂：The app's mathematical approach can arrange a more meticulous workout schedule.\nThis has led to optimal results.\nD) 与原文相反\nThey cannot match humans in arranging meticulous workout schedules. 借用原文\nmeticulous workout schedule，可原文是正面称 The app's mathematical approach\ncan arrange a more meticulous workout schedule.——app 能编排更精细的计划，并非\n说它在这点上不如真人，方向相反。\n借⽤原⽂：The app's mathematical approach can arrange a more meticulous workout schedule.\nSection C\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nanswer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer\nSheet 1 with a single line through the centre.\n1 All societies are held together by seven universal moral rules, which include deferring to superiors and\nrespecting the property of others, Oxford University has concluded. Although many cultures are moving\ntowards more liberal, less hierarchical organizations, the new research suggests that traditional power\nstructures and basic values of charity and brotherhood are the cornerstones of successful societies.\n牛津大学得出结论，所有社会都由七条普遍的道德规则维系在一起，其中包括服从上级和尊重他人财产。\n尽管许多文化正朝着更加自由、等级制度更弱的组织形式发展，但这项新研究表明，传统的权力结构以及\n慈善和兄弟情谊等基本价值观，才是成功社会的基石。\n2 The huge study of 60 different cultures around the world found that all communities operate under\nseven basic moral codes. Those universal rules are: help your family, help your group, return favors, be\nbrave, defer to superiors, divide resources fairly, and respect the property of others. The character traits\nheld for every kind of community, be they traditional hunter gatherers or advanced civilizations, helping\nto uphold civilized society and foster social cooperation, researchers found. \"Everyone everywhere shares\na common moral code,\" said Dr. Oliver Scott Curry, lead author and senior researcher at Oxford. \"These\nseven moral rules appear to be universal across cultures, because people face the same social problems.\nEven if some of these traits look right-wing or conservative, for example, deferring to authority, left-\nwing people will still have a group loyalty and deference to someone or something. This shows there\nreally is more that unites us than divides us.\"\n这项针对世界各地60种不同文化的大规模研究发现，所有群体都遵循七项基本的道德准则。这些普遍规则\n是：帮助家人，帮助群体，回报他人的帮助，勇敢，服从上级，公平分配资源，以及尊重他人的财产。研\n究人员发现，无论是传统的狩猎采集者群体，还是先进文明，各类社会都重视这些品格；这些品格有助于\n维护文明社会并促进社会合作。“每个地方的每个人都拥有共同的道德准则，”牛津大学首席作者兼高级研\n究员奥利弗·斯科特·柯里博士说，“这七条道德规则之所以在不同文化中都具有普遍性，是因为人们面临着\n相同的社会问题。即便其中一些品格看起来属于右翼或保守立场，例如服从权威，左翼人士仍然会表现出\n对某个群体的忠诚，以及对某个人或某种事物的服从。这表明，真正将我们联结在一起的因素多于分裂我\n们的因素。”\n3 The study published in Current Anthropology is the largest and most comprehensive and widespread\nsurvey of morals ever conducted and aimed to find out whether different societies had different versions\nof morality. The team accessed the world's best archives to analyze accounts from more than 600 sources\nof 60 societies around the world. They found that the seven rules were considered morally good in all\nsocieties and were observed across all continents, religions and politics. However, some communities\nvalued certain rules more highly than others. Dr. Curry hopes that this research helps to promote mutual\nunderstanding between people of different cultures and appreciation of what we have in common and\nhow and why we differ. Co-author professor Harvey Whitehouse said social scientists should now set\nabout testing the theory in the field, rather than relying on old data. \"This study was based on historical\ndescriptions of cultures around the world,\" he said. \"These descriptions were made independent of and\nQuestions 16 to 18 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nprior to the theory we're testing. In future, if social scientists are serious about testing theories of\nmorality, they will need to gather new data, more systematically, out in the field.\"\n这项发表于《当代人类学》的研究，是迄今"
+      }
+     }
+    ]
+   },
+   {
+    "from": 16,
+    "to": 18,
+    "intro": "Questions 16 to 18 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 16,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "All societies are built upon the cornerstones of basic values."
+       },
+       {
+        "letter": "B",
+        "text": "Everyone everywhere demonstrates seven character traits."
+       },
+       {
+        "letter": "C",
+        "text": "All societies are kept together by seven basic moral rules."
+       },
+       {
+        "letter": "D",
+        "text": "Everyone everywhere shares a universal moral standard."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What do we learn from the conclusion of the Oxford University researchers?",
+       "翻译": "我们从牛津大学研究人员的结论中了解到什么？",
+       "定位": "All societies are held together by seven universal moral rules, which include deferring to\nsuperiors and respecting the property of others, Oxford University has concluded.\n牛津大学得出结论：所有社会都靠七条普世道德规则维系在一起，其中包括服从尊长、尊重\n他人财物。",
+       "信号": "结论标志词 concluded。句末的 Oxford University has concluded 是明确的结论信号，\n加之这句出现在篇章开头点题处，正是篇章独白把核心论点摆在开头的典型位置，听到\nconcluded 就该锁定这句是答案句。",
+       "替换": "All societies are held together by seven universal moral rules ↔\nAll societies are kept together by seven basic moral rules\nheld together 同义改写为 kept together\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 原词陷阱\nAll societies are built upon the cornerstones of basic values. 把第一段后文的 basic\nvalues of charity and brotherhood are the cornerstones of successful societies 的原\n词 cornerstones、basic values 搬了过来，但那句讲的是成功社会的基石，并非研究的总\n结论本身，听到熟词就选会落进这个陷阱。\n借⽤原⽂：basic values of charity and brotherhood are the cornerstones of successful societies\nB) 偷换概念\nEveryone everywhere demonstrates seven character traits. 借了原文出现过的 seven\n和第二段的 The character traits held for every kind of community，但研究的结论说的\n是七条道德规则（rules），而非七种性格特质，把 rules 偷换成 character traits 就跑偏\n了。\n借⽤原⽂：The character traits held for every kind of community\nD) 偷换概念\nEveryone everywhere shares a universal moral standard. 用了第二段 Everyone\neverywhere shares a common moral code 的熟悉句式，但原文说的是共享一套七条规则\n的道德准则（code），D 把它笼统说成 a universal moral standard，丢掉了结论里七条\n规则这一核心，不如 C 精确对应题干问的结论。\n借⽤原⽂：Everyone everywhere shares a common moral code"
+      }
+     },
+     {
+      "no": 17,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Ascertain whether deferring to authority was confined to right-wing people."
+       },
+       {
+        "letter": "B",
+        "text": "Find out whether different societies had different versions of morality."
+       },
+       {
+        "letter": "C",
+        "text": "Make clear whether all societies faced the same moral issues."
+       },
+       {
+        "letter": "D",
+        "text": "Find out whether left-wing people still had a group loyalty."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What did the new study by Oxford researchers aim to do?",
+       "翻译": "牛津研究人员的新研究旨在做什么？",
+       "定位": "The study published in Current Anthropology is the largest and most comprehensive and\nwidespread survey of morals ever conducted and aimed to find out whether different societies\nhad different versions of morality.\n这项发表于《当代人类学》的研究是有史以来规模最大、最全面、覆盖最广的道德调查，旨\n在弄清不同社会是否有不同版本的道德观。",
+       "信号": "意图标志 aimed to find out。句中的 aimed to find out whether different societies\nhad different versions of morality 用 aimed to 直陈研究目的，这是目的题最直接的信\n号，听到 aimed to 即可锁定。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "aimed to find out whether different societies had different versions of morality ↔\nFind out whether different societies had different versions of morality\n近乎原句，仅去掉 aimed to",
+       "排除": "A) 原词陷阱\nAscertain whether deferring to authority was confined to right-wing people. 把第二\n段 Dr. Curry 那句里的 deferring to authority 和 right-wing 原词搬来，但那是他举例说明\n规则的普世性，并非这项研究本身要弄清的目标，听到熟词就选会被带偏。\n借⽤原⽂：deferring to authority\nC) 偷换概念\nMake clear whether all societies faced the same moral issues. 听上去和研究目的沾\n边，但原文目的是查不同社会是否有不同版本的道德，C 反向说成所有社会是否面对相同道\n德问题，方向被改了。\n借⽤原⽂：whether different societies had different versions of morality\nD) 原词陷阱\nFind out whether left-wing people still had a group loyalty. 借了第二段 left-wing\npeople will still have a group loyalty 的原话，但那是 Dr. Curry 论证规则普世性的例子，\n不是研究要查明的目标，属典型的盗用原句却答非所问。\n借⽤原⽂：left-wing people will still have a group loyalty"
+      }
+     },
+     {
+      "no": 18,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Make independent descriptions of cultures around the world."
+       },
+       {
+        "letter": "B",
+        "text": "Strive to understand the basic differences between peoples."
+       },
+       {
+        "letter": "C",
+        "text": "Appreciate the foundational value of the existing data."
+       },
+       {
+        "letter": "D",
+        "text": "Carry out systematic field studies to gather new data."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does Harvey Whitehouse think social scientists should do to theories of morality?",
+       "翻译": "Harvey Whitehouse认为社会科学家应该如何对待道德理论？",
+       "定位": "In future, if social scientists are serious about testing theories of morality, they will need to\ngather new data, more systematically, out in the field.\n今后，社会科学家若真要检验道德理论，就需要更系统地到实地去采集新数据。",
+       "信号": "建议信号 will need to + 转折 rather than。Whitehouse 先说 should now set about\ntesting the theory in the field, rather than relying on old data，再用 they will need\nto gather new data, more systematically, out in the field 点明做法；need to 是建议信\n号，rather than relying on old data 则用对比把落点推向新数据。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "gather new data, more systematically, out in the field ↔\nCarry out systematic field studies to gather new data.\nsystematically 名词化、out in the field 转为 field studies",
+       "排除": "A) 原词陷阱\nMake independent descriptions of cultures around the world. 搬了原文 These\ndescriptions were made independent of and prior to the theory we're testing 的原词\nindependent、descriptions，但那是在说本研究所依据的旧资料的来历，不是\nWhitehouse 主张今后该做的事，时间方向相反。\n借⽤原⽂：These descriptions were made independent of and prior to the theory we're testing\nB) 张冠李戴\nStrive to understand the basic differences between peoples. 借了第三段 Dr. Curry 那\n句 appreciation of what we have in common and how and why we differ 的差异话\n题，但那是 Curry 的期望，且题干问的是 Whitehouse 的主张，张冠李戴又跑了题。\n借⽤原⽂：appreciation of what we have in common and how and why we differ\nC) 与原文相反\nAppreciate the foundational value of the existing data. 里的 existing data 恰是\nWhitehouse 用 rather than relying on old data 明确否定的对象，他主张采集新数据，C\n取了被否定的旧数据一侧，方向反了。\n借⽤原⽂：rather than relying on old data\n1 When it comes to food, color is money. Food companies know that better color gives better prices, so\nthey ensure that their products are attractive in color to bolster earnings. Oranges, for example, have to\nmeet specific color standards. And oranges are just the beginning. There are color standards for foods\nincluding French fries, tomatoes, pumpkins, olives, honey and cherries.\n说到食品，颜色就是金钱。食品公司深知，颜色越好，价格就越高，因此它们会确保产品的色泽具有吸引\n力，以增加收益。例如，橙子必须符合特定的色泽标准。而橙子还只是开始。包括炸薯条、西红柿、南\n瓜、橄榄、蜂蜜和樱桃在内的食品，都有相应的色泽标准。\n2 The attention to color is for good reason. For all the talk of the tongue, our eyes really might be the\nmost important part of the eating experience. A great number of our brain functions are dedicated to\nprocessing vision, while only a percent or two is given over to taste faculties, and the result is that color\nactually changes how we taste food.\n人们之所以如此重视颜色，是有充分理由的。尽管人们总是在谈论舌头，但我们的眼睛实际上可能是饮食\n体验中最重要的部分。我们大脑的大量功能都用于处理视觉信息，而分配给味觉功能的只有百分之一或百\n分之二，其结果是，颜色确实会改变我们品尝食物时的感受。\n3 Scientists have demonstrated many times the importance of color to taste. In a 1980s study, for\nexample, test participants were asked to name the flavor of the beverage they were drinking without\nbeing able to see that beverage. Only one in five was able to identify it as orange. But when they were\nQuestions 19 to 21 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nallowed to see what they were drinking which was orange in color, each of them identified the orange\nflavor. And when a drink that was lime flavor was colored orange, nearly half of respondents identified\nthe flavor of the beverage as orange. None made that mistake when the beverage was green in color.\nWhat's happening when someone fails to identify the flavor of a beverage they can't see or that has an\nabnormal color? Is it that participants can't discern what the flavor is, and so rely on visual cues? Or\ndoes color actually change the experience of taste? The key to these questions is the effect of color on\nexpectation. The brain makes predictions using color. These predictions rely on expectations that come\nfrom experience. Research shows that we're all born liking sweet things and desire to eat them, but we\naren't born knowing what the sweet things we crave look like. So we need to learn this over time. The\nbrain gets information from the environment. And we learn, for example, that fruits go from green and\nsour to red and ripe and sweet. Thus, if we see a green berry, we equate its color with a sour taste, and\njust looking at a red fruit will activate our expectations that it will taste sweet and delicious.\n科学家多次证明了颜色对味觉的重要性。例如，在20世纪80年代的一项研究中，实验参与者被要求说出\n所饮用饮料的味道，但他们无法看到饮料本身。只有五分之一的人能够辨认出那是橙子味。然而，当他们\n可以看到自己所饮用的饮料，而饮料呈橙色时，每个人都辨认出了橙子味。当一杯青柠味饮料被染成橙色\n时，近一半的受访者将饮料的味道辨认为橙子味。而当饮料呈绿色时，没有人犯这样的错误。当一个人无\n法辨认出自己看不见的饮料，或颜色异常的饮料的味道时，究竟发生了什么？是因为参与者无法分辨出它\n是什么味道，所以依赖视觉线索吗？还是颜色确实改变了味觉体验？这些问题的关键在于颜色对预期的影\n响。大脑会利用颜色作出预测，而这些预测依赖于来自经验的预期。研究表明，我们生来就喜欢甜食，也\n渴望食用甜食，但我们并不是天生就知道自己渴望的甜食看起来是什么样子。因此，我们需要随着时间的\n推移逐渐学会这一点。大脑从环境中获取信息。例如，我们会了解到，水果会从绿色、酸涩变成红色、成\n熟和甜美。因此，如果我们看到一颗绿色的浆果，就会将其颜色与酸味联系起来；而仅仅看到一个红色的\n水果，就会激活我们对其味道甜美可口的预期。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 19,
+    "to": 21,
+    "intro": "Questions 19 to 21 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 19,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They might be the most important part of our eating experience."
+       },
+       {
+        "letter": "B",
+        "text": "They can activate our brain functions in a most direct fashion."
+       },
+       {
+        "letter": "C",
+        "text": "They can be viewed as the windows to our soul."
+       },
+       {
+        "letter": "D",
+        "text": "They could mislead us in more ways than one."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "What does the speaker say about our eyes?",
+       "翻译": "讲话者关于我们的眼睛说了什么?",
+       "定位": "For all the talk of the tongue, our eyes really might be the most important part of the\neating experience.\n尽管人们老在谈论舌头（的味觉），我们的眼睛或许才真正是吃这件事里最重要的部分。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "让步 For all… + 强调 really might。信号是句首让步结构 For all the talk of the tongue\n（\"尽管都在说舌头\"）后面才抛出真正主张，再加 our eyes really might be the most\nimportant part 里的 \"really\" 加重语气——让步之后、被强调的那句才是说话人的落点，\n正是答案句。",
+       "替换": "our eyes really might be the most important part of the eating experience ↔\nThey might be the most important part of our eating experience.\n近乎原句、They 替 our eyes",
+       "排除": "B) 偷换概念\nB 盗用了第 2 段原词 brain functions。原文说 A great number of our brain functions\nare dedicated to processing vision——是 \"很多脑功能用于处理视觉\"，主语是脑功能、\n用来佐证 eyes 重要；B 把它倒过来说成 \"眼睛激活脑功能\"，还加了原文没有的 \"in a most\ndirect fashion\"，是偷换概念，且没回答 \"说话人对 eyes 的核心论断\"。\n借⽤原⽂：A great number of our brain functions are dedicated to processing vision\nC) 未提及\nC 借用了关于眼睛的常见俗语 \"心灵的窗户\"，听着像常识、最易顺口选中，但整篇录音只把\n眼睛和 \"eating experience（吃的体验）\" 挂钩，从未说眼睛是 \"心灵的窗户\"，属原文未提\n及，凭常识选它就中招。\nD) 与原文相反\nD 说眼睛会 mislead us（误导我们），是贬义。但答案句对眼睛是高度肯定——our eyes\nreally might be the most important part of the eating experience，说话人在抬高眼睛\n而非贬低。D 的态度与原文相反，故排除。\n借⽤原⽂：our eyes really might be the most important part of the eating experience"
+      }
+     },
+     {
+      "no": 20,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It attracts food companies' growing attention."
+       },
+       {
+        "letter": "B",
+        "text": "It adversely impacts one's eating experience."
+       },
+       {
+        "letter": "C",
+        "text": "It invariably determines how food sells."
+       },
+       {
+        "letter": "D",
+        "text": "It changes the way people taste food."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What does color actually do according to this lecture?",
+       "翻译": "根据这次讲座,颜色实际上起什么作用?",
+       "定位": "And the result is that color actually changes how we taste food.\n其结果就是，颜色实际上改变了我们品尝食物的方式。",
+       "信号": "结果词 the result is + actually。信号是因果收束词 the result is that（\"其结果是\"）领出\n全段结论，又叠加 color actually changes how we taste food 里的 \"actually\"，与题干\n\"actually do\" 直接呼应——结果句 + actually 强调，这就是答案句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "color actually changes how we taste food ↔ It changes the way people taste food.\nhow we taste = the way people taste",
+       "排除": "A) 答非所问\nA 盗用第 1 段背景里的 \"food companies\"。原文确说 Food companies know that\nbetter color gives better prices，但那是讲公司在意颜色的背景，不是回答 \"color\nactually do（颜色实际起什么作用）\"；且原文是公司已经关注，A 说 \"growing attention\n（关注在增长）\" 也无依据，属答非所问。\n借⽤原⽂：Food companies know that better color gives better prices\nB) 与原文相反\nB 借 eating experience 这个原文反复出现的词（第 2 段就有 the eating experience），\n却安上 \"adversely impacts（负面影响）\"。原文从头到尾把颜色讲成 \"改变味觉、帮助判\n断\" 的中性甚至有用的作用，从没说颜色 \"负面影响\" 吃的体验，态度相反，排除。\n借⽤原⽂：the most important part of the eating experience\nC) 过度推断\nC 盗用第 1 段 \"color is money / better prices\" 的卖钱话题，推成 It invariably\ndetermines how food sells.。原文只说 better color gives better prices（更好的颜色卖\n更好的价），是 \"有助于\"，C 用绝对词 \"invariably（无一例外地决定）\" 把话说死，超出原\n文，属过度推断。\n借⽤原⽂：better color gives better prices"
+      }
+     },
+     {
+      "no": 21,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Enhance the taste."
+       },
+       {
+        "letter": "B",
+        "text": "Make predictions."
+       },
+       {
+        "letter": "C",
+        "text": "Identify distinct flavors."
+       },
+       {
+        "letter": "D",
+        "text": "Enrich the eating experience."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "题目": "What does the brain use color to do?",
+       "翻译": "大脑利用颜色做什么?",
+       "定位": "The brain makes predictions using color.\n大脑利用颜色来做出预测。",
+       "信号": "brain + color 同现的机制句。信号是录音第一次把 The brain 和 using color 放进同一\n句、直接给出动作的机制句 The brain makes predictions using color——题干问 \"大脑用\n颜色做什么\"，正是这句把主语、工具、动作三者一次说全，即答案句。",
+       "替换": "The brain makes predictions using color ↔ Make predictions.\nmakes predictions = Make predictions\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "排除": "A) 未提及\nA 说 Enhance the taste.（增强味道），听着像 \"颜色让吃更好\" 的常识，但录音讲的是颜\n色让大脑做预测、形成对甜/酸的预期，从没说颜色 \"增强\" 味道本身，属原文未提及。\nC) 张冠李戴\nC 盗用第 3 段实验里的原词 \"identify the flavor\"。原文 each of them identified the\norange flavor 说的是 \"实验参与者借助看到颜色去辨认味道\"，是讲颜色影响味觉的证据；\n题问的是 \"大脑用颜色做什么\"，答案是 \"做预测\"，C 把实验现象当成大脑机制本身，属张冠\n李戴、答非所问。\n借⽤原⽂：each of them identified the orange flavor\nD) 未提及\nD 说 Enrich the eating experience.（丰富吃的体验），借用了贯穿全篇的 \"eating\nexperience\" 话题词，但原文说大脑用颜色是去 \"做预测、形成味觉预期\"，从没说颜色用来\n\"丰富\" 吃的体验，属原文未提及。\n1 Searching for meaning is something many of us experience throughout our lives. For some, this\nmeaning is religious, some political and some interpersonal. And having a sense of meaning can bring\nus happiness.\n寻找意义是我们许多人一生都会经历的事情。对一些人来说，这种意义是宗教上的；对一些人来说，是政\n治上的；对另一些人来说，则是人际关系方面的。而拥有意义感能够带给我们幸福。\n2 A new study looks at the relationship between meaning and happiness in the context of financial\nresources. Rhea Catapano from the University of Toronto and colleagues find meaning is a far weaker\npredictor of happiness for rich people than poorer people, suggesting economic resources can impact how\nwe experience meaning. The team analysed data from over 500,000 people across 123 countries. The\nfirst study used data from a daily poll of US residents collected between 2013 and 2015. Well-being was\ntracked using measures of positive affect—whether, during the day before they were surveyed,\nparticipants had smiled or laughed a lot or experienced a lot of happiness. Meaning was measured\nthrough a daily \"purpose index\", which explored the extent to which participants felt that they like what\nthey do every day and are motivated to achieve their goals. Finally, income levels were assessed. The\nresults showed that the correlation between meaning and happiness was strongest among those in lower\nincome brackets. But as income levels increased, the correlation became weaker. The second study\nlooked at worldwide data. Happiness was measured using the same questions as in the first study, while\nmeaning was measured using the single question: \"Do you feel your life has an important purpose or\nmeaning?\" Again, the strength of the relationship between meaning and happiness depended on\nparticipants' income: meaning had a greater influence on happiness for those on lower incomes compared\nto those in higher brackets. In the final study, French participants indicated the extent to which they felt\nthey led a purposeful and meaningful life and how much they considered themselves a happy person.\nFinally, rather than using specific income brackets, they placed themselves on a \"social ladder\",\nQuestions 22 to 25 are based on the recording you have just heard.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nrepresenting where they stand in society with regard to wealth, education, and career. The results from\nthe study duplicated those of the first two.\n一项新研究考察了在财务资源背景下意义与幸福之间的关系。多伦多大学的里娅·卡塔帕诺及其同事发现，\n对于富裕人群而言，意义是幸福感的预测因素，其作用远弱于对较贫困人群的作用，这表明经济资源可能\n会影响我们体验意义的方式。研究团队分析了来自123个国家的50多万人的数据。第一项研究使用了2013\n年至2015年间收集的美国居民每日民意调查数据。研究人员通过积极情绪指标追踪幸福感，即调查前一\n天，参与者是否曾多次微笑或大笑，或体验到很强的幸福感。意义感则通过每日的“目标指数”进行测量，\n该指数考察参与者在多大程度上觉得自己喜欢每天所做的事情，并且有动力实现自己的目标。最后，研究\n人员评估了收入水平。结果显示，意义与幸福之间的相关性在收入较低的人群中最强。但随着收入水平提\n高，这种相关性逐渐减弱。第二项研究考察了全球数据。幸福感采用与第一项研究相同的问题进行测量，\n而意义感则通过一个单一问题进行测量：“你是否觉得自己的生活具有重要的目标或意义？”同样，意义与\n幸福之间关系的强弱取决于参与者的收入：与收入较高的人群相比，意义对低收入人群幸福感的影响更\n大。在最后一项研究中，法国参与者表明了自己在多大程度上觉得过着有目标且有意义的生活，以及他们\n在多大程度上认为自己是一个幸福的人。最后，他们没有按照具体收入阶层进行划分，而是将自己置于一\n架“社会阶梯”上，以代表自己在社会中就财富、教育和职业而言所处的位置。该研究的结果与前两项研究\n的结果一致。\n3 So overall, meaning and happiness had a stronger relationship in those with fewer resources than those\nwith more. This might be the case because rich individuals have more access to other sources of\nhappiness—many of which will be external, like lack of stress or community. Thus, a focus on an\ninternal sense of satisfaction, purpose or meaning is less important.\n总的来说，资源较少的人群中，意义与幸福之间的关系比资源较多的人群更强。这可能是因为富裕人士更\n容易获得其他幸福来源，其中许多来源是外部的，例如较少的压力或社区支持。因此，对内在满足感、目\n标感或意义感的关注就没有那么重要了。"
+      }
+     }
+    ]
+   },
+   {
+    "from": 22,
+    "to": 25,
+    "intro": "Questions 22 to 25 are based on the recording you have just heard.",
+    "questions": [
+     {
+      "no": 22,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Social status."
+       },
+       {
+        "letter": "B",
+        "text": "Financial resources."
+       },
+       {
+        "letter": "C",
+        "text": "Meaning."
+       },
+       {
+        "letter": "D",
+        "text": "Happiness."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What does the speaker say many of us search for throughout our lives?",
+       "翻译": "说话人说我们许多人终其一生都在寻找什么?",
+       "定位": "Searching for meaning is something many of us experience throughout our lives.\n追寻意义，是我们许多人一生中都会经历的事。",
+       "信号": "开篇点题句即答案。录音第一句 Searching for meaning is something many of us\nexperience throughout our lives 与题干 throughout our lives 逐词呼应，是典型的‘开篇\n点题’信号——篇章独白常把核心对象放在第一句领出，这里把 meaning 摆在句首作主语，\n正是答案所在。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "Searching for meaning ↔ Meaning\n动名词短语取其宾语名词",
+       "排除": "D) 原词陷阱\n录音紧接着说 having a sense of meaning can bring us happiness，happiness 在这里\n是‘意义带来的结果’，不是‘人们追寻的东西’。选项 Happiness 盗用了这个刚听到的原词，\n但答非所问——题目问的是 search for 的对象。\n借⽤原⽂：having a sense of meaning can bring us happiness\nB) 原词陷阱\nin the context of financial resources 里 financial resources 是这项研究的考察背景/变\n量，全篇没说它是‘人们一生追寻的东西’。选项 Financial resources 盗用了后文反复出现的\n财富一词来诱选。\n借⽤原⽂：in the context of financial resources\nA) 未提及\nFor some, this meaning is religious, some political and some interpersonal 列举的是\n意义的种类（宗教、政治、人际），通篇并未把 social status（社会地位）说成人们追寻的\n东西，属无中生有。"
+      }
+     },
+     {
+      "no": 23,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Their effect on people's happiness has long been overstated."
+       },
+       {
+        "letter": "B",
+        "text": "Their influence on people's life varies with social contexts."
+       },
+       {
+        "letter": "C",
+        "text": "They can affect people's experience of meaning."
+       },
+       {
+        "letter": "D",
+        "text": "They can ensure people's overall well-being."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "题目": "What do Rhia Catapano and colleagues find about economic resources?",
+       "翻译": "Rhia Catapano及其同事关于经济资源有什么发现?",
+       "定位": "Rhea Catapano from the University of Toronto and colleagues find meaning is a far weaker\npredictor of happiness for rich people than poorer people, suggesting economic resources can\nimpact how we experience meaning.\n多伦多大学的 Rhea Catapano 及其同事发现，对富人而言，意义对幸福的预测作用远弱于\n穷人，这表明经济资源会影响我们体验意义的方式。",
+       "信号": "find…suggesting 引出结论。录音用 find meaning is a far weaker predictor of\nhappiness…suggesting economic resources can impact how we experience meaning\n把研究结论端出来：动词 find 直接对应题干的 find，而 suggesting 之后那半句正是对‘经\n济资源起什么作用’的定性回答，是结论信号最集中处。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "替换": "economic resources can impact how we experience meaning ↔\nThey can affect people's experience of meaning\nimpact=affect 同义替换\neconomic resources ↔ They\n代词回指经济资源",
+       "排除": "D) 偷换概念\n录音说财富影响的是 how we experience meaning（体验意义的方式），并未说它能‘保证\n整体幸福’。选项 They can ensure people's overall well-being 借用了全篇高频词\nhappiness 的近义概念 well-being，还把‘影响’夸大成‘保证（ensure）’，对象与程度都改\n了。\n借⽤原⽂：economic resources can impact how we experience meaning\nA) 未提及\nmeaning is a far weaker predictor of happiness for rich people than poorer people\n谈的是‘穷富之间预测力强弱不同’，从未说‘财富对幸福的影响被长期夸大’。选项 Their\neffect on people's happiness has long been overstated 凭空造出一个‘被夸大’的评价，\n是无中生有，正应了预读对 overstated 这个程度词的预警。\nB) 原词陷阱\n录音说差异取决于 income（收入高低），而非 social contexts（社会环境）。第三项研究\n里虽有 social ladder（社会阶梯）一词，但那是测量财富地位的工具，不是‘随社会环境而\n变’。选项 Their influence on people's life varies with social contexts 盗用了 social 这\n个原词来制造熟悉感。\n借⽤原⽂：they placed themselves on a \"social ladder\""
+      }
+     },
+     {
+      "no": 24,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It used questions totally different from those in their first study."
+       },
+       {
+        "letter": "B",
+        "text": "It focused on the sense of meaning of French participants."
+       },
+       {
+        "letter": "C",
+        "text": "It analysed cases from a daily poll of US residents."
+       },
+       {
+        "letter": "D",
+        "text": "It examined data collected from multiple countries."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "题目": "What do we learn about Rhia Catapano and colleagues' second study?",
+       "翻译": "关于Rhia Catapano及其同事的第二项研究,我们了解到什么?",
+       "定位": "The second study looked at worldwide data.\n第二项研究考察的是全球范围的数据。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）",
+       "信号": "序数词 second 直接定位。录音用序数词把三项研究串起来：first study…second study…\nfinal study。题干问 second study，就听 The second study looked at worldwide data\n这句——worldwide data（全球数据）是这项研究区别于前后两项的核心特征，序数词是\n最干净的定位信号。",
+       "替换": "worldwide data ↔ data collected from multiple countries\nworldwide=multiple countries",
+       "排除": "C) 张冠李戴\nThe first study used data from a daily poll of US residents 明说‘分析美国居民每日民调’\n的是第一项研究，不是第二项。选项 It analysed cases from a daily poll of US residents\n盗用了 daily poll of US residents 这串原话，但安到了错的研究上。\n借⽤原⽂：The first study used data from a daily poll of US residents\nB) 张冠李戴\nIn the final study, French participants indicated 表明‘聚焦法国被试’的是最终那项研究，\n而非第二项。选项 It focused on the sense of meaning of French participants 盗用\nFrench participants 这一原词，错配到第二项研究上。\n借⽤原⽂：In the final study, French participants indicated\nA) 与原文相反\n录音说第二项研究 Happiness was measured using the same questions as in the first\nstudy，幸福度用的是与第一项‘相同’的问题；选项 It used questions totally different\nfrom those in their first study 恰好把 same（相同）反说成 totally different（全然不\n同），正话反说。\n借⽤原⽂：Happiness was measured using the same questions as in the first study"
+      }
+     },
+     {
+      "no": 25,
+      "stem": "",
+      "options": [
+       {
+        "letter": "A",
+        "text": "They might have more access to external sources of happiness."
+       },
+       {
+        "letter": "B",
+        "text": "They might focus on an individual sense of satisfaction or meaning."
+       },
+       {
+        "letter": "C",
+        "text": "They might be less easily affected by a community's overall feeling."
+       },
+       {
+        "letter": "D",
+        "text": "They might be less adversely impacted by failure to achieve a purpose."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "题目": "Why do meaning and happiness have a weaker relationship in those with\nmore resources?",
+       "翻译": "为什么在拥有更多资源的人群中,意义和幸福之间的关系更弱?",
+       "定位": "This might be the case because rich individuals have more access to other sources of\nhappiness—many of which will be external, like lack of stress or community.\n之所以如此，可能是因为富人能接触到更多其他的幸福来源——其中许多是外部的，比如没\n有压力、或拥有社群。",
+       "信号": "because 引出原因。录音用 This might be the case because rich individuals have\nmore access to other sources of happiness 给出解释，because 是最直接的因果信号，\n其后那句正是‘富人为何关系更弱’的答案；后面 many of which will be external 进一步点\n明这些来源是‘外部的’。",
+       "替换": "rich individuals have more access to other sources of happiness ↔\nThey might have more access to external sources of happiness\nnear-原词复现+补 external",
+       "排除": "B) 原词陷阱\n录音末句 a focus on an internal sense of satisfaction, purpose or meaning is less\nimportant 说‘对内部满足/意义的关注变得不那么重要’，这是‘外部来源多’导致的结果，且\n方向是‘内部变次要’，并非‘富人聚焦内部满足’。选项 They might focus on an individual\nsense of satisfaction or meaning 盗用 internal/satisfaction/meaning 这串原词，却把\n因果与方向都说反了。\n借⽤原⽂：a focus on an internal sense of satisfaction, purpose or meaning is less important\nC) 偷换概念\n录音的 like lack of stress or community 把 community（社群）举例为‘外部幸福来源之\n一’，而选项 They might be less easily affected by a community's overall feeling 把\ncommunity 改造成‘群体的整体情绪’并说富人‘不易受其影响’，与原文‘社群是一种幸福来源’\n完全不是一回事。\n借⽤原⽂：like lack of stress or community\nD) 未提及\n录音通篇没说富人‘较少受目标未达成的负面打击’。选项 They might be less adversely\nimpacted by failure to achieve a purpose 借 purpose 一词（录音里 purpose 多次出\n现）拼出一个原文未提的因果，属无中生有。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nWe'll go through the main points together now.\n第1段，第6句\nIt is evident that you are a hard worker.\n第3段，第2句\nFurthermore, you have strong analytical skills and attention to detail.\n第3段，第4句\nW: Oh, there's no need.\n第8段，第1句\nLook, all I'm going to say is that it was never my intention to offend anyone.\n第12段，第2句\nWhat has given rise to some complaints about the woman?\n第3题题干\nI come from a small town where healthcare was never the best.\n第2段，第2句\nAnd I certainly wouldn't be here without their support.\n第4段，第4句\nAt the end of the day, I've always been surrounded by a positive environment\nconducive to my working hard and pursuing my dreams.\n第4段，第6句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nM: Is there any medical branch that you would like to specialize in?\n第5段，第1句\nWe like to think of ourselves as a prestigious institution with a highly competitive\nand promising student body.\n第9段，第3句\nYou do get top grades here and there, but you are not very… Shall we say\n\"consistent\"?\n第11段，第3句\nMore often than not, you then have to choose photos that include a street sign, as\nthis apparently provides solid evidence to your computer that you are, in fact, a\nhuman being.\n第1段，第3句\nIt's no small wonder most of us forget our passwords more often than our keys.\n第2段，第1句\nNow a new peer-reviewed study by researchers at Aalto University in Finland is\nattempting to figure out why we forget our passwords in order to help put an end\nto this frustrating phenomenon.\n第2段，第2句\nTheir findings suggest that how likely you are to remember your password has less\nto do with the password itself and more to do with how often you anticipate using\nit.\n第2段，第3句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nWhich is to say: you are far more likely to remember a complicated password if\nyou know you'll frequently be using it to log into an account than you are to\nremember a simple password for an account that you don't expect to log into very\noften.\n第2段，第4句\nPut an end to the hacking phenomenon.\n第10题，A\nWhat do the researchers advise websites to do at the end of the passage?\n第11题题干\nA personal trainer who might push her was out of the question.\n第1段，第5句\nThis is because no two are ever the same.\n第1段，第12句\nAs a result, the app has helped her to lose more than 25 kilograms.\n第1段，第13句\nHowever, some experts think that apps cannot replace human personal trainers.\n第1段，第16句\nAdditionally, a human trainer can add compassion to the workout.\n第1段，第19句\nThey will not be able to take the place of human personal trainers.\n第15题，A\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/listening · VIP 年卡限时 29 元（⽴省 70 元）\nAll societies are held together by seven universal moral rules, which include\ndeferring to superiors and respecting the property of others, Oxford University has\nconcluded.\n第1段，第1句\nAlthough many cultures are moving towards more liberal, less hierarchical\norganizations, the new research suggests that traditional power structures and\nbasic values of charity and brotherhood are the cornerstones of successful\nsocieties.\n第1段，第2句\nThe character traits held for every kind of community, be they traditional hunter\ngatherers or advanced civilizations, helping to uphold civilized society and foster\nsocial cooperation, researchers found.\n第2段，第3句\nThese seven moral rules appear to be universal across cultures, because people\nface the same social problems.\n第2段，第5句\nThis shows there really is more that unites us than divides us.\n第2段，第7句\nThe study published in Current Anthropology is the largest and most\ncomprehensive and widespread survey of morals ever conducted and aimed to find\nout whether different societies had different versions of morality.\n第3"
+      }
+     }
+    ]
+   }
+  ],
+  "cloze": {
+   "section": "A",
+   "directions": "Directions: In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+   "paragraphs": [
+    "About 23% of the global population lives in absolute poverty. In developing countries there is a low life expectancy, a high infant  __26__  rate, high levels of unemployment and illiteracy, nutritional levels below acceptable standards and widespread disease with very little or poor quality medical assistance. Others live  __27__  wealthy and luxurious lives and so the wealth is distributed in a very  __28__  manner. These are the central problems to questions of charity though charity also includes many other areas such as assisting the elderly.",
+    "We all  __29__  when very rich people pledge to give away most of their billions, but they are usually left with millions to pass on, still much more than most people would expect to earn in their lifetime. Even comparatively  __30__  salaries in the west are very high when compared globally. Someone on £ 20,000 could easily afford to give away £ 2,000 per year and still have plenty to live on plus some luxuries.",
+    "Most people agree that giving to charity is morally  __31__  but charitable behaviour tends to be regarded as above and beyond the call of duty. Some argue, however, that charitable behaviour is morally required. This means that to fail to behave charitably would be wrong. The majority of arguments in this vein refer to giving aid to poorer nations but they may also refer to giving time within one's  __32__  community. Arguments tend to place different requirements on people in different income brackets and  __33__  entirely people who are merely making ends meet. Some argue that people should all contribute a certain percentage of their earnings. I will  __34__  together all those arguments that place a moral requirement on people to give to charity, despite the fact that there is wide disagreement as to the  __35__  of that moral requirement."
+   ],
+   "bank": [
+    {
+     "letter": "A",
+     "word": "applaud"
+    },
+    {
+     "letter": "B",
+     "word": "casualty"
+    },
+    {
+     "letter": "C",
+     "word": "exclude"
+    },
+    {
+     "letter": "D",
+     "word": "extent"
+    },
+    {
+     "letter": "E",
+     "word": "group"
+    },
+    {
+     "letter": "F",
+     "word": "hierarchical"
+    },
+    {
+     "letter": "G",
+     "word": "immediate"
+    },
+    {
+     "letter": "H",
+     "word": "incredibly"
+    },
+    {
+     "letter": "I",
+     "word": "moderate"
+    },
+    {
+     "letter": "J",
+     "word": "mortality"
+    },
+    {
+     "letter": "K",
+     "word": "overt"
+    },
+    {
+     "letter": "L",
+     "word": "praiseworthy"
+    },
+    {
+     "letter": "M",
+     "word": "probe"
+    },
+    {
+     "letter": "N",
+     "word": "sceptically"
+    },
+    {
+     "letter": "O",
+     "word": "unequal"
+    }
+   ],
+   "blanks": [
+    {
+     "no": 26,
+     "answer": "J",
+     "explain": {
+      "词性槽": "形容词后的名词中心词",
+      "依据": "高频固定搭配——婴儿死亡率\ninfant mortality rate 是描述发展中国家健康指标的标准术语，意为'婴儿死亡率'。它与前\n文a low life expectancy（低预期寿命）并列，共同刻画发展中国家的医疗卫生困境，语义\n完全自洽。",
+      "竞争词": "B) casualty casualty 主指事故伤亡，不与 rate 常配\ncasualty 多用于战争/事故场景（如交通事故伤亡），与婴儿在出生/成长阶段的死亡话题不匹\n配；且 infant casualty rate 不是固定术语，正确的固定术语是 infant mortality rate。\n31\n32\n33\n34\n35\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 27,
+     "answer": "H",
+     "explain": {
+      "词性槽": "修饰形容词的空——副词",
+      "依据": "修饰程度——极其富裕奢华\n上下文要表达富人'极其富裕奢华'的生活，与下句still much more than most people\nwould expect to earn in their lifetime的'远超普通人想象'相呼应，需要一个程度副词来强\n化形容词，incredibly（极其、难以置信地）正是程度修饰。",
+      "竞争词": "N) sceptically 态度副词不可修饰程度\nsceptically 表'怀疑地'，是表说话/看待事物的态度副词，无法修饰 wealthy/luxurious 这种性质\n形容词；说'怀疑地富有'语义不通。"
+     }
+    },
+    {
+     "no": 28,
+     "answer": "O",
+     "explain": {
+      "词性槽": "限定词 a + 空 + 名词 manner——形容词",
+      "依据": "贫富悬殊——不平等的分配方式\n前文About 23% of the global population lives in absolute poverty.与本句Others live\n__(27)__ wealthy and luxurious lives共同刻画极端贫富对比，得出'财富分配极不平等'的结\n论；unequal'不平等的'最直接命中此语义。",
+      "竞争词": "F) hierarchical 义近但侧重'等级'而非'不均'\nhierarchical 强调按层级/等级排列，描述组织结构（如公司、社会阶层）；财富'分配方式'用'等\n级制的'不如'不平等的'贴切，且本段语境强调'贫富两极'而非'层级'。\nG) immediate '立刻的'与分配方式不搭\nimmediate 表'立刻、直接'，与财富分配的'公平/不公平'话题无关，搭配 manner 也不形成有意\n义短语。\nI) moderate 感情色彩反向\nmoderate 表'适中、温和'，与上文'富人极奢、穷人绝对贫困'的强烈对比语义相反，方向错误。\nK) overt 强调'公开/明显'而非'不公'\novert 只表示是否公开，不评价分配公正与否；语义与贫富悬殊话题不对齐。",
+      "易错": "最具迷惑性的错误词是 F) —— hierarchical 蒙混'分层分配'。看到wealth is distributed\nin a very __(28)__ manner很容易因为'分配'联想到'层级'而选hierarchical。防坑：看\n上一句的对比方向——'极穷 vs 极富'要的是'不公平'，是 unequal，不是描述层级结构\n的 hierarchical。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 29,
+     "answer": "A",
+     "explain": {
+      "词性槽": "主语后缺谓语——动词",
+      "依据": "对捐赠之举的正向反应——称赞\n上下文是'当富豪承诺捐出大部分财产时，我们都会 ___'，普通人对慷慨捐赠的自然反应是赞\n许；下半句but they are usually left with millions to pass on用 but 转折，暗示前半句是\n正面态度，applaud（称赞、鼓掌）恰好提供这种正面反应。",
+      "竞争词": "C) exclude 及物动词缺宾语且语义不符\nexclude 意为'排除'，需要宾语（exclude sb./sth.），本空后直接接 when 从句没有宾语；且'我\n们排除（什么）当富人捐款时'语义完全不通。\nE) group 动词义不搭对象\ngroup 作动词表'归类、聚集'，同样需要宾语，且'我们归类当富人捐款时'语义荒谬，与上下文\n的'反应'语义不契合。\nM) probe 调查义与情感反应不符\nprobe 意为'探查、深入调查'，常用于侦查/科研语境；这里要表达普通人对富豪行为的即时情绪\n反应，不需要也不可能是'调查'。"
+     }
+    },
+    {
+     "no": 30,
+     "answer": "I",
+     "explain": {
+      "词性槽": "comparatively + 空 + 名词 salaries——形容词",
+      "依据": "相对中等的工资仍属全球高位\n本句逻辑是'即使西方相对___的工资全球比较仍很高'，用 even 让步：空位的形容词应表'不\n算高、中等'的程度。moderate 表'适中、中等'恰好与后面 are very high when compared\nglobally 的让步形成对照——西方人觉得普通，全球看仍高。",
+      "竞争词": "F) hierarchical '等级制的'不评价工资高低\nhierarchical 形容结构，不形容工资数额，与'相对'这个程度副词也搭不上。\nG) immediate '即时/直接的'不评价工资数额\nimmediate 描述时间或空间近距离，与工资数额的高低无关；'相对即时的工资'语义不通。\nK) overt '公开的'非数额评价词\novert 强调'公开/明显'，与工资'高低/多少'话题无关。",
+      "易错": "最具迷惑性的错误词是 F) —— 把 even 让步读反。Even comparatively __(30)__ salaries\nin the west are very high里 even 是让步：'即使相对___的工资也很高'。读快了容易\n往'高'方向选词，从而被hierarchical或别的形容词迷惑。防坑：even ... still/very + 强 →\n前面是弱（中等/适中），选moderate。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 31,
+     "answer": "L",
+     "explain": {
+      "词性槽": "系动词 is + morally + 空——形容词作表语",
+      "依据": "道德褒义——值得称赞\nmorally praiseworthy 意为'道德上值得称赞'，正好对应'多数人认为捐款值得称许'。下文\nbut 转折说charitable behaviour tends to be regarded as above and beyond the call\nof duty（被视为超出本分），这种'分外的善举'恰是 praiseworthy 而非 required。",
+      "竞争词": "F) hierarchical '等级制的'与道德评价不挂钩\nhierarchical 描述结构等级，无法被 morally 修饰，'道德上等级制'语义不通。\nG) immediate '立刻的'与道德评价不在同一维度\nimmediate 表时间/空间近，不是道德褒贬词，'道德上立刻的'语义不成立。\nI) moderate '适中的'非道德评价词\nmoderate 描述程度适中，与'值得称赞'相去甚远，不构成对慈善的道德评价。\nK) overt '公开的'非道德属性\novert 强调'公开、明显'，无道德褒贬色彩，'道德上公开'不通。\nO) unequal '不平等的'反向语义\nunequal 是负面评价词，且通常修饰资源/机会分布；评价捐款本身'道德不平等'语义不通且方向\n相反。"
+     }
+    },
+    {
+     "no": 32,
+     "answer": "G",
+     "explain": {
+      "词性槽": "形容词性物主代词 one's + 空 + 名词 community——形容词作定语",
+      "依据": "固定搭配——身边/直系的社区\nimmediate community 是常见搭配，意为'身边的、直接所在的社区'，与上文giving aid\nto poorer nations（对外远方的援助）相对，构成'远（poorer nations）vs 近\n（immediate community）'的对照。immediate 在这里取'紧邻、直接的'义。",
+      "竞争词": "F) hierarchical 等级制的社区与捐时间无关\nhierarchical community 强调社区按等级排列，与'在身边社区内贡献时间'毫无关联，方向\n跑偏。\nK) overt '公开的社区'语义空洞\novert community 不是常见搭配，'公开的社区'也不切合'就近行善'的语境；命题点是远近对\n照，不是公开与否。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\n__(33)__ entirely people who are merely making ends meet."
+     }
+    },
+    {
+     "no": 33,
+     "answer": "C",
+     "explain": {
+      "词性槽": "并列连词 and 后缺谓语——动词",
+      "依据": "把'仅能维持生计者'整体排除在外\n句意是'各种论点对不同收入档提出不同要求，并把仅能维持生计的人完全 ___'。entirely\n（完全地）+ people who are merely making ends meet（仅能维持生计的人）暗示这一\n群人被'排除'在道德要求之外——经济上自顾不暇，自然不被要求捐款。exclude entirely\n是常见搭配。",
+      "竞争词": "E) group '归类'与 entirely 矛盾\ngroup 作动词表'把……归为一类'，但'完全地归类他们'语义不通，且对'仅能维持生计的人'怎么归\n类与整句逻辑（区别对待不同收入者）不对接。\nM) probe '调查'与道德要求语境无关\nprobe 是'探查、调查'，与本段讨论'谁该被要求捐款'的道德分配话题无关；'完全调查他们'也不\n构成与前句的逻辑延伸。\nto charity"
+     }
+    },
+    {
+     "no": 34,
+     "answer": "E",
+     "explain": {
+      "词性槽": "情态动词 will + 空——动词原形",
+      "依据": "把众多论点'归在一起'——group together\ngroup together 是固定搭配，意为'把……归为一组、合在一起'。本句意为'我将把所有把道\n德要求加在人们头上的论点归为一组'，对应作者要做的概括综合工作。与上文'尽管在程度\n上分歧很大'呼应：先归类再综合讨论。",
+      "竞争词": "M) probe probe 与 together 不形成固定搭配\nprobe together 不是常见搭配；probe 多用于'深入调查（具体事件）'，与'把多种论点归在一\n起综合讨论'语义不合。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）"
+     }
+    },
+    {
+     "no": 35,
+     "answer": "D",
+     "explain": {
+      "词性槽": "the + 空 + of——名词作 of 短语中心词",
+      "依据": "争议的是'程度/范围'\n上文Arguments tend to place different requirements on people in different income\nbrackets显示各派对'要捐多少、捐到什么程度'分歧很大；the extent of that moral\nrequirement 即'这一道德要求的程度'，正切合 wide disagreement 的对象——多大程度\n上必须捐、捐多少。",
+      "竞争词": "E) group '群组'与'道德要求'不构成 of 搭配\nthe group of that moral requirement 不是合法表达，group 在此语义下指人/事物的集合，与\n抽象的'道德要求的程度'不沾边。\nM) probe '调查'与'分歧的对象'不匹配\nprobe 作名词指'调查、探究'，the probe of that moral requirement 是'对该道德要求的调\n查'，但句意是'对该要求的___存在广泛分歧'——分歧的对象应是要求的'程度'，而不是某次\n调查。\nWORD BANK · 词库分类表\n15 个 候 选 词  · 词 性 与 词 义\n选词填空文后的共享词库共 15 个词（A–O），为 10 个空各选一个、每词最多用一次。\n下面给出每个词的词性与中文词义；标注「用于第 N 空」的 10 个为答案，其余 5 个为干\n扰词。\nA ) applaud 动词\n鼓掌；称赞\n用于第 29 空\nB ) casualty 名词\n伤亡者；事故\n干扰词 · 未选用\nC ) exclude 动词\n排除；把……除外\n用于第 33 空\nD ) extent 名词\n程度；范围\n用于第 35 空\nE ) group 名词 动词\n（名）群体；（动）归类、聚集\n用于第 34 空\nF ) hierarchical 形容词\n等级制的；按等级排列的\n干扰词 · 未选用\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nG ) immediate 形容词\n立刻的；最近的；直接的\n用于第 32 空\nH ) incredibly 副词\n极其；难以置信地\n用于第 27 空\nI ) moderate 形容词 动词\n（形）适中的、中等的；（动）缓和\n用于第 30 空\nJ ) mortality 名词\n死亡率；死亡\n用于第 26 空\nK ) overt 形容词\n公开的；明显的\n干扰词 · 未选用\nL ) praiseworthy 形容词\n值得称赞的\n用于第 31 空\nM ) probe 名词 动词\n（动）探查、调查；（名）调查\n干扰词 · 未选用\nN ) sceptically 副词\n怀疑地\n干扰词 · 未选用\nO ) unequal 形容词\n不平等的；不均的\n用于第 28 空\n全文主旨\n贫富悬殊下的慈善义务之辩\n全文围绕全球贫富分化与慈善的道德属性展开：开篇先用数据点出贫困现状——About 23% of\nthe global population lives in absolute poverty.，再过渡到富人挥霍、财富分配不均，最后落\n到Most people agree that giving to charity is morally __(31)__ but charitable behaviour tends\nto be regarded as above and beyond the call of duty.这一核心争议：慈善究竟是分外之举还是\n道德要求。把握这条主线，后面辨义时就能用'贫富分配/道德义务'两把尺去对每个空。\nDISTRACTORS · 干扰词复盘\n这  5 个 词 始 终 没 被 任 何 空 选 用\n词库 15 词里有 5 个是命题人埋的干扰词——它们词性看着也对、词义也沾点边，却不该\n填进任何一个空。下面逐个剖析它们最像哪个空的答案、为什么是陷阱。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nB ) casualty 形似 26 题的'死亡率'\ncasualty 含'伤亡'义，看到a high infant __(26)__ rate里'婴儿、率'容易误填'婴儿伤亡率'，但 casualty\n多用于事故/战争语境，且 infant casualty rate 不是固定术语；正确固定搭配是 infant mortality\nrate。识破：靠'固定术语'优先。\nF ) hierarchical 形似 28 题的'分层分配'\n看到so the wealth is distributed in a very __(28)__ manner，hierarchical（等级制的）容易迷惑人\n——财富按等级分配听上去也通。陷阱在于本段对比的是'贫富两极'而非'层级化'，命题点是'不\n公'。识破：抓上下文对照方向'极贫 vs 极富'→ unequal。\nK ) overt 形容词位的万能干扰\novert 是形容词，可放入 28/30/31/32 任一位置尝试'公开的不公'、'公开的工资'、'道德上公开'、'公\n开的社区'，看似都能套，但都不在命题人设定的语义维度上。识破：先用副词/限定词框定语义维\n度，overt 在每个空都被维度筛掉。\nM ) probe 动词位的'万能干扰'\nprobe 既可作动词也可作名词，在 29/33/34/35 各题都能套：'我们调查'、'调查他们'、'调查论\n点'、'对道德要求的调查'，看似哪都能放。陷阱在 probe 偏重'对具体对象的深入调查'，与本篇'道\n德/反应/归类'语义都不合。识破：probe 的'专业调查'感与本篇议论文的抽象语义不合。\nN ) sceptically 副词位的另一选\n副词候选只有incredibly和sceptically两个，看到 27 题副词位很容易在两者之间犹豫。陷阱在\nsceptically 是'方式/态度副词'，无法修饰性质形容词；incredibly 是程度副词，正好修饰 wealthy\nand luxurious。识破：区分'程度副词'与'方式副词'，看它要修饰的是形容词还是动作。\nSENTENCE INSIGHTS · 句子精讲\n5 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nWe all applaud when very rich people pledge to give away most of their billions,\nbut they are usually left with millions to pass on, still much more than most people\nwould expect to earn in their lifetime.\n第2段，第1句\nEven comparatively moderate salaries in the west are very high when compared\nglobally.\n第2段，第2句\nSomeone on £ 20,000 could easily afford to give away £ 2,000 per year and still\nhave plenty to live on plus some luxuries.\n第2段，第3句\nThis means that to fail to behave charitably would be wrong.\n第3段，第3句\nArguments tend to place different requirements on people in different income\nbrackets and exclude entirely people who are merely making ends meet.\n第3段，第5句\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  52 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇英文短文中出现，又是 英语六级 历年真题的高频词（在该考试真题中\n出现的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看\n该词的释义、音标、词形与真题例句。\ncharity B 1\nn. 慈善机构\n本篇4 次 · 真题 13 句\nargument B 1\nn. 争论\n本篇3 次 · 真题 51 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nrequirement B 2\nn. 要求\n本篇3 次 · 真题 19 句\ntend B 1\nv. 倾向于，往往会\n本篇2 次 · 真题 170 句\nargue B 1\nv. 争论\n本篇2 次 · 真题 106 句\nmoral B 2\nadj. 道德的\n本篇2 次 · 真题 32 句\ncommunity A 2\nn. 社区\n本篇1 次 · 真题 163 句\nglobal B 2\nadj. 全球的\n本篇1 次 · 真题 140 句\nmillion A 2\nnum. 一百万\n本篇1 次 · 真题 126 句\nrate A 2\nn. 速度\n本篇1 次 · 真题 121 句\nquality A 2\nn. 质量\n本篇1 次 · 真题 112 句\nincome B 1\nn. 收入\n本篇1 次 · 真题 94 句\ncontribute B 1\nv. 捐献\n本篇1 次 · 真题 79 句\ndespite B 1\nprep. 尽管\n本篇1 次 · 真题 77 句\nnation B 1\nn. 国家\n本篇1 次 · 真题 76 句\nbillion B 1\nnum. 十亿（1,000,000,000）\n本篇1 次 · 真题 74 句\nwrong A 2\nadj. 错误的\n本篇1 次 · 真题 66 句\neasily A 2\nadv. 容易地\n本篇1 次 · 真题 65 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/banked-cloze · VIP 年卡限时 29 元（⽴省 70 元）\nearn A 2\nv. 赚得，挣得（金钱）\n本篇1 次 · 真题 64 句\nper B 1\nprep. 每\n本篇1 次 · 真题 53 句\nmajority B 2\nn. 大多数，大部分\n本篇1 次 · 真题 51 句\npoverty B 2\nn. 贫穷\n本篇1 次 · 真题 44 句\nwealthy B 2\nadj. 富有的\n本篇1 次 · 真题 39 句\nunemployment B 2\nn. 失业（状态）\n本篇1 次 · 真题 38 "
+     }
+    }
+   ]
+  },
+  "long": {
+   "section": "B",
+   "directions": "Directions: In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "Trade is one of the policy areas where the hostility that exists between populists(民粹主义者) and classical liberals is most visible. Free-traders point to the undeniable good that tariff-free trade has done for consumers across the world and to the observable alleviation of poverty in corners of the world where previously closed markets have been opened up. Protectionists point to the domestic producers who've paid the price for this globalized economy in the form of lost livelihoods and hollowed-out communities."
+    },
+    {
+     "letter": "B",
+     "text": "The ongoing conservative civil war often degenerates into content-free tribal warfare, but trade is a rare exception. There are substantial, thought-out policy proposals on both sides of the argument."
+    },
+    {
+     "letter": "C",
+     "text": "Consequently, trade as a topic of discussion provides an opportunity for liberals and populists to have a real meeting of minds. Fruitful debates might actually take place in this area, as opposed to the familiar ritual we've become accustomed to of condemnation met with counter-condemnation."
+    },
+    {
+     "letter": "D",
+     "text": "Strange as it might sound, the problem with trade in the modern world isn't a matter of dollars and cents. It's a matter of false consciousness. This observation is bound to set Marxist alarm bells ringing in the minds of some readers, but it was first made by Alexis de Tocqueville in 1840."
+    },
+    {
+     "letter": "E",
+     "text": "Tracking the economic development of mankind from primitive to modern societies, Tocqueville observed a paradox unfolding over the centuries as economic realities and human experience of those realities strayed further and further from each other. In primitive societies, he notes, the division of labor was as yet undeveloped for the most part, requiring each person, family, or tribe to be relatively independent when it came to meeting their own basic material needs. Men built their own dwellings, farmed their own land, tended to their own livestock. This is not to deny that basic forms of trade took place, but, for the most part, our primitive ancestors lived fairly self-reliant, if crushingly poor, lives."
+    },
+    {
+     "letter": "F",
+     "text": "However, the exclusively local and face-to-face nature of economic and political organization in the ancient and prehistoric worlds constantly impressed upon these primitive peoples the uncontrollable reality of others and their needs. As Tocqueville notes, \"as soon as a man begins to deal with common affairs in public, he begins to perceive that he is not so independent of his fellow men as he had first imagined, and that in order to obtain their support he must often lend them his cooperation.\""
+    },
+    {
+     "letter": "G",
+     "text": "At the advent of the modern world, the division of labor spread further and further throughout society. Each person became more and more dependent on others for their basic needs. And yet, robbed of the engagement with our neighbors and with our local communities that our ancestors were forced into by circumstance, we feel ourselves to be more and more independent of one another. As we become more and more dependent on others, we become less and less conscious of our dependence on others. This is the paradox of trade in the modern world."
+    },
+    {
+     "letter": "H",
+     "text": "The false consciousness that this paradox generates causes havoc on the debates we have about free trade. There is scarcely a single commodity in any American household that isn't dependent for its manufacture and sale, through one supply chain or another, on scores of different people spread out across the entire globe. But as Tocqueville already foresaw in 1840, we do not feel dependent on these strangers for our way of life. No sense of the dependence of our own material welfare on their work ever strikes our national consciousness. We rarely contemplate the globalized avenues of free trade with gratitude."
+    },
+    {
+     "letter": "I",
+     "text": "There are two reasons for this. The first, to put it bluntly, is money. Money allows us to purchase the work of others without giving any thought to them as human beings. Unlike our ancestors in their primitive townships, we rarely have to meet face-to-face the people who've invented, built, shipped, or supplied our goods. No relationship has to be built before an exchange can take place. Simply agree on a price, and you can have any goods you wish without taking a second thought for the human being involved on the other side of the transaction. In this way, money makes us feel more independent than we actually are. Each of us senses the hold that it has over our fellows. We know that if we bid highly enough we can buy ourselves out of the time-consuming labor of building relationships. Money is kind of like magic in that way. It gives us a set of rituals to perform and promises that if we do so we'll be able to wield power over others. The illusion is created that having enough money to buy something is the equivalent of knowing how to make it yourself. Gratitude for the anonymous men and women who make up the supply chain rarely makes its way into our consciousness."
+    },
+    {
+     "letter": "J",
+     "text": "Anonymity, in fact, is the second root cause of the free-trade paradox. Modernity has emancipated everyone from the limits of location and community. By and large, when we trade, we trade with strangers; when we vote, we vote for strangers; when we watch, read, or listen to stories, the tellers of the tales are strangers. As opposed to the ancestors Tocqueville compares us to, we do not know the people with whom we have to do, in either the economic or the political sphere. This is simply the shadow side of the miracle of markets, which, for the first time in history, have allowed strangers to look after each other. They've also allowed each of us to live more and more of our lives exclusively as strangers to other people. This is how Tocqueville—rather pessimistically—describes us: Each, standing apart, is like a stranger to the destiny of others; his children and personal friends forming for him the entire human race. As for the remainder of his fellow citizens, he is beside them, but he does not see them. He touches them, but he does not feel them. He exists only in and for himself."
+    },
+    {
+     "letter": "K",
+     "text": "The last sentence but one is as apt a summary as one could hope to come by of how each of us functions in the modern economy: \"He touches them, but he does not feel them.\""
+    },
+    {
+     "letter": "L",
+     "text": "This is the greatest challenge facing defenders of free trade. It's exceedingly difficult for human beings to feel gratitude toward strangers, and the global marketplace that has made us so rich has also made us strangers to one another. Our brains are hardwired for tribal life, and tribes do not take kindly to strangers. Impressing a sense of dependence upon and gratitude toward foreign strangers is therefore an uphill task."
+    },
+    {
+     "letter": "M",
+     "text": "If free-traders are going to win policy arguments in the future, they'll have to find a way of forging bonds of affection between American consumers and foreign producers. Only by de-anonymizing the men and women who supply us with the goods and services we enjoy from overseas and by creating a sense of solidarity and relationship across borders that transcends economic interest can free trade win the day. Otherwise, the inborn biological upper hand that protectionists have in the form of nationalist solidarity is bound to win the day at the ballot box."
+    }
+   ],
+   "statements": [
+    {
+     "no": 36,
+     "stem": "People became more and more reliant on others for basic needs as they entered the modern world even though they might feel less so.",
+     "options": [],
+     "answer": "G",
+     "explain": {
+      "锚点": "现代世界中越依赖越不自知",
+      "定位": "Each person became more and more dependent on others for their basic needs. And yet,\nrobbed of the engagement with our neighbors and with our local communities that our\nancestors were forced into by circumstance, we feel ourselves to be more and more\nindependent of one another. As we become more and more dependent on others, we become\nless and less conscious of our dependence on others. This is the paradox of trade in the\nmodern world.\n每个人对他人满足自己基本需求的依赖越来越深。然而，我们被剥夺了先祖因环境所迫而与\n邻里和本地社区的日常往来，反而觉得自己越来越独立。我们对他人越发依赖，却越发意识\n不到这种依赖。这就是现代世界贸易的悖论。",
+      "改写": "reliant on others for basic needs as they entered the modern world ↔\nEach person became more and more dependent on others for their basic needs\n同义词替换\neven though they might feel less so ↔\nwe become less and less conscious of our dependence on others\n感觉与意识的同义替换",
+      "辨邻": "H 本段强调 we do not feel dependent on these strangers for our way of life，只描\n述 不觉得依赖 的结果，并未把 越发依赖 与 越发不自知 直接对偶起来，缺了题干要求\n的对偶反差。\nwe do not feel dependent on these strangers for our way of life\n在 贸 易 话 题 上 ,富 有 成 效 的 辩 论 可 能 是 可 行 的 ,这 与 讨 论 其 他 问 题 时 常 见 的 相 互 谴 责 形 成 对 比 。"
+     }
+    },
+    {
+     "no": 37,
+     "stem": "On the topic of trade, productive debates might be possible, in contrast to the familiar mutual condemnation in discussing other issues.",
+     "options": [],
+     "answer": "C",
+     "explain": {
+      "锚点": "贸易话题上可能出现富有成效的辩论",
+      "定位": "Fruitful debates might actually take place in this area, as opposed to the familiar ritual we've\nbecome accustomed to of condemnation met with counter-condemnation.\n在这一领域可能真的会发生富有成果的辩论，而非我们已习惯的那种彼此谴责对彼此谴责的\n老套路。\neven though they might feel less so.\ncondemnation in discussing other issues.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "productive debates might be possible ↔ Fruitful debates might actually take place in this area\nproductive 与 fruitful 同义\nfamiliar mutual condemnation in discussing other issues ↔\nfamiliar ritual we've become accustomed to of condemnation met with counter-condemnation\nmutual 与 met with counter 同构",
+      "辨邻": "B 本段只断言 trade is a rare exception 并提到 substantial, thought-out policy\nproposals on both sides，并未说 富有成效的辩论 可能发生，缺了陈述句的核心\n动作。\ntrade is a rare exception\n我 们 感 到 比 实 际 拥 有 的 更 大 的 独 立 性 ,因 为 金 钱 使 我 们 能 够 在 不 建 立 任 何 关 系 的 情 况 下 购 买\n物 品 。"
+     }
+    },
+    {
+     "no": 38,
+     "stem": "We feel greater independence than we actually possess because money allows us to buy things without building any relationships.",
+     "options": [],
+     "answer": "I",
+     "explain": {
+      "锚点": "金钱让我们买东西无须建立关系",
+      "定位": "No relationship has to be built before an exchange can take place. Simply agree on a price,\nand you can have any goods you wish without taking a second thought for the human being\ninvolved on the other side of the transaction. In this way, money makes us feel more\nindependent than we actually are.\n在交易发生前不必先建立任何关系。只要在价格上达成一致，你就能不再为交易另一端的那\n个人多想一秒地买到任何想要的商品。正因如此，金钱让我们觉得自己比实际更独立。",
+      "改写": "greater independence than we actually possess ↔\nmoney makes us feel more independent than we actually are\n形容词转名词的名词化\nmoney allows us to buy things without building any relationships ↔\nNo relationship has to be built before an exchange can take place\n否定与无须的等值改写",
+      "辨邻": "G 本段 we feel ourselves to be more and more independent of one another 描述\n的是 自感独立 的悖论，但归因于 robbed of the engagement with our\nneighbors，没把原因落到 金钱 与 无须建立关系 这两件事上，缺了题干指明的机制。\nwe feel ourselves to be more and more independent of one another\n当 今 贸 易 的 问 题 源 于 误 解 而 非 金 钱 。"
+     }
+    },
+    {
+     "no": 39,
+     "stem": "The trouble with today's trade stems from misconceptions rather than money.",
+     "options": [],
+     "answer": "D",
+     "explain": {
+      "锚点": "今日贸易的麻烦在于错误观念而非金钱",
+      "定位": "Strange as it might sound, the problem with trade in the modern world isn't a matter of dollars\nand cents. It's a matter of false consciousness.\n听起来或许奇怪，但现代世界中贸易的问题并不是金钱的问题，而是错误意识的问题。",
+      "改写": "stems from misconceptions rather than money ↔\nthe problem with trade in the modern world isn't a matter of dollars and cents. It's a matter of\nfalse consciousness\n并行的双重等值",
+      "辨邻": "I 本段确实大量讨论 money makes us feel more independent than we actually\nare，但讨论的是 金钱如何造成错觉 的具体机制，并未做出 不是金钱而是错误意识 这\n一总论判断，缺了题干的反衬结构。\nMoney allows us to purchase the work of others without giving any thought to them as\nhuman beings\n为 了 使 他 们 的 论 点 占 上 风 ,自 由 贸 易 的 倡 导 者 必 须 努 力 在 国 内 消 费 者 和 海 外 生 产 者 之 间 建 立 情 感\n纽 带 。"
+     }
+    },
+    {
+     "no": 40,
+     "stem": "For their arguments to prevail, advocates of free trade must try to forge bonds of affection between consumers at home and producers overseas.",
+     "options": [],
+     "answer": "M",
+     "explain": {
+      "锚点": "自由贸易倡导者须锻造情感纽带",
+      "定位": "If free-traders are going to win policy arguments in the future, they'll have to find a way of\nforging bonds of affection between American consumers and foreign producers.\n若自由贸易者想在未来赢得政策争论，他们就必须设法在美国消费者与外国生产者之间锻造\n起情感纽带。",
+      "改写": "For their arguments to prevail ↔ If free-traders are going to win policy arguments in the future\n目的与条件结构等价\nforge bonds of affection between consumers at home and producers overseas ↔\nforging bonds of affection between American consumers and foreign producers\n短语字面同义",
+      "辨邻": "L 本段确实指出 This is the greatest challenge facing defenders of free trade，但只\n是 陈述困难，没有把 必须锻造情感纽带 这一对策亮出来；题干要求的是 必须做的\n事，对策段在后一段。\nThis is the greatest challenge facing defenders of free trade\nconsumers at home and producers overseas.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\n根 据 Tocqueville的 观 点 ,与 我 们 的 祖 先 不 同 ,我 们 和 与 我 们 进 行 贸 易 的 人 彼 此 陌 生 。"
+     }
+    },
+    {
+     "no": 41,
+     "stem": "According to Tocqueville, unlike our ancestors, we and the people we do trade with are strangers to each other.",
+     "options": [],
+     "answer": "J",
+     "explain": {
+      "锚点": "据托克维尔我们与交易对象互为陌生人",
+      "定位": "By and large, when we trade, we trade with strangers; when we vote, we vote for strangers;\nwhen we watch, read, or listen to stories, the tellers of the tales are strangers. As opposed to\nthe ancestors Tocqueville compares us to, we do not know the people with whom we have to\ndo, in either the economic or the political sphere.\n总体而言，我们交易时是在与陌生人交易，投票时是在为陌生人投票，看书听故事时讲故事\n的人也是陌生人。与托克维尔所比照的先祖不同，无论在经济还是政治领域，我们都不认识\n与之打交道的人。",
+      "改写": "unlike our ancestors ↔ As opposed to the ancestors Tocqueville compares us to\n对照前置词等价\nwe and the people we do trade with are strangers to each other ↔\nwhen we trade, we trade with strangers\n短语等值改写",
+      "辨邻": "F 本段是托克维尔对 原始社会面对面合作 的描述，是题干所说 我们 的对立面（先祖 而\n非 现代我们）。题干主语是 我们与交易对象是陌生人，与本段方向相反。\nas soon as a man begins to deal with common affairs in public, he begins to perceive that he is not\nso independent of his fellow men\nK 本段仅以一句 He touches them, but he does not feel them 作总结，并未直接陈述\n我们与交易对象是陌生人 这一事实，只是上一段论断的浓缩；完整论断在前一段。\nHe touches them, but he does not feel them\n在 原 始 社 会 中 ,人 们 必 须 主 要 依 靠 自 己 来 满 足 个 人 需 求 。"
+     }
+    },
+    {
+     "no": 42,
+     "stem": "In primitive societies, people had to rely mostly on themselves to meet their personal needs.",
+     "options": [],
+     "answer": "E",
+     "explain": {
+      "锚点": "原始社会主要靠自己满足个人需求\neach other.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "In primitive societies, he notes, the division of labor was as yet undeveloped for the most\npart, requiring each person, family, or tribe to be relatively independent when it came to\nmeeting their own basic material needs. Men built their own dwellings, farmed their own\nland, tended to their own livestock. This is not to deny that basic forms of trade took place,\nbut, for the most part, our primitive ancestors lived fairly self-reliant, if crushingly poor, lives.\n他指出，在原始社会中，分工尚未发达，这要求每个人、每个家庭或部落在满足自身基本物\n质需求时相对独立。人们自己盖屋、自己耕地、自己照料牲畜。这并不是否认基本形式的贸\n易存在，但总体而言，我们的原始祖先过着虽然极度贫穷却相当自给自足的生活。",
+      "改写": "In primitive societies ↔\nIn primitive societies, he notes, the division of labor was as yet undeveloped\n短语字面同义\nrely mostly on themselves to meet their personal needs ↔\nrequiring each person, family, or tribe to be relatively independent when it came to meeting\ntheir own basic material needs\n同根改写",
+      "辨邻": "F 本段引用 as soon as a man begins to deal with common affairs in public, he\nbegins to perceive that he is not so independent of his fellow men as he had\nfirst imagined，是在说 先民如何意识到对他人的依赖，而题干要的是 主要靠自己 的\n事实陈述。视角相反。\nhe is not so independent of his fellow men as he had first imagined\n美 国 家 庭 中 很 少 有 商 品 在 制 造 和 销 售 过 程 中 不 依 赖 国 外 的 人 。"
+     }
+    },
+    {
+     "no": 43,
+     "stem": "Few commodities in American homes are not reliant on people abroad in the process of manufacture and sale.",
+     "options": [],
+     "answer": "H",
+     "explain": {
+      "锚点": "美国家庭几乎没有商品的生产销售不依赖国外的人",
+      "定位": "There is scarcely a single commodity in any American household that isn't dependent for its\nmanufacture and sale, through one supply chain or another, on scores of different people\nspread out across the entire globe.\n美国家庭中几乎没有任何一件商品，在其生产和销售上不通过这样或那样的供应链依赖于分\n布在全球各地的成百上千的人。\nand sale.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "改写": "Few commodities in American homes are not reliant on people abroad ↔\nThere is scarcely a single commodity in any American household that isn't dependent\n双重否定结构等值\nin the process of manufacture and sale ↔\ndependent for its manufacture and sale, through one supply chain or another\n短语字面同义",
+      "辨邻": "M 本段虽提到 the men and women who supply us with the goods and services we\nenjoy from overseas，但讲的是 自由贸易者必须做的事，是行动建议，而非 几乎没\n有商品独立于海外 的事实陈述，视角不对。\nde-anonymizing the men and women who supply us with the goods and services we enjoy\nfrom overseas\n保 护 主 义 者 通 过 提 及 国 内 生 产 者 和 社 区 遭 受 的 损 失 来 反 对 自 由 贸 易 。"
+     }
+    },
+    {
+     "no": 44,
+     "stem": "Protectionists argue against free trade by referring to the losses suffered by domestic producers and communities.",
+     "options": [],
+     "answer": "A",
+     "explain": {
+      "锚点": "保护主义者拿国内生产者与社区受损做论据",
+      "定位": "Protectionists point to the domestic producers who've paid the price for this globalized\neconomy in the form of lost livelihoods and hollowed-out communities.\n保护主义者指出，那些国内生产者已经为这种全球化经济付出了代价，表现为生计的丧失和\n社区的空心化。",
+      "改写": "Protectionists argue against free trade by referring to the losses suffered by domestic producers and\ncommunities\n↔\nProtectionists point to the domestic producers who've paid the price for this globalized\neconomy in the form of lost livelihoods and hollowed-out communities\n动词名词化加场景等值\n让 人 们 对 海 外 的 陌 生 人 产 生 依 赖 感 和 感 激 之 情 是 极 其 困 难 的 。"
+     }
+    },
+    {
+     "no": 45,
+     "stem": "It is extremely hard to make people feel dependent on and grateful to strangers overseas.",
+     "options": [],
+     "answer": "L",
+     "explain": {
+      "锚点": "让人依赖并感激海外陌生人极其困难\ncommunities.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+      "定位": "This is the greatest challenge facing defenders of free trade. It's exceedingly difficult for\nhuman beings to feel gratitude toward strangers, and the global marketplace that has made us\nso rich has also made us strangers to one another. Our brains are hardwired for tribal life, and\ntribes do not take kindly to strangers. Impressing a sense of dependence upon and gratitude\ntoward foreign strangers is therefore an uphill task.\n这是自由贸易捍卫者所面临的最大挑战。让人类对陌生人心怀感激极其困难，而让我们如此\n富有的全球市场恰恰也让我们彼此沦为陌生人。我们的大脑天生为部落生活而设，而部落不\n会善待陌生人。因此，要让人们感到对外国陌生人的依赖与感激是一件极为艰难的事。",
+      "改写": "extremely hard to make people feel dependent on and grateful to strangers overseas ↔\nImpressing a sense of dependence upon and gratitude toward foreign strangers is therefore an\nuphill task\n习语与具体短语等值",
+      "辨邻": "M 本段是 they'll have to find a way of forging bonds of affection 的对策段，没有正\n面陈述 让人依赖并感激陌生人极难 这一事实判断；难度判断在前一段。\nthey'll have to find a way of forging bonds of affection between American consumers and\nforeign producers\nJ 本段集中讲 when we trade, we trade with strangers 的陌生现状，是 难度 的前因，\n而非难度结论本身；结论在后一段。\nwhen we trade, we trade with strangers\nPARAGRAPH MAP · 段落主旨图\n13 个 段 落 各 讲 了 什 么\n逐段一句主旨 + 该段最具区分度的「信息指纹」，是逐句回扫定位的工作台。\nA 开门点题：自由贸易在民粹派与古典自由派之间分歧明显。自由贸易派强调免税贸易\n给消费者带来的好处与对贫困的缓解，保护主义派强调国内生产者和社区因全球化付\n出的代价。\n信息指纹  保护主义派立论\nB 在保守派内战常常沦为部落式对骂时，贸易议题罕见地存在双方都有深思熟虑政策主\n张的局面。\n信息指纹  贸易议题是例外\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nC 在贸易话题上，自由派与民粹派有真正交流思想的机会，与平时彼此谴责的套路截然\n不同。\n信息指纹  富有成效的辩论\nD 提出本文核心论点：现代贸易问题不是金钱问题，而是错误意识的问题；这一观察最\n早由托克维尔在 1840 年提出。\n信息指纹  错误意识不是金钱\nE 回顾托克维尔的历史观察：原始社会分工尚未发达，个人、家庭或部落基本要自给自\n足地满足自身物质需求。\n信息指纹  原始社会自给自足\nF 原始社会经济政治组织本地化、面对面，让先民始终感到对他人的依赖；托克维尔指\n出与人共事会发现自己并不那么独立。\n信息指纹  面对面感知相互依赖\nG 现代社会分工蔓延，每个人对他人的依赖越来越深；但因失去了与邻里的日常接触，\n反而感觉自己越来越独立——这就是现代贸易的悖论。\n信息指纹  越依赖越无觉\nH 错误意识扰乱了自由贸易辩论：美国家庭里几乎没有商品的生产销售不依赖全球各地\n的劳动者，但人们并不觉得自己依赖这些陌生人，也极少心存感激。\n信息指纹  几乎无商品独立于全球供应链\nI 第一个原因——金钱。金钱让我们无需建立关系就能买到他人劳动成果，因而让我们\n误以为自己比实际更独立。\n信息指纹  金钱制造独立错觉\nJ 第二个原因——匿名。现代性让我们与之打交道的对象大多是陌生人；托克维尔悲观\n地形容每个人都像他人命运的陌生人。\n信息指纹  匿名作为第二根源\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nK 用托克维尔倒数第二句作为对现代经济中个体处境的浓缩概括。\n信息指纹  触而不感的引用\nL 这是自由贸易捍卫者面临的最大挑战：让人类对陌生人心存感激极其困难，而全球市\n场恰恰让我们彼此成为陌生人；我们的大脑天生为部落生活而设。\n信息指纹  对陌生人感激极难\nM 出路：自由贸易者必须为本国消费者与海外生产者之间锻造情感纽带，去匿名化、\n构建跨国团结感，否则保护主义者凭借民族团结感这一与生俱来的优势会在选票上\n获胜。\n信息指纹  锻造跨国情感纽带\nSENTENCE INSIGHTS · 句子精讲\n34 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nTrade is one of the policy areas where the hostility that exists between populists(⺠\n粹主义者) and classical liberals is most visible.\nA段，第1句\nFree-traders point to the undeniable good that tariff-free trade has done for\nconsumers across the world and to the observable alleviation of poverty in corners\nof the world where previously closed markets have been opened up.\nA段，第2句\nProtectionists point to the domestic producers who've paid the price for this\nglobalized economy in the form of lost livelihoods and hollowed-out communities.\nA段，第3句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nConsequently, trade as a topic of discussion provides an opportunity for liberals\nand populists to have a real meeting of minds.\nC段，第1句\nFruitful debates might actually take place in this area, as opposed to the familiar\nritual we've become accustomed to of condemnation met with counter-\ncondemnation.\nC段，第2句\nStrange as it might sound, the problem with trade in the modern world isn't a\nmatter of dollars and cents.\nD段，第1句\nTracking the economic development of mankind from primitive to modern\nsocieties, Tocqueville observed a paradox unfolding over the centuries as\neconomic realities and human experience of those realities strayed further and\nfurther from each other.\nE段，第1句\nIn primitive societies, he notes, the division of labor was as yet undeveloped for\nthe most part, requiring each person, family, or tribe to be relatively independent\nwhen it came to meeting their own basic material needs.\nE段，第2句\nThis is not to deny that basic forms of trade took place, but, for the most part, our\nprimitive ancestors lived fairly self-reliant, if crushingly poor, lives.\nE段，第4句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/long-reading · VIP 年卡限时 29 元（⽴省 70 元）\nAs Tocqueville notes, \"as soon as a man begins to deal with common affairs in\npublic, he begins to perceive that he is not so independent of his fellow men as he\nhad first imagined, and that in order to obtain their support he must often lend\nthem his cooperation.\"\nF段，第2句\nEach person became more and more dependent on others for their basic needs.\nG段，第2句\nAnd yet, robbed of the engagement with our neighbors and with our local\ncommunities that our ancestors were forced into by circumstance, we feel\nourselves to be more and more independent of one another.\nG段，第3句\nAs we become more and more dependent on others, we become less and less\nconscious of our dependence on others.\nG段，第4句\nThere is scarcely a single commodity in any American household that isn't\ndependent for its manufacture and sale, through one supply chain or another, on\nscores of different people spread out across the entire globe.\nH段，第2句\nBut as Tocqueville already foresaw in 1840, we do not feel dependent on these\nstrangers for our way of life.\nH段，第3句\nMoney allows us to purchase the work of others withou"
+     }
+    }
+   ],
+   "title_parts": [
+    "The Free-Trade Paradox"
+   ]
+  },
+  "reading": [
+   {
+    "title": "Passage One",
+    "paragraphs": [
+     "There are hundreds of personality quizzes online that assert they can ascertain whether the right or left half of your brain is dominant. Left-brained people are supposedly logical and excel at language and math while right-brained people are more imaginative, emotionally intelligent and skilled with spatial reasoning. There's just one problem: That's not how brains work.",
+     "Popular science enthusiasts sort of took this idea and ran with it, and it's become woven in popular culture now, and it's not going away.",
+     "Despite this enduring belief, there's no such thing as being \"right-brained\" or \"left-brained\". Whether you're someone who tends more towards creativity or logic has nothing to do with one hemisphere of your brain being dominant over the other. But the actual science of how the two halves of our brains work together is sometimes stranger than fiction.",
+     "The human brain is divided into two hemispheres, the left and right. In all vertebrate(脊椎的) animals, the right hemisphere controls the left side of the body and vice versa. And scientists have long known, thanks to the behaviors of patients who suffered brain injuries, that different areas of the brain do different things.",
+     "But many scientists struggled with this idea, because the very suggestion that the left and right halves of the brain operate differently disrupted the idea that nature tends toward perfect symmetry.",
+     "Work by neuroscientists(神经科学家) has revealed the importance of different hemispheres of the brain for different activities. However, their research quickly saw some misinterpretations in the general public: Some presumed creative people must be right-brained and logical people left-brained. It is proven that not only is personality unrelated to the different halves of the brain, but people aren't really right- or left-brained to begin with. The idea that we have left-dominant people and right-dominant people, and that this is related to personality, is categorically false. That's never been supported in the neuroscience community. Neuroscientists don't believe that and never have.",
+     "What scientists learned is that there are really important differences between the left hemisphere and the right hemisphere. It's just that they have nothing to do with personality or whether cognitive strategy is more logical or free spirited or creative. While researchers have shown the limitations of how the hemispheres of our brains influence our lives, it's not difficult to understand the appeal of such ideas. People are endlessly fascinated by themselves and their friends, and the subtle differences in how people think about the world are really meaningful to them. When you come up with an online quiz that tells us something about ourselves, we're drawn to that. It's irresistible. But you have to take it with an enormous grain of salt."
+    ],
+    "questions": [
+     {
+      "no": 46,
+      "stem": "What do numerous personality quizzes online claim they are able to do?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Distinguish between the two hemispheres of one's brain."
+       },
+       {
+        "letter": "B",
+        "text": "Determine whether one is left-brained or right-brained."
+       },
+       {
+        "letter": "C",
+        "text": "Tell if one is more of a linguist or of a mathematician."
+       },
+       {
+        "letter": "D",
+        "text": "Ascertain how one's brain performs different tasks."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "What do numerous personality quizzes online claim they are able to do? 是 What 引\n导的事实性提问，问\"quizzes 声称做什么\"，可直接回原文找事实陈述。",
+       "拆句": "题干主干 What do…quizzes…claim they are able to do?，What 作 do 的宾语，they\nare able to do 是 claim 的宾语从句；结构平铺，无陷阱。",
+       "定位": "There are hundreds of personality quizzes online that assert they can ascertain whether the\nright or left half of your brain is dominant.\n网络上有成百上千的性格测试，宣称它们能够查明你的左半脑还是右半脑占主导。",
+       "选项": "A) 偷换概念\nDistinguish between the two hemispheres of one's brain 说的是\"区分大脑的两个半\n球\"——这是解剖事实而非测试声称的本事，与原文承诺的\"判断哪边占主导\"不同。\nB) ✓ 正确\nascertain whether the right or left half of your brain is dominant ↔\nDetermine whether one is left-brained or right-brained\nB 项把定位句改写成\"判断一个人是左脑型还是右脑型\"，与预判一致，且严格落在 P1 首\n句的字面承诺范围内。\nC) 答非所问\nTell if one is more of a linguist or of a mathematician 取自 excel at language and\nmath 的延伸描述，是\"左脑型人\"的衍生特征，而非测试本身宣称要做的事。\nD) 张冠李戴\nAscertain how one's brain performs different tasks 的内容来自 different areas of\nthe brain do different things，那是科学界的事实，不是\"测试\"声称要做的；动词\nAscertain 虽与原文同词，但宾语错配。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n作 者 说 什 么 有 时 比 小 说 更 离 奇 ?\nA) 大脑的一个半球如何影响创造力。 B) 我们大脑的两半如何交替工作。\nC) 我们大脑的两个半球如何合作。 D) 大脑的一半如何主导另一半。"
+      }
+     },
+     {
+      "no": 47,
+      "stem": "What does the author say is sometimes stranger than fiction?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "How one hemisphere of the brain impacts creativity."
+       },
+       {
+        "letter": "B",
+        "text": "How the two halves of our brains work alternately."
+       },
+       {
+        "letter": "C",
+        "text": "How the two hemispheres of our brains cooperate."
+       },
+       {
+        "letter": "D",
+        "text": "How one half of the brain dominates the other."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What does the author say is sometimes stranger than fiction? 问作者明说的内容，是\n对原文一句话的事实复现。",
+       "拆句": "题干主干 What does the author say is…?，What 是表语补足语，is sometimes stranger\nthan fiction 修饰 What 指向的具体事物；结构简单。",
+       "定位": "But the actual science of how the two halves of our brains work together is sometimes\nstranger than fiction.\n但关于我们大脑两个半球如何协同运作的真实科学，有时比小说还要离奇。",
+       "选项": "A) 偷换概念\nHow one hemisphere of the brain impacts creativity 关注\"某一个半脑对创造力的影\n响\"，定位句强调的是\"两半协同\"，主体数量不符；creativity 也是从前文带过来的旁支\n话题。\nB) 偷换概念\nHow the two halves of our brains work alternately 把 work together 改成 work\nalternately（轮流工作），意思完全不同——一个是同时合作，一个是交替使用。\nC) ✓ 正确\nthe two halves of our brains work together ↔ the two hemispheres of our brains cooperate\nC 项把 \"halves…work together\" 替换成 \"hemispheres…cooperate\"，是定位句的等\n值改写。\nD) 与原文相反\nHow one half of the brain dominates the other 正是文章一开头就否定的\"左右脑主\n导说\"，与定位句乃至全文立场相反。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n为 什 么 许 多 科 学 家 难 以 认 可 大 脑 不 同 区 域 做 不 同 事 情 这 一 观 点 ?\nA) 它与大脑两个半球对称的假设相矛盾。 B) 它否定了宇宙一直以一致方式演化的观点。\nC) 它与大脑左右两半共同工作的说法相冲突。 D) 它打破了大脑右半球控制身体左侧的观点。"
+      }
+     },
+     {
+      "no": 48,
+      "stem": "Why did many scientists have difficulty endorsing the idea that different areas of the brain do different things?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It contradicts the assumption that the two hemispheres of the brain are symmetrical."
+       },
+       {
+        "letter": "B",
+        "text": "It dismisses the view that the universe has been evolving in a consistent manner."
+       },
+       {
+        "letter": "C",
+        "text": "It is in conflict with the suggestion that the left and right halves of the brain work together."
+       },
+       {
+        "letter": "D",
+        "text": "It disrupts the idea that the right hemisphere of the brain controls the left side of the body."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "Why did many scientists have difficulty endorsing the idea…? 问原因，且原因通常在\n原文同句以 because/since 给出。",
+       "拆句": "题干主干 Why did many scientists have difficulty endorsing the idea…?，that\ndifferent areas of the brain do different things 是 idea 的同位语从句，解释 idea 内\n容；理解关键是 endorsing=\"赞同/接受\"，不是\"支持\"商业意味。",
+       "定位": "But many scientists struggled with this idea, because the very suggestion that the left and\nright halves of the brain operate differently disrupted the idea that nature tends toward\nperfect symmetry.\n但许多科学家难以接受这个观点，因为\"大脑左右半球运作方式不同\"这一论断本身就动摇\n了\"自然界趋向完美对称\"的观念。",
+       "选项": "A) ✓ 正确\ndisrupted the idea that nature tends toward perfect symmetry ↔\ncontradicts the assumption that the two hemispheres of the brain are symmetrical\nA 项把\"动摇自然对称预设\"这一动作改写为\"与左右脑对称的预设相矛盾\"，二者在本语境\n下指代同一观念，定位句即等于 A 项。\nB) 无中生有\nIt dismisses the view that the universe has been evolving in a consistent manner\n把对象从\"自然对称\"扩展为\"宇宙演化方式\"，原文未涉及宇宙演化的话题。\nC) 张冠李戴\nIt is in conflict with the suggestion that the left and right halves of the brain\nwork together 把矛盾对象说成\"两半脑协同\"，但原文中科学家排斥的不是\"协同\"，而\n是\"对称\"预设；况且\"协同\"是 P3 的肯定观点，本身不会被科学家抗拒。\nD) 张冠李戴\nIt disrupts the idea that the right hemisphere of the brain controls the left side of\nthe body 取自 P4 的解剖事实，是脊椎动物的客观规律，不可能被科学家抗拒；动词\ndisrupts 虽与原文同词，宾语却换错。\ndifferent things?\nA) It contradicts the assumption that the two hemispheres of the brain are symmetrical.\nB) It dismisses the view that the universe has been evolving in a consistent manner.\nC) It is in conflict with the suggestion that the left and right halves of the brain work together.\nD) It disrupts the idea that the right hemisphere of the brain controls the left side of the body.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n根 据 文 章 ,神 经 科 学 家 长 期 以 来 拒 绝 接 受 什 么 观 点 ?\nA) 存在具有不同性格的左脑主导型和右脑主导型的人。 B) 大脑左右半球之间存在明显差异。\nC) 一个人的性格与大脑的不同半球几乎无关。 D) 大脑的不同区域负责不同的活动。"
+      }
+     },
+     {
+      "no": 49,
+      "stem": "What belief have neuroscientists long rejected according to the passage?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "There are left-dominant people and right-dominant people with different personalities."
+       },
+       {
+        "letter": "B",
+        "text": "There are noticeable differences between the left and right hemispheres of the brain."
+       },
+       {
+        "letter": "C",
+        "text": "One's personality is hardly related to the different halves of the brain."
+       },
+       {
+        "letter": "D",
+        "text": "Different areas of the brain are responsible for different activities."
+       }
+      ],
+      "answer": "A",
+      "explain": {
+       "判型": "What belief have neuroscientists long rejected according to the passage? 问\"哪个观\n念被拒\"，是对原文一处明确表态的复现。",
+       "拆句": "题干主干 What belief have neuroscientists long rejected…?，long 修饰 rejected 表\"长\n久以来一直拒绝\"；现在完成时 + long，强调持续否定，是定位句的语气信号。",
+       "定位": "The idea that we have left-dominant people and right-dominant people, and that this is related\nto personality, is categorically false. That's never been supported in the neuroscience\ncommunity. Neuroscientists don't believe that and never have.\n\"存在左脑主导型人和右脑主导型人、并且这与人格有关\"这一观念是完全错误的。神经科学\n界从未支持过这种说法。神经科学家不相信这种说法，也从未相信过。",
+       "选项": "A) ✓ 正确\nwe have left-dominant people and right-dominant people, and that this is related to personality\n↔ There are left-dominant people and right-dominant people with different personalities\nA 项就是定位句被 categorically false / never been supported 否定的那个具体观念，\n与预判一致。\nB) 与原文相反\nThere are noticeable differences between the left and right hemispheres of the\nbrain 是 there are really important differences between the left hemisphere and\nthe right hemisphere 明确肯定的事实，神经科学界并不拒斥它。\nC) 与原文相反\nOne's personality is hardly related to the different halves of the brain 正是作者本\n人和神经科学界所持的立场（人格与左右脑无关），不是他们\"长期拒绝\"的观念。\nD) 与原文相反\nDifferent areas of the brain are responsible for different activities 是 different\nareas of the brain do different things 的同义改写，是科学界共识，不可能被\"长期\n拒绝\"。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\n对 于 告 诉 我 们 一 些 关 于 自 己 信 息 的 在 线 测 试 ,我 们 被 建 议 做 什 么 ?\nA) 质疑其权威性。 B) 审查其原创性。 C) 评估其受欢迎程度。 D) 质疑其可靠性。"
+      }
+     },
+     {
+      "no": 50,
+      "stem": "What are we advised to do with an online quiz that tells us something about ourselves?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Challenge its authority."
+       },
+       {
+        "letter": "B",
+        "text": "Scrutinize its originality."
+       },
+       {
+        "letter": "C",
+        "text": "Evaluate its popularity."
+       },
+       {
+        "letter": "D",
+        "text": "Question its reliability."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What are we advised to do…? 问作者给出的具体建议，原文末段必有对应明示。",
+       "拆句": "题干主干 What are we advised to do with an online quiz…?，that tells us something\nabout ourselves 是 quiz 的定语从句；advise sb. to do 的被动 are advised to do 是常见\n结构，注意 with 引出对象 \"对……怎么办\"。",
+       "定位": "When you come up with an online quiz that tells us something about ourselves, we're drawn\nto that. It's irresistible. But you have to take it with an enormous grain of salt.\n当出现一份告诉我们自身某些情况的网络测试时，我们会被吸引，难以抗拒。但你必须对它\n持极大的保留态度。",
+       "选项": "A) 过度推断\nChallenge its authority 暗示要去\"挑战其权威性\"，但原文只是建议保留态度、不轻信\n结论，并未要求与之对抗。\nB) 无中生有\nScrutinize its originality 让人去审查\"原创性\"，原文丝毫未涉及测试是否原创的问题。\nC) 答非所问\nEvaluate its popularity 评的是\"测试的流行程度\"，与作者给读者的\"个人如何对待结\n论\"的建议完全错位。\nD) ✓ 正确\ntake it with an enormous grain of salt ↔ Question its reliability\n把习语 take it with an enormous grain of salt 还原为字面意 question its\nreliability，与预判一致。\nSENTENCE INSIGHTS · 句子精讲\n13 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nThere are hundreds of personality quizzes online that assert they can ascertain\nwhether the right or left half of your brain is dominant.\n第1段，第1句\nDespite this enduring belief, there's no such thing as being \"right-brained\" or \"left-\nbrained\".\n第3段，第1句\nWhether you're someone who tends more towards creativity or logic has nothing\nto do with one hemisphere of your brain being dominant over the other.\n第3段，第2句\nBut many scientists struggled with this idea, because the very suggestion that the\nleft and right halves of the brain operate differently disrupted the idea that nature\ntends toward perfect symmetry.\n第5段，第1句\nHowever, their research quickly saw some misinterpretations in the general\npublic: Some presumed creative people must be right-brained and logical people\nleft-brained.\n第6段，第2句\nIt is proven that not only is personality unrelated to the different halves of the\nbrain, but people aren't really right- or left-brained to begin with.\n第6段，第3句\nWhat scientists learned is that there are really important differences between the\nleft hemisphere and the right hemisphere.\n第7段，第1句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nIt's just that they have nothing to do with personality or whether cognitive strategy\nis more logical or free spirited or creative.\n第7段，第2句\nWhile researchers have shown the limitations of how the hemispheres of our\nbrains influence our lives, it's not difficult to understand the appeal of such ideas.\n第7段，第3句\nWhen you come up with an online quiz that tells us something about ourselves,\nwe're drawn to that.\n第7段，第5句\nDetermine whether one is left-brained or right-brained.\n第46题，B\nWhat does the author say is sometimes stranger than fiction?\n第47题题干\nDifferent areas of the brain are responsible for different activities.\n第49题，D\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  66 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nhemisphere C 1\nn. 半球（地球的一半）\n本篇13 次 · 真题 18 句\npersonality B 1\nn. 个性\n本篇7 次 · 真题 46 句\nonline A 2\nadj. 在线的\n本篇4 次 · 真题 139 句\nneuroscientist C 1\nn. 神经科学家\n本篇3 次 · 真题 10 句\ntend B 1\nv. 倾向于，往往会\n本篇2 次 · 真题 170 句\nbelief B 1\nn. 相信\n本篇2 次 · 真题 85 句\ncreative B 1\nadj. 有创造力的\n本篇2 次 · 真题 65 句\ncreativity B 2\nn. 创造力\n本篇2 次 · 真题 45 句\nrelated B 1\nadj. 相关的\n本篇2 次 · 真题 39 句\nfiction B 2\nn. 小说\n本篇2 次 · 真题 21 句\ndisrupt C 1\nv. 扰乱;中断\n本篇2 次 · 真题 12 句\ndominant C 1\nadj. 占主导地位的\n本篇2 次 · 真题 12 句\nascertain C 1\nv. 查明\n本篇2 次 · 真题 8 句\nresearcher B 2\nn. 研究人员\n本篇1 次 · 真题 363 句\nauthor A 2\nn. 作者\n本篇1 次 · 真题 264 句\nimpact B 2\nn. 影响\n本篇1 次 · 真题 185 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nbehavior B 1\nn. 行为\n本篇1 次 · 真题 171 句\ncommunity A 2\nn. 社区\n本篇1 次 · 真题 163 句\nview A 2\nn. 观点，看法\n本篇1 次 · 真题 134 句\nclaim B 1\nv. 声称\n本篇1 次 · 真题 111 句\nsupport A 2\nv. 支持\n本篇1 次 · 真题 103 句\naccording B 1\nprep. 根据\n本篇1 次 · 真题 96 句\ncognitive C 1\nadj. 认知的\n本篇1 次 · 真题 85 句\ndespite B 1\nprep. 尽管\n本篇1 次 · 真题 77 句\nconflict B 2\nn. 冲突\n本篇1 次 · 真题 66 句\nquickly A 2\nadv. 快速地\n本篇1 次 · 真题 63 句\nstrategy B 2\nn. 策略\n本篇1 次 · 真题 63 句\ndetermine B 2\nv. 决定\n本篇1 次 · 真题 62 句\nperform B 1\nv. 执行\n本篇1 次 · 真题 61 句\nimportance B 1\nn. 重要性\n本篇1 次 · 真题 60 句\nsuffer B 1\nv. 遭受（痛苦、疾病、损失等）\n本篇1 次 · 真题 59 句\nreveal B 2\nv. 揭示\n本篇1 次 · 真题 54 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nstruggle B 1\nv. 奋斗\n本篇1 次 · 真题 54 句\noperate B 1\nv. 运转\n本篇1 次 · 真题 52 句\nappeal B 2\nv. 呼吁\n本篇1 次 · 真题 48 句\nresponsible B 1\nadj. 负责的\n本篇1 次 · 真题 40 句\nassert C 1\nv. 坚称\n本篇1 次 · 真题 34 句\nevolve B 2\nv. 逐渐发展;进化\n本篇1 次 · 真题 26 句\nmanner B 1\nn. 方式\n本篇1 次 · 真题 25 句\nnumerous B 2\nadj. 众多的，许多的\n本篇1 次 · 真题 25 句\nintelligent B 1\nadj. 聪明的\n本篇1 次 · 真题 24 句\ndifferently A 2\nadv. 不同地\n本篇1 次 · 真题 23 句\ndistinguish B 2\nv. 区分\n本篇1 次 · 真题 23 句\nconsistent B 2\nadj. 一致的\n本篇1 次 · 真题 21 句\ninjury B 1\nn. （身体）伤害，损伤\n本篇1 次 · 真题 21 句\nactual B 1\nadj. 真实的\n本篇1 次 · 真题 20 句\nreject B 2\nv. 拒绝接受\n本篇"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Passage Two",
+    "paragraphs": [
+     "One hundred thirty-five students, four teachers, one giant classroom: This is what 9th grade looks like at Westwood High School, in Mesa, Arizona's largest school system. There, an innovative teaching model has taken hold, and is spreading to other schools in the district and beyond.",
+     "Five years ago, faced with high teacher turnover and declining student enrollment, Westwood's leaders decided to try something different. Working with professors at Arizona State University's teachers college, they piloted a classroom model known as team teaching, which allows teachers to dissolve the walls that separate their classes across physical or grade divides.",
+     "The teachers share large groups of students—sometimes 100 or more—and rotate between group instruction, one-on-one interventions, small study groups, or whatever the teachers as a team agree is a priority that day. What looks at times like chaos is in fact a carefully orchestrated plan: Each morning, the Westwood teams meet to hammer out a personalized program for every student the team will focus on that day.",
+     "By giving teachers more opportunity to collaborate, Mesa's administrators hoped to fill staffing gaps and boost teacher morale and retention. Initial research suggests the gamble could pay off.",
+     "\"Teachers are doing fantastic things, but it's very rare a teacher walks into another room to see what's happening,\" said Andi Fourlis, superintendent of Mesa Public Schools. \"Our profession is so slow to advance because we are working in isolation.\"",
+     "Of course, overhauling teaching approaches can't fix all the frustrations teachers have, such as low pay, but early results from Mesa show team teaching may be helping to reverse low morale. In a survey of hundreds of the district's teachers, researchers found those who worked on teams reported greater job satisfaction, more frequent collaborations with colleagues, and more positive interactions with students.",
+     "Another benefit of teams, teachers say, is that they can help each other improve their instruction. During one planning session, English teacher Jeff Hall shared a performance appraisal with a science teacher: Her recent lecture on something she called \"the central dogma of biology\" had bewildered him and their other teammates.",
+     "\"If the science is too confusing for me, can you imagine the frustration you feel as kids?\" Hall said. But the science teacher, he said, wouldn't have known about the confusion on her own.",
+     "The model is not for everyone. Some teachers approached about volunteering for a team have said they prefer to work alone. Team teaching can also be a scheduling nightmare, especially at schools like Westwood where only some staff work in teams. There are also thorny questions like how to evaluate four teachers on the performance of 135 students. But for the time being, it seems to be working."
+    ],
+    "questions": [
+     {
+      "no": 51,
+      "stem": "What do we learn about team teaching from the passage?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It is generally conducted in classrooms without walls."
+       },
+       {
+        "letter": "B",
+        "text": "It allows students to choose teachers they favor most."
+       },
+       {
+        "letter": "C",
+        "text": "It prioritizes peer work over classroom instruction."
+       },
+       {
+        "letter": "D",
+        "text": "It is closely coordinated despite seeming confusion."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "题干 What do we learn about team teaching from the passage? 不含\ninfer/imply/main idea，问的是对 team teaching 的客观描述，属概括式细节。",
+       "拆句": "What do we learn about team teaching from the passage? 主干为 What...do we\nlearn，about team teaching 修饰 learn 的对象，from the passage 是来源状语，结构平\n铺直叙，无陷阱。",
+       "定位": "What looks at times like chaos is in fact a carefully orchestrated plan: Each morning, the\nWestwood teams meet to hammer out a personalized program for every student the team will\nfocus on that day.\n看上去时不时像一团乱麻的场面，实际上是经过精心编排的方案：每天清晨，Westwood\n的团队会碰头，为当天他们要重点关注的每个学生敲定一份个性化方案。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 偷换概念\nclassrooms without walls 把 dissolve the walls that separate their classes 的比喻当\n成物理上没有墙的教室，完全曲解原意。\nB) 无中生有\n文中从未提及让学生选择喜爱的教师；The teachers share large groups of students\n强调教师轮换而非学生选师。\nC) 偷换概念\n原文 rotate between group instruction, one-on-one interventions, small study\ngroups 把团体讲授与小组活动并列，并未说同伴协作优先于课堂讲授。\nD) ✓ 正确\nWhat looks at times like chaos is in fact a carefully orchestrated plan ↔\nIt is closely coordinated despite seeming confusion\n预判要求的看似混乱/实则编排两层语义，It is closely coordinated despite seeming\nconfusion 两层都覆盖，结构对应整齐。\n关 于 Westwood的 创 新 教 学 模 式 ,初 步 研 究 表 明 了 什 么 ?\nA) 它可能有助于提高教师薪酬。 B) 它可能会取得成功。 C) 它可能会降低总体成本。\nD) 它可能最终像一场赌博。"
+      }
+     },
+     {
+      "no": 52,
+      "stem": "What does initial research suggest regarding Westwood's innovative teaching model?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "It could help raise teachers' pay."
+       },
+       {
+        "letter": "B",
+        "text": "It could turn out to be a success."
+       },
+       {
+        "letter": "C",
+        "text": "It could cut down overall costs."
+       },
+       {
+        "letter": "D",
+        "text": "It could end up like a gamble."
+       }
+      ],
+      "answer": "B",
+      "explain": {
+       "判型": "题干 What does initial research suggest 直接索取研究的结论，属客观事实复述。",
+       "拆句": "What does initial research suggest regarding Westwood’s innovative teaching\nmodel? 主干是 What does initial research suggest，regarding... 引导对象状语，等同\nabout，结构清楚。",
+       "定位": "By giving teachers more opportunity to collaborate, Mesa's administrators hoped to fill\nstaffing gaps and boost teacher morale and retention. Initial research suggests the gamble\ncould pay off.\n通过让教师有更多协作机会，Mesa 的管理层希望补齐师资缺口、提升教师士气与留任率。\n初步研究显示这场赌博可能会奏效。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 与原文相反\noverhauling teaching approaches can’t fix all the frustrations teachers have,\nsuch as low pay 明确指出教学模式改革解决不了低薪问题，故团队教学不能 raise\nteachers’ pay。\nB) ✓ 正确\nInitial research suggests the gamble could pay off ↔ It could turn out to be a success\n预判要求 团队教学可能成功，It could turn out to be a success 与定位句语义、情态\n强度完全对齐。\nC) 无中生有\n全文未提及团队教学能降低总体成本；P4 谈的是士气、留任率与师资缺口，不是成本。\nD) 偷换概念\n原文 the gamble could pay off 中 gamble 仅是对 the model 的比喻指代，意为 这场\n赌博能赢；end up like a gamble 把赌博当成最终结果，等于说一切像赌博一样不确\n定，与原文积极语义相反。\n督 学 Andi Fourlis对 教 师 职 业 有 何 看 法 ?\nA) 除非教学模式得到彻底改革,否则士气无法提升。 B) 教师们实在太忙,无法去听同事的课。\nC) 由于教师之间缺乏协作,进展缓慢。 D) 教师们经常做出了不起的事情却无人注意。"
+      }
+     },
+     {
+      "no": 53,
+      "stem": "What did superintendent Andi Fourlis say about the teaching profession?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "Morale cannot be boosted until teaching models are overhauled."
+       },
+       {
+        "letter": "B",
+        "text": "Teachers are simply too busy to visit classes of their colleagues."
+       },
+       {
+        "letter": "C",
+        "text": "Progress is slow due to lack of collaboration among teachers."
+       },
+       {
+        "letter": "D",
+        "text": "Teachers often do fantastic things without being noticed."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "题干 What did superintendent Andi Fourlis say 直接索取人物原话观点，属观点细节。",
+       "拆句": "What did superintendent Andi Fourlis say about the teaching profession? 主干 What\ndid Andi Fourlis say，superintendent 同位语解释身份，about the teaching profession\n限定话题，结构无陷阱。",
+       "定位": "\"Teachers are doing fantastic things, but it's very rare a teacher walks into another room to see\nwhat's happening,\" said Andi Fourlis, superintendent of Mesa Public Schools. \"Our\nprofession is so slow to advance because we are working in isolation.\"\nMesa 公立学校负责人 Andi Fourlis 说：教师们正在做着了不起的事情，但教师走进另一\n间教室看看发生什么的情况非常少见。我们这个行业进步如此缓慢，是因为我们在孤立地\n工作。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 过度推断\n原文未提出 士气提升必须先 overhaul 教学模式 这一条件关系；P5 谈的是进步缓慢的\n原因，不是 morale 的前提条件。\nB) 偷换概念\n原文是 it’s very rare a teacher walks into another room，即极少发生，并未给出 too\nbusy 这一原因；选项擅自补充忙作为原因。\nC) ✓ 正确\nOur profession is so slow to advance because we are working in isolation ↔\nProgress is slow due to lack of collaboration among teachers\nC 完整保留 进步慢←孤立工作 的因果方向，且情态/极性与原文一致。\nD) 偷换概念\n原文 Teachers are doing fantastic things, but it’s very rare a teacher walks into\nanother room 的重点是 同行看不见，而非 不被注意；选项把同行无法观摩偷换为更宽\n泛的不被注意。\n作 者 引 用 英 语 教 师 Jeff Hall的 经 历 想 要 说 明 什 么 ?\nA) 英语教师和科学教师在完成各自任务时是互补的。 B) 文科教师完全困惑于理科教师所教的内容。\nC) 新的教学模式有助于让教师了解他们的教学是如何被接受的。\nD) 如果没有绩效评估,科学教师很难知道他们造成的困惑。"
+      }
+     },
+     {
+      "no": 54,
+      "stem": "What does the author want to show by citing English teacher Jeff Hall's experience?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "English teachers and science teachers are complementary in performing their tasks."
+       },
+       {
+        "letter": "B",
+        "text": "A teacher of arts and letters is completely puzzled by what a science teacher teaches."
+       },
+       {
+        "letter": "C",
+        "text": "The new teaching model helps inform the teacher how their instruction is received."
+       },
+       {
+        "letter": "D",
+        "text": "Science teachers will hardly know the confusion they create without a performance appraisal."
+       }
+      ],
+      "answer": "C",
+      "explain": {
+       "判型": "What does the author want to show by citing English teacher Jeff Hall’s experience?\n显式问作者用 Hall 的经历想说明什么，是典型例证目的题。",
+       "拆句": "What does the author want to show by citing English teacher Jeff Hall’s experience?\n主干 What does the author want to show，by citing... 现在分词作方式状语，\nexperience 是 citing 的逻辑宾语，结构无陷阱。",
+       "定位": "\"If the science is too confusing for me, can you imagine the frustration you feel as kids?\" Hall\nsaid. But the science teacher, he said, wouldn't have known about the confusion on her own.\nHall 说：如果这门科学对我都太难懂，你能想象孩子们会有多挫败吗？但他说，那位科学教\n师自己是不会知道这种困惑的。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 无中生有\n原文未谈英语老师与科学老师 互补；P7 谈的是 Hall 反馈听课感受，并非两人分工\n互补。\nB) 以偏概全\n原文只是 Hall 一人对一次讲座的反馈 Her recent lecture…had bewildered him and\ntheir other teammates，选项扩大为 a teacher of arts and letters is completely\npuzzled，并丢弃了 例证目的，停留在 例子叙述。\nC) ✓ 正确\nthe science teacher, he said, wouldn’t have known about the confusion on her own ↔\nhelps inform the teacher how their instruction is received\nEnglish teacher Jeff Hall shared a performance appraisal with a science teacher ↔\nThe new teaching model\n预判要求 团队让授课者得知讲授效果，C 项以 helps inform / how their instruction is\nreceived 完整对应。\nD) 偷换概念\n原文 Jeff Hall shared a performance appraisal 指 同伴反馈，并非 正式绩效考评\n（performance appraisal）作为评估制度；选项把它当成 没有正式考评就不知 这一条\n件，方向亦不对——原文重点在 团队让她知道，不是 没有正式考评她就不知道。\n作 者 认 为 实 施 新 教 学 模 式 的 难 题 之 一 是 什 么 ?\nA) 如何处理单独工作的教师。 B) 教学计划中应包含哪些内容。 C) 如何为团队招募志愿者。\nD) 如何评估每位教师的表现。"
+      }
+     },
+     {
+      "no": 55,
+      "stem": "What does the author think is one of the difficult problems in implementing the new teaching model?",
+      "options": [
+       {
+        "letter": "A",
+        "text": "What to do with teachers working alone."
+       },
+       {
+        "letter": "B",
+        "text": "What to include in teaching schedules."
+       },
+       {
+        "letter": "C",
+        "text": "How to recruit volunteers for a team."
+       },
+       {
+        "letter": "D",
+        "text": "How to assess each teacher's performance."
+       }
+      ],
+      "answer": "D",
+      "explain": {
+       "判型": "What does the author think is one of the difficult problems 索取作者列举的困难之\n一，属细节列举。",
+       "拆句": "What does the author think is one of the difficult problems in implementing the\nnew teaching model? 主干 What is one of the difficult problems；the author think\n是插入语；in implementing... 介词短语作后置定语，限定 problems 的范围。",
+       "定位": "There are also thorny questions like how to evaluate four teachers on the performance of\n135 students.\n还有一些棘手的问题，比如如何依据 135 名学生的成绩去评估四位教师。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）",
+       "选项": "A) 答非所问\n原文 Some teachers approached about volunteering for a team have said they\nprefer to work alone 只是说有人不愿参加，并未说要 拿独立工作者怎么办 这一难题；\n选项把现象包装成处理难题。\nB) 偷换概念\n原文 Team teaching can also be a scheduling nightmare 把 排课 描述为 难题，并非\n问 在课表里加什么内容；选项把 排课难 偷换为 加什么内容。\nC) 无中生有\n原文未把 招募志愿者 列为难题；Some teachers…prefer to work alone 是结果性描\n述，并未涉及 怎么招募。\nD) ✓ 正确\nhow to evaluate four teachers on the performance of 135 students ↔\nHow to assess each teacher’s performance\n原文 thorny questions 后 like 引出例子 evaluate four teachers，D 项保留了\nevaluate→assess 的核心语义，是列举项之一的标准改写。\nSENTENCE INSIGHTS · 句子精讲\n15 句 真 题 句 逐 层 精 讲\n下列真题句各有独立的句子解析页——中文翻译、结构树逐层拆解、成分与时态、考点讲\n解与真题高频词。点击句子进入完整解析。\nFive years ago, faced with high teacher turnover and declining student enrollment,\nWestwood's leaders decided to try something different.\n第2段，第1句\nWorking with professors at Arizona State University's teachers college, they\npiloted a classroom model known as team teaching, which allows teachers to\ndissolve the walls that separate their classes across physical or grade divides.\n第2段，第2句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nWhat looks at times like chaos is in fact a carefully orchestrated plan: Each\nmorning, the Westwood teams meet to hammer out a personalized program for\nevery student the team will focus on that day.\n第3段，第2句\n\"Teachers are doing fantastic things, but it's very rare a teacher walks into another\nroom to see what's happening,\" said Andi Fourlis, superintendent of Mesa Public\nSchools.\n第5段，第1句\nOf course, overhauling teaching approaches can't fix all the frustrations teachers\nhave, such as low pay, but early results from Mesa show team teaching may be\nhelping to reverse low morale.\n第6段，第1句\nDuring one planning session, English teacher Jeff Hall shared a performance\nappraisal with a science teacher: Her recent lecture on something she called \"the\ncentral dogma of biology\" had bewildered him and their other teammates.\n第7段，第2句\nThe model is not for everyone.\n第9段，第1句\nBut for the time being, it seems to be working.\n第9段，第5句\nIt allows students to choose teachers they favor most.\n第51题，B\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nIt could turn out to be a success.\n第52题，B\nMorale cannot be boosted until teaching models are overhauled.\n第53题，A\nTeachers are simply too busy to visit classes of their colleagues.\n第53题，B\nProgress is slow due to lack of collaboration among teachers.\n第53题，C\nTeachers often do fantastic things without being noticed.\n第53题，D\nScience teachers will hardly know the confusion they create without a performance\nappraisal.\n第54题，D\nHIGH-FREQUENCY · 真题高频词\n本 篇 出 现 的  58 个 英 语 六 级 真 题 高 频 词\n下列单词既在本篇真题中出现，又是 英语六级 历年真题的高频词（在该考试真题中出现\n的句子数均不少于 8）。每个词标注本篇 出现次数与该考试真题句频，点击可查看该词\n的释义、音标、词形与真题例句。\nteaching A 2\nn. 教学工作;教书\n本篇7 次 · 真题 27 句\nperformance B 1\nn. 表演\n本篇4 次 · 真题 98 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nconfusion B 2\nn. 困惑\n本篇3 次 · 真题 13 句\nauthor A 2\nn. 作者\n本篇2 次 · 真题 264 句\ncolleague B 1\nn. 同事\n本篇2 次 · 真题 84 句\napproach B 1\nv. 靠近，接近（在空间或时间上）\n本篇2 次 · 真题 59 句\nboost B 2\nv. 提高\n本篇2 次 · 真题 55 句\nstaff B 1\nn. 全体员工\n本篇2 次 · 真题 44 句\ncollaboration B 2\nn. 合作\n本篇2 次 · 真题 27 句\ninitial B 1\nadj. 最初的\n本篇2 次 · 真题 26 句\nprofession B 2\nn. 职业（尤指需要专门技能和培训的）\n本篇2 次 · 真题 20 句\ninnovative B 2\nadj. 创新的\n本篇2 次 · 真题 15 句\nfrustration B 2\nn. 挫败感\n本篇2 次 · 真题 12 句\nwould A 1\naux. （will 的过去式）将要，会\n本篇1 次 · 真题 568 句\nresearcher B 2\nn. 研究人员\n本篇1 次 · 真题 363 句\nbenefit B 1\nn. 好处\n本篇1 次 · 真题 244 句\nfocus B 1\nn. 重点\n本篇1 次 · 真题 200 句\nsystem A 2\nn. 系统\n本篇1 次 · 真题 176 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nsimply B 1\nadv. 仅仅，只不过\n本篇1 次 · 真题 119 句\nopportunity B 1\nn. 机会\n本篇1 次 · 真题 115 句\nprofessor B 1\nn. 教授（大学教师的最高职称）\n本篇1 次 · 真题 112 句\nphysical B 1\nadj. 身体的\n本篇1 次 · 真题 91 句\nlack B 1\nv. 缺少\n本篇1 次 · 真题 89 句\ndecline B 2\nv. 下降\n本篇1 次 · 真题 88 句\ndespite B 1\nprep. 尽管\n本篇1 次 · 真题 77 句\ndue B 1\nadj. 预期的\n本篇1 次 · 真题 70 句\npeer B 2\nn. 同龄人\n本篇1 次 · 真题 62 句\nperform B 1\nv. 执行\n本篇1 次 · 真题 61 句\ngenerally B 1\nadv. 通常，一般地\n本篇1 次 · 真题 60 句\nconduct B 2\nv. 组织并实施\n本篇1 次 · 真题 59 句\noverall B 1\nadj. 总体的\n本篇1 次 · 真题 58 句\ngap B 1\nn. 间隙\n本篇1 次 · 真题 54 句\nadvance B 1\nv. 前进\n本篇1 次 · 真题 48 句\ncompletely B 1\nadv. 完全地\n本篇1 次 · 真题 43 句\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/reading/careful-reading · VIP 年卡限时 29 元（⽴省 70 元）\nschedule A 2\nn. 时间表\n本篇1 次 · 真题 41 句\npriority B 2\nn. 优先事项\n本篇1 次 · 真题 39 句\ncentral B 1\nadj. 主要的\n本篇1 次 · 真题 36 句\nlecture B 1\nn. 讲座\n本篇1 次 · 真题 35 句\ngiant B 1\nadj. 巨大的\n本篇1 次 · 真题 34 句\ncarefully A 2\nadv",
+       "衔接": "第2、3句之间补时间顺承\n第2句 In 2003 与第3句 In 2008 都以年份开头，本身已构成清晰的时间顺承，读起来自然连贯，无\n需额外补连接词；只要保证两句句式平行（都是 In + 年份, 飞船 was launched, and 某人\nbecame...），整篇叙事节奏就立住了。\n第4句前补承接显近况转折\n第3句讲 2008 年，第4句 近年来 跳到近况，时间发生跨越。译文用 In recent years 开头已自然承\n接；若想让\"梦想—早期突破—近年加速\"的递进更明显，可在 In recent years 后顺势叙述，无须\n额外关联词，时间状语本身就是最好的衔接。\n第5句用 development 回指上文成就\n第5句 中国航天事业的迅速发展 是对前面 2003、2008、近年三段成就的总括。译文用 The rapid\ndevelopment of China's space industry 作主语，自然把上文具体事件收束成一个抽象总结，起\n到承上启下的衔接作用，不必再加 In short 之类的词。\n末句用 In the future 收束全篇\n第6句 未来 译成 In the future 置于句首，与开篇 has always been a dream 的\"梦想\"遥相呼应，\n把全篇从\"过去—现在\"自然引向\"未来\"，形成首尾呼应的完整结构，是一个有力的收尾。\n逐句解析\n一整段连排中文、无段落标记无题号——把它切成一句句翻译单元本身就是解题动作，句前 N. 为逐句解析自切的\n句序号（非考卷题号），与卷面中文逐字对应。",
+       "主旨": "中国航天成就发展史介绍\n全段是一篇典型的六级\"中国成就介绍\"，按时间线铺陈中国载人航天与空间站的标志性事件。开篇\n遨游太空历来是中华民族的梦想 先点明这是一个由来已久的梦想，随后用 2003年、2008年、近年\n来、未来 一路把过去成就讲到将来展望。语体是客观、略带自豪色彩的事实陈述，用词宜正式、平\n实，不要口语化。",
+       "时态": "一般过去时\n全篇骨干是已经发生的航天成就史，多数句子叙述确切年份里完成的事件，如 2003年,神舟五号飞\n船发射成功 与 2008年,神舟七号升空，这些都用一般过去时。故定一般过去时为基调；仅在三处偏\n离：首句 遨游太空历来是中华民族的梦想 讲恒常事实用一般现在时，中国空间站于2022年全面建\n成 这种\"已完成并持续到现在\"可用现在完成时，末句 未来,中国探索太空的脚步将迈得更稳、更远\n展望未来用一般将来时。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）",
+       "译法": "神舟五号 / 神舟七号\n神舟五号 与 神舟七号 是飞船的专名，约定俗成的官方译法为音译加序数：Shenzhou-5 与\nShenzhou-7（也可写 Shenzhou V / VII）。取法依据是音译专名 + 阿拉伯序号，全篇统一用连字\n符式 Shenzhou-5、Shenzhou-7。\n杨利伟\n人名 杨利伟 用汉语拼音音译 Yang Liwei，姓在前、名在后、首字母大写。这是中国人名约定俗成\n的拼音译法。\n翟志刚\n人名 翟志刚 同样用汉语拼音 Zhai Zhigang，姓 Zhai 在前。注意 Zhi、gang 拼写不要写错。\n中国空间站\n中国空间站 意译为 China's space station（或 the Chinese space station）。这是普通名词性的\n设施名，意译即可，不必音译；全篇统一用 China's space station。\n中华民族\n中华民族 译为 the Chinese nation，指作为整体的中华民族；不要误译成 Chinese people（人\n民）或 nationality（国籍）。全篇统一用 the Chinese nation。",
+       "主干": "梦想是主语、太空遨游是表语核⼼（主语策略：原句主语）\n中文里 遨游太空历来是中华民族的梦想 的核心是\"……是……的梦想\"这一判断句。可把\"遨游太\n空\"提为主语（动名词 Travelling/Exploring space），\"是中华民族的梦想\"作系表：Exploring\nspace has always been a dream of the Chinese nation。主谓宾即 Exploring space (主) —\nhas been (系) — a dream (表)。\n神舟五号飞船发射成功,杨利伟成为第一个飞入太空的中国宇航员 含两件事，可立两个主干。第一\n件\"飞船发射成功\"可用被动 Shenzhou-5 was successfully launched（飞船是被发射的）；第\n二件\"杨利伟成为……宇航员\"用 Yang Liwei became... 主系表式。两个主干用逗号 + and 或分号\n连接。\n结构与上一句平行：神舟七号升空 立一个主干 Shenzhou-7 was launched（或 lifted off）；翟\n志刚成为中国历史上首位进行太空行走的宇航员 立第二个主干 Zhai Zhigang became the first\nastronaut...。两主干并列。\n本句含三件事：中国航天进入创新发展\"快车道\"（China's space industry entered a fast track of\ninnovation-driven development）、太空基础设施建设稳步推进（space infrastructure\nconstruction advanced steadily）、中国空间站于2022年全面建成（China's space station was\nfully completed in 2022）。每件事各立一套主谓，用分号或逗号 + and 并列。\n主语是 中国航天事业的迅速发展（The rapid development of China's space industry）。它带\n两个并列谓语：写下了辉煌一页（has written a glorious chapter）和 也为人类文明进步做出了\n巨大贡献（and made a great contribution）。主干为 The rapid development (主) — has\nwritten... and made... (并列谓语)。\n中文字面主语是\"脚步\"，但直译 China's steps... 偏生硬。可把 中国 提为主语：China will take\nsteadier and further steps in space exploration（中国将迈出更稳更远的步伐）。主干为 China\n(主) — will take (谓) — steps (宾)。",
+       "降级": "历来用 always 状语处理\n本句结构简单，主干之外只有 历来 这个时间副词，降级成状语 always，放在 has 与 been 之间：\nhas always been。\"中华民族的\"作定语，用 of the Chinese nation 后置修饰 dream，不必前置\n成 the Chinese nation's。\n2003年 降级成时间状语 In 2003 置于句首。第一个飞入太空的中国宇航员 里\"飞入太空的\"是修\n饰\"宇航员\"的成分，降级成后置定语：the first Chinese astronaut to fly into space（用不定式\nto fly 作后置定语）。\"发射成功\"的\"成功\"降级成副词 successfully。\n2008年 降级为句首状语 In 2008。首位进行太空行走的宇航员 中\"进行太空行走的\"修饰\"宇航\n员\"，降级成后置定语：the first astronaut to conduct a spacewalk（或 to carry out a\nspacewalk）。中国历史上 降级成状语 in China's history，置于句末。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n近年来 降级为句首状语 In recent years。前两件事用主动并列；第三件 中国空间站于2022年全面\n建成 中空间站是被建成的，用被动 was fully completed，于2022年 作时间状语 in 2022 后\n置。\"创新发展\"作定语修饰\"快车道\"，用 a fast track of innovation-driven development。\n在中华民族的历史上 降级成介词短语 in the history of the Chinese nation 作状语；为人类文明\n进步 降级成介词短语 to the progress of human civilization 作 contribution 的搭配补足\n（make a contribution to...）。两个修饰都用介词短语后挂，主干保持清爽。\n未来 降级成句首状语 In the future。更稳、更远 是修饰\"迈步\"的程度，降级成形容词比较级\nsteadier and further 作 steps 的前置定语（take steadier and further steps）。探索太空的 用\n介词短语 in space exploration 后置说明领域。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）",
+       "语法": "时态\n此句讲\"历来、一直如此\"的恒常状态，是少数偏离过去时基调的句子，宜用现在完成时 has always\nbeen，强调从过去延续至今的持续状态。\n主谓一致\n主语是动名词短语 Exploring space，视作单数第三人称，助动词用 has 而非 have。\n冠词\n\"一个梦想\"是泛指可数单数，用不定冠词 a dream；the Chinese nation 是特指整体，用定冠词\nthe。\n2003 年是确切的过去时间点，回指全篇基调用一般过去时：was launched、became。\n语态\n\"飞船发射成功\"中飞船是被发射的对象，英文用被动 was launched 更自然；汉语常省略被动标\n记，译时要主动补上被动。\n单复数与冠词\n\"第一个……宇航员\"特指唯一一人，用 the first Chinese astronaut，单数加定冠词 the。\n搭配\n\"飞入太空\"用 fly into space；\"成为……宇航员\"用 became the first... astronaut，become 后接\n名词作表语。\n2008 年是过去时间点，回指基调用一般过去时：was launched、became、conducted（若用定\n语从句）。\n语态\n\"升空\"指飞船被发射升空，可用被动 was launched；若用 lifted off（升空，不及物）则主动即可\n——二者择一，注意 lift off 是不及物短语动词不可加被动。\n单复数与冠词\n\"首位……宇航员\"特指唯一，the first astronaut 单数加 the；\"一次太空行走\"用 a spacewalk，泛\n指一次可数。\n搭配\n\"进行太空行走\"用 conduct/carry out a spacewalk；spacewalk 是约定俗成的术语，比直译 walk\nin space 更地道。\n\"近年来\"加确切的\"2022年\"，叙述近期已完成的进展，回指基调用一般过去时：entered、\nadvanced、was completed。\"近年来\"若想强调延续到现在也可用现在完成时 has entered，但\n全句宜统一，建议跟基调用过去时。\n语态\n\"空间站全面建成\"中空间站是被建成的对象，用被动 was fully completed；汉语省略了\"被\"，译\n时补出。\n单复数与冠词\na fast track 泛指一条快车道，用不定冠词 a；China's space station 用所有格特指中国的那座，\n不再加 the。\n用词\n\"快车道\"是比喻，译 fast track 即可，引号在英文中可省；\"稳步推进\"用 advanced steadily 或\nprogressed steadily；\"全面建成\"用 fully completed。\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\n\"写下了\"\"做出了\"是已完成且影响延续至今的成就，用现在完成时 has written、(has) made 最贴\n切；也可跟基调用一般过去时 wrote、made，二者择一并前后一致。\n搭配\n\"做出贡献\"是固定搭配 make a contribution to sth，介词必须用 to；\"写下辉煌一页\"用 write a\nglorious chapter/page 的比喻表达。\n主谓一致\n主语核心是 development（单数），谓语用 has；后一个并列谓语 made 与 has written 共用助\n动词 has，写成 has written... and made...。\n单复数与冠词\na glorious chapter 泛指辉煌的一页用 a；human civilization 抽象不可数，前面不加冠词。\n\"未来……将……\"明确是对将来的展望，这是偏离基调的一句，用一般将来时 will take。\n比较级\n\"更稳\"steady→steadier，\"更远\"far→further/farther，都要用比较级形式，不能用原级 steady、\nfar。\n单复数与搭配\ntake steps 中 steps 习惯用复数；\"探索太空\"用 space exploration（不可数抽象名词，不加冠\n词）或 the exploration of space。",
+       "译文": "Exploring space has always been a dream of the Chinese nation.\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）\nChinese astronaut to fly into space.\nconduct a spacewalk in China's history.\n建 成 。\ndriven development, space infrastructure has advanced steadily, and China's space\nstation was fully completed in 2022.\n贡 献 。\nthe history of the Chinese nation and made a great contribution to the progress of\nhuman civilization.\n英 语 六 级 2024年12月·第3套 · 全卷构成\nPart I 写作 题目解析 →\nPart II 听力 与2024年12月第2套共用 · 题目解析 →\nPart III Section A 完形填空（选词填空） 题目解析 →\nPart III Section B 长篇阅读（信息匹配） 题目解析 →\nPart III Section C (1) 阅读理解（四选一） 题目解析 →\nPart III Section C (2) 阅读理解（四选一） 题目解析 →\nPart IV 汉 译 英 （ 段 落 翻 译 ） 本题\n懒笔记刷题站（刷题免费） lazynote.cn/cet6/topics/translation/zh-en · VIP 年卡限时 29 元（⽴省 70 元）"
+      }
+     }
+    ]
+   }
+  ],
+  "translation": {
+   "title": "Part IV  Translation (30 minutes)",
+   "directions": "Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+   "paragraphs": [
+    "遨游太空历来是中华民族的梦想。2003年,神舟五号飞船发射成功,杨利伟成为第一个飞入太空的中国宇航员。2008年,神舟七号升空,翟志刚成为中国历史上首位进行太空行走的宇航员。近年来,中国航天进入创新发展\"快车道\",太空基础设施建设稳步推进,中国空间站于2022年全面建成。中国航天事业的迅速发展在中华民族的历史上写下了辉煌一页,也为人类文明进步做出了巨大贡献。未来,中国探索太空的脚步将迈得更稳、更远。"
+   ],
+   "sample": "大学为学生提供了探索各种可能、找到适合自己道路的绝佳机会。不同于高中死板的作息，校园提供了丰\n富的课程、社团和实习，让我们得以尝试不同的兴趣，逐渐发现自己真正的热爱所在。\n以我自己为例。刚上大学时，我坚信自己会成为一名会计，只因为父母觉得这份工作稳定。然而，在加入\n校辩论社、选修了一门新闻课之后，我意识到自己是多么热爱写作和公开演讲。那一个学期的种种尝试彻\n底重塑了我的规划，我最终转到了传播学专业。"
+  },
+  "listening_title": "Part II  Listening Comprehension (30 minutes)",
+  "reading_title": "Part III  Reading Comprehension (40 minutes)",
+  "reading_section": "C",
+  "reading_directions": "Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+  "label": "2024年12月 · 第3套",
+  "level": "cet6",
+  "levelLabel": "六级",
+  "listening_shared": "本套听力与2024年12月 · 第1套共用同一音频，题目与解析一致"
+ },
+ {
   "id": "c4-2026-06-1",
   "title": "",
   "writing": {
