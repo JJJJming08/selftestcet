@@ -796,12 +796,56 @@
     $('#confirmMask').classList.add('show');
   }
 
+  /* ---------------- 错题入库（与专项练习共用 drill6_wrong） ---------------- */
+  const WRONG_KEY = 'drill6_wrong';
+  function harvestWrong() {
+    try {
+      let w = {};
+      try { w = JSON.parse(localStorage.getItem(WRONG_KEY) || '{}') || {}; } catch (e) { w = {}; }
+      const now = Date.now();
+      const rows = [];
+      const p = S.paper;
+      (p.listening || []).forEach(g => (g.questions || []).forEach(q => rows.push(['listening', q])));
+      (p.cloze.blanks || []).forEach(b => rows.push(['cloze', b]));
+      (p.long.statements || []).forEach(s => rows.push(['long', s]));
+      (p.reading || []).forEach(ps => (ps.questions || []).forEach(q => rows.push(['reading', q])));
+
+      let added = 0;
+      rows.forEach(([part, q]) => {
+        const mine = S.answers[q.no];
+        if (!mine) return;                       // 整卷里没作答的不算错题
+        if (String(mine).trim().toUpperCase() === String(q.answer || '').trim().toUpperCase()) return;
+        const k = p.id + '#' + q.no;
+        const cur = w[k] || { pid: p.id, part, no: q.no, times: 0, first: now };
+        cur.pid = p.id;
+        cur.part = part;
+        cur.no = q.no;
+        cur.times = (Number(cur.times) || 0) + 1;
+        cur.at = now;
+        cur.streak = 0;
+        cur.due = now;                           // 立刻排进待复习
+        if (!cur.first) cur.first = now;
+        w[k] = cur;
+        added++;
+      });
+
+      const keys = Object.keys(w);
+      if (keys.length > 300) {
+        keys.sort((a, b) => (w[a].at || 0) - (w[b].at || 0));
+        keys.slice(0, keys.length - 300).forEach(k => delete w[k]);
+      }
+      localStorage.setItem(WRONG_KEY, JSON.stringify(w));
+      S.harvested = added;
+    } catch (e) { S.harvested = 0; }
+  }
+
   function doSubmit(auto) {
     $('#confirmMask').classList.remove('show');
     stopTimer();
     S.submitted = true;
     localStorage.setItem(storeKey('attempt', S.paper.id), JSON.stringify({ startAt: Date.now(), submitted: true, submitAt: Date.now() }));
     saveAnswers();
+    harvestWrong();
     showResult();
   }
 
@@ -885,6 +929,7 @@
           ${bar('写作', s.writing != null ? s.writing / 15 * PART_MAX.writing : 0, PART_MAX.writing)}
           ${bar('翻译', s.translation != null ? s.translation / 15 * PART_MAX.translation : 0, PART_MAX.translation)}
         </div>
+        ${S.harvested > 0 ? `<p class="pc-meta" style="margin-top:8px;">本轮答错的 ${S.harvested} 题已收进错题本 · <a href="drill.html?review=1">去复习 →</a></p>` : ''}
       </div>`;
   }
 
@@ -1171,6 +1216,9 @@
     importAudio,
     clearAudio,
     shareAudioToAll,
+    doSubmit,
+    calcScore,
+    state: S,
     lastPicked: null
   };
 

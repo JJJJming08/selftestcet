@@ -49,6 +49,7 @@
     meta: null,
     result: null,
     wrongTab: 'all',
+    rv: null,
     ai: {},
     aiLoading: {}
   };
@@ -225,6 +226,10 @@
   }
 
   /* ---------------- 错题本 / 历史 ---------------- */
+  const MASTERY = 2;              // 连续答对 2 次 → 视为掌握，移出错题本
+  const RV_DAY = 24 * 3600 * 1000;
+  const RV_MAX = 30;              // 单轮复习最多排的题数
+
   function loadWrong() { return loadJSON(K_WRONG, {}) || {}; }
   function saveWrong(w) {
     const keys = Object.keys(w);
@@ -235,14 +240,87 @@
     saveJSON(K_WRONG, w);
   }
 
+  /* 统一记录形态：老数据没有 streak / due 字段，读的时候补默认值 */
+  function normRec(k, r) {
+    const o = r || {};
+    const at = Number(o.at || o.first || 0) || 0;
+    return {
+      key: k,
+      pid: o.pid, part: o.part, no: o.no,
+      times: Math.max(0, Number(o.times) || 0),
+      first: Number(o.first || at) || Date.now(),
+      at: at,
+      streak: Math.max(0, Math.min(MASTERY, Number(o.streak) || 0)),
+      last: Number(o.last) || 0,
+      due: o.due == null ? 0 : Number(o.due)
+    };
+  }
+
+  function writeRec(k, r) {
+    return {
+      pid: r.pid, part: r.part, no: r.no, times: r.times,
+      first: r.first, at: r.at, streak: r.streak, last: r.last, due: r.due
+    };
+  }
+
   function addWrong(it) {
     const w = loadWrong();
     const k = keyOf(it);
-    const cur = w[k] || { pid: it.pid, part: it.part, no: it.no, times: 0, first: Date.now() };
-    cur.times = (cur.times || 0) + 1;
-    cur.at = Date.now();
-    w[k] = cur;
+    const r = normRec(k, w[k] || { pid: it.pid, part: it.part, no: it.no, first: Date.now() });
+    r.pid = it.pid; r.part = it.part; r.no = it.no;
+    r.times += 1;
+    r.at = Date.now();
+    r.streak = 0;             // 又错了，掌握度清零
+    r.due = Date.now();       // 立刻排进待复习
+    w[k] = writeRec(k, r);
     saveWrong(w);
+  }
+
+  /* 复习一次的结果：答对加掌握度、够 2 次毕业；答错清零并立刻到期 */
+  function reviewResult(k, ok) {
+    const w = loadWrong();
+    const raw = w[k];
+    if (!raw) return null;
+    const r = normRec(k, raw);
+    const now = Date.now();
+    r.last = now;
+    r.at = now;
+    if (ok) {
+      r.streak += 1;
+      if (r.streak >= MASTERY) {
+        delete w[k];
+        saveWrong(w);
+        return { grad: true, rec: r, key: k };
+      }
+      r.due = now + RV_DAY;       // 答对一次 → 明天再确认一遍
+    } else {
+      r.streak = 0;
+      r.times += 1;
+      r.due = now;
+    }
+    w[k] = writeRec(k, r);
+    saveWrong(w);
+    return { grad: false, rec: r, key: k };
+  }
+
+  const isDue = (e) => (e.due || 0) <= Date.now();
+
+  function dueLabel(e) {
+    if (!e.last && !e.streak) return { cls: 'due', text: '待复习' };
+    const now = Date.now();
+    const d = (e.due || 0) - now;
+    if (d <= 0) return { cls: 'due', text: '待复习' };
+    if (d < 3600e3) return { cls: 'soon', text: Math.max(1, Math.round(d / 60000)) + ' 分钟后' };
+    if (d < RV_DAY) return { cls: 'soon', text: Math.round(d / 3600e3) + ' 小时后' };
+    return { cls: 'later', text: Math.round(d / RV_DAY) + ' 天后' };
+  }
+
+  function fmtAgo(ts) {
+    const d = Date.now() - ts;
+    if (d < 60e3) return '刚刚';
+    if (d < 3600e3) return Math.round(d / 60e3) + ' 分钟前';
+    if (d < RV_DAY) return Math.round(d / 3600e3) + ' 小时前';
+    return Math.round(d / RV_DAY) + ' 天前';
   }
 
   function loadHistory() { const h = loadJSON(K_HIST, []); return Array.isArray(h) ? h : []; }
@@ -255,12 +333,12 @@
   /* ---------------- 视图切换 ---------------- */
   function show(view, keepScroll) {
     S.view = view;
-    ['pick', 'quiz', 'result', 'wrong'].forEach(v => {
+    ['pick', 'quiz', 'result', 'wrong', 'review'].forEach(v => {
       const el = $('#view-' + v);
       if (el) el.classList.toggle('hidden', v !== view);
     });
     $('#drillTools').classList.toggle('hidden', view !== 'quiz');
-    document.body.classList.toggle('in-quiz', view === 'quiz');
+    document.body.classList.toggle('in-quiz', view === 'quiz' || view === 'review');
     if (!keepScroll) window.scrollTo(0, 0);
   }
 
@@ -295,8 +373,10 @@
     }).join('');
 
     const wrongN = Object.keys(loadWrong()).length;
+    const dueN = wrongEntries().filter(isDue).length;
     const hist = loadHistory();
-    $('#drillStat').textContent = '错题本 ' + wrongN + ' 题 · 已练 ' + hist.length + ' 次';
+    $('#drillStat').innerHTML = `错题本 <b>${wrongN}</b> 题 · 待复习 <b>${dueN}</b> · 已练 ${hist.length} 次`
+      + (wrongN ? ` <button class="btn small primary" id="btnReviewQuick">${dueN ? '复习 ' + dueN + ' 题 →' : '去错题本 →'}</button>` : '');
 
     renderCfg();
     renderRecent();
@@ -478,8 +558,14 @@
     return [0.75, 1, 1.25, 1.5].indexOf(r) >= 0 ? r : 1;
   }
 
-  function renderAudio(g) {
-    const host = $('#drillAudio');
+  function audioEls() {
+    return ['#dAudio', '#rvAudioEl'].map(s => $(s)).filter(Boolean);
+  }
+
+  function renderAudio(g, sel) {
+    const host = $(sel || '#drillAudio');
+    if (!host) return;
+    const elId = sel === '#rvAudio' ? 'rvAudioEl' : 'dAudio';
     const a = (window.CET_AUDIO || {})[g.pid];
     if (!a) {
       host.innerHTML = `<div class="audio-card" style="margin-bottom:14px;">
@@ -497,7 +583,7 @@
         <span class="ac-file" title="${esc(a.label || '')}">${esc(a.label || '听力录音')}<i>整卷录音 · ${g.sec === 'all' ? '第 1–25 题' : 'Section ' + g.sec}</i></span>
         <span class="ac-spacer"></span>
       </div>
-      <audio id="dAudio" controls preload="metadata" src="${a.file}"></audio>
+      <audio id="${elId}" controls preload="metadata" src="${a.file}"></audio>
       <div class="ac-tools">
         <button class="btn small" data-seek="-5">回退 5 秒</button>
         <button class="btn small" data-seek="5">前进 5 秒</button>
@@ -506,7 +592,7 @@
         <span class="ac-note">整卷连续录音，按题号顺序播放</span>
       </div>
     </div>`;
-    const el = $('#dAudio');
+    const el = $('#' + elId);
     if (el) {
       el.addEventListener('loadedmetadata', () => { el.playbackRate = rate; el.defaultPlaybackRate = rate; });
       el.playbackRate = rate;
@@ -516,9 +602,8 @@
 
   function setRate(r) {
     localStorage.setItem(K_RATE, String(r));
-    const el = $('#dAudio');
-    if (el) { el.playbackRate = r; el.defaultPlaybackRate = r; }
-    $$('#drillAudio [data-rate]').forEach(b => b.classList.toggle('on', Number(b.dataset.rate) === r));
+    audioEls().forEach(el => { el.playbackRate = r; el.defaultPlaybackRate = r; });
+    $$('#drillAudio [data-rate], #rvAudio [data-rate]').forEach(b => b.classList.toggle('on', Number(b.dataset.rate) === r));
   }
 
   /* ---------------- 渲染题目 ---------------- */
@@ -959,16 +1044,48 @@
     const w = loadWrong();
     const idx = index();
     return Object.keys(w).map(k => {
-      const rec = w[k];
       const it = idx.map[k];
-      return it ? Object.assign({}, rec, { key: k, item: it }) : null;
+      if (!it) return null;
+      return Object.assign(normRec(k, w[k]), { item: it });
     }).filter(Boolean).sort((a, b) => (b.at || 0) - (a.at || 0));
+  }
+
+  const partName = (p) => (PARTS[p] ? PARTS[p].name : p);
+
+  function stemOf(e, g) {
+    const it = e.item;
+    let stem = it.stem || '';
+    if (!stem && it.part === 'cloze' && g && g.paper) stem = clozeSentence(g.paper, it.no);
+    if (!stem && it.part === 'listening') stem = (it.options || []).map(o => o.letter + '. ' + o.text).join('   ');
+    return stem || ('第 ' + it.no + ' 题');
+  }
+
+  /* 复习队列：到期优先，其次错得多的优先 */
+  function reviewQueue(scope) {
+    const sc = scope || {};
+    let list = wrongEntries();
+    if (sc.part && sc.part !== 'all') list = list.filter(e => e.part === sc.part);
+    if (sc.keys) {
+      const set = {};
+      sc.keys.forEach(k => { set[k] = 1; });
+      list = list.filter(e => set[e.key]);
+    } else if (sc.due) {
+      list = list.filter(isDue);
+    }
+    list.sort((a, b) => {
+      const da = isDue(a) ? 0 : 1, db = isDue(b) ? 0 : 1;
+      if (da !== db) return da - db;
+      if (b.times !== a.times) return b.times - a.times;
+      return (a.due || 0) - (b.due || 0);
+    });
+    return list;
   }
 
   function renderWrong() {
     show('wrong', S.view === 'wrong');
     $('#topTitle').textContent = '错题本';
     const list = wrongEntries();
+    const dueN = list.filter(isDue).length;
 
     const byPart = {};
     list.forEach(e => { (byPart[e.part] = byPart[e.part] || []).push(e); });
@@ -980,7 +1097,19 @@
       `<button class="tab ${S.wrongTab === k ? 'on' : ''}" data-wtab="${k}">${label}</button>`).join('');
 
     const shown = S.wrongTab === 'all' ? list : list.filter(e => e.part === S.wrongTab);
-    $('#wrongStat').innerHTML = `共 ${list.length} 题 · 按错误时间倒序`;
+    const shownDue = shown.filter(isDue).length;
+    $('#wrongStat').innerHTML = `共 <b>${list.length}</b> 题 · 待复习 <b>${dueN}</b> 题 · 已复习 ${list.filter(e => e.last).length} 题`;
+
+    const bRv = $('#btnWrongReview');
+    if (bRv) {
+      bRv.textContent = shownDue ? `开始复习 · ${shownDue} 题待复习` : '暂无到期错题';
+      bRv.disabled = !shownDue;
+    }
+    const bAll = $('#btnWrongAll');
+    if (bAll) {
+      bAll.textContent = `复习全部（${shown.length}）`;
+      bAll.disabled = !shown.length;
+    }
 
     if (!shown.length) {
       $('#wrongList').innerHTML = '<div class="empty">错题本还是空的。去做一组专项练习，答错或未答的题会自动收进来。</div>';
@@ -992,31 +1121,252 @@
     $('#wrongList').innerHTML = shown.map(e => {
       const it = e.item;
       const g = index().gmap[it.gid];
-      const label = g ? g.label : findPaper(it.pid) ? findPaper(it.pid).label : '';
-      let stem = it.stem || '';
-      if (!stem && it.part === 'cloze' && g && g.paper) stem = clozeSentence(g.paper, it.no);
-      if (!stem && it.part === 'listening') {
-        stem = (it.options || []).map(o => o.letter + '. ' + o.text).join('   ');
-      }
-      if (!stem) stem = '第 ' + it.no + ' 题';
-      return `<div class="wrong-card">
+      const p = findPaper(it.pid);
+      const label = g ? g.label : (p ? p.label : '');
+      const lb = dueLabel(e);
+      const stem = String(stemOf(e, g));
+      const dots = '●'.repeat(e.streak) + '○'.repeat(Math.max(0, MASTERY - e.streak));
+      return `<div class="wrong-card ${isDue(e) ? 'is-due' : ''}">
         <div class="wc-main">
           <div class="wc-meta">
-            <span class="drill-tag">${PARTS[e.part] ? PARTS[e.part].name : e.part}</span>
+            <span class="drill-tag">${partName(e.part)}</span>
             <span class="drill-tag src">${LEVEL_TAG[it.level] || ''}</span>
             <span>${esc(label)}</span>
             <span>第 ${e.no} 题</span>
             <span>错 ${e.times} 次</span>
+            <span class="rv-due ${lb.cls}">${lb.text}</span>
           </div>
-          <div class="wc-stem">${esc(String(stem).slice(0, 160))}${String(stem).length > 160 ? '…' : ''}</div>
-          <div class="wc-meta"><span>正确答案 <b style="color:var(--ok)">${esc(it.answer || '-')}</b></span></div>
+          <div class="wc-stem">${esc(stem.slice(0, 160))}${stem.length > 160 ? '…' : ''}</div>
+          <div class="wc-meta rv-meta-line">
+            <span>掌握度 <span class="rv-dots">${dots}</span> ${e.streak}/${MASTERY}</span>
+            <span>${e.last ? '上次复习 ' + fmtAgo(e.last) : '还没复习过'}</span>
+          </div>
+          <details class="wc-exp">
+            <summary>看答案与解析</summary>
+            <div class="ans-line">正确答案 <b>${esc(it.answer || '-')}</b></div>
+            ${expHtml(it.explain)}
+          </details>
         </div>
         <div class="wc-acts">
-          <button class="btn small" data-wdel="${e.key}">移除</button>
+          <button class="btn small primary" data-wdo="${esc(e.key)}">重做</button>
+          <button class="btn small" data-wdel="${esc(e.key)}">移除</button>
         </div>
       </div>`;
     }).join('');
   }
+
+  /* ---------------- 复习（逐题重做） ---------------- */
+  function startReview(scope) {
+    const sc = scope || {};
+    let list = reviewQueue(sc);
+    if (!list.length) {
+      if (sc.keys) { toast('这道题已经不在错题本里了'); renderWrong(); return; }
+      const all = reviewQueue({ part: sc.part });
+      if (!all.length) { toast('这一类还没有错题'); return; }
+      if (!confirm(`这 ${all.length} 道错题都还没到复习时间（按记忆间隔安排）。要现在提前复习吗？`)) return;
+      list = all;
+    }
+    const more = Math.max(0, list.length - RV_MAX);
+    list = list.slice(0, RV_MAX);
+    S.rv = {
+      list, i: 0, pick: '', checked: false, ok: null, lastRes: null,
+      right: 0, wrong: 0, grad: 0, more, sc,
+      startAt: Date.now(), done: false
+    };
+    show('review');
+    $('#topTitle').textContent = '错题复习';
+    $('#rvNav').innerHTML = `<button class="btn" id="btnRvQuit">退出复习</button>
+      <span class="mid" id="rvMid"></span>
+      <button class="btn primary" id="btnRvMain">检查</button>`;
+    renderReviewItem();
+    window.scrollTo(0, 0);
+  }
+
+  function reviewOpts(e, g) {
+    const it = e.item;
+    if (e.part === 'long') {
+      const paras = ((g && g.paper && g.paper.long.paragraphs) || []);
+      const maxLetter = paras.reduce((m, x) => Math.max(m, x.letter.charCodeAt(0)), 65);
+      const list = [];
+      for (let c = 65; c <= maxLetter; c++) {
+        const L = String.fromCharCode(c);
+        list.push({ letter: L, text: '第 ' + L + ' 段' });
+      }
+      return { letters: true, list };
+    }
+    if (e.part === 'cloze') {
+      const bank = (g && g.paper && g.paper.cloze.bank) || [];
+      if (bank.length) return { letters: false, list: bank.map(b => ({ letter: b.letter, text: b.word })) };
+      return { letters: false, list: (it.options || []) };
+    }
+    return { letters: false, list: it.options || [] };
+  }
+
+  function reviewCtx(e, g) {
+    if (e.part === 'reading' && g && g.passage) {
+      return `<details class="rv-src" open><summary>看原文（${esc(g.passage.title || 'Passage')}）</summary>
+        <div class="passage">${(g.passage.paragraphs || []).map(t => `<p>${esc(t)}</p>`).join('')}</div></details>`;
+    }
+    if (e.part === 'long' && g && g.paper) {
+      const lg = g.paper.long || {};
+      const title = (lg.title_parts || []).join(' ');
+      return `<details class="rv-src" open><summary>看原文段落</summary>
+        ${title ? `<div class="title-en">${esc(title)}</div>` : ''}
+        <div class="paras">${(lg.paragraphs || []).map(x =>
+          `<div class="para"><span class="lt">${x.letter}</span><div>${esc(x.text)}</div></div>`).join('')}</div></details>`;
+    }
+    if (e.part === 'cloze' && g && g.paper) {
+      const bank = (g.paper.cloze && g.paper.cloze.bank) || [];
+      return `<div class="rv-sub">从下面 ${bank.length} 个词里选一个填入 <b>${e.no}</b> 号空</div>
+        <div class="rv-bank">${bank.map(b => `<span><b>${b.letter}</b>${esc(b.word)}</span>`).join('')}</div>`;
+    }
+    if (e.part === 'listening') {
+      const a = (window.CET_AUDIO || {})[e.item.pid];
+      return `<div class="rv-sub">${a ? '录音已加载，可反复听。' : '本套没有内置录音，可到整卷考试页导入本机音频后再听。'}卷面只印选项，问题与原文都在录音里。</div>`;
+    }
+    return '';
+  }
+
+  function renderReviewItem() {
+    const rv = S.rv;
+    if (!rv || rv.done) return;
+    const e = rv.list[rv.i];
+    const it = e.item;
+    const g = index().gmap[it.gid];
+    const p = findPaper(it.pid);
+    const label = g ? g.label : (p ? p.label : '');
+    const pct = Math.round(rv.i / rv.list.length * 100);
+
+    $('#rvPart').textContent = `${LEVEL_TAG[it.level] || ''} ${partName(e.part)}`;
+    $('#rvProgress').textContent = `第 ${rv.i + 1} / ${rv.list.length} 题${rv.more ? ' · 另有 ' + rv.more + ' 题待排' : ''}`;
+    $('#rvScore').innerHTML = `对 <b>${rv.right}</b> · 错 <b>${rv.wrong}</b>`;
+
+    $('#rvAudio').innerHTML = '';
+    if (e.part === 'listening' && g) renderAudio(g, '#rvAudio');
+
+    const opts = reviewOpts(e, g);
+    const cls = opts.letters ? 'opts letters' : ('opts' + (opts.list.length > 4 ? ' compact' : ''));
+    const optHtml = `<div class="${cls}">${opts.list.map(o => {
+      const right = o.letter === it.answer;
+      const mine = o.letter === rv.pick;
+      const mark = rv.checked ? (right ? '正确答案' : (mine ? '你的选择' : '')) : '';
+      const st = rv.checked ? (right ? 'right' : (mine ? 'wrong' : '')) : (mine ? 'sel' : '');
+      return `<button class="opt ${st}" data-rvp="${esc(o.letter)}">
+        <span class="lt">${esc(o.letter)}</span><span>${esc(o.text)}</span><span class="mark">${mark}</span></button>`;
+    }).join('')}</div>`;
+
+    let stem = it.stem || '';
+    if (!stem && e.part === 'cloze' && g && g.paper) stem = clozeSentence(g.paper, e.no);
+    if (!stem && e.part === 'listening') stem = '第 ' + e.no + ' 题';
+
+    let fb = '';
+    if (rv.checked) {
+      const res = rv.lastRes || {};
+      const tip = rv.ok
+        ? (res.grad ? `已连续答对 ${MASTERY} 次，判定掌握，已移出错题本。` : '掌握度 +1，下次再答对就移出错题本。')
+        : `正确答案 ${it.answer || '-'} · 你的答案 ${rv.pick || '未选'}；掌握度清零，稍后会重新排到。`;
+      fb = `<div class="rv-fb">
+        <div class="rv-state ${rv.ok ? 'ok' : 'bad'}">${rv.ok ? '回答正确' : '回答错误'}</div>
+        <div class="rv-tip">${esc(tip)}</div>
+        ${expHtml(it.explain)}
+      </div>`;
+    }
+
+    $('#rvBody').innerHTML = `<div class="rv-progbar"><i style="width:${pct}%"></i></div>
+      <div class="rv-card">
+        <div class="rv-head">
+          <span class="drill-tag">${partName(e.part)}</span>
+          <span class="drill-tag src">${LEVEL_TAG[it.level] || ''}</span>
+          <span class="pc-meta">${esc(label)}</span>
+          <span class="pc-meta">第 ${e.no} 题</span>
+          <span class="rv-due ${dueLabel(e).cls}">${dueLabel(e).text}</span>
+          <span class="sp"></span>
+          <span class="pc-meta">错 ${e.times} 次 · 掌握 ${e.streak}/${MASTERY}</span>
+        </div>
+        ${reviewCtx(e, g)}
+        <div class="qstem"><span class="qno">${e.no}</span>${stem ? `<span class="en">${esc(stem)}</span>` : ''}</div>
+        ${optHtml}
+        ${fb}
+      </div>`;
+
+    $('#rvMid').textContent = `对 ${rv.right} · 错 ${rv.wrong}${rv.grad ? ' · 已移出 ' + rv.grad : ''}`;
+    const main = $('#btnRvMain');
+    if (main) {
+      main.textContent = rv.checked ? (rv.i + 1 >= rv.list.length ? '完成复习' : '下一题 →') : '检查';
+      main.classList.toggle('hidden', false);
+    }
+  }
+
+  function reviewCheck() {
+    const rv = S.rv;
+    if (!rv || rv.done || rv.checked) return;
+    if (!rv.pick) { toast('先选一个答案'); return; }
+    const e = rv.list[rv.i];
+    const it = e.item;
+    const ok = String(rv.pick).trim().toUpperCase() === String(it.answer || '').trim().toUpperCase();
+    const res = reviewResult(e.key, ok);
+    rv.checked = true;
+    rv.ok = ok;
+    rv.lastRes = res;
+    if (ok) { rv.right++; if (res && res.grad) rv.grad++; } else { rv.wrong++; }
+    if (res && res.rec) {
+      rv.list[rv.i] = Object.assign({}, e, {
+        times: res.rec.times, streak: res.rec.streak, last: res.rec.last, due: res.rec.due
+      });
+    } else if (res && res.grad) {
+      rv.list[rv.i] = Object.assign({}, e, { times: e.times, streak: MASTERY, last: Date.now(), due: 0 });
+    }
+    renderReviewItem();
+    const fb = $('#rvBody .rv-fb');
+    if (fb && fb.scrollIntoView) fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function reviewNext() {
+    const rv = S.rv;
+    if (!rv || rv.done) return;
+    rv.i++;
+    if (rv.i >= rv.list.length) { finishReview(); return; }
+    rv.pick = '';
+    rv.checked = false;
+    rv.ok = null;
+    rv.lastRes = null;
+    renderReviewItem();
+    window.scrollTo(0, 0);
+  }
+
+  function finishReview() {
+    const rv = S.rv;
+    if (!rv || rv.done) return;
+    rv.done = true;
+    const n = rv.right + rv.wrong;
+    const pct = n ? Math.round(rv.right / n * 100) : 0;
+    const left = Object.keys(loadWrong()).length;
+    const dueLeft = wrongEntries().filter(isDue).length;
+    const secs = Math.round((Date.now() - rv.startAt) / 1000);
+
+    $('#rvAudio').innerHTML = '';
+    $('#rvPart').textContent = '复习完成';
+    $('#rvProgress').textContent = `本轮 ${n} 题`;
+    $('#rvScore').innerHTML = `对 <b>${rv.right}</b> · 错 <b>${rv.wrong}</b>`;
+
+    $('#rvBody').innerHTML = `<div class="rv-card rv-sum">
+      <div class="score-ring" style="--p:${pct}%"><div><div class="n">${pct}%</div><div class="u">本轮正确率</div></div></div>
+      <div>
+        <h2>本轮复习 ${n} 题 · 用时 ${fmtClock(secs)}</h2>
+        <p>答对 <b style="color:var(--ok)">${rv.right}</b> 题 · 答错 <b style="color:var(--bad)">${rv.wrong}</b> 题 · 移出错题本 <b>${rv.grad}</b> 题</p>
+        <p class="pc-meta" style="margin-top:6px;">错题本还剩 ${left} 题，其中 ${dueLeft} 题已到复习时间${rv.more ? '；本轮还有 ' + rv.more + ' 题没排上' : ''}。</p>
+      </div>
+    </div>`;
+
+    $('#rvNav').innerHTML = `<button class="btn" id="btnRvBack">回到错题本</button>
+      <span class="mid"></span>
+      <button class="btn primary" id="btnRvAgain">${dueLeft ? '继续复习 · ' + dueLeft + ' 题' : '再复习一轮'}</button>`;
+
+    if (n) {
+      pushHistory({ at: Date.now(), level: (rv.list[0] && rv.list[0].item.level) || S.level, part: 'wrong', total: n, correct: rv.right, secs });
+    }
+  }
+
 
   function practiceWrong() {
     const list = wrongEntries();
@@ -1081,12 +1431,52 @@
         return;
       }
 
-      const rbtn = e.target.closest('#drillAudio [data-rate]');
+      const rbtn = e.target.closest('#drillAudio [data-rate], #rvAudio [data-rate]');
       if (rbtn) { setRate(Number(rbtn.dataset.rate)); return; }
-      const sbtn = e.target.closest('#drillAudio [data-seek]');
+      const sbtn = e.target.closest('#drillAudio [data-seek], #rvAudio [data-seek]');
       if (sbtn) {
-        const el = $('#dAudio');
+        const el = audioEls()[0];
         if (el) el.currentTime = Math.max(0, el.currentTime + Number(sbtn.dataset.seek));
+        return;
+      }
+
+      /* 错题复习 */
+      const rvp = e.target.closest('#rvBody [data-rvp]');
+      if (rvp) {
+        if (!S.rv || S.rv.checked) return;
+        S.rv.pick = rvp.dataset.rvp;
+        renderReviewItem();
+        return;
+      }
+      if (e.target.closest('#btnRvMain')) {
+        if (!S.rv || S.rv.done) return;
+        if (S.rv.checked) reviewNext(); else reviewCheck();
+        return;
+      }
+      if (e.target.closest('#btnRvQuit')) {
+        if (S.rv && !S.rv.done && (S.rv.right + S.rv.wrong) > 0 && !confirm('退出复习？已作答的题会保留结果。')) return;
+        renderWrong();
+        return;
+      }
+      if (e.target.closest('#btnRvBack')) { renderWrong(); return; }
+      if (e.target.closest('#btnRvAgain')) {
+        const sc = S.rv ? S.rv.sc : null;
+        startReview(sc && sc.keys ? { keys: sc.keys } : { part: sc ? sc.part : 'all', due: true });
+        return;
+      }
+      const wdo = e.target.closest('[data-wdo]');
+      if (wdo) { startReview({ keys: [wdo.dataset.wdo] }); return; }
+      if (e.target.closest('#btnWrongReview')) {
+        startReview({ part: S.wrongTab, due: true });
+        return;
+      }
+      if (e.target.closest('#btnWrongAll')) {
+        startReview({ part: S.wrongTab });
+        return;
+      }
+      if (e.target.closest('#btnReviewQuick')) {
+        if (wrongEntries().filter(isDue).length) startReview({ due: true });
+        else renderWrong();
         return;
       }
 
@@ -1172,6 +1562,8 @@
   window.SelfTestDrill = {
     startObjective, startListening, startPick, startSession, groupsOf, renderWrong, practiceWrong,
     wrongEntries, loadWrong, answeredCount, doSubmit,
+    startReview, reviewCheck, reviewNext, finishReview, reviewQueue, reviewResult, isDue,
+    MASTERY,
     state: S
   };
 
@@ -1185,6 +1577,11 @@
     const lv = qs.get('level');
     if (lv === 'cet4' || lv === 'cet6') S.level = lv;
     if (qs.get('wrong') === '1') { renderWrong(); return; }
+    if (qs.get('review') === '1') {
+      renderWrong();
+      if (wrongEntries().filter(isDue).length) startReview({ due: true });
+      return;
+    }
     const part = qs.get('part');
     if (part && PARTS[part]) {
       S.part = part;

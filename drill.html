@@ -36,7 +36,7 @@
     <div class="drill-hero">
       <div>
         <h1>专项练习</h1>
-        <p>把 18 套真题按题型拆开，短时集中突破。做完立即出解析，错题自动收进错题本，可随时重练。</p>
+        <p>把 18 套真题按题型拆开，短时集中突破。做完立即出解析；错题自动收进错题本，按间隔安排重做，连续答对 2 次自动移出。</p>
       </div>
       <div class="pc-meta" id="drillStat"></div>
     </div>
@@ -86,7 +86,7 @@
     <div class="drill-hero">
       <div>
         <h1>错题本</h1>
-        <p>做专项练习时答错或未答的题目会自动收进来，按题型分类。可勾选重练，也可单题移除。</p>
+        <p>答错或未答的题目自动收进来，按记忆间隔安排复习：重做一遍，<b>连续答对 2 次自动移出</b>。</p>
       </div>
       <div class="pc-meta" id="wrongStat"></div>
     </div>
@@ -94,8 +94,29 @@
     <div id="wrongList"></div>
     <div class="drill-acts">
       <button class="btn" id="btnWrongHome">← 返回专项列表</button>
-      <button class="btn" id="btnWrongPractice">练习全部错题</button>
+      <button class="btn primary" id="btnWrongReview">开始复习</button>
+      <button class="btn" id="btnWrongAll">复习全部</button>
+      <button class="btn" id="btnWrongPractice">按原卷重做</button>
       <button class="btn" id="btnWrongClear">清空错题本</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 错题复习（逐题重做） ================= -->
+<section id="view-review" class="hidden">
+  <div class="drill-wrap" style="max-width:900px;">
+    <div class="drill-bar">
+      <span class="db-part" id="rvPart">错题复习</span>
+      <span class="db-count" id="rvProgress"></span>
+      <span class="db-spacer"></span>
+      <span class="db-count" id="rvScore"></span>
+    </div>
+    <div id="rvAudio"></div>
+    <div id="rvBody"></div>
+    <div class="drill-nav" id="rvNav">
+      <button class="btn" id="btnRvQuit">退出复习</button>
+      <span class="mid" id="rvMid"></span>
+      <button class="btn primary" id="btnRvMain">检查</button>
     </div>
   </div>
 </section>
