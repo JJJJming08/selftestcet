@@ -1508,3 +1508,121 @@ details.adv summary { cursor: pointer; font-size: 13px; color: var(--blue); marg
   border-bottom: 1px dashed #b9d1ee;
 }
 .sample-link:hover { text-decoration: none; border-bottom-style: solid; }
+
+/* ---------------- 翻译例库页 ---------------- */
+.tr-wrap { max-width: 980px; padding-bottom: 70px; }
+.tr-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin: 4px 0 16px; }
+.tr-hero h1 { font-size: 25px; margin: 0 0 6px; letter-spacing: .5px; }
+.tr-hero p { margin: 0; color: var(--muted); font-size: 14px; max-width: 680px; line-height: 1.75; }
+.tr-stat { font-size: 12.5px; color: #2c4f7c; background: var(--blue-light); border-radius: 999px; padding: 5px 14px; white-space: nowrap; }
+
+.tr-bar {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 12px 16px; margin-bottom: 14px; box-shadow: var(--shadow);
+}
+.tr-bar .ex-row + .ex-row { margin-top: 8px; }
+.tr-switch {
+  display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: #3b4757;
+  border: 1px solid var(--line); border-radius: 7px; padding: 5px 11px; cursor: pointer;
+  user-select: none; margin-left: 4px; background: #fff;
+}
+.tr-switch:hover { border-color: #b9d1ee; }
+.tr-switch input { margin: 0; accent-color: var(--blue); cursor: pointer; }
+
+.tr-hint {
+  margin: 0 0 16px; padding: 9px 14px; font-size: 12.5px; line-height: 1.7;
+  color: #6b5320; background: #fffaf0; border: 1px solid #f2e4bd; border-radius: 8px;
+}
+
+.tr-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 20px 24px 6px; margin-bottom: 20px;
+  scroll-margin-top: 82px;
+}
+.tr-cardhead { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.tr-titles { min-width: 0; }
+.tr-titles h2 { font-size: 19px; margin: 0 0 7px; letter-spacing: .3px; }
+.tr-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+.tr-tag { background: var(--blue-light); color: var(--blue); border-radius: 5px; padding: 2px 9px; font-weight: 700; font-size: 12px; }
+.tr-lv {
+  border: 1px solid #cfe0d5; background: #f2f9f4; color: #2d7a45;
+  border-radius: 5px; padding: 1px 8px; font-size: 11.5px; font-weight: 700;
+}
+.tr-lv.lv4 { border-color: #e2d7c3; background: #fdf8ef; color: #8a6a20; }
+.tr-expand { flex: 0 0 auto; }
+.tr-expand[hidden] { display: none; }
+
+.tr-src {
+  margin: 14px 0 6px; padding: 12px 15px; border-radius: 8px;
+  background: #f7f9fc; border: 1px solid #e4ebf5; border-left: 3px solid #cdddef;
+}
+.tr-src > span { display: block; font-size: 11.5px; color: #7d8b9c; font-weight: 700; letter-spacing: .5px; margin-bottom: 5px; }
+.tr-src p { margin: 0; font-size: 15px; line-height: 1.85; color: #22303f; }
+
+.tr-body { margin-top: 8px; }
+.tr-sent {
+  display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px;
+  padding: 12px 0 13px; border-top: 1px dashed #e7edf5; scroll-margin-top: 90px;
+}
+.tr-sent:first-child { border-top: none; }
+.tr-no {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; margin-top: 3px; border-radius: 50%;
+  background: var(--blue-light); color: var(--blue); font-size: 11px; font-weight: 800;
+}
+.tr-lines { min-width: 0; }
+.tr-cn { margin: 0 0 7px; font-size: 15.5px; line-height: 1.85; color: #1b2430; }
+.tr-en {
+  margin: 0; font-size: 15px; line-height: 1.8; color: #1e3a5f; letter-spacing: .1px;
+  background: #f4f9ff; border: 1px solid #dce8f6; border-radius: 7px;
+  padding: 9px 12px; transition: background .15s, border-color .15s;
+}
+.tr-en:focus { outline: 2px solid #b9d1ee; outline-offset: 1px; }
+
+/* 遮住译文：先自己译，再逐句点开 */
+.tr-hide .tr-en {
+  color: #b7c5d6; background: #eef2f8; border-style: dashed; border-color: #cdd8e6;
+  filter: blur(5px); cursor: pointer; user-select: none;
+}
+.tr-hide .tr-en:hover { border-color: #9fbde0; }
+.tr-hide .tr-sent.on .tr-en {
+  color: #1e3a5f; background: #f4f9ff; border-style: solid; border-color: #dce8f6;
+  filter: none; cursor: auto; user-select: text;
+}
+.tr-en mark, .tr-cn mark, .tr-titles mark { background: #fff2c2; color: inherit; padding: 0 2px; border-radius: 2px; }
+.tr-hide .tr-en mark { background: transparent; }
+
+.tr-block { margin-top: 4px; padding: 13px 0 15px; border-top: 1px dashed #e7edf5; }
+.tr-sub { display: block; font-size: 12px; font-weight: 700; color: var(--blue); letter-spacing: .4px; margin-bottom: 9px; }
+.tr-chunks { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 7px; }
+.tr-chunks li {
+  display: inline-flex; align-items: baseline; gap: 6px; max-width: 100%;
+  border: 1px solid #e3eaf3; background: #fbfdff; border-radius: 7px;
+  padding: 4px 10px; font-size: 12.5px; line-height: 1.6;
+}
+.tr-chunks b { color: #33465c; font-weight: 700; }
+.tr-chunks i { color: #b3bfd0; font-style: normal; font-size: 11px; }
+.tr-chunks span { color: #23558c; }
+.tr-tips { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.85; color: #4a5666; }
+.tr-tips li { margin-bottom: 4px; }
+.tr-tips li:last-child { margin-bottom: 0; }
+
+.tr-note { font-size: 12.5px; color: var(--muted); line-height: 1.8; margin-top: 22px; }
+.tr-note code { background: #eef2f8; border-radius: 4px; padding: 1px 5px; font-size: 12px; color: #2c4f7c; }
+.tr-empty { text-align: center; color: var(--muted); font-size: 14px; padding: 50px 0; }
+
+@media (max-width: 720px) {
+  .tr-wrap { padding: 14px 12px 60px; }
+  .tr-hero h1 { font-size: 21px; }
+  .tr-card { padding: 16px 15px 2px; }
+  .tr-titles h2 { font-size: 17px; }
+  .tr-cn { font-size: 15px; }
+  .tr-en { font-size: 14.5px; padding: 8px 10px; }
+  .tr-sent { grid-template-columns: 22px minmax(0, 1fr); gap: 8px; }
+  .tr-switch { margin-left: 0; }
+  .tr-chunks li { font-size: 12px; }
+  #trLevel, #trChips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+  #trLevel .chip, #trChips .chip { flex: 0 0 auto; }
+  #trLevel::-webkit-scrollbar, #trChips::-webkit-scrollbar { height: 4px; }
+  #trLevel::-webkit-scrollbar-thumb, #trChips::-webkit-scrollbar-thumb { background: #cbd6e4; border-radius: 2px; }
+}

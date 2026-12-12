@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四六级翻译例库 · selftestCET</title>
+<meta name="theme-color" content="#1f5fb0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="selftestCET">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html" title="返回试卷列表">selftestCET<small>翻译例库</small></a>
+  <div class="spacer"></div>
+  <div class="top-title" id="topTitle">四六级翻译例库</div>
+  <div class="spacer"></div>
+  <a class="btn ghost keep-mobile" href="index.html">试卷列表</a>
+  <a class="btn ghost keep-mobile" href="essay.html">写作范文</a>
+  <a class="btn ghost" href="drill.html?part=translation">动手译</a>
+  <a class="btn ghost" href="explain.html">答案解析</a>
+</header>
+
+<main class="wrap tr-wrap">
+  <div class="tr-hero">
+    <div>
+      <h1>四六级翻译例库</h1>
+      <p>18 套真题的汉译英段落（六级 12 套 + 四级 6 套），中文原文一字未改，逐句给出参考译文，再列出得分词块和句式提示。想自测就把译文遮住，先自己译，再逐句点开对照。</p>
+    </div>
+    <div class="tr-stat" id="trStat"></div>
+  </div>
+
+  <div class="tr-bar" id="trBar">
+    <div class="ex-row">
+      <span class="k">级别</span>
+      <div class="chips" id="trLevel"></div>
+    </div>
+    <div class="ex-row">
+      <span class="k">套卷</span>
+      <div class="chips" id="trChips"></div>
+    </div>
+    <div class="ex-row">
+      <span class="k">搜索</span>
+      <input type="search" id="trSearch" placeholder="搜话题、中文原文、英文译文或词块">
+      <button class="btn small" id="trClear">清除</button>
+      <label class="tr-switch" title="遮住译文，先自己译一遍，再点每句英文显示参考">
+        <input type="checkbox" id="trHide">
+        <span>遮住译文</span>
+      </label>
+    </div>
+  </div>
+
+  <p class="tr-hint hidden" id="trHint">已遮住译文：点任意一句英文（或选中后按回车）显示这一句的参考译文，卡片右上角可以一次显示全篇。</p>
+
+  <div id="trList"></div>
+  <div class="tr-empty hidden" id="trEmpty">没有匹配的题目，换个词试试。</div>
+
+  <p class="tr-note">
+    用法：先读中文原文，自己译一遍（写在纸上或心里默译），再点每句英文对答案。参考译文是「达标示范」，不是唯一答案——只要信息完整、语法无误、搭配地道，换一种说法同样能拿分。中文原文取自 <code>data/papers.js</code> 的翻译部分，与套卷、专项练习里的题完全一致；逐句译文由我重写，不用机器翻译的初稿。
+    想练整段、接 AI 批改，去 <a href="drill.html?part=translation">翻译专项</a>。
+  </p>
+</main>
+
+<script src="data/trans.js"></script>
+<script src="js/trans.js"></script>
+</body>
+</html>
