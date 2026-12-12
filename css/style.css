@@ -1413,3 +1413,90 @@ details.adv summary { cursor: pointer; font-size: 13px; color: var(--blue); marg
   .req-preview { font-size: 11.5px; }
   .api-msg { padding: 11px 12px; }
 }
+
+/* ---------------- 写作范文页 ---------------- */
+.es-wrap { max-width: 980px; padding-bottom: 70px; }
+.es-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin: 4px 0 16px; }
+.es-hero h1 { font-size: 25px; margin: 0 0 6px; letter-spacing: .5px; }
+.es-hero p { margin: 0; color: var(--muted); font-size: 14px; max-width: 660px; line-height: 1.75; }
+.es-stat { font-size: 12.5px; color: #2c4f7c; background: var(--blue-light); border-radius: 999px; padding: 5px 14px; white-space: nowrap; }
+
+.es-bar {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 12px 16px; margin-bottom: 18px; box-shadow: var(--shadow);
+}
+.es-switch {
+  display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: #3b4757;
+  border: 1px solid var(--line); border-radius: 7px; padding: 5px 11px; cursor: pointer;
+  user-select: none; margin-left: 4px; background: #fff;
+}
+.es-switch:hover { border-color: #b9d1ee; }
+.es-switch input { margin: 0; accent-color: var(--blue); cursor: pointer; }
+
+.es-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 20px 24px 8px; margin-bottom: 20px;
+  scroll-margin-top: 82px;
+}
+.es-cardhead { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.es-titles h2 { font-size: 19px; margin: 0 0 7px; letter-spacing: .3px; }
+.es-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+.es-tag { background: var(--blue-light); color: var(--blue); border-radius: 5px; padding: 2px 9px; font-weight: 700; font-size: 12px; }
+
+.es-skel { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12.5px; }
+.es-skel span {
+  border: 1px solid var(--line-strong); border-radius: 6px; padding: 3px 9px;
+  color: #3b4757; background: #fafcff; cursor: pointer; transition: .14s;
+}
+.es-skel span:hover { border-color: var(--blue-2); color: var(--blue); background: var(--blue-light); }
+.es-skel i { color: #b3bfd0; font-style: normal; font-size: 11px; }
+
+.es-opening {
+  margin: 14px 0 4px; padding: 11px 14px; border-radius: 8px;
+  background: #fffdf3; border: 1px solid #f0e3b8;
+}
+.es-opening span { display: block; font-size: 11.5px; color: #a3802c; font-weight: 700; letter-spacing: .4px; margin-bottom: 3px; }
+.es-opening p { margin: 0; font-size: 15px; line-height: 1.8; color: #3d3520; font-weight: 600; }
+
+.es-body { margin-top: 6px; }
+.es-para { padding: 14px 0 16px; border-top: 1px dashed #e7edf5; scroll-margin-top: 90px; }
+.es-para:first-child { border-top: none; }
+.es-fn { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--blue); font-weight: 700; margin-bottom: 7px; letter-spacing: .3px; }
+.es-n {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 19px; height: 19px; border-radius: 50%; background: var(--blue-light);
+  color: var(--blue); font-size: 11px; font-weight: 800; flex: 0 0 auto;
+}
+.es-en { margin: 0 0 9px; font-size: 16px; line-height: 1.86; color: #1e2836; letter-spacing: .1px; }
+.es-cn {
+  margin: 0; font-size: 13.5px; line-height: 1.8; color: #56616f;
+  background: #f7f9fc; border-left: 3px solid #dbe5f2; border-radius: 0 6px 6px 0;
+  padding: 9px 13px;
+}
+.es-hide-cn .es-cn { display: none; }
+.es-para.flash { background: #fffdf3; box-shadow: 0 0 0 3px #fdf2cf; border-radius: 8px; }
+.es-en mark, .es-titles mark { background: #fff2c2; color: inherit; padding: 0 2px; border-radius: 2px; }
+
+.es-note { font-size: 12.5px; color: var(--muted); line-height: 1.8; margin-top: 22px; }
+.es-empty { text-align: center; color: var(--muted); font-size: 14px; padding: 50px 0; }
+
+@media (max-width: 720px) {
+  .es-wrap { padding: 14px 12px 60px; }
+  .es-card { padding: 16px 15px 4px; }
+  .es-titles h2 { font-size: 17px; }
+  .es-en { font-size: 15.5px; line-height: 1.8; }
+  .es-hero h1 { font-size: 21px; }
+  .es-skel { font-size: 12px; }
+  .es-switch { margin-left: 0; }
+  /* 12 个套卷按钮在手机上收成一行横向滑动，别把首屏占满 */
+  #esChips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+  #esChips .chip { flex: 0 0 auto; }
+  #esChips::-webkit-scrollbar { height: 4px; }
+  #esChips::-webkit-scrollbar-thumb { background: #cbd6e4; border-radius: 2px; }
+}
+
+.sample-link {
+  display: inline-block; margin: 8px 0 2px; font-size: 13px; font-weight: 600;
+  border-bottom: 1px dashed #b9d1ee;
+}
+.sample-link:hover { text-decoration: none; border-bottom-style: solid; }

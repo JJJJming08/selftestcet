@@ -975,7 +975,7 @@
       <div class="exp-title" style="color:#6b7787">你的作答</div>
       <pre class="sample" style="border-left:3px solid #cfd8e6;">${esc(ans || '（未作答）')}</pre>
       ${sample ? `<details style="margin-top:10px;"><summary style="cursor:pointer;font-size:13px;color:#1f5fb0;">查看参考${isW ? '范文' : '译文'}</summary>
-        <pre class="sample">${esc(sample)}</pre></details>` : ''}
+        <pre class="sample">${esc(sample)}</pre>${isW ? `<a class="sample-link" href="essay.html?pid=${esc(p.id)}">按段落结构读这篇范文 →</a>` : ''}</details>` : ''}
       <div class="ai-box">
         <h4>AI 批改 ${ai ? '<span class="rc-note">（已生成，可重新批改）</span>' : ''}</h4>
         <div class="hint">按四六级 15 分制评分，给出四维得分、问题定位与改写示范。需要在「API 设置」里填好接口。</div>

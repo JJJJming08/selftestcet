@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>六级写作范文 · selftestCET</title>
+<meta name="theme-color" content="#1f5fb0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="selftestCET">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html" title="返回试卷列表">selftestCET<small>写作范文</small></a>
+  <div class="spacer"></div>
+  <div class="top-title" id="topTitle">六级写作范文</div>
+  <div class="spacer"></div>
+  <a class="btn ghost keep-mobile" href="index.html">试卷列表</a>
+  <a class="btn ghost keep-mobile" href="drill.html?part=writing">动手写</a>
+  <a class="btn ghost" href="explain.html">答案解析</a>
+  <a class="btn ghost" href="spell.html">单词拼写</a>
+</header>
+
+<main class="wrap es-wrap">
+  <div class="es-hero">
+    <div>
+      <h1>六级写作范文</h1>
+      <p>12 套真题作文，全部按段落功能重排：哪一段负责引入、哪一段举例、哪一段收尾，一眼看清。配完整中文译文，可隐藏来做对照自测。</p>
+    </div>
+    <div class="es-stat" id="esStat"></div>
+  </div>
+
+  <div class="es-bar" id="esBar">
+    <div class="ex-row">
+      <span class="k">套卷</span>
+      <div class="chips" id="esChips"></div>
+    </div>
+    <div class="ex-row">
+      <span class="k">搜索</span>
+      <input type="search" id="esSearch" placeholder="搜话题、英文句子或中文译文里的词">
+      <button class="btn small" id="esClear">清除</button>
+      <label class="es-switch" title="关掉译文，先自己读懂原文再对照">
+        <input type="checkbox" id="esCn" checked>
+        <span>显示译文</span>
+      </label>
+    </div>
+  </div>
+
+  <div id="esList"></div>
+  <div class="es-empty hidden" id="esEmpty">没有匹配的范文，换个词试试。</div>
+
+  <p class="es-note">
+    说明：范文为达标示范，不是唯一标准答案。六级写作 150–200 词、30 分钟，评分看重「内容切题、结构清晰、语言准确」，照抄模板不会加分，学会每段干什么、怎么过渡才有用。
+    想看自己写能得几分，去 <a href="drill.html?part=writing">写作专项</a> 写一篇后接 AI 批改。
+  </p>
+</main>
+
+<script src="data/essays.js"></script>
+<script src="js/essay.js"></script>
+</body>
+</html>

@@ -43,6 +43,11 @@
       "name": "答案解析",
       "short_name": "解析",
       "url": "./explain.html"
+    },
+    {
+      "name": "写作范文",
+      "short_name": "范文",
+      "url": "./essay.html"
     }
   ]
 }
