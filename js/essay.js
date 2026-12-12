@@ -16,6 +16,7 @@
 
   /* ---------- 工具 ---------- */
   function shortLabel(e) {
+    if (e.short) return e.short;
     var m = String(e.label).match(/(\d{4})年(\d+)月.*?第(\d)套/);
     if (!m) return e.label;
     return m[1].slice(2) + '年' + m[2] + '月' + ('①②③'[Number(m[3]) - 1] || '');
@@ -45,12 +46,18 @@
 
   /* ---------- 渲染 ---------- */
   function renderChips() {
-    var all = '<button class="chip' + (S.pid === 'all' ? ' on' : '') + '" data-pid="all">全部 ' + DATA.length + '</button>';
-    var one = DATA.map(function (e) {
+    var exam = DATA.filter(function (e) { return e.kind !== 'topic'; });
+    var topic = DATA.filter(function (e) { return e.kind === 'topic'; });
+
+    var chipOf = function (e) {
       return '<button class="chip' + (S.pid === e.pid ? ' on' : '') + '" data-pid="' + e.pid + '" title="' + esc(e.topic) + '">'
         + esc(shortLabel(e)) + '</button>';
-    }).join('');
-    $('#esChips').innerHTML = all + one;
+    };
+
+    $('#esChips').innerHTML = '<button class="chip' + (S.pid === 'all' ? ' on' : '') + '" data-pid="all">全部 ' + DATA.length + '</button>'
+      + exam.map(chipOf).join('');
+    var box = $('#esChipsT');
+    if (box) box.innerHTML = topic.map(chipOf).join('');
   }
 
   function cardHTML(e, kw) {
@@ -63,20 +70,21 @@
     }).join('');
 
     var skel = (e.skeleton || []).map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('<i>→</i>');
+    var isTopic = e.kind === 'topic';
 
-    return '<article class="es-card" id="es-' + e.pid + '">'
+    return '<article class="es-card' + (isTopic ? ' es-topic' : '') + '" id="es-' + e.pid + '">'
       + '<div class="es-cardhead">'
       +   '<div class="es-titles">'
       +     '<h2>' + hl(e.topic, kw) + '</h2>'
       +     '<div class="es-meta">'
-      +       '<span class="es-tag">' + esc(e.label) + '</span>'
+      +       '<span class="es-tag' + (isTopic ? ' topic' : '') + '">' + esc(e.label) + '</span>'
       +       '<span>' + e.words + ' 词</span>'
       +       '<span>' + e.paras.length + ' 段</span>'
       +     '</div>'
       +   '</div>'
       +   '<div class="es-skel">' + skel + '</div>'
       + '</div>'
-      + '<div class="es-opening"><span>题目给定首句</span><p>' + hl(e.opening, kw) + '</p></div>'
+      + '<div class="es-opening' + (isTopic ? ' is-topic' : '') + '"><span>' + (isTopic ? '开头句（示范）' : '题目给定首句') + '</span><p>' + hl(e.opening, kw) + '</p></div>'
       + '<div class="es-body">' + paras + '</div>'
       + '</article>';
   }
@@ -103,7 +111,7 @@
 
   /* ---------- 事件 ---------- */
   function bind() {
-    $('#esChips').addEventListener('click', function (ev) {
+    $('#esBar').addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-pid]');
       if (!b) return;
       S.pid = b.dataset.pid;

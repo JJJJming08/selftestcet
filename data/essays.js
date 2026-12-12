@@ -266,5 +266,151 @@ window.CET_ESSAYS = [
         en: 'Instead of clinging to a fixed idea, students should seize every chance to explore, because it is only through trial and error that we can truly find the path that suits us best.',
         cn: '学生不应当抱守一个固定的念头，而应抓住每一个探索的机会，因为唯有通过尝试与试错，我们才能真正找到最适合自己的路。' }
     ]
+  },
+
+  /* ================= 话题范文（不对应某套真题，按常考话题补写） ================= */
+  {
+    pid: 'topic-online',
+    kind: 'topic',
+    label: '话题 · 在线学习',
+    short: '在线学习',
+    topic: '在线学习能取代课堂吗',
+    words: 176,
+    opening: 'Online learning has become part of campus life, yet few students believe it can replace the classroom.',
+    skeleton: ['引入 + 立论', '说明课堂不可替代之处', '亲身例证', '结论 + 建议'],
+    paras: [
+      { fn: '引入 + 立论',
+        en: "Online learning has become part of campus life, yet few students believe it can replace the classroom. Recorded lectures save commuting time and let us pause, replay and learn at our own pace. But convenience is not education, and a screen can hardly stand in for a teacher.",
+        cn: '在线学习已成为校园生活的一部分，但很少有学生认为它能取代课堂。录播课省去了通勤时间，也让我们能暂停、回放，按自己的节奏学习。但便利并不等于教育，一块屏幕很难替代一位老师。' },
+      { fn: '说明课堂不可替代之处',
+        en: "The classroom works through things a video cannot reproduce: a question raised at the right moment, a disagreement that forces you to defend your idea, and the quiet pressure of working beside others. These small frictions are what turn information into understanding.",
+        cn: '课堂之所以有效，靠的是视频无法复制的东西：恰好在那个时刻被提出的问题、一场逼你为自己观点辩护的争论，以及在他人身旁做事的那种无声压力。正是这些细微的摩擦，把信息变成了理解。' },
+      { fn: '亲身例证',
+        en: "I saw this last term, when I finished an entire statistics course online but still failed the first quiz. Rewatching the video did not help; ten minutes at the whiteboard with my teacher did, because she could see exactly where my reasoning broke down.",
+        cn: '上学期我就看到了这一点：我完整学完了一门在线统计学课程，第一次小测却仍然不及格。重看视频毫无帮助；和老师在白板前待了十分钟却解决了问题，因为她能准确看出我的推理在哪里断了。' },
+      { fn: '结论 + 建议',
+        en: "Online courses, then, are best treated as a supplement rather than a replacement. Facts and drills can move online, while discussion, experiment and feedback should stay in the classroom, so that technology saves time without taking away the chance to think together.",
+        cn: '因此，在线课程最好被视为补充，而不是替代。事实与练习可以搬到线上，而讨论、实验与反馈应留在课堂，这样技术才能省下时间，而不是拿走一起思考的机会。' }
+    ]
+  },
+  {
+    pid: 'topic-carbon',
+    kind: 'topic',
+    label: '话题 · 低碳生活',
+    short: '低碳生活',
+    topic: '低碳生活，为什么从日常小事开始',
+    words: 191,
+    opening: "When people talk about low-carbon living, they often imagine grand projects, yet real change begins with daily habits.",
+    skeleton: ['引入 + 立论', '解释小事为何有效', '亲身例证', '结论 + 呼吁'],
+    paras: [
+      { fn: '引入 + 立论',
+        en: "When people talk about low-carbon living, they often imagine grand projects, yet real change begins with daily habits. Many of us assume that one person's choices hardly matter against global emissions. That assumption is exactly what makes the problem so stubborn, because protecting the environment is not a task for governments alone but the sum of millions of ordinary decisions.",
+        cn: '谈到低碳生活，人们常想到宏大工程，而真正的改变却始于日常习惯。我们中许多人以为，个人的选择在全球排放面前无足轻重。恰恰是这个想法让问题变得顽固，因为保护环境并非政府的专属任务，而是千百万个普通决定的总和。' },
+      { fn: '解释小事为何有效',
+        en: "The strength of small habits lies in their low cost and their accumulation. Walking instead of taking a taxi, refusing disposable cutlery, or unplugging idle devices costs almost nothing. Repeated every day for a year, however, such choices add up to a surprising saving of energy and waste.",
+        cn: '小习惯的力量在于成本低、能累积。用步行代替打车、拒绝一次性餐具、拔掉待机设备的插头，几乎不花什么代价。但每天重复、持续一年，这些选择节省下来的能源与减少的垃圾会相当可观。' },
+      { fn: '亲身例证',
+        en: "My roommates and I tested this last semester by carrying our own chopsticks and boxes to the canteen. Within a month, the rubbish we produced each week fell from four bags to two, and none of us felt that our comfort had been reduced.",
+        cn: '上学期我和室友做了一次试验：自带筷子和饭盒去食堂。一个月之内，我们每周产生的垃圾从四袋降到两袋，而没有一个人觉得舒适度下降了。' },
+      { fn: '结论 + 呼吁',
+        en: "Low-carbon living, therefore, is less a sacrifice than a set of sensible habits. If each of us adjusts a few details of daily life, the combined effect will far exceed that of any single campaign or slogan.",
+        cn: '因此，低碳生活与其说是牺牲，不如说是一组合理的习惯。只要每个人都调整日常生活的几处细节，合起来的效果会远远超过任何一场运动或一句口号。' }
+    ]
+  },
+  {
+    pid: 'topic-stress',
+    kind: 'topic',
+    label: '话题 · 压力管理',
+    short: '压力管理',
+    topic: '大学生的压力，该怎么安放',
+    words: 185,
+    opening: 'Stress has become a familiar word on campus, and the real question is not how to avoid it but how to carry it.',
+    skeleton: ['引入 + 立论', '分析压力来源', '给出做法 + 例证', '结论 + 建议'],
+    paras: [
+      { fn: '引入 + 立论',
+        en: "Stress has become a familiar word on campus, and the real question is not how to avoid it but how to carry it. Deadlines, part-time jobs, internship applications and constant comparison with classmates keep many students in a state of quiet anxiety. Ignoring such feelings does not make them disappear; it merely postpones the cost.",
+        cn: '压力已是校园里的常用词，真正的问题不是如何避开它，而是如何背负它。截止日期、兼职、实习申请，以及与同学之间不断的比较，让许多学生长期处在一种安静的焦虑里。忽视这些感受并不能让它们消失，只是把代价往后推。' },
+      { fn: '分析压力来源',
+        en: "Much of this pressure comes less from the workload itself than from a sense of losing control. When a task looks endless, the mind exaggerates its difficulty, and the worry that follows consumes the energy that should have gone into the work.",
+        cn: '这种压力很大程度上并非来自任务量本身，而是来自失控感。当一项任务看起来没有尽头时，大脑会放大它的难度，随之而来的担忧又消耗掉本该用于做事的那部分精力。' },
+      { fn: '给出做法 + 例证',
+        en: "A friend of mine changed this by writing her semester goals on one sheet and cutting them into weekly steps, each small enough to finish in an evening. She also began running three times a week and, more importantly, learned to say 'I need help' to her tutor.",
+        cn: '我的一位朋友改变了这种状态：她把学期目标写在一张纸上，切成按周推进的步骤，每一步都小到一个晚上就能完成。她还开始每周跑三次步，更重要的是，她学会了向导师说「我需要帮助」。' },
+      { fn: '结论 + 建议',
+        en: "Universities should make counselling easier to reach, but students can also do a great deal themselves by turning large goals into small ones, keeping a steady rhythm of sleep and exercise, and speaking up before pressure turns into collapse.",
+        cn: '学校应当让心理咨询更容易获得，但学生自己也能做很多：把大目标拆成小目标，保持睡眠与运动的稳定节奏，并在压力演变成崩溃之前开口求助。' }
+    ]
+  },
+  {
+    pid: 'topic-volunteer',
+    kind: 'topic',
+    label: '话题 · 志愿服务',
+    short: '志愿服务',
+    topic: '做志愿，收获的往往是自己',
+    words: 189,
+    opening: 'Many students sign up for volunteer work simply to fulfil a requirement, and later find that they were the ones who benefited.',
+    skeleton: ['引入 + 立论', '解释收获是什么', '亲身例证', '结论 + 行动'],
+    paras: [
+      { fn: '引入 + 立论',
+        en: "Many students sign up for volunteer work simply to fulfil a requirement, and later find that they were the ones who benefited. Serving others places us in situations no classroom can simulate: a real problem, a real person, and no ready-made answer. That is why volunteering deserves to be taken seriously rather than ticked off a list.",
+        cn: '许多学生参加志愿服务只是为了完成任务，后来却发现受益的其实是自己。为他人服务会把我们放进课堂无法模拟的处境：一个真实的问题、一个真实的人，而且没有现成的答案。正因如此，志愿服务值得认真对待，而不是在清单上打个勾。' },
+      { fn: '解释收获是什么',
+        en: "What volunteering gives back is mainly a change of perspective. Standing on the other side of a service, we begin to notice difficulties that routine life hides from us, and we learn to explain complicated things in simple words.",
+        cn: '志愿服务回馈给我们的，主要是视角的改变。站到服务的另一端，我们才开始注意到日常生活对我们隐藏的困难，也学会了把复杂的事情用简单的话讲清楚。' },
+      { fn: '亲身例证',
+        en: "Last winter I taught elderly residents in my neighbourhood to register at a hospital through their phones. The task looked trivial, yet I had to repeat the same three steps a dozen times and redraw the interface on paper before one auntie finally succeeded. Her relief taught me more about patience than any lecture.",
+        cn: '去年冬天，我教社区里的老人用手机在医院挂号。这件事看似微不足道，我却把同样的三步重复了十几遍，还把界面画在纸上，才终于有一位阿姨成功。她松一口气的样子，比任何一堂课都更让我懂得耐心。' },
+      { fn: '结论 + 行动',
+        en: "Volunteering, then, is not charity but a two-way exchange. Students should treat it as a long-term habit rather than a one-off task, because the skills and empathy gained there will serve them long after graduation.",
+        cn: '因此，志愿服务不是施予，而是一场双向的交换。学生应把它当作长期习惯而非一次性任务，因为在那里获得的技能与共情，会在毕业很久之后仍然起作用。' }
+    ]
+  },
+  {
+    pid: 'topic-reading',
+    kind: 'topic',
+    label: '话题 · 深度阅读',
+    short: '深度阅读',
+    topic: '碎片化时代，还需要深度阅读吗',
+    words: 192,
+    opening: 'In an age of short videos and constant notifications, deep reading looks almost like a luxury.',
+    skeleton: ['引入 + 立论', '对比碎片与长文', '亲身例证', '结论 + 做法'],
+    paras: [
+      { fn: '引入 + 立论',
+        en: "In an age of short videos and constant notifications, deep reading looks almost like a luxury. Information now arrives in fragments, already digested and neatly labelled, so that we rarely need to follow an argument from beginning to end. Convenient as this is, it quietly reshapes the way we think.",
+        cn: '在短视频与不断弹出的通知的时代，深度阅读几乎成了一种奢侈。信息如今以碎片的形式到来，已经被消化、被整齐地贴好标签，我们很少需要把一个论证从头读到尾。这固然方便，却在悄悄重塑我们的思维方式。' },
+      { fn: '对比碎片与长文',
+        en: "Fragments deliver conclusions, while long texts deliver reasoning. A thirty-second clip can tell you what to believe, but only a book shows how a claim is built, where it is weak, and what evidence holds it up. That habit of following a chain of thought is precisely what independent judgement depends on.",
+        cn: '碎片给的是结论，长文给的是推理。三十秒的视频能告诉你该相信什么，但只有一本书能展示一个论断是如何搭建的、哪里薄弱、又靠什么证据支撑。而跟着一条思路走到底的习惯，正是独立判断所依赖的东西。' },
+      { fn: '亲身例证',
+        en: "I noticed the difference when I read a three-hundred-page history of my hometown after months of scrolling through summaries. The summaries had given me facts; the book gave me causes, and for the first time I could explain why the city looks the way it does.",
+        cn: '在刷了好几个月的碎片解读之后，我读了一本三百页的家乡史，才察觉到这种差别。碎片给了我事实，这本书给了我原因，我第一次能够解释这座城市为何长成现在的样子。' },
+      { fn: '结论 + 做法',
+        en: "Deep reading therefore still matters, and it can be rebuilt. Twenty undisturbed minutes a day, a paper book instead of an endless feed, and a few notes in the margin are enough to restore a habit that no algorithm can replace.",
+        cn: '因此，深度阅读依然重要，而且是可以重建的。每天二十分钟不被打扰的时间、一本纸质书而不是刷不到底的推送流、页边几句笔记，就足以恢复一种任何算法都无法替代的习惯。' }
+    ]
+  },
+  {
+    pid: 'topic-language',
+    kind: 'topic',
+    label: '话题 · 学外语',
+    short: '学外语',
+    topic: '学一门外语，到底值不值',
+    words: 184,
+    opening: 'With translation apps improving every year, some students wonder whether learning a foreign language is still worth the effort.',
+    skeleton: ['引入 + 立论', '说明工具替代不了什么', '亲身例证', '结论 + 观点'],
+    paras: [
+      { fn: '引入 + 立论',
+        en: "With translation apps improving every year, some students wonder whether learning a foreign language is still worth the effort. A machine can now turn a paragraph into passable Chinese in seconds. Yet anyone who has tried to joke, negotiate or comfort someone in another language knows how much such tools leave out.",
+        cn: '随着翻译软件逐年进步，一些学生开始怀疑学外语是否还值得投入。如今机器几秒钟就能把一段话译成还算过得去的中文。然而，任何试过用另一种语言开玩笑、谈判或安慰别人的人都知道，这类工具漏掉了多少东西。' },
+      { fn: '说明工具替代不了什么',
+        en: "A language is not a list of interchangeable words but another way of seeing the world. Translation tends to preserve information while losing tone, politeness and humour, and those are precisely the parts that decide whether a conversation succeeds.",
+        cn: '语言不是一张可以互换的词表，而是另一种看世界的方式。翻译往往保住了信息，却丢掉了语气、礼貌与幽默，而这些恰恰是决定一次交谈能否成功的部分。' },
+      { fn: '亲身例证',
+        en: "During an exchange programme, I once thanked a foreign classmate for her help in what I thought was a warm sentence. She looked puzzled, and my teacher later explained that my wording sounded like a formal report. Only then did I understand that grammar has little to do with being understood.",
+        cn: '在一次交换项目里，我曾用自认为很温暖的一句话感谢一位外国同学的帮助。她却一脸困惑，老师后来解释说，我的措辞听起来像一份正式报告。直到那时我才明白，语法正确与被理解几乎无关。' },
+      { fn: '结论 + 观点',
+        en: "Learning a foreign language is therefore still worthwhile, though its value lies less in passing exams than in the ability to meet another person halfway. Tools can translate our sentences, but they cannot build the tolerance that comes from speaking for ourselves.",
+        cn: '因此，学外语依然值得，只是它的价值与其说在于通过考试，不如说在于具备向另一个人走近一半的能力。工具可以翻译我们的句子，却无法建立那种只有亲口表达才会带来的包容。' }
+    ]
   }
 ];

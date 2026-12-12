@@ -1480,6 +1480,14 @@ details.adv summary { cursor: pointer; font-size: 13px; color: var(--blue); marg
 .es-note { font-size: 12.5px; color: var(--muted); line-height: 1.8; margin-top: 22px; }
 .es-empty { text-align: center; color: var(--muted); font-size: 14px; padding: 50px 0; }
 
+/* 话题范文：与真题作文用一点颜色区分，避免混在一起 */
+.es-bar .ex-row + .ex-row { margin-top: 8px; }
+.es-tag.topic { background: #eef7f0; color: #2d7a45; }
+.es-card.es-topic { border-left: 3px solid #a8d5b5; }
+.es-opening.is-topic { background: #f5faf6; border-color: #cfe8d6; }
+.es-opening.is-topic span { color: #3f7a53; }
+.es-opening.is-topic p { color: #22372a; }
+
 @media (max-width: 720px) {
   .es-wrap { padding: 14px 12px 60px; }
   .es-card { padding: 16px 15px 4px; }
@@ -1489,10 +1497,10 @@ details.adv summary { cursor: pointer; font-size: 13px; color: var(--blue); marg
   .es-skel { font-size: 12px; }
   .es-switch { margin-left: 0; }
   /* 12 个套卷按钮在手机上收成一行横向滑动，别把首屏占满 */
-  #esChips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
-  #esChips .chip { flex: 0 0 auto; }
-  #esChips::-webkit-scrollbar { height: 4px; }
-  #esChips::-webkit-scrollbar-thumb { background: #cbd6e4; border-radius: 2px; }
+  #esChips, #esChipsT { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+  #esChips .chip, #esChipsT .chip { flex: 0 0 auto; }
+  #esChips::-webkit-scrollbar, #esChipsT::-webkit-scrollbar { height: 4px; }
+  #esChips::-webkit-scrollbar-thumb, #esChipsT::-webkit-scrollbar-thumb { background: #cbd6e4; border-radius: 2px; }
 }
 
 .sample-link {
