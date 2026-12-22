@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跨考试拓展 · 考研英语一/二 · 雅思 · 托福 · selftestCET</title>
+<meta name="theme-color" content="#1f5fb0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="selftestCET">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html" title="返回试卷列表">selftestCET<small>跨考试拓展</small></a>
+  <div class="spacer"></div>
+  <div class="top-title" id="topTitle">跨考试拓展</div>
+  <div class="spacer"></div>
+  <a class="btn ghost keep-mobile" href="index.html">试卷列表</a>
+  <a class="btn ghost keep-mobile" href="trans.html">翻译例子</a>
+  <a class="btn ghost" href="essay.html">写作范文</a>
+  <a class="btn ghost" href="drill.html">专项练习</a>
+</header>
+
+<main class="wrap ext-wrap">
+  <div class="ext-hero">
+    <div>
+      <h1>跨考试拓展</h1>
+      <p>四六级站之外，把考研英语一 / 二、雅思、托福的考法补齐：考研考深读与长写作，雅思、托福把听说读写四科全考。22 个专题，每块顶部标了考试类型与适用场景；勾「遮住答案」可先自己回忆，再逐个点开对照。</p>
+    </div>
+    <div class="ext-stat" id="extStat"></div>
+  </div>
+
+  <div class="ext-bar" id="extBar">
+    <div class="ex-row">
+      <span class="k">考试</span>
+      <div class="chips" id="extExam"></div>
+    </div>
+    <div class="ex-row">
+      <span class="k">模块</span>
+      <div class="chips" id="extMod"></div>
+    </div>
+    <div class="ex-row">
+      <span class="k">搜索</span>
+      <input type="search" id="extSearch" placeholder="搜：熟词僻义、TFNG、图画作文、口语、审题……">
+      <button class="btn small" id="extClear" type="button">清除</button>
+      <label class="ext-switch" title="遮住答案：先自己回忆，再点开对照">
+        <input type="checkbox" id="extHide">
+        <span>遮住答案 · 先自测</span>
+      </label>
+    </div>
+  </div>
+
+  <p class="ext-hint hidden" id="extHint">已遮住答案：词汇表和对照行的右列、表格里的做法与释义、翻译与口语示范都已变模糊；点任意一处显示它，卡片右上角可以一次展开本篇。</p>
+
+  <div id="extList"></div>
+  <div class="ext-empty hidden" id="extEmpty">没有匹配的专题，换个词或切回「全部」试试。</div>
+
+  <p class="ext-note">
+    用法：先按「考试」和「模块」筛出要练的部分，每块先看「适用场景」判断是不是自己的问题，再读方法与词表。勾「遮住答案」后，词表、句式、翻译和口语示范会先遮住，自己回忆或开口说一遍再点开。
+    这里的翻译例句与口语示范是<b>仿题型的示例</b>，不是真题；考试结构按 2026-12-22 核对的公开口径整理（托福按 2026-01-21 起新版），详细依据见 <code>docs/跨考试扩展内容包.md</code>。跨考试内容是方法与词表，不是四选一题库，所以没有接错题本；四六级刷题、错题复习仍走 <a href="index.html">试卷列表</a> 和 <a href="drill.html?review=1">错题复习</a>。
+  </p>
+</main>
+
+<script src="data/ext.js"></script>
+<script src="js/ext.js"></script>
+</body>
+</html>

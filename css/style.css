@@ -1626,3 +1626,194 @@ details.adv summary { cursor: pointer; font-size: 13px; color: var(--blue); marg
   #trLevel::-webkit-scrollbar, #trChips::-webkit-scrollbar { height: 4px; }
   #trLevel::-webkit-scrollbar-thumb, #trChips::-webkit-scrollbar-thumb { background: #cbd6e4; border-radius: 2px; }
 }
+
+/* ---------------- 跨考试拓展页 ---------------- */
+.ext-wrap { max-width: 1000px; padding-bottom: 70px; }
+.ext-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin: 4px 0 16px; }
+.ext-hero h1 { font-size: 25px; margin: 0 0 6px; letter-spacing: .5px; }
+.ext-hero p { margin: 0; color: var(--muted); font-size: 14px; max-width: 720px; line-height: 1.75; }
+.ext-stat { font-size: 12.5px; color: #2c4f7c; background: var(--blue-light); border-radius: 999px; padding: 5px 14px; white-space: nowrap; }
+
+.ext-bar {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 12px 16px; margin-bottom: 14px; box-shadow: var(--shadow);
+}
+.ext-bar .ex-row + .ex-row { margin-top: 8px; }
+.ext-switch {
+  display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: #3b4757;
+  border: 1px solid var(--line); border-radius: 7px; padding: 5px 11px; cursor: pointer;
+  user-select: none; margin-left: 4px; background: #fff; white-space: nowrap;
+}
+.ext-switch:hover { border-color: #b9d1ee; }
+.ext-switch input { margin: 0; accent-color: var(--blue); cursor: pointer; }
+
+.ext-hint {
+  margin: 0 0 16px; padding: 9px 14px; font-size: 12.5px; line-height: 1.7;
+  color: #6b5320; background: #fffaf0; border: 1px solid #f2e4bd; border-radius: 8px;
+}
+
+.ext-card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 20px 24px 18px; margin-bottom: 20px;
+  scroll-margin-top: 82px;
+}
+.ext-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+.ext-ht { min-width: 0; flex: 1 1 300px; }
+.ext-tags { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 7px; }
+.ext-mod { background: #e9edf3; color: #39485c; border-radius: 5px; padding: 2px 9px; font-size: 12px; font-weight: 700; }
+.ext-tag { border-radius: 5px; padding: 1px 8px; font-size: 11.5px; font-weight: 700; border: 1px solid transparent; }
+.ext-tag.ex-kaoyan1 { background: #eaf2fc; color: #1f5fb0; border-color: #d3e3f7; }
+.ext-tag.ex-kaoyan2 { background: #eaf6f0; color: #1d7454; border-color: #cfe9dc; }
+.ext-tag.ex-ielts-a { background: #fdf3e6; color: #9a5a14; border-color: #f3dfc3; }
+.ext-tag.ex-ielts-g { background: #f4eefb; color: #6d3f9c; border-color: #e4d5f4; }
+.ext-tag.ex-toefl { background: #fcecef; color: #a3314a; border-color: #f2d2d8; }
+.ext-ht h2 { font-size: 19px; margin: 0 0 6px; letter-spacing: .3px; line-height: 1.45; }
+.ext-sc { margin: 0; font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+.ext-sc b {
+  display: inline-block; margin-right: 7px; padding: 1px 7px; border-radius: 4px;
+  background: #fff6e8; color: #8a5a16; font-size: 11.5px; font-weight: 700; vertical-align: 1px;
+}
+.ext-expand { flex: 0 0 auto; }
+.ext-expand[hidden] { display: none; }
+
+.ext-intro { margin-top: 12px; }
+.ext-p { margin: 0 0 8px; font-size: 14px; line-height: 1.85; color: #2a3746; }
+.ext-note b { color: #4a5666; font-weight: 700; }
+.ext-card code {
+  font-family: Consolas, "Courier New", monospace; font-size: 12.5px; background: #eef2f8;
+  color: #2c4f7c; border-radius: 4px; padding: 1px 5px; word-break: break-word;
+}
+
+.ext-quote {
+  margin: 12px 0 4px; padding: 11px 14px; border-radius: 8px;
+  background: #f7f9fc; border: 1px solid #e4ebf5; border-left: 3px solid #cdddef;
+}
+.ext-quote span { display: block; font-size: 11.5px; color: #7d8b9c; font-weight: 700; letter-spacing: .5px; margin-bottom: 4px; }
+.ext-quote p { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 15px; line-height: 1.8; color: #1e3a5f; word-break: break-word; }
+
+.ext-sec { margin-top: 14px; padding-top: 13px; border-top: 1px dashed #e7edf5; }
+.ext-sub { display: block; font-size: 12px; font-weight: 700; color: var(--blue); letter-spacing: .4px; margin-bottom: 9px; }
+
+/* 表格：桌面为标准表格，手机端每行叠成一张小卡 */
+.ext-tblwrap { overflow-x: auto; }
+.ext-table { width: 100%; border-collapse: collapse; font-size: 13.5px; line-height: 1.75; }
+.ext-table th {
+  text-align: left; font-size: 12px; color: #5d6b7c; font-weight: 700;
+  background: #f6f9fc; border: 1px solid #e3eaf3; padding: 7px 10px;
+}
+.ext-table td { border: 1px solid #e7edf5; padding: 7px 10px; vertical-align: top; color: #2c3a4b; word-break: break-word; }
+.ext-table tbody tr:nth-child(even) td { background: #fbfcfe; }
+.ext-table td:first-child { font-weight: 600; color: #1f2c3b; }
+.ext-table .ext-ans { display: inline-block; max-width: 100%; }
+
+/* 左右对照（词块 / 句式 / 称呼） */
+.ext-pairhd {
+  display: grid; grid-template-columns: minmax(0, 36%) minmax(0, 1fr); column-gap: 10px;
+  font-size: 11.5px; color: #8b98a8; padding: 0 4px 4px;
+}
+.ext-pairs { list-style: none; margin: 0; padding: 0; }
+.ext-pair {
+  display: grid; grid-template-columns: minmax(0, 36%) minmax(0, 1fr); column-gap: 10px;
+  align-items: baseline; padding: 7px 4px; border-top: 1px dashed #edf1f7;
+  font-size: 13.5px; line-height: 1.75;
+}
+.ext-pair:first-child { border-top: none; }
+.ext-pq { font-weight: 600; color: #26364a; min-width: 0; word-break: break-word; }
+.ext-pa { display: flex; gap: 6px; align-items: baseline; min-width: 0; color: #23558c; word-break: break-word; }
+.ext-pa::before { content: '→'; color: #b3bfd0; font-size: 11px; flex: 0 0 auto; }
+
+/* 学科词组 */
+.ext-groups { display: flex; flex-direction: column; gap: 7px; }
+.ext-group {
+  display: flex; gap: 10px; align-items: flex-start;
+  border: 1px solid #e6edf6; border-radius: 8px; padding: 8px 11px; background: #fbfdff;
+}
+.ext-gname {
+  flex: 0 0 52px; font-size: 12px; font-weight: 700; color: var(--blue);
+  background: var(--blue-light); border-radius: 5px; padding: 2px 0; text-align: center; margin-top: 2px;
+}
+.ext-gwords { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; min-width: 0; }
+.ext-gwords span {
+  background: #fff; border: 1px solid #e1e9f3; border-radius: 6px; padding: 2px 8px;
+  font-size: 12.5px; color: #2b4a70; font-family: Georgia, "Times New Roman", serif; word-break: break-word;
+}
+
+/* 翻译 / 口语示范（可遮住） */
+.ext-snote { margin: 0 0 8px; font-size: 12.5px; color: var(--muted); }
+.ext-sample { border: 1px solid #e3eaf3; border-radius: 9px; background: #fbfdff; padding: 12px 14px; margin-bottom: 10px; }
+.ext-sample:last-child { margin-bottom: 0; }
+.ext-sq { display: flex; gap: 9px; align-items: flex-start; }
+.ext-sno {
+  flex: 0 0 20px; width: 20px; height: 20px; border-radius: 50%; background: var(--blue-light); color: var(--blue);
+  font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; margin-top: 3px;
+}
+.ext-sq p { margin: 0; font-size: 14.5px; line-height: 1.8; color: #1f2c3b; word-break: break-word; }
+.ext-sa { margin-top: 9px; padding-left: 29px; }
+.ext-sa-lb { display: block; font-size: 11.5px; font-weight: 700; color: #2d7a45; margin-bottom: 4px; letter-spacing: .3px; }
+.ext-sbody { display: block; border-radius: 8px; padding: 9px 12px; background: #f3f9f4; border: 1px solid #d9ecdc; }
+.ext-at { margin: 0; font-size: 14px; line-height: 1.85; color: #1f2c3b; word-break: break-word; }
+.ext-pts { margin: 7px 0 0; padding-left: 17px; font-size: 12.5px; line-height: 1.8; color: #4d5c6d; }
+.ext-pts li { margin-bottom: 2px; }
+
+/* 步骤 / 要点 / 提示 */
+.ext-steps, .ext-points { margin: 0; font-size: 13.5px; line-height: 1.85; color: #33465c; }
+.ext-steps { padding-left: 20px; }
+.ext-points { list-style: none; padding-left: 0; }
+.ext-steps li, .ext-points li { margin-bottom: 4px; }
+.ext-points li { position: relative; padding-left: 14px; }
+.ext-points li::before {
+  content: ''; position: absolute; left: 2px; top: .72em; width: 5px; height: 5px;
+  border-radius: 50%; background: #9bb4d2;
+}
+.ext-tipsex { margin-top: 16px; }
+.ext-tips { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.85; color: #4a5666; }
+.ext-tips li { margin-bottom: 4px; }
+
+/* 遮住答案：未点开的答案块模糊 + 变灰，点开恢复正常 */
+.ext-ans { border-radius: 5px; transition: background .15s, color .15s; }
+.ext-hide .ext-ans:not(.on) {
+  color: transparent !important; background: #e9eff8 !important; border-color: #d6e0ee !important;
+  filter: blur(4px); cursor: pointer; user-select: none;
+}
+.ext-hide .ext-ans:not(.on) * { color: transparent !important; background: transparent !important; }
+.ext-hide .ext-ans:not(.on) mark { background: transparent !important; }
+.ext-hide .ext-pair .ext-ans:not(.on) { padding: 0 6px; }
+.ext-hide .ext-ans:not(.on):hover { background: #dfe8f5 !important; }
+
+.ext-empty { text-align: center; color: var(--muted); font-size: 14px; padding: 50px 0; }
+.ext-note { font-size: 12.5px; color: var(--muted); line-height: 1.85; margin-top: 22px; }
+.ext-note code { background: #eef2f8; border-radius: 4px; padding: 1px 5px; font-size: 12px; color: #2c4f7c; }
+
+@media (max-width: 720px) {
+  .ext-wrap { padding: 14px 12px 60px; }
+  .ext-hero h1 { font-size: 21px; }
+  .ext-card { padding: 16px 15px 14px; }
+  .ext-ht h2 { font-size: 17px; }
+  .ext-switch { margin-left: 0; }
+  #extExam, #extMod { flex: 1 1 0; min-width: 0; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+  #extExam .chip, #extMod .chip { flex: 0 0 auto; }
+  #extExam::-webkit-scrollbar, #extMod::-webkit-scrollbar { height: 4px; }
+  #extExam::-webkit-scrollbar-thumb, #extMod::-webkit-scrollbar-thumb { background: #cbd6e4; border-radius: 2px; }
+
+  .ext-table, .ext-table tbody, .ext-table tr, .ext-table td { display: block; width: 100%; }
+  .ext-table thead { display: none; }
+  .ext-table tr {
+    border: 1px solid #e3eaf3; border-radius: 8px; padding: 8px 11px; margin-bottom: 8px;
+    background: #fbfcfe;
+  }
+  .ext-table tbody tr:nth-child(even) td { background: transparent; }
+  .ext-table td { border: none; padding: 3px 0; }
+  .ext-table td::before {
+    content: attr(data-label); display: block; font-size: 11.5px; color: var(--muted);
+    font-weight: 700; margin-bottom: 1px;
+  }
+  .ext-table td:first-child { font-size: 14.5px; margin-bottom: 2px; }
+  .ext-table td:first-child::before { display: none; }
+
+  .ext-pairhd { display: none; }
+  .ext-pair { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  .ext-group { gap: 8px; padding: 8px 9px; }
+  .ext-gname { flex-basis: 44px; }
+  .ext-sa { padding-left: 0; margin-top: 8px; }
+  .ext-sample { padding: 11px 12px; }
+}
